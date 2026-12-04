@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "titre": "Vendredi 4 décembre",
- "chapo": "Chiffrement post-quantique, clé publique, sonde Europa Clipper et financement de Baseten.",
+ "chapo": "Chiffrement, clé publique, Europa Clipper, dengue, fusion, partage équitable et financement de Baseten.",
  "articles": [
   {
    "id": "crypto",
@@ -314,6 +314,298 @@
       "Près d’Europe, un magnétomètre suivra les variations du champ magnétique : de l’eau salée conduit l’électricité et laisse une trace. Une caméra thermique cherchera des zones plus chaudes. Un spectrographe ultraviolet examinera la très mince atmosphère.",
       "La sonde tournera autour de Jupiter et fera des dizaines de passages près d’Europe, ce qui limite le temps passé dans un rayonnement intense."
      ]
+    }
+   ]
+  },
+  {
+   "id": "wolbachia",
+   "rubrique": "Santé",
+   "titre": "Dengue : à Yogyakarta, les moustiques porteurs d’une bactérie persistent après sept ans",
+   "une": [
+    "Une étude publiée le 3 décembre dans Nature Medicine suit une ville indonésienne où des moustiques porteurs de la bactérie Wolbachia ont été relâchés. Ils y sont toujours très répandus."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le principe",
+     "paragraphes": [
+      "La dengue est un virus transmis surtout par le moustique Aedes aegypti, actif le jour. La parade habituelle consiste à tuer les moustiques ou à supprimer l’eau stagnante, avec des résultats limités.",
+      "Wolbachia est une bactérie très répandue chez les insectes. Introduite chez Aedes aegypti, elle gêne la multiplication du virus dans le moustique, qui le transmet beaucoup moins.",
+      "Les moustiques la lèguent à leur descendance. Après une période de lâchers, elle peut donc se maintenir sans nouvelle intervention."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La preuve de départ",
+     "paragraphes": [
+      "Entre les quartiers d’une même ville, Yogyakarta, des chercheurs ont tiré au sort ceux qui recevraient les moustiques : 12 zones traitées et 12 zones témoins.",
+      "Les résultats, publiés en 2021 dans le New England Journal of Medicine, montraient 77 % de cas de dengue en moins dans les zones traitées et 86 % d’hospitalisations en moins.",
+      "Ce tirage au sort compte : il limite le risque que la différence vienne d’autre chose que de la bactérie."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que dit le suivi",
+     "paragraphes": [
+      "Les lâchers à l’échelle de la ville se sont achevés en janvier 2021. Plus de sept ans après les premiers, Wolbachia reste très fréquente chez les moustiques.",
+      "La part des enfants portant la trace d’une infection passée par la dengue a été divisée par deux par rapport à la période d’avant.",
+      "Cette nouvelle étude est un suivi dans le temps, sans zone témoin. Elle est plus fragile que l’essai de 2021, et les auteurs d’un commentaire dans la même revue soulignent qu’on sait encore mal où et pourquoi la méthode marche."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Trois dates",
+     "dates": [
+      [
+       "2021",
+       "Fin des lâchers dans toute la ville en janvier"
+      ],
+      [
+       "2021",
+       "L’essai avec tirage au sort annonce 77 % de cas en moins"
+      ],
+      [
+       "2026",
+       "Le suivi montre que la bactérie persiste"
+      ]
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "Wolbachia existe à l’état naturel et n’est pas génétiquement modifiée.",
+    "vo": "Wolbachia is naturally occurring and it is not genetically modified",
+    "qui": "Katie Anders, World Mosquito Program, à Vice",
+    "contexte": "Elle répondait à une inquiétude fréquente sur la méthode, après l’essai de 2021."
+   },
+   "mots": [
+    [
+     "Endémique",
+     "présent en permanence dans une région."
+    ],
+    [
+     "Séroprévalence",
+     "part d’une population dont le sang porte la trace d’une infection."
+    ],
+    [
+     "Essai randomisé",
+     "comparaison où le hasard décide qui reçoit l’intervention."
+    ]
+   ],
+   "note": "Je n’ai pas pu ouvrir l’article complet de Nature Medicine : les chiffres du suivi viennent de son résumé. Le World Mosquito Program porte cette méthode, il n’est donc pas neutre.",
+   "sources": [
+    {
+     "titre": "Nature Medicine, suivi à Yogyakarta (en anglais)",
+     "url": "https://www.nature.com/articles/s41591-026-04764-1",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "Nature Medicine, commentaire (en anglais)",
+     "url": "https://www.nature.com/articles/s41591-026-04767-y",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "Essai de 2021, texte en accès libre (en anglais)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103655",
+     "date": "juin 2021"
+    },
+    {
+     "titre": "Vice, entretien (en anglais)",
+     "url": "https://www.vice.com/en/article/mosquitoes-dengue-health-indonesia/",
+     "date": "2021"
+    }
+   ]
+  },
+  {
+   "id": "fusion",
+   "rubrique": "Énergie",
+   "titre": "Fusion : l’Union européenne présente sa première stratégie",
+   "une": [
+    "Le 2 décembre, la Commission européenne a détaillé comment elle veut préparer les premières centrales à fusion, une énergie qui n’alimente encore aucun réseau."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Fission et fusion",
+     "paragraphes": [
+      "Les centrales nucléaires actuelles cassent des noyaux lourds : c’est la fission. La fusion fait l’inverse, elle réunit des noyaux très légers. C’est ce qui se passe au cœur du Soleil.",
+      "Le combustible le plus étudié mêle deux formes d’hydrogène, le deutérium et le tritium. Selon le commissaire à l’énergie, un demi-kilo suffirait en théorie à alimenter Bruxelles pendant un jour.",
+      "La Commission met en avant l’absence de déchets radioactifs à vie longue."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Où en est la science",
+     "paragraphes": [
+      "En décembre 2022, au laboratoire américain de Livermore, des lasers ont apporté 2,05 mégajoules à une capsule de combustible, qui en a libéré 3,15. C’était la première fois que la fusion rendait plus qu’elle ne recevait à la cible.",
+      "Mais faire fonctionner ces lasers avait demandé environ 300 mégajoules. L’installation dans son ensemble consommait donc beaucoup plus qu’elle ne produisait.",
+      "L’autre grande méthode maintient un gaz brûlant avec des aimants. C’est celle d’ITER, le réacteur expérimental en construction en France."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que propose l’Europe",
+     "paragraphes": [
+      "Un cadre complet d’ici 2034 pour permettre la construction de premières centrales, et deux installations d’essai au début des années 2030, une à aimants et une à lasers.",
+      "Un partenariat entre public et privé démarre avec 77 millions d’euros du programme Euratom, que l’industrie doit égaler. Un groupe de travail avec les États membres est prévu en 2027.",
+      "Les installations d’essai devront être financées par les États volontaires. Une stratégie ne garantit donc pas qu’elles seront construites."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Investissement privé dans la fusion depuis 2009, en %",
+     "barres": [
+      {
+       "label": "États-Unis",
+       "min": 75,
+       "max": 75
+      },
+      {
+       "label": "Union européenne",
+       "min": 9,
+       "max": 9,
+       "ici": true
+      },
+      {
+       "label": "Reste du monde (calculé)",
+       "min": 16,
+       "max": 16
+      }
+     ],
+     "legende": "Total mondial estimé à 11,5 milliards d’euros entre 2009 et 2026, dont environ 1 milliard dans l’Union."
+    }
+   ],
+   "mots": [
+    [
+     "Confinement magnétique",
+     "des aimants maintiennent le gaz chauffé à distance des parois."
+    ],
+    [
+     "Confinement inertiel",
+     "des lasers compriment une capsule de combustible en un instant."
+    ],
+    [
+     "ITER",
+     "programme international de réacteur expérimental, à Cadarache."
+    ]
+   ],
+   "note": "La date de 2034 désigne le cadre qui doit permettre de construire. Elle ne promet pas de courant à cette date, même si certains titres le laissent penser.",
+   "sources": [
+    {
+     "titre": "EUbusiness, la stratégie (en anglais)",
+     "url": "https://www.eubusiness.com/energy/eu-sets-path-to-develop-fusion-energy/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "EU Perspectives (en anglais)",
+     "url": "https://euperspectives.eu/2026/12/eu-nuclear-fusion-strategy-energy-security-future",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "Département américain de l’Énergie, l’expérience de 2022 (en anglais)",
+     "url": "https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition",
+     "date": "12 déc. 2022"
+    },
+    {
+     "titre": "TechCrunch, l’énergie consommée par les lasers (en anglais)",
+     "url": "https://techcrunch.com/?p=2457483",
+     "date": "déc. 2022"
+    }
+   ]
+  },
+  {
+   "id": "partage",
+   "rubrique": "Mathématiques",
+   "titre": "Partage équitable : une règle que l’on croyait toujours possible ne l’est pas",
+   "une": [
+    "Peut-on toujours répartir des objets indivisibles sans que quelqu’un ait une raison sérieuse d’envier les autres ? Des chercheurs montrent que non, pour une définition très étudiée de « sérieuse ». Le magazine Quanta l’a raconté le 2 décembre."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le problème",
+     "paragraphes": [
+      "Trois héritiers doivent se partager une maison, un piano et quelques bijoux. Rien ne se coupe, et chacun attribue sa propre valeur aux objets.",
+      "Il est souvent impossible que personne n’envie personne : avec un seul objet et deux candidats, l’un repart les mains vides. Les mathématiciens cherchent donc des critères un peu moins exigeants."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Deux critères",
+     "paragraphes": [
+      "Le premier, appelé EF1, tolère l’envie si elle disparaît quand on retire un objet du lot envié, même le plus précieux.",
+      "Le second, EFX, est bien plus strict : elle doit disparaître quel que soit l’objet retiré, y compris celui que l’envieux juge le moins précieux.",
+      "EFX a été formulé en 2016. Pendant dix ans, des centaines d’articles ont cherché à savoir si un tel partage existe toujours."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Comment ils ont trouvé",
+     "paragraphes": [
+      "L’équipe d’Hannaneh Akrami et Kurt Mehlhorn, à l’institut Max-Planck d’informatique, a traduit la question en une immense formule logique, puis confié la recherche à un logiciel qui teste si elle peut être vraie.",
+      "Pour trois personnes et huit objets, il a trouvé des préférences pour lesquelles aucune répartition ne respecte EFX. Une équipe australienne a obtenu de son côté un contre-exemple plus simple, avec l’aide de ChatGPT, et les deux groupes se sont réunis."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Un partage EFX existe-t-il toujours ?",
+     "lignes": [
+      {
+       "nom": "2 personnes",
+       "role": "quel que soit le nombre d’objets",
+       "marque": false,
+       "etat": "oui"
+      },
+      {
+       "nom": "3 personnes",
+       "role": "jusqu’à 7 objets",
+       "marque": false,
+       "etat": "oui"
+      },
+      {
+       "nom": "3 personnes",
+       "role": "8 objets ou plus",
+       "marque": true,
+       "etat": "non"
+      }
+     ],
+     "legende": "« Non » : il existe au moins un cas sans solution."
+    },
+    {
+     "type": "texte",
+     "titre": "La portée",
+     "paragraphes": [
+      "Les préférences du contre-exemple sont peu naturelles. Si chacun donne simplement un prix à chaque objet et additionne, on ignore toujours si un partage EFX existe forcément.",
+      "Les chercheurs se tournent vers des critères voisins, comme autoriser que certains objets soient donnés à une association. Aucun n’est aussi simple."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "Le contre-exemple a été une surprise totale.",
+    "vo": "The counterexample came as a complete surprise.",
+    "qui": "Kurt Mehlhorn, institut Max-Planck d’informatique, à Quanta",
+    "contexte": "Son équipe s’attendait à confirmer que le partage existait toujours."
+   },
+   "mots": [
+    [
+     "Bien indivisible",
+     "objet qu’on ne peut pas couper pour le partager."
+    ],
+    [
+     "Contre-exemple",
+     "un seul cas qui suffit à montrer qu’une règle générale est fausse."
+    ]
+   ],
+   "note": "Les travaux sont en ligne depuis le printemps sur arXiv, un dépôt d’articles sans relecture préalable par une revue. L’exemple des héritiers est inventé.",
+   "sources": [
+    {
+     "titre": "Quanta Magazine (en anglais)",
+     "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "Article des chercheurs sur arXiv (en anglais)",
+     "url": "https://arxiv.org/abs/2604.18216",
+     "date": "avril 2026"
     }
    ]
   },

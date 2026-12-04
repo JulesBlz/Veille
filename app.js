@@ -25,6 +25,7 @@ const TYPES={
  frise:p=>{const fin=Math.max(...p.jalons.map(j=>j.mois));return[$('div','temps',...p.jalons.map(j=>jalon(j,fin)))]},
  barres:p=>{const m=Math.max(...p.barres.map(b=>b.max));return[...p.barres.map(b=>barre(b,m)),...legende(p)]},
  reperes:p=>p.dates.map(([an,q])=>$('div','date',$('b','',an),$('span','',typo(q))))};
+const large=matchMedia('(min-width:1000px)'),grand=large.matches;large.onchange=()=>location.reload();
 const pouce=bas=>{const s=picto('pouce',26);if(bas)s.firstChild.style.transform='rotate(180deg)';return s};
 const feuille=$('dialog'),corps=$('div'),fermer=$('button','','Fermer');
 fermer.onclick=()=>feuille.close();feuille.append($('div','tete',$('b','','Sources et notes'),fermer),corps);feuille.setAttribute('aria-label','Sources et notes');feuille.tabIndex=-1;
@@ -45,7 +46,7 @@ N.articles.forEach(a=>{
  const aller=k=>piste.scrollTo({left:k*piste.clientWidth,behavior:'smooth'});
  const ts=ps.map((_,k)=>{const b=$('button');b.setAttribute('aria-label','Page '+(k+1));b.onclick=()=>aller(k);rep.append(b);return b});
  let cur=0;const maj=()=>{cur=Math.round(piste.scrollLeft/(piste.clientWidth||1));ts.forEach((b,k)=>b.className=k===cur?'on':k<cur?'vu':'');num.textContent=(cur+1)+' / '+ps.length;jouer()};
- const jouer=()=>ps.forEach((p,k)=>p.classList.toggle('la',art.actif===true&&k===cur));piste.addEventListener('scroll',maj,{passive:true});art.aller=d=>aller(cur+d);art.jouer=jouer;maj();fil.append(art)});
+ const jouer=()=>{if(!grand)ps.forEach((p,k)=>p.classList.toggle('la',art.actif===true&&k===cur))};art.id='a-'+a.id;piste.addEventListener('scroll',maj,{passive:true});art.aller=d=>aller(cur+d);art.jouer=jouer;maj();fil.append(art)});
 fil.querySelectorAll('.etat i').forEach((x,i)=>x.style.setProperty('--d',(.35+(i%4)*.2)+'s'));
 const cv=$('canvas'),g=cv.getContext('2d'),calme=matchMedia('(prefers-reduced-motion:reduce)');cv.id='onde';cv.setAttribute('aria-hidden','true');document.body.prepend(cv);
 let W,H,dernier=0;
@@ -54,7 +55,17 @@ const dim=()=>{const r=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeigh
 addEventListener('resize',dim);dim();
 const boucle=ms=>{if(!calme.matches&&ms-dernier>40){dernier=ms;onde(ms/1000)}requestAnimationFrame(boucle)};requestAnimationFrame(boucle);
 const vue=new IntersectionObserver(es=>es.forEach(e=>{e.target.actif=e.intersectionRatio>.6;e.target.jouer?.()}),{threshold:[0,.6,1]});[...fil.children].forEach(a=>vue.observe(a));
-addEventListener('keydown',e=>{const a=fil.children[Math.round(fil.scrollTop/fil.clientHeight)];if(e.key==='ArrowRight')a.aller?.(1);if(e.key==='ArrowLeft')a.aller?.(-1)});
+if(grand){
+ // grand écran : les pages se révèlent en arrivant, et un repère latéral suit la lecture
+ const voir=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('la');voir.unobserve(e.target)}}),{threshold:.15});
+ fil.querySelectorAll('.page').forEach(p=>voir.observe(p));
+ const rail=$('nav','rail');rail.setAttribute('aria-label','Articles');
+ const liens=N.articles.map(a=>{const b=$('button','',$('i'),a.rubrique);b.title=a.titre;b.onclick=()=>document.getElementById('a-'+a.id).scrollIntoView({behavior:'smooth'});rail.append(b);return b});
+ document.body.append(rail);
+ const suivre=()=>{let k=-1;N.articles.forEach((a,i)=>{if(document.getElementById('a-'+a.id).getBoundingClientRect().top<innerHeight*.4)k=i});liens.forEach((b,i)=>b.setAttribute('aria-current',i===k))};
+ fil.addEventListener('scroll',suivre,{passive:true});suivre();
+}
+addEventListener('keydown',e=>{if(grand)return;const a=fil.children[Math.round(fil.scrollTop/fil.clientHeight)];if(e.key==='ArrowRight')a.aller?.(1);if(e.key==='ArrowLeft')a.aller?.(-1)});
 
 };
 fetch('data/latest.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(afficher).catch(()=>{document.getElementById('fil').textContent='Édition indisponible. Vérifie ta connexion puis rouvre l’application.';document.getElementById('fil').style.padding='96px 32px'});
