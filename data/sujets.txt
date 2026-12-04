@@ -11,3 +11,9 @@
 2026-12-04 | climat | elnino | El Niño : un épisode record attendu au moins jusqu’en mars 2027
 2026-12-04 | biologie | tardigrade | Tardigrades : des cellules déjà prêtes à se dessécher
 2026-12-04 | economie | catalym | CatalYm lève 140,8 millions d’euros contre un frein aux traitements du cancer
+2026-12-05 | ia | agents | Quand des agents IA mènent les attaques informatiques
+2026-12-05 | tech | puces | L’Europe veut un bureau commun pour dessiner ses puces
+2026-12-05 | sante | giredestrant | Cancer du sein : une nouvelle hormonothérapie autorisée aux États-Unis
+2026-12-05 | espace | roman | Le télescope Roman dévoile lundi ses premières images
+2026-12-05 | materiaux | coquille | Pourquoi un œuf résiste dehors et cède sous le bec
+2026-12-05 | pratique | preuves | Faire citer le document avant de conclure

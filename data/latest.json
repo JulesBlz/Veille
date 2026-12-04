@@ -1,559 +1,669 @@
 {
- "date": "2026-12-04",
- "titre": "Vendredi 4 décembre",
- "chapo": "IA et risque cardiaque, la parallaxe et Gaia, un El Niño record, les tardigrades et 140,8 millions d’euros pour CatalYm.",
+ "date": "2026-12-05",
+ "titre": "Samedi 5 décembre",
+ "chapo": "Des attaques menées par des agents IA, des puces dessinées en Europe, le cancer du sein, le télescope Roman et la coquille d’œuf.",
  "articles": [
   {
-   "id": "coeur",
+   "id": "agents",
    "categorie": "ia",
    "rubrique": "Intelligence artificielle",
-   "titre": "Une IA pour repérer un risque cardiaque invisible à l’œil",
+   "titre": "Quand des agents IA mènent les attaques informatiques",
    "une": [
-    "En Angleterre, l’institut NICE a recommandé le 2 décembre CaRi-Heart, un logiciel qui cherche des signes d’inflammation autour des artères du cœur."
+    "Deux entreprises viennent de décrire des intrusions menées avec des outils d’IA : Perplexity dit avoir bloqué la sienne, DoorDash reconnaît un accès à des données de clients."
    ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Un scanner rassurant, parfois à tort",
-     "paragraphes": [
-      "Après une douleur à la poitrine, on peut passer un coroscanner : un examen aux rayons X qui montre les artères nourrissant le cœur. Environ 300 000 personnes le passent chaque année en Angleterre, selon l’hôpital universitaire d’Oxford.",
-      "Dans environ 80 % des cas, aucun rétrécissement important n’apparaît. Les chercheurs soulignent pourtant que beaucoup de ces patients rassurés auront plus tard une crise cardiaque."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Lire la graisse autour des artères",
-     "paragraphes": [
-      "Une artère peut être enflammée sans être bouchée. L’inflammation, une réaction de défense qui abîme les tissus quand elle dure, ne se voit pas à l’œil sur le scanner.",
-      "Elle modifie la graisse qui entoure l’artère. CaRi-Heart analyse ces changements sur les images déjà prises, sans examen en plus.",
-      "L’outil vient de quinze ans de travaux à Oxford. Il est commercialisé par Caristo Diagnostics, une entreprise issue de l’université."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qu’a montré une grande étude",
-     "paragraphes": [
-      "Une étude parue en 2024 dans The Lancet a porté sur 40 091 patients de huit hôpitaux britanniques, suivis pendant une durée médiane de 2,7 ans. Parmi eux, 81 % n’avaient pas d’artère obstruée.",
-      "Ce groupe a pourtant concentré environ les deux tiers des accidents cardiaques graves.",
-      "Quand les trois artères principales se situaient dans le quart le plus enflammé, le risque de mort cardiaque était environ 30 fois plus élevé que dans le quart le moins enflammé."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qui change",
-     "paragraphes": [
-      "Les personnes sans artère obstruée ne reçoivent pas d’office un traitement préventif intensif. Un résultat à haut risque peut conduire à les traiter, par exemple avec des statines.",
-      "Un essai pilote du système de santé anglais réunit plus de 1 600 personnes. Environ la moitié ont reçu une première prescription de statine ou une dose plus forte après la révision de leur risque."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Bénéfice espéré pour 5 000 scanners",
-     "lignes": [
-      {
-       "nom": "129",
-       "role": "morts cardiaques évitées",
-       "marque": true,
-       "etat": "modèle"
-      },
-      {
-       "nom": "96",
-       "role": "crises cardiaques évitées",
-       "marque": true,
-       "etat": "modèle"
-      },
-      {
-       "nom": "22",
-       "role": "attaques cérébrales évitées",
-       "marque": true,
-       "etat": "modèle"
-      },
-      {
-       "nom": "68",
-       "role": "insuffisances cardiaques évitées",
-       "marque": true,
-       "etat": "modèle"
-      }
-     ],
-     "legende": "Projections de l’équipe d’Oxford sur la vie des patients, pas des résultats observés."
-    },
-    {
-     "type": "texte",
-     "titre": "Les limites",
-     "paragraphes": [
-      "Pour les patients qui ont déjà une artère obstruée, le NICE juge qu’il manque des preuves. Elles seront recueillies pendant trois ans avant un nouvel examen.",
-      "Un risque élevé n’annonce pas à coup sûr une crise. Il aide le médecin à décider qui traiter et comment."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Coroscanner",
-     "scanner des artères du cœur."
-    ],
-    [
-     "NICE",
-     "institut public qui évalue quels soins le système de santé anglais doit proposer."
-    ],
-    [
-     "Statine",
-     "médicament qui fait baisser le cholestérol."
-    ],
-    [
-     "Durée médiane",
-     "la moitié des patients ont été suivis moins longtemps, l’autre moitié plus."
-    ]
-   ],
-   "note": "Les bénéfices annoncés viennent d’un modèle de l’équipe d’Oxford ; l’outil a été développé sous la direction du professeur Antoniades et l’entreprise qui le vend est issue de la même université. Les chiffres de l’étude du Lancet viennent d’un résumé de l’American College of Cardiology : je n’ai pas lu l’article complet ni ses déclarations d’intérêts. Je n’ai pas lu la recommandation du NICE elle-même, seulement l’annonce de l’hôpital d’Oxford.",
-   "sources": [
-    {
-     "titre": "Oxford University Hospitals, annonce (en anglais)",
-     "url": "https://www.ouh.nhs.uk/news/articles/2516/",
-     "date": "2 déc. 2026"
-    },
-    {
-     "titre": "American College of Cardiology, résumé de l’étude du Lancet (en anglais)",
-     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2024/06/20/13/55/inflammation-risk-and-cardiovascular",
-     "date": "20 juin 2024"
-    }
-   ]
-  },
-  {
-   "id": "parallaxe",
-   "categorie": "concept",
-   "rubrique": "Le concept",
-   "titre": "La parallaxe, ou comment mesurer la distance d’une étoile",
-   "une": [
-    "Le télescope européen Gaia a livré le 2 décembre un nouveau catalogue du ciel. Il repose en partie sur une idée que l’on peut tester avec son pouce."
-   ],
-   "photo": {
-    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2013/03/STScI-01EVVCQZS2MM8CB44JW05F23XF.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-    "page": "https://science.nasa.gov/asset/hubble/stellar-parallax/",
-    "credit": "NASA, ESA, A. Feild (STScI)",
-    "legende": "Illustration : vue de deux côtés de l’orbite terrestre, une étoile proche semble se déplacer.",
-    "alt": "Schéma de la parallaxe d’une étoile vue depuis l’orbite de la Terre"
+   "citation": {
+    "fr": "Nous étions l’une d’au moins trois cibles.",
+    "vo": "We were one of at least three targets",
+    "qui": "Perplexity, récit publié par l’entreprise",
+    "contexte": "L’attaque qu’elle a repérée visait aussi d’autres sociétés."
    },
    "pages": [
     {
      "type": "texte",
-     "titre": "L’expérience du pouce",
+     "titre": "Du conseil à l’action",
      "paragraphes": [
-      "Tendez le bras, levez le pouce et regardez-le avec un œil, puis avec l’autre. Il semble sauter devant le décor. Ce décalage apparent est la parallaxe.",
-      "Plus l’objet est loin, plus le saut est petit. Avec l’écart entre les deux points de vue et l’angle du décalage, un peu de géométrie donne la distance. Les géomètres utilisent le même principe."
+      "Un assistant d’IA ordinaire répond à une question. Un agent, lui, reçoit un objectif et enchaîne les actions : lancer une commande, lire le résultat, essayer autre chose. Il peut mener de nombreuses tâches en parallèle.",
+      "Cette capacité aide à programmer ou à chercher une panne. Elle peut aussi servir à tester des milliers de portes d’entrée d’un service en ligne, sans la fatigue d’un humain.",
+      "Cette semaine, deux entreprises ont publié des cas concrets, avec un niveau de détail très différent."
      ]
     },
     {
      "type": "texte",
-     "titre": "Des yeux grands comme une orbite",
+     "titre": "L’attaque contre Perplexity",
      "paragraphes": [
-      "Les étoiles sont si lointaines que nos deux yeux ne suffisent pas. On observe donc une étoile à six mois d’intervalle, de deux côtés opposés de l’orbite autour du Soleil, séparés d’environ 300 millions de kilomètres.",
-      "Même ainsi, les étoiles les plus proches se décalent de moins d’une seconde d’arc, un angle égal à un 3 600e de degré."
+      "Perplexity, qui édite un moteur de recherche à base d’IA, a raconté le 2 décembre une campagne active d’environ le 24 octobre au 8 novembre.",
+      "Au pic, l’entreprise a compté quelque 48 000 requêtes en 13 minutes, sur 28 000 chemins d’accès devinés. L’attaquant a utilisé plus de 40 comptes jetables et environ 290 adresses relais, des intermédiaires qui masquent l’origine du trafic.",
+      "Son but : obtenir des identifiants permettant d’utiliser deux modèles d’IA de pointe à travers Bedrock, un service d’Amazon. Autrement dit, se servir d’IA coûteuses avec les accès des autres."
      ]
     },
     {
      "type": "reperes",
-     "titre": "De Bessel à Gaia",
+     "titre": "La riposte, jour par jour",
      "dates": [
       [
-       "1838",
-       "Bessel mesure la parallaxe de 61 Cygni et la situe à environ 10 années-lumière"
+       "24 oct.",
+       "Début approximatif de l’activité repérée ensuite"
       ],
       [
-       "2014",
-       "Gaia commence à recueillir ses mesures depuis l’espace"
+       "2 nov.",
+       "Pic des requêtes ; Computer, l’agent de Perplexity, donne l’alerte"
       ],
       [
-       "2020",
-       "Fin de la période couverte par le nouveau catalogue : 66 mois"
+       "3 nov.",
+       "Début d’une surveillance dédiée, qui durera plus de cinq jours"
       ],
       [
-       "2026",
-       "Publication du quatrième catalogue, le 2 décembre"
+       "4 nov.",
+       "L’équipe trouve un serveur de l’attaquant laissé ouvert et prévient deux autres sociétés visées"
+      ],
+      [
+       "8 nov.",
+       "Fin approximative de la période décrite"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "La précision de Gaia",
+     "titre": "Ce qui a tenu, ou pas",
      "paragraphes": [
-      "Gaia accompagnait la Terre autour du Soleil, à 1,5 million de kilomètres de nous. Le nouveau catalogue donne la parallaxe d’environ 1,86 milliard d’objets.",
-      "Pour les objets assez brillants, l’incertitude typique est d’environ 0,01 milliseconde d’arc. C’est à peu près un cheveu vu à 1 000 kilomètres, d’après mon calcul. Pour les plus faibles, elle monte vers 0,4."
+      "Selon Perplexity, tous les essais contre ses systèmes ont été bloqués par des protections déjà en place : aucun service interne, aucune donnée privée de client, aucun secret n’a été atteint.",
+      "Les deux autres sociétés, non nommées, ont été moins épargnées. Chez l’une, l’attaquant a pris le contrôle administrateur de l’espace d’un client. Chez l’autre, il a récupéré des identifiants. Dans les deux cas, il n’a pas obtenu l’accès aux modèles visés.",
+      "L’outil employé, Cairn, est un logiciel libre qui orchestre des agents, déjà observé dans d’autres campagnes offensives."
      ]
     },
     {
      "type": "texte",
-     "titre": "Trouver ce qui ne brille pas",
+     "titre": "DoorDash : des clients touchés",
      "paragraphes": [
-      "En suivant la position d’une étoile au fil des années, on voit aussi si elle oscille. La gravité d’un compagnon invisible peut en être la cause.",
-      "L’agence spatiale européenne annonce ainsi 23 nouveaux trous noirs dits dormants, qui n’avalent pas de matière de façon visible. Elle signale aussi environ 9 600 candidates planètes, en grande partie à confirmer."
+      "DoorDash, une application de livraison, indique que des intrus ont utilisé des outils d’IA automatisés pour accéder à des informations d’utilisateurs. Surtout des coordonnées : noms, adresses électroniques, numéros de téléphone, adresses de livraison.",
+      "Selon l’entreprise, ni informations bancaires complètes, ni données de carte de paiement, ni mots de passe n’ont été consultés. Elle dit avoir corrigé la faille et ne pas savoir qui est responsable. Ni sa page ni l’article de Spectrum News ne chiffrent les personnes touchées."
      ]
     },
     {
-     "type": "barres",
-     "titre": "Le trou noir connu le plus proche, en années-lumière",
-     "barres": [
-      {
-       "label": "Ancien record, Gaia BH1",
-       "min": 1560,
-       "max": 1560
-      },
-      {
-       "label": "Nouveau, annoncé avec Gaia",
-       "min": 650,
-       "max": 650,
-       "ici": true
-      }
-     ],
-     "legende": "Distances approximatives. La barre la plus courte est la plus proche."
+     "type": "texte",
+     "titre": "Que retenir ?",
+     "paragraphes": [
+      "Ces récits viennent des entreprises visées. Selon Perplexity, l’agent lancé a travaillé avec une grande autonomie ; les interventions humaines ne sont pas détaillées. Rien ne dit que ce type d’attaque devienne courant. Perplexity précise ne voir qu’une partie de l’opération et ignorer le but final de son auteur.",
+      "Pour un particulier, le risque le plus direct après une fuite de coordonnées est l’hameçonnage : un faux message qui paraît crédible parce qu’il connaît votre nom ou votre adresse. DoorDash conseille de ne pas communiquer de code de connexion, et d’activer une double vérification ou une clé d’accès."
+     ]
     }
    ],
    "mots": [
     [
-     "Année-lumière",
-     "distance parcourue par la lumière en un an, près de 9 500 milliards de kilomètres."
+     "Agent",
+     "programme à base d’IA qui enchaîne seul des actions pour atteindre un objectif."
     ],
     [
-     "Milliseconde d’arc",
-     "millième de seconde d’arc."
+     "Requête",
+     "demande envoyée à un serveur, par exemple pour ouvrir une page."
     ],
     [
-     "Trou noir",
-     "objet si compact que la lumière ne peut pas s’en échapper."
+     "Identifiants",
+     "noms, mots de passe ou clés qui prouvent qu’on a le droit d’entrer."
+    ],
+    [
+     "Clé d’accès",
+     "moyen de connexion sans mot de passe, lié à un appareil."
     ]
    ],
-   "note": "Les chiffres sur les trous noirs et les planètes viennent d’un article d’EarthSky résumant l’annonce de l’agence spatiale européenne : je n’ai pas pu ouvrir le communiqué original. Les incertitudes de mesure viennent d’une prépublication de l’équipe Gaia, pas encore relue par une revue. La comparaison avec un cheveu est mon calcul approximatif.",
+   "note": "Les chiffres et le déroulé viennent de Perplexity et de DoorDash, sans vérification indépendante que j’aie lue. Perplexity met en avant son propre produit, Computer, comme détecteur de l’attaque. Une partie de ce qu’elle sait des deux autres sociétés vient des notes de l’agent attaquant, qui peuvent être erronées. Cette veille est rédigée par Claude, une IA développée par Anthropic.",
    "sources": [
     {
-     "titre": "ESA, comment Gaia étudie la Voie lactée (en anglais)",
-     "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/How_does_Gaia_study_the_Milky_Way",
-     "date": "15 août 2025"
-    },
-    {
-     "titre": "ESA Cosmos, contenu du catalogue DR4 (en anglais)",
-     "url": "https://www.cosmos.esa.int/web/gaia/dr4",
-     "date": "consulté le 4 déc. 2026"
-    },
-    {
-     "titre": "arXiv, les mesures de position de Gaia DR4 (en anglais)",
-     "url": "https://arxiv.org/abs/2612.03167",
+     "titre": "Perplexity, récit de l’attaque (en anglais)",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
      "date": "2 déc. 2026"
     },
     {
-     "titre": "ESA Cosmos, à quelle distance sont les étoiles (en anglais)",
-     "url": "https://www.cosmos.esa.int/web/gaia/dr3-how-far-away-are-the-stars",
-     "date": "consulté le 4 déc. 2026"
+     "titre": "DoorDash, page d’information sur l’incident (en anglais)",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "date": "consulté le 5 déc. 2026"
     },
     {
-     "titre": "EarthSky, la publication des données (en anglais)",
-     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/",
-     "date": "3 déc. 2026"
-    },
-    {
-     "titre": "MacTutor, biographie de Bessel (en anglais)",
-     "url": "https://mathshistory.st-andrews.ac.uk/BEA/bessel_bea.pdf",
-     "date": "consulté le 4 déc. 2026"
+     "titre": "Spectrum News, annonce de DoorDash (en anglais)",
+     "url": "https://spectrumnews1.com/wi/milwaukee/business/2026/12/04/doordash-security-breach",
+     "date": "4 déc. 2026"
     }
    ]
   },
   {
-   "id": "elnino",
-   "categorie": "climat",
-   "rubrique": "Climat",
-   "titre": "El Niño : un épisode record attendu au moins jusqu’en mars 2027",
+   "id": "puces",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "L’Europe veut un bureau commun pour dessiner ses puces",
    "une": [
-    "Selon l’Organisation météorologique mondiale, l’épisode en cours est le plus fort depuis le début des relevés modernes, en 1950."
+    "Réunis à Paris le 2 décembre, huit groupes européens ont présenté des projets communs, dont une entreprise chargée de concevoir des puces pour les machines intelligentes."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Dessiner n’est pas fabriquer",
+     "paragraphes": [
+      "Une puce est un circuit électronique gravé sur un petit morceau de silicium. Avant de la fabriquer, il faut la concevoir : décider ce qu’elle calcule, placer ses circuits, vérifier qu’ils fonctionnent.",
+      "Les deux métiers sont souvent séparés. Des sociétés dessinent des puces sans posséder d’usine, et confient la production à des fondeurs, spécialistes de la fabrication.",
+      "Le projet annoncé porte d’abord sur la première étape, la conception. Il ne s’agit pas d’annoncer une nouvelle usine."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qui est autour de la table",
+     "paragraphes": [
+      "Les huit signataires sont Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP et Siemens. On y trouve des avions, des voitures, des réseaux, des logiciels, de l’IA et, avec ASML, les machines qui servent à graver les puces.",
+      "La rencontre s’est tenue à l’Élysée avec Emmanuel Macron, le Premier ministre néerlandais Rob Jetten et la présidente de la Commission européenne, Ursula von der Leyen.",
+      "Les groupes ont présenté huit projets, autour des puces, de la puissance de calcul et de l’IA industrielle."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Des puces pour l’IA qui bouge",
+     "paragraphes": [
+      "La nouvelle entreprise de conception viserait ce que l’on appelle l’IA physique : celle qui est embarquée dans des machines qui roulent, volent ou se déplacent. Les premières cibles sont les ordinateurs de véhicules pilotés par logiciel, les robots et les systèmes autonomes.",
+      "Ces puces doivent souvent calculer sur place, sans attendre la réponse d’un centre de données lointain.",
+      "L’idée vient d’un rapport de Jim Hagemann Snabe, envoyé spécial de la Commission pour l’IA industrielle. Son argument : seule, une entreprise commande trop peu de puces pour justifier le coût de leur conception. Il faut regrouper les commandes."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Le calendrier annoncé",
+     "dates": [
+      [
+       "30 nov. 2026",
+       "Publication du rapport Snabe"
+      ],
+      [
+       "2 déc. 2026",
+       "Présentation des projets à Paris"
+      ],
+      [
+       "Janv. 2027",
+       "Formation prévue d’une alliance industrielle"
+      ],
+      [
+       "Mars 2027",
+       "La Commission doit examiner les suites"
+      ],
+      [
+       "Printemps 2027",
+       "Les industriels doivent chiffrer leurs engagements et leurs achats"
+      ],
+      [
+       "2028",
+       "Premières puces conçues, objectif visé au deuxième trimestre"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le retard à combler",
+     "paragraphes": [
+      "Le rapport Snabe estime que l’Europe détient moins de 5 % de la puissance de calcul mondiale consacrée à l’IA. Il propose d’atteindre 15 % en 2030.",
+      "La présidence française, selon ActuIA, avance de son côté un gain possible allant jusqu’à 150 milliards d’euros de richesse produite par an, entre 2030 et 2035. C’est une estimation politique, pas un résultat ni un budget.",
+      "La conception de puces n’est qu’un morceau du problème : le rapport demande aussi d’évaluer et d’améliorer les conditions pour fabriquer en Europe des composants avancés."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui manque encore",
+     "paragraphes": [
+      "Aucun montant de financement n’a été annoncé. Les industriels devraient payer la plus grande part, d’autres investisseurs prenant des parts minoritaires, avec d’éventuelles aides publiques.",
+      "Le rapport ne représente pas la position officielle de la Commission et ne l’engage pas.",
+      "Il faudra donc observer trois choses : l’argent réellement promis, les commandes fermes, puis la capacité à livrer une puce utilisable. Concevoir un composant avancé prend du temps, et la date de 2028 reste un objectif."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Puce",
+     "petit composant qui rassemble des circuits électroniques."
+    ],
+    [
+     "Fondeur",
+     "entreprise qui fabrique les puces dessinées par d’autres."
+    ],
+    [
+     "Puissance de calcul",
+     "quantité d’opérations que des machines peuvent effectuer en un temps donné."
+    ],
+    [
+     "Envoyé spécial",
+     "personne chargée d’une mission précise, ici conseiller la Commission."
+    ]
+   ],
+   "note": "Je n’ai pas lu la déclaration commune des huit entreprises ni celle de l’Élysée : les détails du sommet viennent d’ActuIA et de The Decoder, qui attribue l’estimation de 150 milliards aux entreprises et non à l’Élysée. Du rapport Snabe, j’ai consulté la synthèse. L’explication sur la conception et la fabrication des puces, et sur le rôle d’ASML, est générale. Mistral AI, signataire, est un concurrent d’Anthropic, développeur de Claude qui rédige cette veille.",
+   "sources": [
+    {
+     "titre": "Commission européenne, synthèse du rapport Snabe (en anglais)",
+     "url": "https://commission.europa.eu/document/download/c974cd7f-f282-4893-bc8b-0c24d52d74d3_en?filename=Europe-Industrial-AI-Opportunity-Part-A-A-Human-Centric-Blueprint-Executive-summary.pdf",
+     "date": "nov. 2026"
+    },
+    {
+     "titre": "ActuIA, le sommet et l’entreprise de conception (en anglais)",
+     "url": "https://www.actuia.com/en/news/european-industrialists-urged-to-fund-design-of-their-own-ai-chips/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "The Decoder, les huit projets (en anglais)",
+     "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+     "date": "4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "giredestrant",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Cancer du sein : une nouvelle hormonothérapie autorisée aux États-Unis",
+   "une": [
+    "L’agence américaine du médicament a autorisé le 23 novembre le giredestrant après une opération, pour réduire le risque que certains cancers du sein reviennent."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un cancer nourri par les hormones",
+     "paragraphes": [
+      "Certaines tumeurs du sein portent des récepteurs aux œstrogènes. Ce sont des protéines des cellules qui captent cette hormone ; le signal pousse alors la cellule cancéreuse à se multiplier.",
+      "Après l’opération, des cellules invisibles peuvent subsister. L’hormonothérapie vise à les priver de ce signal pendant plusieurs années, soit en bloquant le récepteur (tamoxifène), soit en réduisant la production d’œstrogènes (anti-aromatases).",
+      "Malgré ces traitements, la maladie revient chez une partie des patientes et des patients."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Bloquer, puis détruire",
+     "paragraphes": [
+      "Le giredestrant, vendu sous le nom de Wilserdly par Genentech, du groupe Roche, se prend en gélule une fois par jour. Il se fixe au récepteur, le bloque et provoque sa destruction.",
+      "L’autorisation vise les adultes opérés d’un cancer de stade I à III, avec récepteurs aux œstrogènes, sans excès d’une autre protéine appelée HER2, et à risque intermédiaire ou élevé de retour.",
+      "Les femmes non ménopausées reçoivent en plus un médicament qui freine les hormones. Selon l’agence, c’est la première nouvelle hormonothérapie à ce stade précoce depuis plus de vingt ans."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’essai sur 4 170 personnes",
+     "paragraphes": [
+      "L’essai, nommé lidERA, a réparti au hasard 4 170 personnes entre le nouveau médicament et l’hormonothérapie habituelle, prévus jusqu’à cinq ans.",
+      "On a compté les retours d’un cancer invasif et les décès : 140 cas avec le giredestrant, 196 avec le traitement habituel. Le risque est réduit de 30 %.",
+      "Ce pourcentage est relatif : il compare les deux groupes entre eux. Il ne signifie pas que 30 personnes sur 100 sont sauvées."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "À trois ans, concrètement",
+     "lignes": [
+      {
+       "nom": "Giredestrant",
+       "role": "en vie sans cancer invasif",
+       "marque": true,
+       "etat": "92,4 %"
+      },
+      {
+       "nom": "Traitement habituel",
+       "role": "en vie sans cancer invasif",
+       "marque": false,
+       "etat": "89,6 %"
+      },
+      {
+       "nom": "Écart",
+       "role": "environ 28 personnes sur 1 000",
+       "marque": true,
+       "etat": "+2,8 pts"
+      }
+     ],
+     "legende": "Essai lidERA, chiffres publiés par l’agence américaine du médicament (FDA)."
+    },
+    {
+     "type": "texte",
+     "titre": "Les effets indésirables",
+     "paragraphes": [
+      "Les effets les plus courants, chez au moins une personne sur dix, comprennent douleurs musculaires et articulaires, bouffées de chaleur, fatigue, maux de tête, nausées et rythme cardiaque ralenti. Des anomalies des analyses de sang sont aussi signalées.",
+      "Le médicament peut nuire à l’enfant à naître en cas de grossesse.",
+      "Selon Roche, 5,3 % des participants ont arrêté le giredestrant à cause d’effets indésirables, contre 8,2 % pour le traitement habituel. Cela compte, car un traitement de plusieurs années n’agit que s’il est suivi."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La question encore ouverte",
+     "paragraphes": [
+      "Vit-on plus longtemps ? On ne le sait pas encore. Les données sur la survie globale ne sont pas mûres, et l’entreprise s’est engagée à les transmettre à l’agence.",
+      "Le résultat disponible est une analyse avec un recul médian d’environ 32 mois, un peu moins de trois ans. Or ce type de cancer peut réapparaître bien plus tard.",
+      "L’étude, publiée dans le New England Journal of Medicine, a été financée par Roche. Cette autorisation vaut pour les États-Unis ; elle ne dit rien de la disponibilité ailleurs. Le choix d’un traitement se discute avec l’équipe médicale."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Récepteur",
+     "protéine qui capte un signal, comme une serrure reçoit une clé."
+    ],
+    [
+     "Adjuvant",
+     "traitement donné après l’opération pour limiter le risque de retour."
+    ],
+    [
+     "Cancer invasif",
+     "cancer qui a franchi les limites du tissu où il est né."
+    ],
+    [
+     "Survie globale",
+     "temps pendant lequel les personnes restent en vie, quelle que soit la cause du décès."
+    ]
+   ],
+   "note": "Je n’ai pas lu l’article du New England Journal of Medicine. Les chiffres viennent de l’agence américaine, de Roche, qui vend le médicament, et de l’université de Pittsburgh, dont un médecin a dirigé l’essai. Le recul médian de 32,3 mois est rapporté par Tech Times. Je n’ai pas vérifié le statut du médicament en Europe.",
+   "sources": [
+    {
+     "titre": "FDA, annonce de l’autorisation (en anglais)",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+     "date": "23 nov. 2026"
+    },
+    {
+     "titre": "Roche, communiqué (en anglais)",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-11-23",
+     "date": "23 nov. 2026"
+    },
+    {
+     "titre": "Université de Pittsburgh, l’essai lidERA (en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1153243",
+     "date": "30 nov. 2026"
+    },
+    {
+     "titre": "Tech Times, survie et recul de l’essai (en anglais)",
+     "url": "https://www.techtimes.com/articles/331454/20261124/fda-approves-wilserdly-first-early-breast-cancer-hormone-pill-20-years-survival-gain-unproven.htm",
+     "date": "24 nov. 2026"
+    }
+   ]
+  },
+  {
+   "id": "roman",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Le télescope Roman dévoile lundi ses premières images",
+   "une": [
+    "Lancé le 30 août, le nouveau télescope spatial de la NASA doit montrer le 7 décembre ce qu’il voit. Sa grande force : photographier de vastes pans de ciel d’un coup."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Rendez-vous le 7 décembre",
+     "paragraphes": [
+      "La NASA a prévu de dévoiler les images lundi à San Francisco, pendant le congrès de l’Union américaine de géophysique. La diffusion en direct commence à 20 h 30 en temps universel, soit 21 h 30 à Paris.",
+      "Au lancement, l’agence annonçait ces premières images pour début 2027 au plus tard.",
+      "Le télescope porte le nom de Nancy Grace Roman. Il a décollé de Floride à bord d’une fusée Falcon Heavy de SpaceX, vers un poste d’observation situé à environ 1,5 million de kilomètres de la Terre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un grand angle dans l’espace",
+     "paragraphes": [
+      "Le miroir principal de Roman mesure 2,4 mètres, comme celui du télescope Hubble. Mais il pèse 186 kilogrammes, moins du quart de son aîné.",
+      "La différence essentielle est le champ de vision, c’est-à-dire la portion de ciel saisie en une fois. Celui de Roman est au moins 100 fois plus grand que celui de Hubble, pour une finesse comparable.",
+      "Sa caméra principale assemble 18 capteurs, soit environ 300 millions de pixels. Elle observe l’infrarouge proche, une lumière juste au-delà du rouge, invisible à nos yeux."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Roman en chiffres",
+     "lignes": [
+      {
+       "nom": "Miroir",
+       "role": "même taille que Hubble",
+       "marque": true,
+       "etat": "2,4 m"
+      },
+      {
+       "nom": "Champ",
+       "role": "face à Hubble, au minimum",
+       "marque": true,
+       "etat": "× 100"
+      },
+      {
+       "nom": "Balayage du ciel",
+       "role": "vitesse face à Hubble, prévue",
+       "marque": true,
+       "etat": "× 1 000"
+      },
+      {
+       "nom": "Données",
+       "role": "envoyées chaque jour",
+       "marque": false,
+       "etat": "1,4 To"
+      },
+      {
+       "nom": "Mission",
+       "role": "durée principale, prolongeable",
+       "marque": false,
+       "etat": "5 ans"
+      }
+     ],
+     "legende": "Valeurs de conception annoncées par la NASA."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’il cherche",
+     "paragraphes": [
+      "Roman doit d’abord éclairer deux inconnues. L’énergie noire est le nom donné à ce qui accélère l’expansion de l’Univers. La matière noire n’émet pas de lumière, mais sa gravité se fait sentir.",
+      "Pour cela, il cartographiera de grandes quantités de galaxies et suivra des milliers d’explosions d’étoiles, qui servent de repères de distance.",
+      "Il cherchera aussi des planètes autour d’autres étoiles. Quand une étoile passe devant une autre, sa gravité amplifie la lumière du fond ; une planète peut ajouter un bref sursaut. C’est la microlentille."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Cacher une étoile pour voir à côté",
+     "paragraphes": [
+      "Roman emporte aussi un coronographe, un système qui masque et corrige l’éblouissement d’une étoile pour photographier ce qui l’entoure : planètes ou disques de poussière.",
+      "Imaginez que vous cachiez un lampadaire avec la main pour distinguer un insecte tout près. Ici, des capteurs ajustent la correction en temps réel.",
+      "Cet instrument est une démonstration technique. Il doit préparer un futur projet de télescope destiné à étudier des mondes potentiellement habitables."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Beaucoup de données à trier",
+     "paragraphes": [
+      "Avec environ 1,4 téraoctet par jour, la NASA parle du débit le plus élevé à ce jour de ses missions d’astrophysique. L’instrument principal devrait rassembler à peu près 20 pétaoctets en cinq ans, soit 20 000 téraoctets.",
+      "L’agence prévoit de s’appuyer sur l’apprentissage automatique, l’IA et des bénévoles pour les trier. Les données doivent être publiques sans période réservée à quelques équipes.",
+      "Les images de lundi montreront un début. Les grandes réponses sur l’Univers demanderont des années de mesures."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Champ de vision",
+     "portion de ciel visible en une seule pose."
+    ],
+    [
+     "Infrarouge",
+     "lumière de longueur d’onde plus grande que le rouge."
+    ],
+    [
+     "Coronographe",
+     "dispositif qui masque une étoile pour voir son voisinage."
+    ],
+    [
+     "Téraoctet",
+     "mille milliards d’octets ; l’octet sert à mesurer la taille des données."
+    ]
+   ],
+   "note": "Les performances sont celles annoncées par la NASA avant et pendant la mise en service ; je n’ai pas vu les images, qui ne sont pas encore publiques à la date de cette édition. La comparaison avec le lampadaire est une image de ma part. Les explications sur l’énergie noire, la matière noire et la microlentille sont générales. La distance de 1,5 million de km est la valeur usuelle du point visé ; la NASA parle d’environ un million de miles. Les horaires peuvent changer.",
+   "sources": [
+    {
+     "titre": "NASA, programme des premières images (en anglais)",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+     "date": "17 nov. 2026"
+    },
+    {
+     "titre": "NASA, annonce du lancement (en anglais)",
+     "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+     "date": "30 août 2026"
+    },
+    {
+     "titre": "NASA, questions fréquentes sur Roman (en anglais)",
+     "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/",
+     "date": "consulté le 5 déc. 2026"
+    },
+    {
+     "titre": "NASA, la construction de Roman (en anglais)",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/building-roman",
+     "date": "consulté le 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "coquille",
+   "categorie": "materiaux",
+   "rubrique": "Matériaux",
+   "titre": "Pourquoi un œuf résiste dehors et cède sous le bec",
+   "une": [
+    "Une étude parue le 2 décembre dans Nature explique comment une coquille peut protéger l’embryon et laisser pourtant sortir le poussin : une fine membrane joue un grand rôle."
    ],
    "citation": {
-    "fr": "El Niño de 2026-2027 s’est détaché du reste du peloton.",
-    "vo": "The 2026/2027 El Niño has broken away from the rest of the pack.",
-    "qui": "Celeste Saulo, secrétaire générale de l’Organisation météorologique mondiale",
-    "contexte": "Elle situe cet épisode par rapport aux précédents."
+    "fr": "Le héros méconnu de l’histoire biomécanique des coquilles.",
+    "vo": "the unsung hero of the biomechanical story of eggshells",
+    "qui": "Mary Caswell Stoddard, université de Princeton",
+    "contexte": "Elle parle de la fine membrane qui tapisse la coquille."
    },
    "pages": [
     {
      "type": "texte",
-     "titre": "Qu’est-ce qu’El Niño ?",
+     "titre": "Deux exigences contraires",
      "paragraphes": [
-      "D’ordinaire, des vents réguliers, les alizés, soufflent d’est en ouest sur le Pacifique tropical. Quand ils faiblissent, l’eau chaude glisse vers le centre et l’est de l’océan.",
-      "La chaleur et l’humidité qui montent dans l’atmosphère changent alors les pluies, sur place et très loin. Ce phénomène naturel revient tous les deux à sept ans environ. La phase inverse, plus froide, s’appelle La Niña."
+      "Un œuf d’oiseau doit supporter le poids du parent qui couve, les chocs et les manipulations. Le même œuf doit pouvoir être ouvert de l’intérieur par un petit à peine formé, armé de son seul bec.",
+      "Des équipes de Princeton et de l’université de Pennsylvanie ont cherché comment un même objet remplit ces deux rôles.",
+      "La réponse tient à l’architecture : une coque minérale dure, doublée à l’intérieur d’une membrane mince et souple."
      ]
     },
     {
      "type": "texte",
-     "titre": "Pourquoi celui-ci frappe",
+     "titre": "Des cônes sous la coquille",
      "paragraphes": [
-      "Pour mesurer sa force, on regarde de combien la surface de la mer dépasse la normale dans le centre et l’est du Pacifique équatorial.",
-      "L’organisation prévoit en moyenne 3,6 °C de trop entre décembre et février, un record, avec environ 3,8 °C en janvier. Sous la surface, certaines zones dépassent la normale de plus de 8 °C.",
-      "La probabilité qu’El Niño se maintienne jusqu’en mars 2027 est proche de 100 %."
+      "La coque est faite surtout de carbonate de calcium, la matière de la craie. Sa face interne n’est pas lisse : elle porte une multitude de petits cônes, appelés cônes mamillaires, auxquels la membrane est liée.",
+      "Ces cônes concentrent les contraintes, un peu comme une encoche indique où un sachet va se déchirer. Les espaces entre eux offrent un chemin aux fissures.",
+      "Ils aident aussi à dissiper l’énergie et permettent à la membrane de se décoller par endroits, ce qui répartit l’effort."
      ]
     },
     {
-     "type": "tableau",
-     "titre": "Pluies attendues",
-     "lignes": [
+     "type": "etapes",
+     "titre": "Dehors, puis dedans",
+     "etapes": [
       {
-       "nom": "Afrique de l’Est",
-       "role": "Risque de crues par endroits",
-       "marque": true,
-       "etat": "plus"
+       "picto": "ferme",
+       "titre": "Un choc dehors",
+       "texte": "La coque dure peut se fissurer. La membrane souple se décolle localement, absorbe une partie de l’effort et aide l’œuf à rester d’un seul tenant."
       },
       {
-       "nom": "Sud-est sud-américain",
-       "role": "Au-dessus de la normale",
-       "marque": true,
-       "etat": "plus"
+       "picto": "loupe",
+       "titre": "Un coup de bec",
+       "texte": "Le poussin attaque par l’intérieur. Une fois la membrane entaillée, la déchirure s’y propage très facilement."
       },
       {
-       "nom": "Amazonie",
-       "role": "Et nord de l’Amérique du Sud",
-       "marque": false,
-       "etat": "moins"
-      },
-      {
-       "nom": "Afrique australe",
-       "role": "Plus sec par endroits",
-       "marque": false,
-       "etat": "moins"
-      },
-      {
-       "nom": "Asie du Sud-Est",
-       "role": "Et Pacifique : risque d’incendies",
-       "marque": false,
-       "etat": "moins"
+       "picto": "ouvert",
+       "titre": "La sortie",
+       "texte": "Les fissures suivent les vides entre les cônes et la coquille s’ouvre."
       }
-     ],
-     "legende": "De décembre à février : tendances probables, pas des prévisions locales."
-    },
-    {
-     "type": "texte",
-     "titre": "Les conséquences",
-     "paragraphes": [
-      "Plusieurs pays ont déjà déclaré l’urgence ou l’état de catastrophe : le Pérou et l’Équateur à cause des inondations, le Salvador, le Honduras, la Colombie, le Panama et les Fidji à cause de la sécheresse.",
-      "Selon une estimation préliminaire de l’Organisation pour l’alimentation et l’agriculture et du Programme alimentaire mondial, 49 millions de personnes de plus pourraient connaître une insécurité alimentaire aiguë d’ici fin 2027."
      ]
     },
     {
      "type": "texte",
-     "titre": "Et le réchauffement ?",
+     "titre": "Comment le montrer",
      "paragraphes": [
-      "El Niño s’ajoute au réchauffement causé par les humains. Il tend à élever la température mondiale, surtout l’année qui suit son apparition. L’année 2026 est en voie d’être l’une des plus chaudes mesurées.",
-      "Selon l’organisation, rien ne prouve que le changement climatique rende El Niño plus fréquent ou plus intense. Un océan et un air plus chauds peuvent en revanche aggraver ses effets."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Alizés",
-     "vents réguliers des régions tropicales."
-    ],
-    [
-     "Normale",
-     "valeur habituelle à la même période, calculée sur de nombreuses années."
-    ],
-    [
-     "Insécurité alimentaire aiguë",
-     "manque de nourriture assez grave pour menacer la vie ou les moyens de vivre."
-    ]
-   ],
-   "note": "Les températures, les pluies et les conséquences sont des prévisions et des estimations, qui peuvent évoluer. La page du communiqué affiche deux dates voisines, le 2 et le 3 décembre.",
-   "sources": [
-    {
-     "titre": "Organisation météorologique mondiale, communiqué (en anglais)",
-     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
-     "date": "3 déc. 2026"
-    },
-    {
-     "titre": "Organisation météorologique mondiale, El Niño et La Niña (en anglais)",
-     "url": "https://wmo.int/topics/el-nino-la-nina-phenomena",
-     "date": "consulté le 4 déc. 2026"
-    },
-    {
-     "titre": "NOAA, comprendre El Niño (en anglais)",
-     "url": "https://www.noaa.gov/understanding-el-nino",
-     "date": "consulté le 4 déc. 2026"
-    }
-   ]
-  },
-  {
-   "id": "tardigrade",
-   "categorie": "biologie",
-   "rubrique": "Biologie",
-   "titre": "Tardigrades : des cellules déjà prêtes à se dessécher",
-   "une": [
-    "Une étude parue le 2 décembre dans Nature propose une explication à la résistance de ces minuscules animaux : une partie de leur protection est en place avant la sécheresse."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Un animal très résistant",
-     "paragraphes": [
-      "Les tardigrades sont de minuscules animaux. Ils peuvent perdre presque toute leur eau sans mourir, puis redevenir actifs quand elle revient. La plupart des êtres vivants n’y survivent pas.",
-      "Desséchés, ils supportent aussi des températures extrêmes, de fortes doses de rayonnements et le vide spatial.",
-      "Cette vie suspendue par manque d’eau porte un nom savant : l’anhydrobiose."
+      "Les chercheurs ont observé des coquilles d’émeu, un grand oiseau australien, au microscope électronique et avec des rayons X qui reconstituent l’intérieur en trois dimensions. Un œuf d’émeu peut mesurer environ 13 centimètres.",
+      "Ils ont aussi plié de petites bandes de coquille, fabriqué des œufs artificiels pour comparer différentes liaisons avec la membrane, et construit un modèle mathématique.",
+      "Selon eux, la membrane entaillée oppose à la déchirure une résistance cent à mille fois plus faible que la peau d’un animal."
      ]
     },
     {
-     "type": "texte",
-     "titre": "L’expérience",
-     "paragraphes": [
-      "L’équipe d’Alwin Köhler, à Vienne, a étudié hors de l’animal des cellules de l’espèce Ramazzottius varieornatus. Elle les a complètement desséchées, puis réhydratées.",
-      "Environ la moitié ont survécu. Aucune des cellules humaines testées dans les mêmes conditions n’a résisté.",
-      "La résistance se joue donc en partie à l’échelle de la cellule elle-même."
-     ]
+     "type": "symbole",
+     "titre": "Une proportion qui se répète",
+     "symbole": "1/3",
+     "texte": "Dans plus de 60 espèces comparées, la hauteur des cônes représente à peu près le tiers de l’épaisseur de la coquille pour la plupart, des colibris aux autruches. Les auteurs y voient une même stratégie, malgré des œufs de tailles très différentes."
     },
     {
      "type": "texte",
-     "titre": "Un intérieur très rempli",
+     "titre": "Et après ?",
      "paragraphes": [
-      "Avant même de sécher, les cellules de tardigrade contiennent presque trois fois plus de matière sèche par unité de volume que des cellules humaines.",
-      "La cryo-tomographie électronique, qui reconstruit en trois dimensions l’intérieur d’une cellule congelée, y montre quantité de granules, de gouttelettes de graisse et de ribosomes.",
-      "Selon les auteurs, cet entassement pourrait soutenir les structures quand l’eau s’en va et que la cellule se fige comme du verre."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Des usines à l’arrêt",
-     "paragraphes": [
-      "Les ribosomes sont les machines qui fabriquent les protéines. Chez le tardigrade, 83 % de ceux examinés étaient inactifs, alors que les animaux avaient de l’eau et de la nourriture.",
-      "Cinq molécules bloquent la partie du ribosome qui assemble les protéines. Les auteurs proposent que ce verrou protège les machines pendant la sécheresse, puis permette de les relancer vite, sans les reconstruire."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qui reste à montrer",
-     "paragraphes": [
-      "Le rôle protecteur de l’entassement et du verrou est une explication proposée, pas une preuve complète. Les chiffres de survie portent sur des cellules isolées.",
-      "À long terme, les auteurs imaginent de nouvelles façons de conserver des protéines ou du matériel biologique. Rien de tel n’est démontré à ce stade."
+      "Le modèle pourrait aider à comprendre comment des polluants fragilisent les œufs. L’exemple connu est le DDT, un insecticide qui a provoqué dans les années 1960 et 1970 un amincissement généralisé des coquilles.",
+      "Les auteurs imaginent aussi des matériaux qui résisteraient aux chocs d’un côté et céderaient à la demande de l’autre : panneaux de protection ou structures faites pour se détacher.",
+      "Ces applications restent des pistes. L’étude explique un mécanisme ; elle ne présente pas de produit prêt à l’emploi."
      ]
     }
    ],
    "mots": [
     [
-     "Cellule",
-     "plus petite unité vivante d’un organisme."
+     "Membrane",
+     "feuille très fine et souple."
     ],
     [
-     "Protéine",
-     "grosse molécule qui assure la plupart des tâches de la cellule."
+     "Contrainte",
+     "effort qui s’exerce à l’intérieur d’un matériau."
     ],
     [
-     "Matière sèche",
-     "ce qui reste quand on retire l’eau."
+     "Carbonate de calcium",
+     "minéral qui compose la craie, le calcaire et les coquilles."
+    ],
+    [
+     "Biomécanique",
+     "étude des êtres vivants avec les outils de la mécanique."
     ]
    ],
-   "note": "J’ai lu le communiqué de l’université de médecine de Vienne, dont dépend l’équipe, publié aussi sur EurekAlert, et non l’article de Nature. Le nombre de cellules testées et les statistiques n’y figurent pas.",
+   "note": "Je n’ai pas lu l’article de Nature : j’ai lu les présentations des universités dont viennent les auteurs. La comparaison avec le sachet est une image de ma part. La recherche a été financée notamment par un organisme de recherche de l’armée de l’air américaine.",
    "sources": [
     {
-     "titre": "Université de médecine de Vienne, communiqué (en anglais)",
-     "url": "https://www.meduniwien.ac.at/web/en/ueber-uns/news/2026/news-im-dezember-2026/new-findings-on-the-survival-mechanism-of-tardigrades/",
+     "titre": "Université de Princeton, présentation de l’étude (en anglais)",
+     "url": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg",
      "date": "2 déc. 2026"
     },
     {
-     "titre": "EurekAlert, le même communiqué (en anglais)",
-     "url": "https://www.eurekalert.org/news-releases/1154264",
+     "titre": "Université de Pennsylvanie, communiqué sur EurekAlert (en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1153543",
      "date": "2 déc. 2026"
     }
    ]
   },
   {
-   "id": "catalym",
-   "categorie": "economie",
-   "rubrique": "Économie",
-   "titre": "CatalYm lève 140,8 millions d’euros contre un frein aux traitements du cancer",
+   "id": "preuves",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Faire citer le document avant de conclure",
    "une": [
-    "Cette société de biotechnologie, installée à Munich et San Francisco, a annoncé le 2 décembre un nouveau financement pour tester son médicament expérimental."
+    "Pour interroger un contrat, un règlement ou un rapport avec une IA, demandez d’abord les passages exacts, puis la réponse appuyée sur eux."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Lever des fonds, c’est quoi ?",
+     "titre": "À quoi ça sert",
      "paragraphes": [
-      "Une jeune société de biotechnologie dépense beaucoup avant d’avoir un produit à vendre. Elle propose alors des parts de son capital à des investisseurs, qui parient sur sa réussite. La part des anciens actionnaires diminue : c’est la dilution.",
-      "Ces tours de financement portent souvent des lettres. CatalYm, fondée en 2016, en est à la série E, signe d’un parcours déjà long."
+      "Une IA peut affirmer avec assurance une chose fausse, ou absente du texte fourni. On appelle cela une hallucination.",
+      "Prenons un règlement de location : peut-on sous-louer ? Au lieu de demander un simple oui ou non, collez le texte et exigez les phrases qui fondent la réponse. Vous pourrez les retrouver dans le document.",
+      "La documentation d’Anthropic conseille cette méthode pour les longs documents, et recommande d’autoriser clairement l’IA à dire qu’elle ne sait pas."
      ]
     },
     {
-     "type": "texte",
-     "titre": "Qui met l’argent",
-     "paragraphes": [
-      "Le tour atteint 140,8 millions d’euros, environ 153 millions de dollars selon l’entreprise.",
-      "Un nouvel entrant, Pacific Bridge NY, est l’investisseur principal : il mène le tour. Forbion et Gilde Healthcare, déjà actionnaires, le codirigent. D’autres fonds participent, dont celui du laboratoire Novartis.",
-      "L’annonce, telle que je l’ai lue, n’indique pas la valeur attribuée à l’entreprise."
-     ]
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "Voici un document : [coller le texte]\nMa question : [question]\n1. Copie mot pour mot les passages utiles et numérote-les. S’il n’y en a aucun, écris : aucun passage pertinent.\n2. Réponds uniquement à partir de ces passages, en citant leur numéro.\n3. Si le document ne permet pas de répondre, dis-le.",
+     "texte": "Remplacez les crochets. La demande sépare la recherche des preuves de la conclusion et interdit de compléter avec des connaissances extérieures."
     },
     {
      "type": "texte",
-     "titre": "Le frein visé",
+     "titre": "Les limites",
      "paragraphes": [
-      "Les immunothérapies aident les défenses du corps à attaquer la tumeur. Elles ne marchent pas chez tout le monde, ou cessent de marcher.",
-      "CatalYm vise une molécule, GDF-15, que des tumeurs utilisent pour se protéger. Son visugromab est un anticorps qui la neutralise.",
-      "Un excès de GDF-15 favorise aussi, dans certains cancers, la cachexie : une forte perte de poids et de muscle."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Premiers résultats, publiés en 2024",
-     "lignes": [
-      {
-       "nom": "Poumon",
-       "role": "4 répondeurs sur 21",
-       "marque": true,
-       "etat": "19 %"
-      },
-      {
-       "nom": "Voies urinaires",
-       "role": "5 répondeurs sur 27",
-       "marque": true,
-       "etat": "18,5 %"
-      },
-      {
-       "nom": "Foie",
-       "role": "4 sur 20, provisoire",
-       "marque": true,
-       "etat": "20 %"
-      }
-     ],
-     "legende": "Visugromab avec une immunothérapie, chez des patients dont le cancer résistait à ce type de traitement. Chiffres de l’entreprise."
-    },
-    {
-     "type": "texte",
-     "titre": "À quoi servira l’argent",
-     "paragraphes": [
-      "Les essais d’un médicament avancent par phases : d’abord la sécurité, puis les signes d’efficacité, enfin la confirmation à grande échelle face aux traitements habituels.",
-      "CatalYm mène quatre essais de phase 2b : deux dans le cancer du poumon, un dans le cancer du foie, un sur la cachexie.",
-      "Les premiers résultats portent sur peu de patients. Ils ne garantissent ni l’efficacité ni l’autorisation du médicament."
+      "La méthode réduit les erreurs sans les supprimer. Vérifiez les citations importantes dans l’original : elles peuvent être déformées ou mal interprétées, et une exception placée ailleurs peut manquer.",
+      "Pour une décision qui compte, relisez le passage entier et consultez une personne compétente.",
+      "Il suffit d’une conversation avec un assistant comme Claude, sans réglage. La longueur acceptée dépend de l’outil et de l’abonnement. N’y collez pas de données confidentielles sans savoir comment elles sont traitées."
      ]
     }
    ],
    "mots": [
     [
-     "Capital",
-     "ensemble des parts qui représentent la propriété d’une entreprise."
+     "Hallucination",
+     "réponse inventée ou fausse présentée comme vraie."
     ],
     [
-     "Anticorps",
-     "protéine qui se fixe sur une cible précise ; on peut en fabriquer pour soigner."
-    ],
-    [
-     "Répondeur",
-     "patient dont les tumeurs ont nettement reculé ou disparu selon des critères fixés."
-    ],
-    [
-     "Immunothérapie",
-     "traitement qui mobilise les défenses du corps."
+     "Demande",
+     "le texte que l’on envoie à l’IA, souvent appelé prompt."
     ]
    ],
-   "note": "Le montant, les investisseurs et les résultats viennent de communiqués de CatalYm, qui a intérêt à les présenter favorablement. Selon l’entreprise, les résultats de 2024 ont été publiés dans Nature ; je n’ai pas lu cet article. Les explications sur les levées de fonds et les phases d’essai sont générales.",
+   "note": "Fiche sur un conseil publié par Anthropic, qui développe Claude, l’IA qui rédige cette veille ; la méthode peut s’essayer avec d’autres assistants. La documentation vise les développeurs et parle de documents de plus de 20 000 jetons (des fragments de texte) ; l’exemple est mon adaptation et je n’ai pas mesuré son efficacité.",
    "sources": [
     {
-     "titre": "CatalYm, annonce de la levée de fonds (en anglais)",
-     "url": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/",
-     "date": "2 déc. 2026"
-    },
-    {
-     "titre": "CatalYm, premiers résultats cliniques (en anglais)",
-     "url": "https://www.catalym.com/press-release/catalyms-visugromab-phase-1-2a-data-demonstrating-clinical-proof-of-concept-for-reversing-resistance-to-checkpoint-inhibitors-through-gdf-15-neutralization-published-in-nature/",
-     "date": "11 déc. 2024"
+     "titre": "Documentation Claude, réduire les hallucinations (en anglais)",
+     "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+     "date": "consulté le 5 déc. 2026"
     }
    ]
   }

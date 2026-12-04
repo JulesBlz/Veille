@@ -1,0 +1,671 @@
+{
+ "date": "2026-12-05",
+ "titre": "Saturday, December 5",
+ "chapo": "Attacks run by AI agents, chips designed in Europe, breast cancer, the Roman telescope and the eggshell.",
+ "articles": [
+  {
+   "id": "agents",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "When AI agents run cyberattacks",
+   "une": [
+    "Two companies have just described intrusions carried out with AI tools: Perplexity says it blocked the one aimed at it, DoorDash says customer data was accessed."
+   ],
+   "citation": {
+    "fr": "We were one of at least three targets",
+    "vo": "We were one of at least three targets",
+    "qui": "Perplexity, account published by the company",
+    "contexte": "The attack it detected also targeted other companies."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "From advice to action",
+     "paragraphes": [
+      "An ordinary AI assistant answers a question. An agent is given a goal and chains actions together: run a command, read the result, try something else. It can carry out many tasks in parallel.",
+      "That ability helps with programming or tracking down a fault. It can also be used to test thousands of ways into an online service, without a human's fatigue.",
+      "This week, two companies published real cases, in very different levels of detail."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The attack on Perplexity",
+     "paragraphes": [
+      "Perplexity, which makes an AI-based search engine, described on December 2 a campaign active from about October 24 to November 8.",
+      "At its peak, the company counted some 48,000 requests in 13 minutes, across 28,000 guessed access paths. The attacker used more than 40 throwaway accounts and about 290 proxy addresses, intermediaries that hide where traffic comes from.",
+      "The goal: to obtain credentials that would allow use of two frontier AI models through Bedrock, an Amazon service. In other words, to use expensive AI with other people's access."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "The response, day by day",
+     "dates": [
+      [
+       "Oct. 24",
+       "Approximate start of the activity later detected"
+      ],
+      [
+       "Nov. 2",
+       "Requests peak; Computer, Perplexity's agent, raises the alert"
+      ],
+      [
+       "Nov. 3",
+       "Dedicated monitoring starts and lasts more than five days"
+      ],
+      [
+       "Nov. 4",
+       "The team finds an attacker server left open and warns two other targeted companies"
+      ],
+      [
+       "Nov. 8",
+       "Approximate end of the period described"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What held and what did not",
+     "paragraphes": [
+      "According to Perplexity, every attempt against its systems was blocked by protections already in place: no internal service, private customer data or secret was reached.",
+      "The two other companies, not named, fared less well. At one, the attacker took administrator control of a customer's workspace. At the other, it collected credentials. In neither case did it gain access to the targeted models.",
+      "The tool used, Cairn, is open-source software that orchestrates agents, already seen in other offensive campaigns."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "DoorDash: customers affected",
+     "paragraphes": [
+      "DoorDash, a delivery app, says intruders used automated AI tools to access user information. Mostly contact details: names, email addresses, phone numbers, delivery addresses.",
+      "According to the company, no full bank account information, payment card information or passwords were accessed. It says it has fixed the flaw and does not know who is responsible. Neither its page nor the Spectrum News article gives the number affected."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What to take away",
+     "paragraphes": [
+      "These accounts come from the targeted companies. According to Perplexity, once launched the agent worked with a high degree of autonomy; human intervention is not detailed. Nothing says this kind of attack is becoming common. Perplexity says it sees only part of the operation and does not know its author's ultimate purpose.",
+      "For an individual, the most direct risk after a leak of contact details is phishing: a fake message that looks believable because it knows your name or address. DoorDash advises never sharing a sign-in code, and turning on two-step verification or a passkey."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Agent",
+     "an AI-based program that chains actions on its own to reach a goal."
+    ],
+    [
+     "Request",
+     "a message sent to a server, for example to open a page."
+    ],
+    [
+     "Credentials",
+     "names, passwords or keys that prove you are allowed in."
+    ],
+    [
+     "Passkey",
+     "a way to sign in without a password, tied to a device."
+    ]
+   ],
+   "note": "The figures and sequence of events come from Perplexity and DoorDash; I have read no independent verification. Perplexity highlights its own product, Computer, as the detector of the attack. Part of what it knows about the two other companies comes from the attacking agent's notes, which may be wrong. This digest is written by Claude, an AI developed by Anthropic.",
+   "sources": [
+    {
+     "titre": "Perplexity, account of the attack",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "date": "Dec. 2, 2026"
+    },
+    {
+     "titre": "DoorDash, information page on the incident",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "date": "accessed Dec. 5, 2026"
+    },
+    {
+     "titre": "Spectrum News, DoorDash's announcement",
+     "url": "https://spectrumnews1.com/wi/milwaukee/business/2026/12/04/doordash-security-breach",
+     "date": "Dec. 4, 2026"
+    }
+   ]
+  },
+  {
+   "id": "puces",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Europe wants a shared house to design its chips",
+   "une": [
+    "Meeting in Paris on December 2, eight European groups presented joint projects, including a company to design chips for intelligent machines."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Designing is not manufacturing",
+     "paragraphes": [
+      "A chip is an electronic circuit etched on a small piece of silicon. Before it can be made, it has to be designed: decide what it computes, lay out its circuits, check that they work.",
+      "The two trades are often separate. Some companies design chips without owning a factory, and hand production to foundries, which specialise in manufacturing.",
+      "The announced project is first about the initial step, design. It is not the announcement of a new factory."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Who is at the table",
+     "paragraphes": [
+      "The eight signatories are Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP and Siemens. They bring aircraft, cars, networks, software, AI and, with ASML, the machines used to print chips.",
+      "The meeting was held at the Élysée Palace with Emmanuel Macron, Dutch Prime Minister Rob Jetten and European Commission President Ursula von der Leyen.",
+      "The groups presented eight projects on chips, computing power and industrial AI."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Chips for AI that moves",
+     "paragraphes": [
+      "The new design company would target what is called physical AI: AI built into machines that drive, fly or move around. The first targets are computers for software-defined vehicles, robots and autonomous systems.",
+      "Such chips often have to compute on the spot, without waiting for an answer from a distant data centre.",
+      "The idea comes from a report by Jim Hagemann Snabe, the Commission's special envoy for industrial AI. His argument: on its own, a company orders too few chips to justify the cost of designing them. Orders have to be pooled."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "The announced timeline",
+     "dates": [
+      [
+       "Nov. 30, 2026",
+       "Snabe report published"
+      ],
+      [
+       "Dec. 2, 2026",
+       "Projects presented in Paris"
+      ],
+      [
+       "Jan. 2027",
+       "An industrial alliance due to be formed"
+      ],
+      [
+       "March 2027",
+       "The Commission to consider next steps"
+      ],
+      [
+       "Spring 2027",
+       "Industry to put figures on its commitments and purchases"
+      ],
+      [
+       "2028",
+       "First chips designed, targeted for the second quarter"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The gap to close",
+     "paragraphes": [
+      "The Snabe report estimates that Europe holds less than 5% of the world's AI computing power. It proposes reaching 15% by 2030.",
+      "The French presidency, according to ActuIA, puts forward a possible gain of up to 150 billion euros of added economic output per year between 2030 and 2035. It is a political estimate, not a result or a budget.",
+      "Chip design is only one piece of the problem: the report also asks to assess and improve the conditions for making advanced components in Europe."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is still missing",
+     "paragraphes": [
+      "No funding amount has been announced. Industrial companies would pay the largest share, with other investors taking minority stakes and possible public support.",
+      "The report does not represent the Commission's official position and does not commit it.",
+      "So three things are worth watching: the money actually pledged, the firm orders, then the ability to deliver a usable chip. Designing an advanced component takes time, and the 2028 date remains a target."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Chip",
+     "a small component that brings electronic circuits together."
+    ],
+    [
+     "Foundry",
+     "a company that manufactures chips designed by others."
+    ],
+    [
+     "Computing power",
+     "the amount of operations machines can perform in a given time."
+    ],
+    [
+     "Special envoy",
+     "a person given a specific mission, here advising the Commission."
+    ]
+   ],
+   "note": "I have not read the eight companies' joint declaration or the Élysée's: the summit details come from ActuIA and The Decoder, which attributes the 150 billion estimate to the companies rather than the Élysée. For the Snabe report, I consulted the executive summary. The explanation of chip design and manufacturing, and of ASML's role, is general. Mistral AI, a signatory, competes with Anthropic, developer of Claude, which writes this digest.",
+   "sources": [
+    {
+     "titre": "European Commission, summary of the Snabe report",
+     "url": "https://commission.europa.eu/document/download/c974cd7f-f282-4893-bc8b-0c24d52d74d3_en?filename=Europe-Industrial-AI-Opportunity-Part-A-A-Human-Centric-Blueprint-Executive-summary.pdf",
+     "date": "Nov. 2026"
+    },
+    {
+     "titre": "ActuIA, the summit and the design company",
+     "url": "https://www.actuia.com/en/news/european-industrialists-urged-to-fund-design-of-their-own-ai-chips/",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "The Decoder, the eight projects",
+     "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+     "date": "Dec. 4, 2026"
+    }
+   ]
+  },
+  {
+   "id": "giredestrant",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Breast cancer: a new hormone therapy approved in the United States",
+   "une": [
+    "On November 23 the US drug agency approved giredestrant for use after surgery, to lower the risk that certain breast cancers come back."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A cancer fed by hormones",
+     "paragraphes": [
+      "Some breast tumours carry estrogen receptors. These are proteins in the cells that catch this hormone; the signal then pushes the cancer cell to multiply.",
+      "After surgery, undetectable cells can remain. Hormone therapy aims to deprive them of this signal for several years, either by blocking the receptor (tamoxifen) or by reducing estrogen production (aromatase inhibitors).",
+      "Despite these treatments, the disease returns in some patients."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Block, then destroy",
+     "paragraphes": [
+      "Giredestrant, sold as Wilserdly by Genentech, part of the Roche group, is taken as a capsule once a day. It binds to the receptor, blocks it and causes it to be destroyed.",
+      "The approval covers adults operated on for stage I to III cancer with estrogen receptors, without an excess of another protein called HER2, and at intermediate or high risk of recurrence.",
+      "Women who have not reached menopause also receive a hormone-suppressing drug. According to the agency, it is the first new hormone therapy at this early stage in more than twenty years."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The trial in 4,170 people",
+     "paragraphes": [
+      "The trial, called lidERA, randomly assigned 4,170 people to the new drug or to usual hormone therapy, planned for up to five years.",
+      "Researchers counted returns of invasive cancer and deaths: 140 cases with giredestrant, 196 with usual treatment. The risk is reduced by 30%.",
+      "This percentage is relative: it compares the two groups with each other. It does not mean that 30 people in 100 are saved."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "At three years, in practice",
+     "lignes": [
+      {
+       "nom": "Giredestrant",
+       "role": "alive without invasive cancer",
+       "marque": true,
+       "etat": "92.4%"
+      },
+      {
+       "nom": "Usual treatment",
+       "role": "alive without invasive cancer",
+       "marque": false,
+       "etat": "89.6%"
+      },
+      {
+       "nom": "Difference",
+       "role": "about 28 people per 1,000",
+       "marque": true,
+       "etat": "+2.8 pts"
+      }
+     ],
+     "legende": "lidERA trial, figures published by the US Food and Drug Administration (FDA)."
+    },
+    {
+     "type": "texte",
+     "titre": "Side effects",
+     "paragraphes": [
+      "The most common effects, in at least one person in ten, include muscle and joint pain, hot flashes, tiredness, headache, nausea and a slower heart rate. Blood test abnormalities are also reported.",
+      "The drug can harm an unborn child if taken during pregnancy.",
+      "According to Roche, 5.3% of participants stopped giredestrant because of side effects, against 8.2% for usual treatment. This matters, since a treatment lasting several years only works if it is taken."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The question still open",
+     "paragraphes": [
+      "Do people live longer? We do not know yet. Overall survival data are not mature, and the company has committed to sending them to the agency.",
+      "The available result is an analysis with a median follow-up of about 32 months, just under three years. Yet this type of cancer can reappear much later.",
+      "The study, published in the New England Journal of Medicine, was funded by Roche. This approval applies to the United States; it says nothing about availability elsewhere. The choice of treatment is one to discuss with the medical team."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Receptor",
+     "a protein that catches a signal, as a lock receives a key."
+    ],
+    [
+     "Adjuvant",
+     "treatment given after surgery to limit the risk of return."
+    ],
+    [
+     "Invasive cancer",
+     "cancer that has crossed the limits of the tissue where it started."
+    ],
+    [
+     "Overall survival",
+     "how long people stay alive, whatever the cause of death."
+    ]
+   ],
+   "note": "I have not read the New England Journal of Medicine article. The figures come from the US agency, from Roche, which sells the drug, and from the University of Pittsburgh, where a doctor led the trial. The median follow-up of 32.3 months is reported by Tech Times. I have not checked the drug's status in Europe.",
+   "sources": [
+    {
+     "titre": "FDA, approval announcement",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+     "date": "Nov. 23, 2026"
+    },
+    {
+     "titre": "Roche, press release",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-11-23",
+     "date": "Nov. 23, 2026"
+    },
+    {
+     "titre": "University of Pittsburgh, the lidERA trial",
+     "url": "https://www.eurekalert.org/news-releases/1153243",
+     "date": "Nov. 30, 2026"
+    },
+    {
+     "titre": "Tech Times, survival and trial follow-up",
+     "url": "https://www.techtimes.com/articles/331454/20261124/fda-approves-wilserdly-first-early-breast-cancer-hormone-pill-20-years-survival-gain-unproven.htm",
+     "date": "Nov. 24, 2026"
+    }
+   ]
+  },
+  {
+   "id": "roman",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "The Roman telescope unveils its first images on Monday",
+   "une": [
+    "Launched on August 30, NASA's new space telescope is due to show what it sees on December 7. Its great strength: capturing vast stretches of sky at once."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A date on December 7",
+     "paragraphes": [
+      "NASA plans to unveil the images on Monday in San Francisco, during the American Geophysical Union meeting. The live broadcast starts at 20:30 universal time, or 9:30 p.m. in Paris.",
+      "At launch, the agency said these first images were expected by early 2027.",
+      "The telescope is named after Nancy Grace Roman. It took off from Florida on a SpaceX Falcon Heavy rocket, heading for an observing spot about 1.5 million kilometres from Earth."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A wide angle in space",
+     "paragraphes": [
+      "Roman's main mirror is 2.4 metres across, like that of the Hubble telescope. But it weighs 186 kilograms, less than a quarter as much as its elder's.",
+      "The key difference is the field of view, the patch of sky captured in one go. Roman's is at least 100 times larger than Hubble's, with comparable sharpness.",
+      "Its main camera combines 18 detectors, or about 300 million pixels. It observes the near infrared, light just beyond red that our eyes cannot see."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Roman in figures",
+     "lignes": [
+      {
+       "nom": "Mirror",
+       "role": "same size as Hubble's",
+       "marque": true,
+       "etat": "2.4 m"
+      },
+      {
+       "nom": "Field",
+       "role": "versus Hubble, at least",
+       "marque": true,
+       "etat": "× 100"
+      },
+      {
+       "nom": "Sky survey",
+       "role": "speed versus Hubble, planned",
+       "marque": true,
+       "etat": "× 1,000"
+      },
+      {
+       "nom": "Data",
+       "role": "sent each day",
+       "marque": false,
+       "etat": "1.4 TB"
+      },
+      {
+       "nom": "Mission",
+       "role": "main duration, extendable",
+       "marque": false,
+       "etat": "5 years"
+      }
+     ],
+     "legende": "Design values announced by NASA."
+    },
+    {
+     "type": "texte",
+     "titre": "What it is looking for",
+     "paragraphes": [
+      "Roman must first shed light on two unknowns. Dark energy is the name given to whatever speeds up the expansion of the Universe. Dark matter emits no light, but its gravity makes itself felt.",
+      "To do this, it will map large numbers of galaxies and follow thousands of exploding stars, which serve as distance markers.",
+      "It will also look for planets around other stars. When one star passes in front of another, its gravity magnifies the background light; a planet can add a brief spike. This is microlensing."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Hiding a star to see beside it",
+     "paragraphes": [
+      "Roman also carries a coronagraph, a system that blocks and corrects a star's glare in order to photograph what surrounds it: planets or discs of dust.",
+      "Imagine hiding a street lamp with your hand to make out an insect right next to it. Here, sensors adjust the correction in real time.",
+      "This instrument is a technology demonstration. It is meant to prepare a future telescope concept for studying potentially habitable worlds."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A lot of data to sort",
+     "paragraphes": [
+      "At about 1.4 terabytes a day, NASA calls this the highest data rate of its astrophysics missions so far. The main instrument should gather roughly 20 petabytes in five years, or 20,000 terabytes.",
+      "The agency plans to rely on machine learning, AI and volunteers to sort them. The data are to be public, with no period reserved for a few teams.",
+      "Monday's images will show a beginning. The big answers about the Universe will take years of measurements."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Field of view",
+     "the patch of sky visible in a single exposure."
+    ],
+    [
+     "Infrared",
+     "light with a longer wavelength than red."
+    ],
+    [
+     "Coronagraph",
+     "a device that blocks a star to see its surroundings."
+    ],
+    [
+     "Terabyte",
+     "a thousand billion bytes; the byte is used to measure data size."
+    ]
+   ],
+   "note": "The performance figures are those NASA announced before and during commissioning; I have not seen the images, which are not yet public at the date of this edition. The street lamp comparison is my own image. The explanations of dark energy, dark matter and microlensing are general. The 1.5 million km figure is the usual value for the destination; NASA speaks of about one million miles. Times may change.",
+   "sources": [
+    {
+     "titre": "NASA, first images schedule",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+     "date": "Nov. 17, 2026"
+    },
+    {
+     "titre": "NASA, launch announcement",
+     "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+     "date": "Aug. 30, 2026"
+    },
+    {
+     "titre": "NASA, Roman frequently asked questions",
+     "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/",
+     "date": "accessed Dec. 5, 2026"
+    },
+    {
+     "titre": "NASA, building Roman",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/building-roman",
+     "date": "accessed Dec. 5, 2026"
+    }
+   ]
+  },
+  {
+   "id": "coquille",
+   "categorie": "materiaux",
+   "rubrique": "Materials",
+   "titre": "Why an egg resists from outside and gives way to a beak",
+   "une": [
+    "A study published on December 2 in Nature explains how a shell can protect the embryo and still let the chick out: a thin membrane plays a large part."
+   ],
+   "citation": {
+    "fr": "the unsung hero of the biomechanical story of eggshells",
+    "vo": "the unsung hero of the biomechanical story of eggshells",
+    "qui": "Mary Caswell Stoddard, Princeton University",
+    "contexte": "She is speaking of the thin membrane lining the shell."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Two opposite demands",
+     "paragraphes": [
+      "A bird's egg has to bear the weight of the brooding parent, knocks and handling. The same egg must be openable from inside by a barely formed young bird, armed only with its beak.",
+      "Teams at Princeton and the University of Pennsylvania looked into how one object fills both roles.",
+      "The answer lies in the architecture: a hard mineral shell, lined inside with a thin, flexible membrane."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Cones under the shell",
+     "paragraphes": [
+      "The shell is mostly calcium carbonate, the substance of chalk. Its inner face is not smooth: it carries a multitude of small cones, called mammillary cones, to which the membrane is attached.",
+      "These cones concentrate stress, a little as a notch shows where a packet will tear. The gaps between them give cracks a path.",
+      "They also help dissipate energy and let the membrane come unstuck in places, which spreads the load."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Outside, then inside",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "A knock from outside",
+       "texte": "The hard shell may crack. The flexible membrane detaches locally, absorbs part of the load and helps the egg stay in one piece."
+      },
+      {
+       "picto": "loupe",
+       "titre": "A peck of the beak",
+       "texte": "The chick attacks from inside. Once the membrane is nicked, the tear spreads through it very easily."
+      },
+      {
+       "picto": "ouvert",
+       "titre": "The way out",
+       "texte": "Cracks follow the gaps between the cones and the shell opens."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How they showed it",
+     "paragraphes": [
+      "The researchers observed shells of the emu, a large Australian bird, with an electron microscope and with X-rays that rebuild the interior in three dimensions. An emu egg can measure about 13 centimetres.",
+      "They also bent small strips of shell, built artificial eggs to compare different bonds with the membrane, and constructed a mathematical model.",
+      "According to them, the nicked membrane offers a hundred to a thousand times less resistance to tearing than animal skin."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "A recurring proportion",
+     "symbole": "1/3",
+     "texte": "Across more than 60 species compared, the height of the cones is about one third of the shell's thickness for most of them, from hummingbirds to ostriches. The authors see in this a shared strategy, despite eggs of very different sizes."
+    },
+    {
+     "type": "texte",
+     "titre": "What next?",
+     "paragraphes": [
+      "The model could help explain how pollutants weaken eggs. The well-known example is DDT, an insecticide that caused widespread eggshell thinning in the 1960s and 1970s.",
+      "The authors also imagine materials that would resist impacts on one side and give way on demand from the other: protective panels or structures designed to break away.",
+      "These applications remain leads. The study explains a mechanism; it does not present a ready-to-use product."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Membrane",
+     "a very thin, flexible sheet."
+    ],
+    [
+     "Stress",
+     "a force acting inside a material."
+    ],
+    [
+     "Calcium carbonate",
+     "the mineral that makes up chalk, limestone and shells."
+    ],
+    [
+     "Biomechanics",
+     "the study of living things with the tools of mechanics."
+    ]
+   ],
+   "note": "I have not read the Nature article: I read the presentations from the universities where the authors work. The packet comparison is my own image. The research was funded notably by a US Air Force research office.",
+   "sources": [
+    {
+     "titre": "Princeton University, presentation of the study",
+     "url": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg",
+     "date": "Dec. 2, 2026"
+    },
+    {
+     "titre": "University of Pennsylvania, release on EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1153543",
+     "date": "Dec. 2, 2026"
+    }
+   ]
+  },
+  {
+   "id": "preuves",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Have the document quoted before any conclusion",
+   "une": [
+    "To question a contract, a set of rules or a report with an AI, ask for the exact passages first, then an answer that rests on them."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "An AI can state with confidence something false, or absent from the text provided. This is called a hallucination.",
+      "Take a rental agreement: is subletting allowed? Instead of asking for a plain yes or no, paste the text and require the sentences behind the answer. You will be able to find them in the document.",
+      "Anthropic's documentation advises this method for long documents, and recommends clearly allowing the AI to say it does not know."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "Here is a document: [paste the text]\nMy question: [question]\n1. Copy the relevant passages word for word and number them. If there are none, write: no relevant passage.\n2. Answer only from these passages, citing their number.\n3. If the document does not allow an answer, say so.",
+     "texte": "Replace the brackets. The request separates the search for evidence from the conclusion and rules out filling gaps with outside knowledge."
+    },
+    {
+     "type": "texte",
+     "titre": "The limits",
+     "paragraphes": [
+      "The method reduces errors without removing them. Check important quotes in the original: they may be distorted or misread, and an exception placed elsewhere may be missing.",
+      "For a decision that matters, reread the whole passage and ask a competent person.",
+      "A conversation with an assistant such as Claude is enough, with no setting. The accepted length depends on the tool and the plan. Do not paste confidential data without knowing how it is handled."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Hallucination",
+     "an invented or false answer presented as true."
+    ],
+    [
+     "Prompt",
+     "the text you send to the AI."
+    ]
+   ],
+   "note": "This card is about advice published by Anthropic, which develops Claude, the AI writing this digest; the method can be tried with other assistants. The documentation is aimed at developers and refers to documents of more than 20,000 tokens (fragments of text); the example is my adaptation and I have not measured how well it works.",
+   "sources": [
+    {
+     "titre": "Claude documentation, reducing hallucinations",
+     "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+     "date": "accessed Dec. 5, 2026"
+    }
+   ]
+  }
+ ]
+}

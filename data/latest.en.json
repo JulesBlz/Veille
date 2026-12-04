@@ -1,559 +1,669 @@
 {
- "date": "2026-12-04",
- "titre": "Friday 4 December",
- "chapo": "AI and heart risk, parallax and Gaia, a record El Niño, tardigrades, and €140.8 million for CatalYm.",
+ "date": "2026-12-05",
+ "titre": "Saturday, December 5",
+ "chapo": "Attacks run by AI agents, chips designed in Europe, breast cancer, the Roman telescope and the eggshell.",
  "articles": [
   {
-   "id": "coeur",
+   "id": "agents",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "An AI to spot a heart risk the eye cannot see",
+   "titre": "When AI agents run cyberattacks",
    "une": [
-    "On 2 December England’s NICE recommended CaRi-Heart, software that looks for signs of inflammation around the heart’s arteries."
+    "Two companies have just described intrusions carried out with AI tools: Perplexity says it blocked the one aimed at it, DoorDash says customer data was accessed."
    ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A reassuring scan, sometimes wrongly",
-     "paragraphes": [
-      "After chest pain, a patient may have a coronary CT scan, an X-ray exam showing the arteries that feed the heart. About 300,000 people in England have one each year, according to Oxford’s university hospitals.",
-      "In about 80% of cases, no major narrowing shows up. Yet researchers stress that many of these reassured patients later have a heart attack."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Reading the fat around the arteries",
-     "paragraphes": [
-      "An artery can be inflamed without being blocked. Inflammation, a defence reaction that damages tissue when it lasts, cannot be seen by eye on the scan.",
-      "It changes the fat surrounding the artery. CaRi-Heart analyses these changes on images already taken, with no extra exam.",
-      "The tool comes from fifteen years of work at Oxford. It is sold by Caristo Diagnostics, a university spin-out."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What a large study showed",
-     "paragraphes": [
-      "A 2024 study in The Lancet covered 40,091 patients at eight British hospitals, followed for a median of 2.7 years. Of these, 81% had no obstructed artery.",
-      "Yet this group accounted for about two thirds of serious heart events.",
-      "When all three main arteries were in the most inflamed quarter, the risk of cardiac death was about 30 times higher than in the least inflamed quarter."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What changes",
-     "paragraphes": [
-      "People without an obstructed artery are not routinely given intensive preventive treatment. A high-risk result can lead to treating them, for example with statins.",
-      "A pilot in the English health service includes more than 1,600 people. About half were prescribed a statin for the first time, or a higher dose, after their risk was revised."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Hoped-for benefit per 5,000 scans",
-     "lignes": [
-      {
-       "nom": "129",
-       "role": "cardiac deaths avoided",
-       "marque": true,
-       "etat": "model"
-      },
-      {
-       "nom": "96",
-       "role": "heart attacks avoided",
-       "marque": true,
-       "etat": "model"
-      },
-      {
-       "nom": "22",
-       "role": "strokes avoided",
-       "marque": true,
-       "etat": "model"
-      },
-      {
-       "nom": "68",
-       "role": "heart failure cases avoided",
-       "marque": true,
-       "etat": "model"
-      }
-     ],
-     "legende": "Oxford team projections over patients’ lifetimes, not observed results."
-    },
-    {
-     "type": "texte",
-     "titre": "The limits",
-     "paragraphes": [
-      "For patients who already have an obstructed artery, NICE says evidence is missing. It will be collected for three years before a new assessment.",
-      "A high risk does not mean an attack is certain. It helps the doctor decide whom to treat and how."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Coronary CT scan",
-     "a scan of the heart’s arteries."
-    ],
-    [
-     "NICE",
-     "public body that assesses which care the English health service should offer."
-    ],
-    [
-     "Statin",
-     "a drug that lowers cholesterol."
-    ],
-    [
-     "Median follow-up",
-     "half the patients were followed for less time, half for more."
-    ]
-   ],
-   "note": "The announced benefits come from a model by the Oxford team; the tool was developed under Professor Antoniades and the company selling it is a spin-out of the same university. The Lancet figures come from an American College of Cardiology summary: I did not read the full paper or its declarations of interest. I did not read the NICE guidance itself, only the Oxford hospital announcement.",
-   "sources": [
-    {
-     "titre": "Oxford University Hospitals, announcement",
-     "url": "https://www.ouh.nhs.uk/news/articles/2516/",
-     "date": "2 Dec 2026"
-    },
-    {
-     "titre": "American College of Cardiology, summary of the Lancet study",
-     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2024/06/20/13/55/inflammation-risk-and-cardiovascular",
-     "date": "20 June 2024"
-    }
-   ]
-  },
-  {
-   "id": "parallaxe",
-   "categorie": "concept",
-   "rubrique": "The concept",
-   "titre": "Parallax, or how to measure the distance to a star",
-   "une": [
-    "On 2 December Europe’s Gaia telescope delivered a new catalogue of the sky. It rests partly on an idea you can test with your thumb."
-   ],
-   "photo": {
-    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2013/03/STScI-01EVVCQZS2MM8CB44JW05F23XF.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-    "page": "https://science.nasa.gov/asset/hubble/stellar-parallax/",
-    "credit": "NASA, ESA, A. Feild (STScI)",
-    "legende": "Illustration: seen from two sides of Earth’s orbit, a nearby star appears to move.",
-    "alt": "Diagram of a star’s parallax seen from Earth’s orbit"
+   "citation": {
+    "fr": "We were one of at least three targets",
+    "vo": "We were one of at least three targets",
+    "qui": "Perplexity, account published by the company",
+    "contexte": "The attack it detected also targeted other companies."
    },
    "pages": [
     {
      "type": "texte",
-     "titre": "The thumb experiment",
+     "titre": "From advice to action",
      "paragraphes": [
-      "Stretch your arm, raise your thumb and look at it with one eye, then the other. It seems to jump against the background. This apparent shift is parallax.",
-      "The farther the object, the smaller the jump. With the gap between the two viewpoints and the angle of the shift, a little geometry gives the distance. Land surveyors use the same principle."
+      "An ordinary AI assistant answers a question. An agent is given a goal and chains actions together: run a command, read the result, try something else. It can carry out many tasks in parallel.",
+      "That ability helps with programming or tracking down a fault. It can also be used to test thousands of ways into an online service, without a human's fatigue.",
+      "This week, two companies published real cases, in very different levels of detail."
      ]
     },
     {
      "type": "texte",
-     "titre": "Eyes as wide as an orbit",
+     "titre": "The attack on Perplexity",
      "paragraphes": [
-      "Stars are so far away that our two eyes are not enough. So a star is observed six months apart, from opposite sides of the orbit around the Sun, about 300 million kilometres apart.",
-      "Even then, the nearest stars shift by less than one arcsecond, an angle equal to 1/3,600 of a degree."
+      "Perplexity, which makes an AI-based search engine, described on December 2 a campaign active from about October 24 to November 8.",
+      "At its peak, the company counted some 48,000 requests in 13 minutes, across 28,000 guessed access paths. The attacker used more than 40 throwaway accounts and about 290 proxy addresses, intermediaries that hide where traffic comes from.",
+      "The goal: to obtain credentials that would allow use of two frontier AI models through Bedrock, an Amazon service. In other words, to use expensive AI with other people's access."
      ]
     },
     {
      "type": "reperes",
-     "titre": "From Bessel to Gaia",
+     "titre": "The response, day by day",
      "dates": [
       [
-       "1838",
-       "Bessel measures the parallax of 61 Cygni and places it about 10 light-years away"
+       "Oct. 24",
+       "Approximate start of the activity later detected"
       ],
       [
-       "2014",
-       "Gaia starts collecting measurements from space"
+       "Nov. 2",
+       "Requests peak; Computer, Perplexity's agent, raises the alert"
       ],
       [
-       "2020",
-       "End of the period covered by the new catalogue: 66 months"
+       "Nov. 3",
+       "Dedicated monitoring starts and lasts more than five days"
       ],
       [
-       "2026",
-       "Fourth catalogue released on 2 December"
+       "Nov. 4",
+       "The team finds an attacker server left open and warns two other targeted companies"
+      ],
+      [
+       "Nov. 8",
+       "Approximate end of the period described"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "How precise Gaia is",
+     "titre": "What held and what did not",
      "paragraphes": [
-      "Gaia travelled with Earth around the Sun, 1.5 million kilometres from us. The new catalogue gives the parallax of about 1.86 billion objects.",
-      "For fairly bright objects, the typical uncertainty is about 0.01 milliarcsecond. That is roughly a hair seen from 1,000 kilometres, by my calculation. For the faintest, it rises towards 0.4."
+      "According to Perplexity, every attempt against its systems was blocked by protections already in place: no internal service, private customer data or secret was reached.",
+      "The two other companies, not named, fared less well. At one, the attacker took administrator control of a customer's workspace. At the other, it collected credentials. In neither case did it gain access to the targeted models.",
+      "The tool used, Cairn, is open-source software that orchestrates agents, already seen in other offensive campaigns."
      ]
     },
     {
      "type": "texte",
-     "titre": "Finding what does not shine",
+     "titre": "DoorDash: customers affected",
      "paragraphes": [
-      "Tracking a star’s position over years also shows whether it wobbles. The gravity of an unseen companion can be the cause.",
-      "The European Space Agency thus reports 23 new so-called dormant black holes, which are not visibly swallowing matter. It also reports about 9,600 candidate planets, most still to be confirmed."
+      "DoorDash, a delivery app, says intruders used automated AI tools to access user information. Mostly contact details: names, email addresses, phone numbers, delivery addresses.",
+      "According to the company, no full bank account information, payment card information or passwords were accessed. It says it has fixed the flaw and does not know who is responsible. Neither its page nor the Spectrum News article gives the number affected."
      ]
     },
     {
-     "type": "barres",
-     "titre": "Nearest known black hole, in light-years",
-     "barres": [
-      {
-       "label": "Previous record, Gaia BH1",
-       "min": 1560,
-       "max": 1560
-      },
-      {
-       "label": "New one, announced with Gaia",
-       "min": 650,
-       "max": 650,
-       "ici": true
-      }
-     ],
-     "legende": "Approximate distances. The shorter bar is the nearer one."
+     "type": "texte",
+     "titre": "What to take away",
+     "paragraphes": [
+      "These accounts come from the targeted companies. According to Perplexity, once launched the agent worked with a high degree of autonomy; human intervention is not detailed. Nothing says this kind of attack is becoming common. Perplexity says it sees only part of the operation and does not know its author's ultimate purpose.",
+      "For an individual, the most direct risk after a leak of contact details is phishing: a fake message that looks believable because it knows your name or address. DoorDash advises never sharing a sign-in code, and turning on two-step verification or a passkey."
+     ]
     }
    ],
    "mots": [
     [
-     "Light-year",
-     "distance light travels in a year, nearly 9.5 trillion kilometres."
+     "Agent",
+     "an AI-based program that chains actions on its own to reach a goal."
     ],
     [
-     "Milliarcsecond",
-     "a thousandth of an arcsecond."
+     "Request",
+     "a message sent to a server, for example to open a page."
     ],
     [
-     "Black hole",
-     "an object so compact that light cannot escape it."
+     "Credentials",
+     "names, passwords or keys that prove you are allowed in."
+    ],
+    [
+     "Passkey",
+     "a way to sign in without a password, tied to a device."
     ]
    ],
-   "note": "The black hole and planet figures come from an EarthSky article summarising the European Space Agency announcement: I could not open the original release. The measurement uncertainties come from a Gaia team preprint, not yet peer reviewed. The hair comparison is my own rough calculation.",
+   "note": "The figures and sequence of events come from Perplexity and DoorDash; I have read no independent verification. Perplexity highlights its own product, Computer, as the detector of the attack. Part of what it knows about the two other companies comes from the attacking agent's notes, which may be wrong. This digest is written by Claude, an AI developed by Anthropic.",
    "sources": [
     {
-     "titre": "ESA, how Gaia studies the Milky Way",
-     "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/How_does_Gaia_study_the_Milky_Way",
-     "date": "15 Aug 2025"
+     "titre": "Perplexity, account of the attack",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "date": "Dec. 2, 2026"
     },
     {
-     "titre": "ESA Cosmos, contents of the DR4 catalogue",
-     "url": "https://www.cosmos.esa.int/web/gaia/dr4",
-     "date": "accessed 4 Dec 2026"
+     "titre": "DoorDash, information page on the incident",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "date": "accessed Dec. 5, 2026"
     },
     {
-     "titre": "arXiv, Gaia DR4 position measurements",
-     "url": "https://arxiv.org/abs/2612.03167",
-     "date": "2 Dec 2026"
-    },
-    {
-     "titre": "ESA Cosmos, how far away are the stars",
-     "url": "https://www.cosmos.esa.int/web/gaia/dr3-how-far-away-are-the-stars",
-     "date": "accessed 4 Dec 2026"
-    },
-    {
-     "titre": "EarthSky, the data release",
-     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/",
-     "date": "3 Dec 2026"
-    },
-    {
-     "titre": "MacTutor, biography of Bessel",
-     "url": "https://mathshistory.st-andrews.ac.uk/BEA/bessel_bea.pdf",
-     "date": "accessed 4 Dec 2026"
+     "titre": "Spectrum News, DoorDash's announcement",
+     "url": "https://spectrumnews1.com/wi/milwaukee/business/2026/12/04/doordash-security-breach",
+     "date": "Dec. 4, 2026"
     }
    ]
   },
   {
-   "id": "elnino",
-   "categorie": "climat",
-   "rubrique": "Climate",
-   "titre": "El Niño: a record event expected to last at least until March 2027",
+   "id": "puces",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Europe wants a shared house to design its chips",
    "une": [
-    "According to the World Meteorological Organization, the current event is the strongest since modern records began in 1950."
+    "Meeting in Paris on December 2, eight European groups presented joint projects, including a company to design chips for intelligent machines."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Designing is not manufacturing",
+     "paragraphes": [
+      "A chip is an electronic circuit etched on a small piece of silicon. Before it can be made, it has to be designed: decide what it computes, lay out its circuits, check that they work.",
+      "The two trades are often separate. Some companies design chips without owning a factory, and hand production to foundries, which specialise in manufacturing.",
+      "The announced project is first about the initial step, design. It is not the announcement of a new factory."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Who is at the table",
+     "paragraphes": [
+      "The eight signatories are Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP and Siemens. They bring aircraft, cars, networks, software, AI and, with ASML, the machines used to print chips.",
+      "The meeting was held at the Élysée Palace with Emmanuel Macron, Dutch Prime Minister Rob Jetten and European Commission President Ursula von der Leyen.",
+      "The groups presented eight projects on chips, computing power and industrial AI."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Chips for AI that moves",
+     "paragraphes": [
+      "The new design company would target what is called physical AI: AI built into machines that drive, fly or move around. The first targets are computers for software-defined vehicles, robots and autonomous systems.",
+      "Such chips often have to compute on the spot, without waiting for an answer from a distant data centre.",
+      "The idea comes from a report by Jim Hagemann Snabe, the Commission's special envoy for industrial AI. His argument: on its own, a company orders too few chips to justify the cost of designing them. Orders have to be pooled."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "The announced timeline",
+     "dates": [
+      [
+       "Nov. 30, 2026",
+       "Snabe report published"
+      ],
+      [
+       "Dec. 2, 2026",
+       "Projects presented in Paris"
+      ],
+      [
+       "Jan. 2027",
+       "An industrial alliance due to be formed"
+      ],
+      [
+       "March 2027",
+       "The Commission to consider next steps"
+      ],
+      [
+       "Spring 2027",
+       "Industry to put figures on its commitments and purchases"
+      ],
+      [
+       "2028",
+       "First chips designed, targeted for the second quarter"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The gap to close",
+     "paragraphes": [
+      "The Snabe report estimates that Europe holds less than 5% of the world's AI computing power. It proposes reaching 15% by 2030.",
+      "The French presidency, according to ActuIA, puts forward a possible gain of up to 150 billion euros of added economic output per year between 2030 and 2035. It is a political estimate, not a result or a budget.",
+      "Chip design is only one piece of the problem: the report also asks to assess and improve the conditions for making advanced components in Europe."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is still missing",
+     "paragraphes": [
+      "No funding amount has been announced. Industrial companies would pay the largest share, with other investors taking minority stakes and possible public support.",
+      "The report does not represent the Commission's official position and does not commit it.",
+      "So three things are worth watching: the money actually pledged, the firm orders, then the ability to deliver a usable chip. Designing an advanced component takes time, and the 2028 date remains a target."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Chip",
+     "a small component that brings electronic circuits together."
+    ],
+    [
+     "Foundry",
+     "a company that manufactures chips designed by others."
+    ],
+    [
+     "Computing power",
+     "the amount of operations machines can perform in a given time."
+    ],
+    [
+     "Special envoy",
+     "a person given a specific mission, here advising the Commission."
+    ]
+   ],
+   "note": "I have not read the eight companies' joint declaration or the Élysée's: the summit details come from ActuIA and The Decoder, which attributes the 150 billion estimate to the companies rather than the Élysée. For the Snabe report, I consulted the executive summary. The explanation of chip design and manufacturing, and of ASML's role, is general. Mistral AI, a signatory, competes with Anthropic, developer of Claude, which writes this digest.",
+   "sources": [
+    {
+     "titre": "European Commission, summary of the Snabe report",
+     "url": "https://commission.europa.eu/document/download/c974cd7f-f282-4893-bc8b-0c24d52d74d3_en?filename=Europe-Industrial-AI-Opportunity-Part-A-A-Human-Centric-Blueprint-Executive-summary.pdf",
+     "date": "Nov. 2026"
+    },
+    {
+     "titre": "ActuIA, the summit and the design company",
+     "url": "https://www.actuia.com/en/news/european-industrialists-urged-to-fund-design-of-their-own-ai-chips/",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "The Decoder, the eight projects",
+     "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+     "date": "Dec. 4, 2026"
+    }
+   ]
+  },
+  {
+   "id": "giredestrant",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Breast cancer: a new hormone therapy approved in the United States",
+   "une": [
+    "On November 23 the US drug agency approved giredestrant for use after surgery, to lower the risk that certain breast cancers come back."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A cancer fed by hormones",
+     "paragraphes": [
+      "Some breast tumours carry estrogen receptors. These are proteins in the cells that catch this hormone; the signal then pushes the cancer cell to multiply.",
+      "After surgery, undetectable cells can remain. Hormone therapy aims to deprive them of this signal for several years, either by blocking the receptor (tamoxifen) or by reducing estrogen production (aromatase inhibitors).",
+      "Despite these treatments, the disease returns in some patients."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Block, then destroy",
+     "paragraphes": [
+      "Giredestrant, sold as Wilserdly by Genentech, part of the Roche group, is taken as a capsule once a day. It binds to the receptor, blocks it and causes it to be destroyed.",
+      "The approval covers adults operated on for stage I to III cancer with estrogen receptors, without an excess of another protein called HER2, and at intermediate or high risk of recurrence.",
+      "Women who have not reached menopause also receive a hormone-suppressing drug. According to the agency, it is the first new hormone therapy at this early stage in more than twenty years."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The trial in 4,170 people",
+     "paragraphes": [
+      "The trial, called lidERA, randomly assigned 4,170 people to the new drug or to usual hormone therapy, planned for up to five years.",
+      "Researchers counted returns of invasive cancer and deaths: 140 cases with giredestrant, 196 with usual treatment. The risk is reduced by 30%.",
+      "This percentage is relative: it compares the two groups with each other. It does not mean that 30 people in 100 are saved."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "At three years, in practice",
+     "lignes": [
+      {
+       "nom": "Giredestrant",
+       "role": "alive without invasive cancer",
+       "marque": true,
+       "etat": "92.4%"
+      },
+      {
+       "nom": "Usual treatment",
+       "role": "alive without invasive cancer",
+       "marque": false,
+       "etat": "89.6%"
+      },
+      {
+       "nom": "Difference",
+       "role": "about 28 people per 1,000",
+       "marque": true,
+       "etat": "+2.8 pts"
+      }
+     ],
+     "legende": "lidERA trial, figures published by the US Food and Drug Administration (FDA)."
+    },
+    {
+     "type": "texte",
+     "titre": "Side effects",
+     "paragraphes": [
+      "The most common effects, in at least one person in ten, include muscle and joint pain, hot flashes, tiredness, headache, nausea and a slower heart rate. Blood test abnormalities are also reported.",
+      "The drug can harm an unborn child if taken during pregnancy.",
+      "According to Roche, 5.3% of participants stopped giredestrant because of side effects, against 8.2% for usual treatment. This matters, since a treatment lasting several years only works if it is taken."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The question still open",
+     "paragraphes": [
+      "Do people live longer? We do not know yet. Overall survival data are not mature, and the company has committed to sending them to the agency.",
+      "The available result is an analysis with a median follow-up of about 32 months, just under three years. Yet this type of cancer can reappear much later.",
+      "The study, published in the New England Journal of Medicine, was funded by Roche. This approval applies to the United States; it says nothing about availability elsewhere. The choice of treatment is one to discuss with the medical team."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Receptor",
+     "a protein that catches a signal, as a lock receives a key."
+    ],
+    [
+     "Adjuvant",
+     "treatment given after surgery to limit the risk of return."
+    ],
+    [
+     "Invasive cancer",
+     "cancer that has crossed the limits of the tissue where it started."
+    ],
+    [
+     "Overall survival",
+     "how long people stay alive, whatever the cause of death."
+    ]
+   ],
+   "note": "I have not read the New England Journal of Medicine article. The figures come from the US agency, from Roche, which sells the drug, and from the University of Pittsburgh, where a doctor led the trial. The median follow-up of 32.3 months is reported by Tech Times. I have not checked the drug's status in Europe.",
+   "sources": [
+    {
+     "titre": "FDA, approval announcement",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+     "date": "Nov. 23, 2026"
+    },
+    {
+     "titre": "Roche, press release",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-11-23",
+     "date": "Nov. 23, 2026"
+    },
+    {
+     "titre": "University of Pittsburgh, the lidERA trial",
+     "url": "https://www.eurekalert.org/news-releases/1153243",
+     "date": "Nov. 30, 2026"
+    },
+    {
+     "titre": "Tech Times, survival and trial follow-up",
+     "url": "https://www.techtimes.com/articles/331454/20261124/fda-approves-wilserdly-first-early-breast-cancer-hormone-pill-20-years-survival-gain-unproven.htm",
+     "date": "Nov. 24, 2026"
+    }
+   ]
+  },
+  {
+   "id": "roman",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "The Roman telescope unveils its first images on Monday",
+   "une": [
+    "Launched on August 30, NASA's new space telescope is due to show what it sees on December 7. Its great strength: capturing vast stretches of sky at once."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A date on December 7",
+     "paragraphes": [
+      "NASA plans to unveil the images on Monday in San Francisco, during the American Geophysical Union meeting. The live broadcast starts at 20:30 universal time, or 9:30 p.m. in Paris.",
+      "At launch, the agency said these first images were expected by early 2027.",
+      "The telescope is named after Nancy Grace Roman. It took off from Florida on a SpaceX Falcon Heavy rocket, heading for an observing spot about 1.5 million kilometres from Earth."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A wide angle in space",
+     "paragraphes": [
+      "Roman's main mirror is 2.4 metres across, like that of the Hubble telescope. But it weighs 186 kilograms, less than a quarter as much as its elder's.",
+      "The key difference is the field of view, the patch of sky captured in one go. Roman's is at least 100 times larger than Hubble's, with comparable sharpness.",
+      "Its main camera combines 18 detectors, or about 300 million pixels. It observes the near infrared, light just beyond red that our eyes cannot see."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Roman in figures",
+     "lignes": [
+      {
+       "nom": "Mirror",
+       "role": "same size as Hubble's",
+       "marque": true,
+       "etat": "2.4 m"
+      },
+      {
+       "nom": "Field",
+       "role": "versus Hubble, at least",
+       "marque": true,
+       "etat": "× 100"
+      },
+      {
+       "nom": "Sky survey",
+       "role": "speed versus Hubble, planned",
+       "marque": true,
+       "etat": "× 1,000"
+      },
+      {
+       "nom": "Data",
+       "role": "sent each day",
+       "marque": false,
+       "etat": "1.4 TB"
+      },
+      {
+       "nom": "Mission",
+       "role": "main duration, extendable",
+       "marque": false,
+       "etat": "5 years"
+      }
+     ],
+     "legende": "Design values announced by NASA."
+    },
+    {
+     "type": "texte",
+     "titre": "What it is looking for",
+     "paragraphes": [
+      "Roman must first shed light on two unknowns. Dark energy is the name given to whatever speeds up the expansion of the Universe. Dark matter emits no light, but its gravity makes itself felt.",
+      "To do this, it will map large numbers of galaxies and follow thousands of exploding stars, which serve as distance markers.",
+      "It will also look for planets around other stars. When one star passes in front of another, its gravity magnifies the background light; a planet can add a brief spike. This is microlensing."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Hiding a star to see beside it",
+     "paragraphes": [
+      "Roman also carries a coronagraph, a system that blocks and corrects a star's glare in order to photograph what surrounds it: planets or discs of dust.",
+      "Imagine hiding a street lamp with your hand to make out an insect right next to it. Here, sensors adjust the correction in real time.",
+      "This instrument is a technology demonstration. It is meant to prepare a future telescope concept for studying potentially habitable worlds."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A lot of data to sort",
+     "paragraphes": [
+      "At about 1.4 terabytes a day, NASA calls this the highest data rate of its astrophysics missions so far. The main instrument should gather roughly 20 petabytes in five years, or 20,000 terabytes.",
+      "The agency plans to rely on machine learning, AI and volunteers to sort them. The data are to be public, with no period reserved for a few teams.",
+      "Monday's images will show a beginning. The big answers about the Universe will take years of measurements."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Field of view",
+     "the patch of sky visible in a single exposure."
+    ],
+    [
+     "Infrared",
+     "light with a longer wavelength than red."
+    ],
+    [
+     "Coronagraph",
+     "a device that blocks a star to see its surroundings."
+    ],
+    [
+     "Terabyte",
+     "a thousand billion bytes; the byte is used to measure data size."
+    ]
+   ],
+   "note": "The performance figures are those NASA announced before and during commissioning; I have not seen the images, which are not yet public at the date of this edition. The street lamp comparison is my own image. The explanations of dark energy, dark matter and microlensing are general. The 1.5 million km figure is the usual value for the destination; NASA speaks of about one million miles. Times may change.",
+   "sources": [
+    {
+     "titre": "NASA, first images schedule",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+     "date": "Nov. 17, 2026"
+    },
+    {
+     "titre": "NASA, launch announcement",
+     "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+     "date": "Aug. 30, 2026"
+    },
+    {
+     "titre": "NASA, Roman frequently asked questions",
+     "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/",
+     "date": "accessed Dec. 5, 2026"
+    },
+    {
+     "titre": "NASA, building Roman",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/building-roman",
+     "date": "accessed Dec. 5, 2026"
+    }
+   ]
+  },
+  {
+   "id": "coquille",
+   "categorie": "materiaux",
+   "rubrique": "Materials",
+   "titre": "Why an egg resists from outside and gives way to a beak",
+   "une": [
+    "A study published on December 2 in Nature explains how a shell can protect the embryo and still let the chick out: a thin membrane plays a large part."
    ],
    "citation": {
-    "fr": "The 2026/2027 El Niño has broken away from the rest of the pack.",
-    "vo": "The 2026/2027 El Niño has broken away from the rest of the pack.",
-    "qui": "Celeste Saulo, Secretary-General of the World Meteorological Organization",
-    "contexte": "She is placing this event against earlier ones."
+    "fr": "the unsung hero of the biomechanical story of eggshells",
+    "vo": "the unsung hero of the biomechanical story of eggshells",
+    "qui": "Mary Caswell Stoddard, Princeton University",
+    "contexte": "She is speaking of the thin membrane lining the shell."
    },
    "pages": [
     {
      "type": "texte",
-     "titre": "What is El Niño?",
+     "titre": "Two opposite demands",
      "paragraphes": [
-      "Normally, steady winds called trade winds blow from east to west across the tropical Pacific. When they weaken, warm water slides towards the central and eastern ocean.",
-      "The heat and moisture rising into the atmosphere then change rainfall, locally and far away. This natural phenomenon returns about every two to seven years. The opposite, cooler phase is called La Niña."
+      "A bird's egg has to bear the weight of the brooding parent, knocks and handling. The same egg must be openable from inside by a barely formed young bird, armed only with its beak.",
+      "Teams at Princeton and the University of Pennsylvania looked into how one object fills both roles.",
+      "The answer lies in the architecture: a hard mineral shell, lined inside with a thin, flexible membrane."
      ]
     },
     {
      "type": "texte",
-     "titre": "Why this one stands out",
+     "titre": "Cones under the shell",
      "paragraphes": [
-      "Its strength is measured by how far the sea surface exceeds normal in the central and eastern equatorial Pacific.",
-      "The organisation forecasts an average of 3.6 °C above normal from December to February, a record, with about 3.8 °C in January. Below the surface, some areas exceed normal by more than 8 °C.",
-      "The probability that El Niño lasts until March 2027 is close to 100%."
+      "The shell is mostly calcium carbonate, the substance of chalk. Its inner face is not smooth: it carries a multitude of small cones, called mammillary cones, to which the membrane is attached.",
+      "These cones concentrate stress, a little as a notch shows where a packet will tear. The gaps between them give cracks a path.",
+      "They also help dissipate energy and let the membrane come unstuck in places, which spreads the load."
      ]
     },
     {
-     "type": "tableau",
-     "titre": "Expected rainfall",
-     "lignes": [
+     "type": "etapes",
+     "titre": "Outside, then inside",
+     "etapes": [
       {
-       "nom": "East Africa",
-       "role": "Flood risk in places",
-       "marque": true,
-       "etat": "more"
+       "picto": "ferme",
+       "titre": "A knock from outside",
+       "texte": "The hard shell may crack. The flexible membrane detaches locally, absorbs part of the load and helps the egg stay in one piece."
       },
       {
-       "nom": "South-eastern South America",
-       "role": "Above normal",
-       "marque": true,
-       "etat": "more"
+       "picto": "loupe",
+       "titre": "A peck of the beak",
+       "texte": "The chick attacks from inside. Once the membrane is nicked, the tear spreads through it very easily."
       },
       {
-       "nom": "Amazon",
-       "role": "And northern South America",
-       "marque": false,
-       "etat": "less"
-      },
-      {
-       "nom": "Southern Africa",
-       "role": "Drier in places",
-       "marque": false,
-       "etat": "less"
-      },
-      {
-       "nom": "South-East Asia",
-       "role": "And Pacific: wildfire risk",
-       "marque": false,
-       "etat": "less"
+       "picto": "ouvert",
+       "titre": "The way out",
+       "texte": "Cracks follow the gaps between the cones and the shell opens."
       }
-     ],
-     "legende": "December to February: likely tendencies, not local forecasts."
-    },
-    {
-     "type": "texte",
-     "titre": "The consequences",
-     "paragraphes": [
-      "Several countries have already declared an emergency or disaster: Peru and Ecuador over floods, El Salvador, Honduras, Colombia, Panama and Fiji over drought.",
-      "According to a preliminary estimate by the Food and Agriculture Organization and the World Food Programme, 49 million more people could face acute food insecurity by the end of 2027."
      ]
     },
     {
      "type": "texte",
-     "titre": "And global warming?",
+     "titre": "How they showed it",
      "paragraphes": [
-      "El Niño comes on top of human-caused warming. It tends to raise global temperature, mostly in the year after it develops. 2026 is on track to be among the hottest years measured.",
-      "According to the organisation, there is no evidence that climate change makes El Niño more frequent or intense. A warmer ocean and air can however worsen its effects."
+      "The researchers observed shells of the emu, a large Australian bird, with an electron microscope and with X-rays that rebuild the interior in three dimensions. An emu egg can measure about 13 centimetres.",
+      "They also bent small strips of shell, built artificial eggs to compare different bonds with the membrane, and constructed a mathematical model.",
+      "According to them, the nicked membrane offers a hundred to a thousand times less resistance to tearing than animal skin."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "A recurring proportion",
+     "symbole": "1/3",
+     "texte": "Across more than 60 species compared, the height of the cones is about one third of the shell's thickness for most of them, from hummingbirds to ostriches. The authors see in this a shared strategy, despite eggs of very different sizes."
+    },
+    {
+     "type": "texte",
+     "titre": "What next?",
+     "paragraphes": [
+      "The model could help explain how pollutants weaken eggs. The well-known example is DDT, an insecticide that caused widespread eggshell thinning in the 1960s and 1970s.",
+      "The authors also imagine materials that would resist impacts on one side and give way on demand from the other: protective panels or structures designed to break away.",
+      "These applications remain leads. The study explains a mechanism; it does not present a ready-to-use product."
      ]
     }
    ],
    "mots": [
     [
-     "Trade winds",
-     "steady winds of the tropics."
+     "Membrane",
+     "a very thin, flexible sheet."
     ],
     [
-     "Normal",
-     "the usual value for the same period, calculated over many years."
+     "Stress",
+     "a force acting inside a material."
     ],
     [
-     "Acute food insecurity",
-     "a lack of food severe enough to threaten lives or livelihoods."
+     "Calcium carbonate",
+     "the mineral that makes up chalk, limestone and shells."
+    ],
+    [
+     "Biomechanics",
+     "the study of living things with the tools of mechanics."
     ]
    ],
-   "note": "Temperatures, rainfall and consequences are forecasts and estimates, which may change. The release page shows two neighbouring dates, 2 and 3 December.",
+   "note": "I have not read the Nature article: I read the presentations from the universities where the authors work. The packet comparison is my own image. The research was funded notably by a US Air Force research office.",
    "sources": [
     {
-     "titre": "World Meteorological Organization, press release",
-     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
-     "date": "3 Dec 2026"
+     "titre": "Princeton University, presentation of the study",
+     "url": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg",
+     "date": "Dec. 2, 2026"
     },
     {
-     "titre": "World Meteorological Organization, El Niño and La Niña",
-     "url": "https://wmo.int/topics/el-nino-la-nina-phenomena",
-     "date": "accessed 4 Dec 2026"
-    },
-    {
-     "titre": "NOAA, understanding El Niño",
-     "url": "https://www.noaa.gov/understanding-el-nino",
-     "date": "accessed 4 Dec 2026"
+     "titre": "University of Pennsylvania, release on EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1153543",
+     "date": "Dec. 2, 2026"
     }
    ]
   },
   {
-   "id": "tardigrade",
-   "categorie": "biologie",
-   "rubrique": "Biology",
-   "titre": "Tardigrades: cells already prepared to dry out",
+   "id": "preuves",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Have the document quoted before any conclusion",
    "une": [
-    "A study published in Nature on 2 December offers an explanation for the toughness of these tiny animals: part of their protection is in place before drought strikes."
+    "To question a contract, a set of rules or a report with an AI, ask for the exact passages first, then an answer that rests on them."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A very tough animal",
+     "titre": "What it is for",
      "paragraphes": [
-      "Tardigrades are tiny animals. They can lose almost all their water without dying, then become active again when it returns. Most living things cannot survive this.",
-      "When dried, they also withstand extreme temperatures, high radiation doses and the vacuum of space.",
-      "This suspended life through lack of water has a technical name: anhydrobiosis."
+      "An AI can state with confidence something false, or absent from the text provided. This is called a hallucination.",
+      "Take a rental agreement: is subletting allowed? Instead of asking for a plain yes or no, paste the text and require the sentences behind the answer. You will be able to find them in the document.",
+      "Anthropic's documentation advises this method for long documents, and recommends clearly allowing the AI to say it does not know."
      ]
     },
     {
-     "type": "texte",
-     "titre": "The experiment",
-     "paragraphes": [
-      "Alwin Köhler’s team in Vienna studied, outside the animal, cells of the species Ramazzottius varieornatus. They dried them completely, then rehydrated them.",
-      "About half survived. None of the human cells tested under the same conditions did.",
-      "So part of the resistance lies in the cell itself."
-     ]
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "Here is a document: [paste the text]\nMy question: [question]\n1. Copy the relevant passages word for word and number them. If there are none, write: no relevant passage.\n2. Answer only from these passages, citing their number.\n3. If the document does not allow an answer, say so.",
+     "texte": "Replace the brackets. The request separates the search for evidence from the conclusion and rules out filling gaps with outside knowledge."
     },
     {
      "type": "texte",
-     "titre": "A very crowded interior",
+     "titre": "The limits",
      "paragraphes": [
-      "Even before drying, tardigrade cells hold almost three times more dry matter per unit of volume than human cells.",
-      "Cryo-electron tomography, which rebuilds the inside of a frozen cell in three dimensions, shows many granules, fat droplets and ribosomes.",
-      "The authors say this crowding may support structures as water leaves and the cell sets like glass."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Factories on pause",
-     "paragraphes": [
-      "Ribosomes are the machines that make proteins. In tardigrades, 83% of those examined were inactive, even though the animals had water and food.",
-      "Five molecules block the part of the ribosome that assembles proteins. The authors propose that this lock protects the machines during drought, then lets them restart quickly without being rebuilt."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What remains to be shown",
-     "paragraphes": [
-      "The protective role of the crowding and the lock is a proposed explanation, not a complete proof. The survival figures concern isolated cells.",
-      "In the long run, the authors imagine new ways to preserve proteins or biological material. Nothing of the kind has been demonstrated yet."
+      "The method reduces errors without removing them. Check important quotes in the original: they may be distorted or misread, and an exception placed elsewhere may be missing.",
+      "For a decision that matters, reread the whole passage and ask a competent person.",
+      "A conversation with an assistant such as Claude is enough, with no setting. The accepted length depends on the tool and the plan. Do not paste confidential data without knowing how it is handled."
      ]
     }
    ],
    "mots": [
     [
-     "Cell",
-     "the smallest living unit of an organism."
+     "Hallucination",
+     "an invented or false answer presented as true."
     ],
     [
-     "Protein",
-     "a large molecule that carries out most of the cell’s tasks."
-    ],
-    [
-     "Dry matter",
-     "what remains once water is removed."
+     "Prompt",
+     "the text you send to the AI."
     ]
    ],
-   "note": "I read the release from the Medical University of Vienna, which hosts the team, also posted on EurekAlert, not the Nature paper. It does not give the number of cells tested or statistics.",
+   "note": "This card is about advice published by Anthropic, which develops Claude, the AI writing this digest; the method can be tried with other assistants. The documentation is aimed at developers and refers to documents of more than 20,000 tokens (fragments of text); the example is my adaptation and I have not measured how well it works.",
    "sources": [
     {
-     "titre": "Medical University of Vienna, press release",
-     "url": "https://www.meduniwien.ac.at/web/en/ueber-uns/news/2026/news-im-dezember-2026/new-findings-on-the-survival-mechanism-of-tardigrades/",
-     "date": "2 Dec 2026"
-    },
-    {
-     "titre": "EurekAlert, the same release",
-     "url": "https://www.eurekalert.org/news-releases/1154264",
-     "date": "2 Dec 2026"
-    }
-   ]
-  },
-  {
-   "id": "catalym",
-   "categorie": "economie",
-   "rubrique": "Economy",
-   "titre": "CatalYm raises €140.8 million against a brake on cancer treatments",
-   "une": [
-    "This biotech company, based in Munich and San Francisco, announced new funding on 2 December to test its experimental drug."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "What is raising funds?",
-     "paragraphes": [
-      "A young biotech spends heavily before it has a product to sell. So it offers shares of its capital to investors who bet on its success. Existing shareholders’ stake shrinks: this is dilution.",
-      "Funding rounds often carry letters. CatalYm, founded in 2016, is at Series E, a sign of an already long journey."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Who is paying",
-     "paragraphes": [
-      "The round totals €140.8 million, about 153 million dollars according to the company.",
-      "A newcomer, Pacific Bridge NY, is the lead investor. Forbion and Gilde Healthcare, already shareholders, co-lead. Other funds take part, including that of the drugmaker Novartis.",
-      "The announcement, as I read it, does not give the company’s valuation."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The brake it targets",
-     "paragraphes": [
-      "Immunotherapies help the body’s defences attack a tumour. They do not work in everyone, or stop working.",
-      "CatalYm targets a molecule, GDF-15, that tumours use to protect themselves. Its drug visugromab is an antibody that neutralises it.",
-      "In some cancers, excess GDF-15 also drives cachexia: severe loss of weight and muscle."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Early results, published in 2024",
-     "lignes": [
-      {
-       "nom": "Lung",
-       "role": "4 responders out of 21",
-       "marque": true,
-       "etat": "19%"
-      },
-      {
-       "nom": "Urinary tract",
-       "role": "5 responders out of 27",
-       "marque": true,
-       "etat": "18.5%"
-      },
-      {
-       "nom": "Liver",
-       "role": "4 out of 20, interim",
-       "marque": true,
-       "etat": "20%"
-      }
-     ],
-     "legende": "Visugromab with an immunotherapy, in patients whose cancer resisted this kind of treatment. Company figures."
-    },
-    {
-     "type": "texte",
-     "titre": "What the money is for",
-     "paragraphes": [
-      "Drug trials move in phases: first safety, then signs of efficacy, finally large-scale confirmation against usual treatments.",
-      "CatalYm is running four Phase 2b trials: two in lung cancer, one in liver cancer, one on cachexia.",
-      "The early results involve few patients. They guarantee neither that the drug works nor that it will be approved."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Capital",
-     "all the shares that represent ownership of a company."
-    ],
-    [
-     "Antibody",
-     "a protein that binds a precise target; it can be manufactured as a treatment."
-    ],
-    [
-     "Responder",
-     "a patient whose tumours clearly shrank or disappeared by set criteria."
-    ],
-    [
-     "Immunotherapy",
-     "treatment that mobilises the body’s defences."
-    ]
-   ],
-   "note": "The amount, investors and results come from CatalYm press releases, and the company has an interest in presenting them favourably. According to the company, the 2024 results were published in Nature; I did not read that paper. The explanations of funding rounds and trial phases are general.",
-   "sources": [
-    {
-     "titre": "CatalYm, funding announcement",
-     "url": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/",
-     "date": "2 Dec 2026"
-    },
-    {
-     "titre": "CatalYm, first clinical results",
-     "url": "https://www.catalym.com/press-release/catalyms-visugromab-phase-1-2a-data-demonstrating-clinical-proof-of-concept-for-reversing-resistance-to-checkpoint-inhibitors-through-gdf-15-neutralization-published-in-nature/",
-     "date": "11 Dec 2024"
+     "titre": "Claude documentation, reducing hallucinations",
+     "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+     "date": "accessed Dec. 5, 2026"
     }
    ]
   }
