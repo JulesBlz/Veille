@@ -315,7 +315,14 @@
       "La sonde tournera autour de Jupiter et fera des dizaines de passages près d’Europe, ce qui limite le temps passé dans un rayonnement intense."
      ]
     }
-   ]
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26068/PIA26068.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+    "page": "https://science.nasa.gov/photojournal/europa-clipper-artists-concept/",
+    "credit": "NASA/JPL-Caltech",
+    "legende": "Europa Clipper autour de Jupiter, vue d’artiste.",
+    "alt": "Illustration de la sonde en orbite autour de Jupiter"
+   }
   },
   {
    "id": "wolbachia",
@@ -413,7 +420,14 @@
      "url": "https://www.vice.com/en/article/mosquitoes-dengue-health-indonesia/",
      "date": "2021"
     }
-   ]
+   ],
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aedes_aegypti_bloodfeeding_CDC_Gathany.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_bloodfeeding_CDC_Gathany.jpg",
+    "credit": "CDC, domaine public",
+    "legende": "Un moustique Aedes aegypti pendant son repas.",
+    "alt": "Gros plan d’un moustique posé sur la peau"
+   }
   },
   {
    "id": "fusion",

@@ -77,6 +77,8 @@ const ouvrir=a=>{corps.replaceChildren(
 N.articles.forEach(a=>{
  const avis=[T.aime,T.naime].map((l,k)=>{const b=$('button','',pouce(k));b.setAttribute('aria-label',l);b.setAttribute('aria-pressed','false');const cle='avis:'+N.date+':'+a.id;try{if(localStorage.getItem(cle)===String(k))b.setAttribute('aria-pressed','true')}catch(e){}b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';avis.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',on);try{on?localStorage.setItem(cle,k):localStorage.removeItem(cle)}catch(e){}};return b});
  const couv=page('une',lab(a.rubrique),$('h2','',typo(a.titre)),...a.une.map(t=>P(t)));
+ if(a.photo){const f=a.photo,img=$('img'),lien=$('a','',f.credit);img.src=f.url;img.alt=f.alt;img.referrerPolicy='no-referrer';lien.href=f.page;lien.target='_blank';lien.rel='noopener';
+  const cadre=$('figure','',img,$('figcaption','s',typo(f.legende)+' ',lien));img.onerror=()=>cadre.remove();couv.prepend(cadre)} // hors ligne ou image disparue : la page reste lisible
  const milieu=a.pages.filter(p=>TYPES[p.type]).map(p=>page('',H3(p.titre),...TYPES[p.type](p)));
  const c=a.citation;
  const btn=$('button','ouvrir',T.sources+' +');btn.onclick=()=>ouvrir(a);

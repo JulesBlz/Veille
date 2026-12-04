@@ -9,11 +9,11 @@ Veille quotidienne tech, IA et sciences, en français et en anglais. Application
 4. Lancer `python3 outils/valider.py data/latest.json` puis `python3 -I outils/tester.py`.
 
 ## Ligne éditoriale
-Une édition par jour, 7 articles, environ 12 minutes de lecture. Culture générale tech, IA et sciences, pour un lecteur curieux et non spécialiste : des idées larges et de grandes avancées, le technique seulement quand il s'explique simplement. Chaque édition comprend :
-- au moins un article sur l'IA ;
+Une édition par jour, 5 articles, environ 12 minutes de lecture (la première, du 4 décembre, en compte 7). Culture générale tech, IA et sciences, pour un lecteur curieux et non spécialiste : des idées larges et de grandes avancées, le technique seulement quand il s'explique simplement. Chaque édition comprend :
+- un article sur l'IA ;
 - un article `Le concept`, qui explique de zéro une notion durable, si possible liée à l'actualité du jour ;
 - un article `Économie` (entreprise, levée de fonds), avec le vocabulaire expliqué à un débutant ;
-- quatre sujets dans des domaines variés (espace, santé, énergie, mathématiques, climat, biologie, matériaux, société...), sans deux fois le même domaine.
+- deux sujets dans d'autres domaines (espace, santé, énergie, mathématiques, climat, biologie, matériaux, société...), différents l'un de l'autre et variés d'un jour à l'autre.
 
 Le lecteur retient difficilement : chaque article redonne le contexte, définit ses termes dans `mots` et ne suppose pas les éditions précédentes lues. Aucun sujet ni concept déjà traité, sauf fait nouveau important (lire les anciennes éditions dans `data/`). La `note` dit ce qui n'a pas pu être vérifié et d'où vient un possible biais. Quand l'article concerne Anthropic, dire que la veille est rédigée par Claude, développé par Anthropic.
 
@@ -22,7 +22,10 @@ Faits vérifiés sur des sources datées, primaires quand c'est possible, liées
 
 Points de départ utiles : sources primaires (revues, agences, annonces officielles), Nature Briefing, Quanta Magazine, Import AI. Vérifier la date de chaque information.
 
+## Photos
+Parfois, une ou deux par édition, quand l'image aide à comprendre. Champ `photo` de l'article : `url` (fichier image), `page` (page qui décrit l'image), `credit`, `legende`, `alt`, les trois derniers traduits en anglais. Uniquement Wikimedia Commons (domaine public, CC0, CC BY, CC BY-SA, licence nommée dans le crédit) ou NASA. Lire la page de l'image pour vérifier licence, auteur et sujet ; ne jamais deviner une adresse. Pas de photo de personne reconnaissable. Une vue d'artiste ou une illustration est annoncée comme telle. Sans image sûre, pas de photo.
+
 ## Types de page
 `texte`, `tableau`, `etapes` (pictos : `ouvert`, `ferme`, `cle`), `frise`, `barres`, `reperes`. Choisir selon le contenu. Environ 120 mots par page.
 
-Chaque article : `une` (résumé court), 3 à 5 pages, et au maximum environ 120 mots par page pour tenir sur un petit écran. Voir `data/2026-12-04.json` comme modèle.
+Chaque article : `une` (résumé court), 4 à 6 pages, et au maximum environ 120 mots par page pour tenir sur un petit écran. Voir `data/2026-12-04.json` comme modèle.
