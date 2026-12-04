@@ -69,7 +69,10 @@ const courbe=p=>{const pts=p.points,xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]),x0=M
  const d=$('div','courbe');
  d.innerHTML='<svg viewBox="0 0 300 196" role="img"><path class="base" d="M12 '+Y(0)+'H288"/><path class="trace" pathLength="1" d="M'+pts.map(q=>X(q[0])+' '+Y(q[1])).join('L')+'"/>'
   +pts.map((q,k)=>'<rect x="'+(X(q[0])-3.5)+'" y="'+(Y(q[1])-3.5)+'" width="7" height="7"'+(k===pts.length-1?' class="fin"':'')+'/>'+(montre(k)?ecrit(X(q[0]),Y(q[1])-10,nombre(q[1]),'v')+ecrit(X(q[0]),188,Number(q[0]),'a'):'')).join('')+'</svg>';
- d.firstChild.setAttribute('aria-label',pts.map(q=>q[0]+T.mot+nombre(q[1])+' '+p.unite).join(', '));return d};
+ d.firstChild.setAttribute('aria-label',pts.map(q=>q[0]+T.mot+nombre(q[1])+' '+p.unite).join(', '));
+ const dit=q=>Number(q[0])+T.mot+nombre(q[1]),lu=$('p','s lu',dit(pts[pts.length-1]));d.append(lu);
+ d.querySelectorAll('rect').forEach((r,k)=>{const z=r.cloneNode();z.setAttribute('class','zone');z.setAttribute('x',+r.getAttribute('x')-9);z.setAttribute('y',+r.getAttribute('y')-9);z.setAttribute('width',25);z.setAttribute('height',25);
+  z.onclick=z.onpointerenter=()=>lu.textContent=dit(pts[k]);r.after(z)});return d};
 const TYPES={
  courbe:p=>[lab(p.unite),courbe(p),...legende(p)],
  symbole:p=>[$('div','symbole',typo(p.symbole)),P(p.texte)],

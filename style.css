@@ -167,7 +167,7 @@ dialog[open] .burger i:nth-child(3){animation:bas .45s .12s cubic-bezier(.3,1.4,
 body{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:break-word}
 /* courbe et grand symbole */
 .courbe{margin:8px 0 10px}.courbe svg{display:block;width:100%;height:auto;overflow:visible}
-.courbe .base{stroke:var(--filet);stroke-width:1}.courbe .trace{fill:none;stroke:var(--ink);stroke-width:2}.courbe rect{fill:var(--ink)}.courbe rect.fin{fill:var(--rouge)}
+.courbe .base{stroke:var(--filet);stroke-width:1}.courbe .trace{fill:none;stroke:var(--ink);stroke-width:2}.courbe rect{fill:var(--ink)}.courbe rect.fin{fill:var(--rouge)}.courbe rect.zone{fill:transparent;cursor:pointer}.courbe .lu{margin-top:6px;color:var(--ink)}
 .courbe text{font:400 11px "Funnel Sans",sans-serif;fill:var(--gris)}.courbe text.v{font:600 12px var(--t);fill:var(--ink)}
 .symbole{font:400 64px/1.1 var(--t);margin:8px 0 22px;padding-bottom:18px;border-bottom:1px solid var(--filet);overflow-wrap:anywhere}
 .symbole::after{content:"";display:inline-block;width:8px;height:8px;margin-left:8px;background:var(--rouge)}
