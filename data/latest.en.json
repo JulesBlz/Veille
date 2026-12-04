@@ -1,0 +1,706 @@
+{
+ "date": "2026-12-04",
+ "titre": "Friday 4 December",
+ "chapo": "Encryption, public keys, Europa Clipper, dengue, fusion, fair division and Baseten's funding.",
+ "articles": [
+  {
+   "id": "crypto",
+   "rubrique": "Artificial intelligence",
+   "titre": "Post-quantum encryption: a Claude model finds a theoretical weakness",
+   "une": [
+    "On 30 November Anthropic published work concerning two recent encryption standards. It does not allow anyone to read a single message today."
+   ],
+   "citation": {
+    "fr": "Right now, do nothing.",
+    "vo": "Right now, do nothing.",
+    "qui": "Keegan Ryan, Trail of Bits, 1 December",
+    "contexte": "The advice is for those already using these algorithms. Switching in a hurry would risk introducing mistakes."
+   },
+   "note": "Anthropic is the company that develops me. Trail of Bits is a security firm separate from Anthropic. I could not check whether the CIRG has any ties to Anthropic.",
+   "sources": [
+    {
+     "titre": "Trail of Bits, questions answered",
+     "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+     "date": "1 Dec 2026"
+    },
+    {
+     "titre": "SecurityWeek",
+     "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+     "date": "Dec 2026"
+    }
+   ],
+   "mots": [
+    [
+     "Lattice",
+     "a regular grid of points; finding one particular point from blurred clues is very hard in high dimensions."
+    ],
+    [
+     "Asymptotic",
+     "true when the size of the problem becomes very large, not necessarily at real-world sizes."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The context",
+     "paragraphes": [
+      "Much of what we exchange online is protected by calculations that a powerful enough quantum computer could undo. That machine does not exist yet, but cryptographers have been preparing replacements for years.",
+      "In August 2024 the US standards institute, NIST, published its first so-called post-quantum algorithms. Two of them, ML-KEM to agree on a key and ML-DSA to sign, rely on lattices: grids of points in a very large number of dimensions.",
+      "ML-KEM is already used by the major browsers, Signal, iMessage and OpenSSH."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What was published",
+     "paragraphes": [
+      "Anthropic released four papers produced by a research Claude model that is not available to the public. The main one describes a quantum algorithm that solves certain lattice problems faster than known methods.",
+      "The other three point the other way for so-called unstructured lattices, which have no special regularities: they strengthen the case that these are secure.",
+      "The announcement followed several days of rumours that an AI lab had broken today's encryption. A new group of well-known cryptographers, the CIRG, reviewed the work."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "What the result targets, and what it leaves alone",
+     "lignes": [
+      {
+       "nom": "ML-KEM",
+       "role": "Post-quantum key exchange",
+       "marque": true,
+       "etat": "targeted"
+      },
+      {
+       "nom": "ML-DSA",
+       "role": "Post-quantum signature",
+       "marque": true,
+       "etat": "targeted"
+      },
+      {
+       "nom": "RSA",
+       "role": "Encryption and signature",
+       "marque": false,
+       "etat": "not affected"
+      },
+      {
+       "nom": "AES",
+       "role": "Symmetric encryption",
+       "marque": false,
+       "etat": "not affected"
+      }
+     ],
+     "legende": "“Targeted”: in theory only, for parameters far larger than those in use."
+    },
+    {
+     "type": "texte",
+     "titre": "The limits",
+     "paragraphes": [
+      "The algorithm's advantage is called asymptotic: it appears when the problems become extremely large. ML-KEM and ML-DSA work at a fixed size, a degree of 256, and the proof does not show that they are broken.",
+      "The attack would also need far more operations than the best quantum attacks on RSA. The CIRG considers it much more expensive than existing methods, while expecting improvements.",
+      "It opens a path that has been studied far less than earlier ones. For that reason Trail of Bits believes security margins will have to be reassessed."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "In practice",
+     "paragraphes": [
+      "Individuals have nothing to change.",
+      "Trail of Bits advises technical teams to carry on with planned deployments, watch NIST's guidance and list the places where older encryption is still in use. Above all, they should be able to replace an algorithm without rebuilding the whole system, known as crypto agility.",
+      "The CIRG recommends continuing the migration, choosing the highest security level possible and combining algorithms based on different problems."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cle",
+   "rubrique": "The concept",
+   "titre": "The public key, or how to share a secret at a distance",
+   "une": [
+    "It is the principle that lets your browser protect a payment on a site with which it had never shared a secret.",
+    "Until the 1970s, encrypting meant agreeing on a key in advance. You had to carry it, entrust it to someone and hope it was not copied along the way."
+   ],
+   "citation": {
+    "fr": "We stand today on the brink of a revolution in cryptography.",
+    "vo": "We stand today on the brink of a revolution in cryptography.",
+    "qui": "Whitfield Diffie and Martin Hellman, 1976",
+    "contexte": "The first sentence of their paper, published in a journal devoted to information theory."
+   },
+   "note": "The padlock image helps you remember the idea. It does not describe the calculation.",
+   "sources": [
+    {
+     "titre": "Diffie and Hellman, 1976 paper",
+     "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+     "date": "Nov 1976"
+    },
+    {
+     "titre": "NSA, on Cocks, Ellis and Williamson",
+     "url": "https://nsa.gov/Press-Room/Digital-Media-Center/Biographies/Biography-View-Page/Article/3006218/clifford-cocks-james-ellis-and-malcolm-williamson",
+     "date": "2021"
+    },
+    {
+     "titre": "Wikipedia, NIST post-quantum standards",
+     "url": "https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization",
+     "date": "accessed 4 Dec"
+    }
+   ],
+   "mots": [
+    [
+     "Prime number",
+     "a whole number greater than 1 that can only be divided by 1 and itself."
+    ],
+    [
+     "Post-quantum",
+     "encryption that runs on today's machines, designed to resist quantum computers."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The history",
+     "paragraphes": [
+      "In November 1976 Whitfield Diffie and Martin Hellman published “New Directions in Cryptography”. They described systems in which a first key circulates freely while a second stays secret. Ralph Merkle was working on a similar idea.",
+      "In 1977 Ron Rivest, Adi Shamir and Leonard Adleman proposed RSA, which does this in practice.",
+      "It emerged in 1997 that three British intelligence researchers, James Ellis, Clifford Cocks and Malcolm Williamson, had found equivalent methods in the early 1970s. Their work had been kept secret."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "A secret in three moves",
+     "etapes": [
+      {
+       "picto": "ouvert",
+       "titre": "1. The recipient hands out",
+       "texte": "an open padlock: their public key"
+      },
+      {
+       "picto": "ferme",
+       "titre": "2. The sender locks away",
+       "texte": "the message and snaps the padlock shut"
+      },
+      {
+       "picto": "cle",
+       "titre": "3. The recipient opens",
+       "texte": "with their private key, never shared"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Inside the computer",
+     "paragraphes": [
+      "The padlock is really a calculation that is easy one way and very hard the other. Multiplying two large prime numbers takes an instant. Recovering them from the result alone is out of reach when they are large enough. RSA rests on this.",
+      "These calculations are slow. They are mostly used to agree on a shared secret, which then encrypts the conversation with a much faster method such as AES.",
+      "The key pair is also used for signing. Only the holder of the private key can produce the signature, and anyone can check it."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Five dates to place",
+     "dates": [
+      [
+       "1973",
+       "Cocks describes a method close to RSA, in secret"
+      ],
+      [
+       "1976",
+       "Diffie and Hellman publish the idea"
+      ],
+      [
+       "1977",
+       "RSA is born"
+      ],
+      [
+       "1994",
+       "Shor shows a quantum computer would break RSA"
+      ],
+      [
+       "2024",
+       "NIST publishes post-quantum standards"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europa",
+   "rubrique": "Space",
+   "titre": "Europa Clipper skimmed past Earth and continues towards Jupiter",
+   "une": [
+    "NASA's probe passed 3,228 km from us on 3 December at 20:14 UTC. The agency says it is in good shape."
+   ],
+   "citation": {
+    "fr": "The things we practice now will set us up for success at Europa.",
+    "vo": "The things we practice now will set us up for success at Europa.",
+    "qui": "Erin Leonard, project staff scientist at NASA's JPL",
+    "contexte": "She is talking about the Earth flyby, which the teams treated as a rehearsal for future passes."
+   },
+   "note": "The 3,228 km distance and the probe's good health come from NASA's blog published after the flyby.",
+   "sources": [
+    {
+     "titre": "NASA, gravity assist completed",
+     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "NASA, the Earth flyby",
+     "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/",
+     "date": "accessed 4 Dec"
+    },
+    {
+     "titre": "ScienceDaily, from NASA",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+     "date": "2 Dec 2026"
+    }
+   ],
+   "mots": [
+    [
+     "Gravity assist",
+     "passing close to a planet to change direction and speed without using an engine."
+    ],
+    [
+     "Magnetometer",
+     "an instrument that measures a magnetic field."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The mission",
+     "paragraphes": [
+      "Europa Clipper launched in October 2024. Its target, Europa, is a moon of Jupiter about the size of ours. A salty ocean is thought to lie beneath its icy crust.",
+      "The mission is not looking directly for living things. It has to establish whether that ocean offers conditions that would allow life.",
+      "The probe weighed about 6,000 kg at launch, nearly half of it propellant. It is the largest spacecraft NASA has built for a planetary mission."
+     ]
+    },
+    {
+     "type": "frise",
+     "titre": "Five and a half years of travel, to scale",
+     "jalons": [
+      {
+       "mois": 0,
+       "date": "Oct 2024",
+       "texte": "Launch"
+      },
+      {
+       "mois": 5,
+       "date": "Mar 2025",
+       "texte": "Mars flyby"
+      },
+      {
+       "mois": 26,
+       "date": "Dec 2026",
+       "texte": "Earth flyby",
+       "ici": true
+      },
+      {
+       "mois": 66,
+       "date": "Apr 2030",
+       "texte": "Planned arrival at Jupiter"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Picking up speed",
+     "paragraphes": [
+      "Going straight to Jupiter would have needed much more fuel. The route therefore borrows energy from Mars, then from Earth. This is called a gravity assist.",
+      "The probe speeds up as it falls towards the planet, then slows as it moves away. Seen from the planet, it leaves at the same speed in a new direction. Because the planet orbits the Sun, the probe can come out faster relative to the Sun. The planet loses a tiny amount of speed in exchange.",
+      "The manoeuvre can also brake: near Mars, the probe slowed down and changed orbit."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A dress rehearsal",
+     "paragraphes": [
+      "All nine science instruments were switched on near Earth, a planet known well enough to check their measurements.",
+      "Near Europa, a magnetometer will track changes in the magnetic field: salt water conducts electricity and leaves a trace. A thermal camera will look for warmer areas. An ultraviolet spectrograph will examine the very thin atmosphere.",
+      "The probe will orbit Jupiter and make dozens of passes close to Europa, which limits the time spent in intense radiation."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wolbachia",
+   "rubrique": "Health",
+   "titre": "Dengue: in Yogyakarta, mosquitoes carrying a bacterium persist after seven years",
+   "une": [
+    "A study published on 3 December in Nature Medicine follows an Indonesian city where mosquitoes carrying the Wolbachia bacterium were released. They are still very common there."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The principle",
+     "paragraphes": [
+      "Dengue is a virus spread mainly by the Aedes aegypti mosquito, which bites by day. The usual response is to kill mosquitoes or remove standing water, with limited results.",
+      "Wolbachia is a bacterium very common in insects. Introduced into Aedes aegypti, it hampers the virus from multiplying in the mosquito, which then passes it on far less.",
+      "Mosquitoes hand it down to their offspring. After a period of releases it can therefore persist without further action."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The original evidence",
+     "paragraphes": [
+      "Within a single city, Yogyakarta, researchers drew lots to decide which neighbourhoods would receive the mosquitoes: 12 treated areas and 12 control areas.",
+      "The results, published in 2021 in the New England Journal of Medicine, showed 77% fewer dengue cases in treated areas and 86% fewer hospital admissions.",
+      "The random draw matters: it limits the risk that the difference comes from something other than the bacterium."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the follow-up says",
+     "paragraphes": [
+      "City-wide releases ended in January 2021. More than seven years after the first ones, Wolbachia remains very frequent among mosquitoes.",
+      "The share of children showing signs of a past dengue infection was halved compared with the period before.",
+      "This new study is a follow-up over time, with no control area. It is weaker than the 2021 trial, and the authors of a commentary in the same journal stress that it is still poorly understood where and why the method works."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Three dates",
+     "dates": [
+      [
+       "2021",
+       "City-wide releases end in January"
+      ],
+      [
+       "2021",
+       "The randomised trial reports 77% fewer cases"
+      ],
+      [
+       "2026",
+       "The follow-up shows the bacterium persists"
+      ]
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "Wolbachia is naturally occurring and it is not genetically modified",
+    "vo": "Wolbachia is naturally occurring and it is not genetically modified",
+    "qui": "Katie Anders, World Mosquito Program, to Vice",
+    "contexte": "She was answering a common concern about the method, after the 2021 trial."
+   },
+   "mots": [
+    [
+     "Endemic",
+     "permanently present in a region."
+    ],
+    [
+     "Seroprevalence",
+     "the share of a population whose blood shows signs of an infection."
+    ],
+    [
+     "Randomised trial",
+     "a comparison in which chance decides who receives the intervention."
+    ]
+   ],
+   "note": "I could not open the full Nature Medicine article: the follow-up figures come from its abstract. The World Mosquito Program promotes this method, so it is not neutral.",
+   "sources": [
+    {
+     "titre": "Nature Medicine, Yogyakarta follow-up",
+     "url": "https://www.nature.com/articles/s41591-026-04764-1",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "Nature Medicine, commentary",
+     "url": "https://www.nature.com/articles/s41591-026-04767-y",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "2021 trial, open access text",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103655",
+     "date": "June 2021"
+    },
+    {
+     "titre": "Vice, interview",
+     "url": "https://www.vice.com/en/article/mosquitoes-dengue-health-indonesia/",
+     "date": "2021"
+    }
+   ]
+  },
+  {
+   "id": "fusion",
+   "rubrique": "Energy",
+   "titre": "Fusion: the European Union presents its first strategy",
+   "une": [
+    "On 2 December the European Commission set out how it wants to prepare the first fusion power plants, a source that does not yet supply any grid."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Fission and fusion",
+     "paragraphes": [
+      "Today's nuclear plants split heavy nuclei: that is fission. Fusion does the opposite and joins very light nuclei. It is what happens at the core of the Sun.",
+      "The most studied fuel mixes two forms of hydrogen, deuterium and tritium. According to the energy commissioner, half a kilo could in theory power Brussels for a day.",
+      "The Commission highlights the absence of long-lived radioactive waste."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Where the science stands",
+     "paragraphes": [
+      "In December 2022, at the US Livermore laboratory, lasers delivered 2.05 megajoules to a fuel capsule, which released 3.15. It was the first time fusion gave back more than the target received.",
+      "But running those lasers had taken about 300 megajoules. The facility as a whole therefore used far more than it produced.",
+      "The other main method holds a scorching gas in place with magnets. That is the approach of ITER, the experimental reactor being built in France."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What Europe proposes",
+     "paragraphes": [
+      "A full framework by 2034 to allow the first plants to be built, and two test facilities in the early 2030s, one using magnets and one using lasers.",
+      "A public-private partnership starts with 77 million euros from the Euratom programme, to be matched by industry. A task force with member states is planned for 2027.",
+      "The test facilities would have to be funded by volunteer states. A strategy is therefore no guarantee that they will be built."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Private investment in fusion since 2009, in %",
+     "barres": [
+      {
+       "label": "United States",
+       "min": 75,
+       "max": 75
+      },
+      {
+       "label": "European Union",
+       "min": 9,
+       "max": 9,
+       "ici": true
+      },
+      {
+       "label": "Rest of the world (calculated)",
+       "min": 16,
+       "max": 16
+      }
+     ],
+     "legende": "Estimated global total of 11.5 billion euros between 2009 and 2026, about 1 billion of it in the Union."
+    }
+   ],
+   "mots": [
+    [
+     "Magnetic confinement",
+     "magnets keep the heated gas away from the walls."
+    ],
+    [
+     "Inertial confinement",
+     "lasers crush a fuel capsule in an instant."
+    ],
+    [
+     "ITER",
+     "an international experimental reactor programme, at Cadarache."
+    ]
+   ],
+   "note": "The 2034 date refers to the framework meant to allow construction. It does not promise electricity by then, even if some headlines suggest so.",
+   "sources": [
+    {
+     "titre": "EUbusiness, the strategy",
+     "url": "https://www.eubusiness.com/energy/eu-sets-path-to-develop-fusion-energy/",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "EU Perspectives",
+     "url": "https://euperspectives.eu/2026/12/eu-nuclear-fusion-strategy-energy-security-future",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "US Department of Energy, the 2022 experiment",
+     "url": "https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition",
+     "date": "12 Dec 2022"
+    },
+    {
+     "titre": "TechCrunch, the energy used by the lasers",
+     "url": "https://techcrunch.com/?p=2457483",
+     "date": "Dec 2022"
+    }
+   ]
+  },
+  {
+   "id": "partage",
+   "rubrique": "Mathematics",
+   "titre": "Fair division: a rule thought always possible turns out not to be",
+   "une": [
+    "Can indivisible objects always be shared so that nobody has a serious reason to envy the others? Researchers show the answer is no, for one widely studied definition of “serious”. Quanta magazine told the story on 2 December."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The problem",
+     "paragraphes": [
+      "Three heirs must share a house, a piano and some jewellery. Nothing can be cut, and each puts their own value on the objects.",
+      "It is often impossible for nobody to envy anybody: with one object and two candidates, one leaves empty-handed. Mathematicians therefore look for slightly less demanding criteria."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two criteria",
+     "paragraphes": [
+      "The first, called EF1, tolerates envy if it disappears when one object is removed from the envied share, even the most valuable one.",
+      "The second, EFX, is much stricter: envy must disappear whichever object is removed, including the one the envious person values least.",
+      "EFX was defined in 2016. For ten years, hundreds of papers tried to find out whether such a division always exists."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How they found it",
+     "paragraphes": [
+      "The team of Hannaneh Akrami and Kurt Mehlhorn, at the Max Planck Institute for Informatics, turned the question into a huge logical formula, then handed the search to software that tests whether it can be true.",
+      "For three people and eight objects, it found preferences for which no division satisfies EFX. An Australian team separately obtained a simpler counterexample, with help from ChatGPT, and the two groups joined forces."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Does an EFX division always exist?",
+     "lignes": [
+      {
+       "nom": "2 people",
+       "role": "whatever the number of objects",
+       "marque": false,
+       "etat": "yes"
+      },
+      {
+       "nom": "3 people",
+       "role": "up to 7 objects",
+       "marque": false,
+       "etat": "yes"
+      },
+      {
+       "nom": "3 people",
+       "role": "8 objects or more",
+       "marque": true,
+       "etat": "no"
+      }
+     ],
+     "legende": "“No”: there is at least one case with no solution."
+    },
+    {
+     "type": "texte",
+     "titre": "The reach",
+     "paragraphes": [
+      "The preferences in the counterexample are rather unnatural. If each person simply puts a price on every object and adds them up, it is still unknown whether an EFX division must exist.",
+      "Researchers are turning to neighbouring criteria, such as allowing some objects to be given to charity. None is as simple."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "The counterexample came as a complete surprise.",
+    "vo": "The counterexample came as a complete surprise.",
+    "qui": "Kurt Mehlhorn, Max Planck Institute for Informatics, to Quanta",
+    "contexte": "His team had expected to confirm that the division always existed."
+   },
+   "mots": [
+    [
+     "Indivisible good",
+     "an object that cannot be cut up to be shared."
+    ],
+    [
+     "Counterexample",
+     "a single case that is enough to show a general rule is false."
+    ]
+   ],
+   "note": "The work has been online since spring on arXiv, a repository of papers not yet reviewed by a journal. The example of the heirs is invented.",
+   "sources": [
+    {
+     "titre": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "The researchers' paper on arXiv",
+     "url": "https://arxiv.org/abs/2604.18216",
+     "date": "April 2026"
+    }
+   ]
+  },
+  {
+   "id": "baseten",
+   "rubrique": "Economy",
+   "titre": "Baseten raises 3 billion dollars to run other companies' AI",
+   "une": [
+    "The company provides the infrastructure on which its customers run their models. It is now valued at 30 billion dollars."
+   ],
+   "citation": {
+    "fr": "We have a war chest to really go after the market.",
+    "vo": "We have a war chest to really go after the market.",
+    "qui": "Tuhin Srivastava, CEO of Baseten, to Bloomberg",
+    "contexte": "He is commenting on the funding round announced on 3 December."
+   },
+   "note": "The round came in two tranches, at valuations of 26 and 30 billion.",
+   "sources": [
+    {
+     "titre": "Baseten, Series G announcement",
+     "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "PYMNTS, citing Bloomberg",
+     "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
+     "date": "3 Dec 2026"
+    }
+   ],
+   "mots": [
+    [
+     "Inference",
+     "using an already trained model to produce an answer."
+    ],
+    [
+     "Valuation",
+     "the price put on the whole company, deduced from the price paid for a share."
+    ],
+    [
+     "Tranche",
+     "part of a single round, sometimes sold at a different price."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it does",
+     "paragraphes": [
+      "An AI model has to run somewhere, and every answer ties up expensive chips. This computation is called inference. Baseten, founded in 2019, handles it for customers such as Canva, Coinbase, Datadog or HubSpot.",
+      "It bets on open models, whose parameters can be downloaded and adapted by anyone. A customer can pick a different one for each task.",
+      "Baseten says this approach can cut total cost by up to 70%. The figure is its own."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "The valuation, in billions of dollars",
+     "barres": [
+      {
+       "label": "June 2026",
+       "min": 11,
+       "max": 13
+      },
+      {
+       "label": "December 2026",
+       "min": 26,
+       "max": 30,
+       "ici": true
+      }
+     ],
+     "legende": "In June, the pale section marks the gap between reported amounts. In December, it separates the two tranches of the same round."
+    },
+    {
+     "type": "texte",
+     "titre": "Raising money",
+     "paragraphes": [
+      "It means selling part of your company for cash. Invented example: an investor puts in €20 for 20% of a company. It is then valued at €100, without having that sum in the bank.",
+      "Rounds follow one another: seed, then Series A, B, C and so on. Baseten has reached Series G, led by the funds Sands Capital and Altimeter, with Nvidia among others.",
+      "The money is to pay for computing capacity, product development and engineers working alongside customers. In total, the company says it has raised more than 5 billion."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Reading the numbers",
+     "paragraphes": [
+      "Annual recurring revenue projects the current pace of sales over a year. Baseten says it has tripled since its previous round, without publishing an amount in the documents consulted.",
+      "Net retention compares what last year's customers pay today with what they paid then, departures included. At 100%, nothing moves. Baseten reports over 400%, more than four times the starting sum.",
+      "Both indicators are declared by the company. I have not seen that they were audited."
+     ]
+    }
+   ]
+  }
+ ]
+}

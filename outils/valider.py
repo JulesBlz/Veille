@@ -1,6 +1,18 @@
-"""Vérifie une édition avant publication : python3 outils/valider.py data/latest.json"""
-import json,sys
+"""Vérifie une édition (français, anglais, index) avant publication : python3 outils/valider.py data/latest.json"""
+import json,sys,os
 d=json.load(open(sys.argv[1],encoding='utf-8'));err=[]
+anglais=sys.argv[1].endswith('.en.json')
+dossier=os.path.dirname(sys.argv[1]) or '.'
+if not anglais:
+    chemin=sys.argv[1][:-5]+'.en.json'
+    if not os.path.exists(chemin): err.append('version anglaise manquante : '+chemin)
+    else:
+        e=json.load(open(chemin,encoding='utf-8'))
+        forme=lambda x:(x.get('date'),[(a.get('id'),[p.get('type') for p in a.get('pages',[])],bool(a.get('citation')),[s.get('url') for s in a.get('sources',[])]) for a in x.get('articles',[])])
+        if forme(d)!=forme(e): err.append('la version anglaise ne correspond pas à la française')
+        if '—' in json.dumps(e,ensure_ascii=False): err.append('tiret long dans la version anglaise')
+    index=json.load(open(os.path.join(dossier,'index.json'),encoding='utf-8'))
+    if not any(x['date']==d.get('date') and x['resume'].get('fr') and x['resume'].get('en') for x in index): err.append('édition absente de index.json')
 REQUIS={'texte':['paragraphes'],'tableau':['lignes'],'etapes':['etapes'],'frise':['jalons'],'barres':['barres'],'reperes':['dates']}
 for k in ('date','titre','chapo','articles'):
     if not d.get(k): err.append('champ manquant : '+k)
