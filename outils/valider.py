@@ -16,6 +16,7 @@ if not anglais:
 REQUIS={'texte':['paragraphes'],'tableau':['lignes'],'etapes':['etapes'],'frise':['jalons'],'barres':['barres'],'reperes':['dates']}
 for k in ('date','titre','chapo','articles'):
     if not d.get(k): err.append('champ manquant : '+k)
+if len(d.get('articles',[]))!=7: err.append('une édition compte 7 articles')
 for a in d.get('articles',[]):
     i=a.get('id','?')
     for k in ('id','rubrique','titre','une','pages','sources'):

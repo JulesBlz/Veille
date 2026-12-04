@@ -13,18 +13,23 @@ const nombre=n=>n.toLocaleString(langue);
 // menu latéral : éditions et langue
 const bouton=$('button','burger',$('i'),$('i'),$('i'));bouton.setAttribute('aria-label',T.menu);bouton.setAttribute('aria-haspopup','dialog');
 document.querySelector('header .droite').append(bouton);
-const menu=$('dialog'),liste=$('nav'),clore=$('button','',T.fermer);menu.id='menu';menu.setAttribute('aria-label',T.menu);menu.tabIndex=-1;liste.setAttribute('aria-label',T.editions);
+const menu=$('dialog'),liste=$('nav'),clore=$('button','burger',$('i'),$('i'),$('i'));clore.setAttribute('aria-label',T.fermer);menu.id='menu';menu.setAttribute('aria-label',T.menu);menu.tabIndex=-1;liste.setAttribute('aria-label',T.editions);
 const choix=[['fr','Français'],['en','English']].map(([code,nom])=>{const b=$('button','',$('i'),nom);b.lang=code;b.setAttribute('aria-pressed',code===langue);
- b.onclick=()=>{if(code===langue)return menu.close();noter('localStorage','langue',code);
+ b.onclick=()=>{if(code===langue)return replier();noter('localStorage','langue',code);
   const a=[...document.querySelectorAll('.art[id]')].filter(x=>x.getBoundingClientRect().top<innerHeight*.4).pop();if(a)noter('sessionStorage','reprise',a.id);location.reload()};return b});
 menu.append($('div','tete',$('span','nom','veille',$('i')),clore),$('h2','',T.editions),liste,$('h2','',T.langue),$('div','langues',...choix));
 document.body.append(menu);
-clore.onclick=()=>menu.close();menu.onclick=e=>{if(e.target===menu&&e.clientX>menu.getBoundingClientRect().right)menu.close()};
+// le panneau repart vers la droite avant de se fermer
+const calmeMenu=matchMedia('(prefers-reduced-motion:reduce)');
+let sortie;
+const replier=()=>{if(!menu.open||sortie)return;if(calmeMenu.matches)return menu.close();menu.classList.add('sort');sortie=setTimeout(()=>{sortie=0;menu.close();menu.classList.remove('sort')},260)};
+clore.onclick=replier;menu.addEventListener('cancel',e=>{e.preventDefault();replier()});
+menu.onclick=e=>{if(e.target===menu&&e.clientX<menu.getBoundingClientRect().left)replier()};
 bouton.onclick=()=>{menu.showModal();menu.focus()};
 fetch('data/index.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>{
  l.sort((x,y)=>y.date.localeCompare(x.date));
  l.forEach((e,k)=>{const lien=$('a','',$('i'),$('div','',$('b','',jour(e.date,{day:'numeric',month:'long',year:'numeric'})),$('span','s',e.resume[langue])));
-  lien.href=k?'?ed='+e.date:'./';if(edition?e.date===edition:!k)lien.setAttribute('aria-current','page');liste.append(lien)});
+  lien.href=k?'?ed='+e.date:'./';if(edition?e.date===edition:!k)lien.setAttribute('aria-current','page');lien.style.setProperty('--k',k+1);liste.append(lien)});
  if(l.length<2)liste.append($('p','s',T.suite))}).catch(()=>liste.append($('p','s',T.liste)));
 
 const afficher=N=>{

@@ -111,11 +111,28 @@ header{padding-top:env(safe-area-inset-top)}
 .droite{display:flex;align-items:center;gap:10px}
 .burger{width:44px;height:44px;margin-right:-12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
 .burger i{display:block;width:20px;height:1px;background:var(--ink)}
-#menu{position:fixed;inset:0 auto 0 0;margin:0;width:min(84vw,340px);max-width:none;height:100%;max-height:none;border:0;border-right:1px solid var(--ink);padding:env(safe-area-inset-top) 28px 32px}
+#menu{position:fixed;inset:0 0 0 auto;margin:0;width:min(84vw,340px);max-width:none;height:100%;max-height:none;border:0;border-left:1px solid var(--ink);padding:env(safe-area-inset-top) 28px 32px;overflow-x:hidden}
+#menu .tete .burger{min-height:44px;margin-right:-8px}
 #menu .tete{min-height:64px}#menu h2{font:600 13px var(--t);margin:28px 0 6px}
 #menu nav a{display:grid;grid-template-columns:5px 1fr;gap:12px;padding:13px 0;border-top:1px solid var(--filet);text-decoration:none}
 #menu nav a>i{width:5px;height:5px;margin-top:9px}#menu nav a[aria-current]>i{background:var(--rouge)}
 #menu nav b{display:block;font:600 15px var(--t)}#menu nav .s{display:block;margin-top:2px}#menu nav p{padding-top:10px;border-top:1px solid var(--filet);text-align:left;hyphens:manual}
 .langues button{display:flex;gap:12px;align-items:center;width:100%;min-height:46px;border-top:1px solid var(--filet);text-align:left;color:var(--gris)}
 .langues i{width:5px;height:5px}.langues button[aria-pressed=true]{color:var(--ink)}.langues button[aria-pressed=true] i{background:var(--rouge)}
-@media (prefers-reduced-motion:no-preference){#menu[open]{animation:entre .32s cubic-bezier(.2,.8,.2,1)}@keyframes entre{from{transform:translateX(-100%)}}}
+/* la croix reprend la place des trois barres */
+#menu .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}#menu .burger i:nth-child(2){opacity:0}#menu .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (min-width:1000px){#menu{padding-left:36px;padding-right:44px}}
+@media (prefers-reduced-motion:no-preference){
+#menu[open]{animation:entre .42s cubic-bezier(.2,.8,.2,1)}@keyframes entre{from{transform:translateX(100%)}}
+#menu.sort{animation:part .26s cubic-bezier(.5,0,.8,.4) forwards}@keyframes part{to{transform:translateX(100%)}}
+#menu::backdrop{transition:opacity .26s}#menu.sort::backdrop{opacity:0}
+#menu[open]>h2,#menu[open] nav>*,#menu[open] .langues button{animation:glisse .45s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(.14s + min(var(--k,0),7)*55ms)}
+@keyframes glisse{from{opacity:0;transform:translateX(18px)}}
+#menu[open]>h2~h2{--k:3}#menu[open] .langues button{--k:4}#menu[open] .langues button+button{--k:5}
+#menu[open] .burger i{transition:none}
+#menu[open] .burger i:nth-child(1){animation:haut .45s .12s cubic-bezier(.3,1.4,.5,1) backwards}
+#menu[open] .burger i:nth-child(2){animation:milieu .25s .12s backwards}
+#menu[open] .burger i:nth-child(3){animation:bas .45s .12s cubic-bezier(.3,1.4,.5,1) backwards}
+@keyframes haut{from{transform:none}}@keyframes milieu{from{opacity:1}}@keyframes bas{from{transform:none}}
+#menu nav a[aria-current]>i{animation:tic .45s .35s ease backwards}
+}
