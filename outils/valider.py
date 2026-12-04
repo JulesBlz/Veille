@@ -18,6 +18,10 @@ for k in ('date','titre','chapo','articles'):
     if not d.get(k): err.append('champ manquant : '+k)
 if len(d.get('articles',[]))!=5: err.append('une édition compte 5 articles')
 HOTES=('https://commons.wikimedia.org/','https://upload.wikimedia.org/','https://assets.science.nasa.gov/','https://science.nasa.gov/','https://images-assets.nasa.gov/')
+if not anglais and d.get('date','')>'2026-12-04':
+    r=[a.get('rubrique') for a in d.get('articles',[])]
+    for k in ('Intelligence artificielle','Tech'):
+        if k not in r: err.append('rubrique fixe manquante : '+k)
 def mots(o,cle=None):
     if cle in ('type','picto'): return 0
     if isinstance(o,dict): return sum(mots(v,k) for k,v in o.items())

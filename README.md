@@ -9,11 +9,12 @@ Veille quotidienne tech, IA et sciences, en français et en anglais. Application
 4. Lancer `python3 outils/valider.py data/latest.json` puis `python3 -I outils/tester.py`.
 
 ## Ligne éditoriale
-Une édition par jour, 5 articles, environ 12 minutes de lecture. Culture générale tech, IA et sciences, pour un lecteur curieux et non spécialiste : des idées larges et de grandes avancées, le technique seulement quand il s'explique simplement. Chaque édition comprend :
-- un article sur l'IA ;
-- un article `Le concept`, qui explique de zéro une notion durable, si possible liée à l'actualité du jour ;
-- un article `Économie` (entreprise, levée de fonds), avec le vocabulaire expliqué à un débutant ;
-- deux sujets dans d'autres domaines (espace, santé, énergie, mathématiques, climat, biologie, matériaux, société...), différents l'un de l'autre et variés d'un jour à l'autre.
+Une édition par jour, 5 articles, environ 12 minutes de lecture. Culture générale tech, IA et sciences, pour un lecteur curieux et non spécialiste : des idées larges et de grandes avancées, le technique seulement quand il s'explique simplement. Chaque édition comprend, dans cet ordre :
+- un article `Intelligence artificielle` ;
+- un article `Tech` : une avancée ou une nouveauté technologique hors IA (puces, réseaux, sécurité, robotique, batteries, internet, appareils...) ;
+- trois articles au choix selon l'actualité (espace, santé, énergie, mathématiques, climat, biologie, matériaux, société, économie...), de domaines différents et variés d'un jour à l'autre.
+
+Un article `Le concept`, qui explique de zéro une notion durable, ou `Économie` (entreprise, levée de fonds, vocabulaire expliqué à un débutant) peut occuper une des trois places libres quand le sujet le mérite. Aucun des deux n'est obligatoire. La rubrique des deux articles fixes s'écrit exactement comme ci-dessus (`Artificial intelligence` et `Tech` en anglais).
 
 Le lecteur retient difficilement : chaque article redonne le contexte, définit ses termes dans `mots` et ne suppose pas les éditions précédentes lues. Aucun sujet ni concept déjà traité, sauf fait nouveau important (lire les anciennes éditions dans `data/`). La `note` dit ce qui n'a pas pu être vérifié et d'où vient un possible biais. Quand l'article concerne Anthropic, dire que la veille est rédigée par Claude, développé par Anthropic.
 
