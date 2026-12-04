@@ -13,17 +13,19 @@ if not anglais:
         if '—' in json.dumps(e,ensure_ascii=False): err.append('tiret long dans la version anglaise')
     index=json.load(open(os.path.join(dossier,'index.json'),encoding='utf-8'))
     if not any(x['date']==d.get('date') and x['resume'].get('fr') and x['resume'].get('en') for x in index): err.append('édition absente de index.json')
-REQUIS={'texte':['paragraphes'],'tableau':['lignes'],'etapes':['etapes'],'frise':['jalons'],'barres':['barres'],'reperes':['dates'],'courbe':['points','unite','legende'],'symbole':['symbole','texte']}
+REQUIS={'texte':['paragraphes'],'tableau':['lignes'],'etapes':['etapes'],'frise':['jalons'],'barres':['barres'],'reperes':['dates'],'courbe':['points','unite','legende'],'symbole':['symbole','texte'],'exemple':['code','texte']}
 PICTOS={'ouvert','ferme','cle','puce','goutte','soleil','loupe','pile','fusee','atome','cellule'}
 for k in ('date','titre','chapo','articles'):
     if not d.get(k): err.append('champ manquant : '+k)
-if len(d.get('articles',[]))!=5: err.append('une édition compte 5 articles')
+fiches=[a for a in d.get('articles',[]) if a.get('categorie')=='pratique']
+if len(d.get('articles',[]))-len(fiches)!=5: err.append('une édition compte 5 articles, hors fiche À essayer')
+if d.get('date','')>'2026-12-04' and (len(fiches)!=1 or d['articles'][-1] is not fiches[0]): err.append('une fiche À essayer (categorie pratique), en dernier')
 HOTES=('https://commons.wikimedia.org/','https://upload.wikimedia.org/','https://assets.science.nasa.gov/','https://science.nasa.gov/','https://images-assets.nasa.gov/')
 if not anglais and d.get('date','')>'2026-12-04':
     r=[a.get('rubrique') for a in d.get('articles',[])]
     for k in ('Intelligence artificielle','Tech'):
         if k not in r: err.append('rubrique fixe manquante : '+k)
-CATEGORIES={'ia','tech','espace','sante','energie','maths','climat','biologie','materiaux','societe','economie','concept','autre'}
+CATEGORIES={'ia','tech','espace','sante','energie','maths','climat','biologie','materiaux','societe','economie','concept','pratique','autre'}
 registre=open(os.path.join(dossier,'sujets.txt'),encoding='utf-8').read().splitlines() if os.path.exists(os.path.join(dossier,'sujets.txt')) else []
 for a in d.get('articles',[]):
     if a.get('categorie') not in CATEGORIES: err.append(f"{a.get('id')} : catégorie inconnue")
@@ -37,7 +39,9 @@ for a in d.get('articles',[]):
     i=a.get('id','?')
     # longueur : résumé et pages, en français, hors citation, mots définis, note et sources
     n=mots([a.get('une'),a.get('pages')])
-    if not anglais and d.get('date','')>'2026-12-04' and n<450: err.append(f'{i} : {n} mots, 450 au minimum')
+    if a.get('categorie')=='pratique':
+        if not 2<=len(a.get('pages',[]))<=3: err.append(f'{i} : la fiche compte 2 ou 3 pages')
+    elif not anglais and d.get('date','')>'2026-12-04' and n<450: err.append(f'{i} : {n} mots, 450 au minimum')
     for k in ('id','rubrique','titre','une','pages','sources'):
         if not a.get(k): err.append(f'{i} : champ manquant {k}')
     for p in a.get('pages',[]):

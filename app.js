@@ -2,9 +2,9 @@ const lire=(s,k)=>{try{return window[s].getItem(k)}catch(e){return null}},noter=
 const langue=lire('localStorage','langue')==='en'?'en':'fr',en=langue==='en';
 document.documentElement.lang=langue;
 const demande=new URLSearchParams(location.search).get('ed'),edition=/^\d{4}-\d{2}-\d{2}$/.test(demande)?demande:null;
-const T=en?{menu:'Menu',editions:'Editions',langue:'Language',fermer:'Close',sources:'Sources and notes',aime:'Like',naime:'Dislike',a:' to ',mot:': ',page:'Page ',articles:'Articles',retard:'No new edition has arrived. The latest one is from ',avant:'Previous page',apres:'Next page',mots:'Words',note:'Worth knowing',
+const T=en?{menu:'Menu',editions:'Editions',langue:'Language',fermer:'Close',sources:'Sources and notes',aime:'Like',naime:'Dislike',a:' to ',mot:': ',page:'Page ',articles:'Articles',retard:'No new edition has arrived. The latest one is from ',copier:'Copy',copie:'Copied',nocopie:'Select the text to copy it',avant:'Previous page',apres:'Next page',mots:'Words',note:'Worth knowing',
  suite:'Earlier editions will appear here as new ones are published.',panne:'This edition is unavailable. Check your connection, then reopen the app.',liste:'The list of editions is unavailable offline.'}
-:{menu:'Menu',editions:'Éditions',langue:'Langue',fermer:'Fermer',sources:'Sources et notes',aime:'J’aime',naime:'Je n’aime pas',a:' à ',mot:' : ',page:'Page ',articles:'Articles',retard:'La nouvelle édition n’est pas arrivée. La dernière date du ',avant:'Page précédente',apres:'Page suivante',mots:'Les mots',note:'À savoir',
+:{menu:'Menu',editions:'Éditions',langue:'Langue',fermer:'Fermer',sources:'Sources et notes',aime:'J’aime',naime:'Je n’aime pas',a:' à ',mot:' : ',page:'Page ',articles:'Articles',retard:'La nouvelle édition n’est pas arrivée. La dernière date du ',copier:'Copier',copie:'Copié',nocopie:'Sélectionne le texte pour le copier',avant:'Page précédente',apres:'Page suivante',mots:'Les mots',note:'À savoir',
  suite:'Les éditions précédentes s’ajouteront ici au fil des publications.',panne:'Édition indisponible. Vérifie ta connexion puis rouvre l’application.',liste:'La liste des éditions est indisponible hors ligne.'};
 const jour=(iso,o)=>new Intl.DateTimeFormat(en?'en-GB':'fr-FR',{...o,timeZone:'UTC'}).format(new Date(iso+'T00:00:00Z'));
 const $=(t,c,...k)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...k);return e};
@@ -86,7 +86,11 @@ const courbe=p=>{const pts=p.points,xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]),x0=M
  const dit=q=>Number(q[0])+T.mot+nombre(q[1]),lu=$('p','s lu',dit(pts[pts.length-1]));d.append(lu);
  d.querySelectorAll('rect').forEach((r,k)=>{const z=r.cloneNode();z.setAttribute('class','zone');z.setAttribute('x',+r.getAttribute('x')-9);z.setAttribute('y',+r.getAttribute('y')-9);z.setAttribute('width',25);z.setAttribute('height',25);
   z.onclick=z.onpointerenter=()=>lu.textContent=dit(pts[k]);r.after(z)});return d};
+// exemple à recopier : commande ou demande, avec un bouton pour la copier
+const exemple=p=>{const b=$('button','copier',T.copier);b.onclick=()=>navigator.clipboard.writeText(p.code).then(()=>{b.textContent=T.copie;setTimeout(()=>b.textContent=T.copier,1600)},()=>{b.textContent=T.nocopie});
+ return[$('pre','code',p.code),b,P(p.texte)]};
 const TYPES={
+ exemple,
  courbe:p=>[lab(p.unite),courbe(p),...legende(p)],
  symbole:p=>[$('div','symbole',typo(p.symbole)),P(p.texte)],
  texte:p=>p.paragraphes.map(x=>P(x)),
