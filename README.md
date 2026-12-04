@@ -23,10 +23,13 @@ Faits vérifiés sur des sources datées, primaires quand c'est possible, liées
 
 Points de départ utiles : sources primaires (revues, agences, annonces officielles), Nature Briefing, Quanta Magazine, Import AI. Vérifier la date de chaque information.
 
+## Médias
+Au moins deux médias par article. Comptent : la photo, et les pages `tableau`, `etapes`, `frise`, `barres`, `courbe`, `symbole` (`reperes` et `texte` ne comptent pas). Un média doit apprendre quelque chose. Chaque valeur d'un graphique vient d'une source lue, nommée dans `legende` ; ne jamais estimer ni compléter une série. Si les chiffres manquent pour une courbe, choisir un schéma en `etapes`, un `tableau` ou une `frise`. Une courbe compare une même grandeur, avec la même méthode.
+
 ## Photos
-Parfois, une ou deux par édition, quand l'image aide à comprendre. Champ `photo` de l'article : `url` (fichier image), `page` (page qui décrit l'image), `credit`, `legende`, `alt`, les trois derniers traduits en anglais. Uniquement Wikimedia Commons (domaine public, CC0, CC BY, CC BY-SA, licence nommée dans le crédit) ou NASA. Lire la page de l'image pour vérifier licence, auteur et sujet ; ne jamais deviner une adresse. Pas de photo de personne reconnaissable. Une vue d'artiste ou une illustration est annoncée comme telle. Sans image sûre, pas de photo.
+Seulement quand l'image est belle, nette et aide à comprendre : pas partout. Champ `photo` de l'article : `url` (fichier image), `page` (page qui décrit l'image), `credit`, `legende`, `alt`, les trois derniers traduits en anglais. Uniquement Wikimedia Commons (domaine public, CC0, CC BY, CC BY-SA, licence nommée dans le crédit) ou NASA. Lire la page de l'image pour vérifier licence, auteur et sujet ; ne jamais deviner une adresse. Pas de photo de personne reconnaissable. Une vue d'artiste ou une illustration est annoncée comme telle. Sans image sûre, pas de photo.
 
 ## Types de page
-`texte`, `tableau`, `etapes` (pictos : `ouvert`, `ferme`, `cle`), `frise`, `barres`, `reperes`. Choisir selon le contenu. Environ 120 mots par page.
+`texte`, `tableau`, `etapes` (pictos : `ouvert`, `ferme`, `cle`, `puce`, `goutte`, `soleil`, `loupe`, `pile`, `fusee`, `atome`, `cellule`), `frise`, `barres`, `reperes`, `courbe` (`unite`, `points` : paires `[nombre en abscisse, valeur]`, par exemple des années, `legende`), `symbole` (`symbole` : un chiffre clé ou un signe de 12 caractères au plus, `texte` qui l'explique). Choisir selon le contenu. Environ 120 mots par page ; 3 étapes au plus par page.
 
 Chaque article : `une` (résumé court), 4 à 6 pages, au moins 450 mots en français (résumé et pages, hors citation, note et sources) et au maximum environ 120 mots par page pour tenir sur un petit écran. La longueur vient de contexte, d'explications et d'exemples utiles, jamais de répétitions. Voir les éditions existantes comme modèle (ou `data/latest.json`).

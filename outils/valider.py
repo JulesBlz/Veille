@@ -13,7 +13,9 @@ if not anglais:
         if '—' in json.dumps(e,ensure_ascii=False): err.append('tiret long dans la version anglaise')
     index=json.load(open(os.path.join(dossier,'index.json'),encoding='utf-8'))
     if not any(x['date']==d.get('date') and x['resume'].get('fr') and x['resume'].get('en') for x in index): err.append('édition absente de index.json')
-REQUIS={'texte':['paragraphes'],'tableau':['lignes'],'etapes':['etapes'],'frise':['jalons'],'barres':['barres'],'reperes':['dates']}
+REQUIS={'texte':['paragraphes'],'tableau':['lignes'],'etapes':['etapes'],'frise':['jalons'],'barres':['barres'],'reperes':['dates'],'courbe':['points','unite','legende'],'symbole':['symbole','texte']}
+VISUELS={'tableau','etapes','frise','barres','courbe','symbole'}
+PICTOS={'ouvert','ferme','cle','puce','goutte','soleil','loupe','pile','fusee','atome','cellule'}
 for k in ('date','titre','chapo','articles'):
     if not d.get(k): err.append('champ manquant : '+k)
 if len(d.get('articles',[]))!=5: err.append('une édition compte 5 articles')
@@ -38,6 +40,12 @@ for a in d.get('articles',[]):
         t=p.get('type')
         if t not in REQUIS or not p.get('titre') or any(not p.get(k) for k in REQUIS.get(t,[])): err.append(f'{i} : page invalide ({t})')
     f=a.get('photo')
+    medias=bool(f)+sum(p.get('type') in VISUELS for p in a.get('pages',[]))
+    if d.get('date','')>'2026-12-04' and medias<2: err.append(f'{i} : {medias} média, 2 au minimum')
+    for p in a.get('pages',[]):
+        if p.get('type')=='etapes' and any(e.get('picto') not in PICTOS for e in p.get('etapes',[])): err.append(f'{i} : picto inconnu')
+        if p.get('type')=='courbe' and (len(p.get('points',[]))<3 or not all(len(q)==2 and all(isinstance(v,(int,float)) for v in q) for q in p.get('points',[]))): err.append(f'{i} : courbe à 3 points numériques au minimum')
+        if p.get('type')=='symbole' and len(str(p.get('symbole','')))>12: err.append(f'{i} : symbole trop long (12 signes)')
     if f:
         if any(not f.get(k) for k in ('url','page','credit','legende','alt')): err.append(f'{i} : photo incomplète')
         elif not all(f[k].startswith(HOTES) for k in ('url','page')): err.append(f'{i} : photo hors Wikimedia Commons ou NASA')

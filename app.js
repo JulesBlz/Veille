@@ -38,7 +38,7 @@ fetch('data/index.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.j
 const afficher=N=>{
 document.getElementById('date').textContent=en?jour(N.date,{day:'numeric',month:'short'}):N.date.slice(8)+'.'+N.date.slice(5,7);
 
-const typo=s=>s.replace(/'/g,'’').replace(/« /g,'«\u00a0').replace(/ »/g,'\u00a0»').replace(/(\d) (?=\d{3}|%|€|km|kg|h\b|milliards|billion|million)/g,'$1\u00a0').replace(/ ([?!;])/g,' $1').replace(/ :/g,' :');
+const typo=s=>s.replace(/(\p{L})-(?=\p{L})/gu,'$1-\u2060').replace(/'/g,'’').replace(/« /g,'«\u00a0').replace(/ »/g,'\u00a0»').replace(/(\d) (?=\d{3}|%|€|km|kg|h\b|milliards|billion|million)/g,'$1\u00a0').replace(/ ([?!;])/g,' $1').replace(/ :/g,' :');
 const P=(t,c)=>$('p',c||'',typo(t)),lab=t=>P(t,'s'),H3=t=>$('h3','',typo(t));
 const fil=document.getElementById('fil');
 const page=(c,...k)=>$('section','page '+c,...k);
@@ -47,6 +47,14 @@ const R='#d7261e';
 const rc=(x,y,w,h,f)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(f||'currentColor')+'"/>';
 const anse=d=>'<path d="'+d+'" fill="none" stroke="currentColor" stroke-width="5"/>';
 const AP={ouvert:anse('M18 28V9h20v9')+rc(10,25,36,25)+rc(25,34,6,6,R),ferme:anse('M18 28V9h20v19')+rc(10,25,36,25)+rc(25,34,6,6,R),
+ puce:rc(15,15,26,26)+[19,27,35].map(v=>rc(v,6,3,7)+rc(v,43,3,7)+rc(6,v,7,3)+rc(43,v,7,3)).join('')+rc(24,24,8,8,R),
+ goutte:'<path d="M28 5C28 5 12 25 12 36a16 15 0 0 0 32 0C44 25 28 5 28 5z" fill="currentColor"/>'+rc(25,34,6,6,R),
+ soleil:rc(18,18,20,20)+rc(25,4,6,9)+rc(25,43,6,9)+rc(4,25,9,6)+rc(43,25,9,6)+rc(25,25,6,6,R),
+ loupe:'<circle cx="23" cy="23" r="14" fill="none" stroke="currentColor" stroke-width="7"/><path d="M33 33l16 16" stroke="'+R+'" stroke-width="7"/>',
+ pile:rc(6,18,40,22)+rc(46,24,5,10)+rc(11,23,12,12,R),
+ fusee:'<path d="M28 3c9 8 11 19 9 34H19C17 22 19 11 28 3z" fill="currentColor"/><path d="M19 27L9 43h10zM37 27l10 16H37z" fill="currentColor"/>'+rc(24,41,8,11,R)+rc(25,18,6,6,'#fff'),
+ atome:rc(21,21,14,14,R)+rc(24,3,8,8)+rc(5,40,8,8)+rc(43,40,8,8),
+ cellule:'<circle cx="28" cy="28" r="21" fill="none" stroke="currentColor" stroke-width="6"/>'+rc(23,23,11,11,R),
  cle:rc(4,18,20,20)+rc(10,24,8,8,'#fff')+rc(24,25,28,6)+rc(38,31,5,9,R)+rc(47,31,5,7,R),pouce:rc(6,25,9,25)+'<path d="M19 25h5l8-19h7v15h13l-5 29H19z" fill="currentColor"/>'};
 const picto=(nom,taille,delai)=>{const s=$('span','picto');if(delai!==undefined)s.style.setProperty('--d',delai+'s');s.innerHTML='<svg width="'+taille+'" height="'+taille+'" viewBox="0 0 56 56" aria-hidden="true">'+AP[nom]+'</svg>';return s};
 const ligne=l=>$('div','ligne',$('div','',$('b','',l.nom),lab(l.role)),$('span','s etat'+(l.marque?' oui':''),$('i'),l.etat));
@@ -54,7 +62,17 @@ const etape=(e,i)=>$('div','etape',AP[e.picto]?picto(e.picto,52,.25+i*.35):$('sp
 const jalon=(j,fin)=>{const e=$('div',j.ici?'ici':'',$('i'),$('b','',j.date),$('span','s',typo(j.texte)));e.style.top='calc((100% - 16px) * '+j.mois/fin+')';e.style.setProperty('--d',(.3+j.mois/fin*1.3)+'s');return e};
 const barre=(b,m)=>{const x=$('i'),y=$('i');x.style.width=b.min/m*100+'%';y.style.width=(b.max-b.min)/m*100+'%';return $('div','barre'+(b.ici?' ici':''),lab(b.label),$('div','chiffre',b.min===b.max?nombre(b.min):nombre(b.min)+T.a+nombre(b.max)),$('div','piste',x,y))};
 const legende=p=>p.legende?[lab(p.legende)]:[];
+// courbe : les abscisses sont des nombres, l'espacement suit donc le temps réel
+const courbe=p=>{const pts=p.points,xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]),x0=Math.min(...xs),x1=Math.max(...xs),bas=Math.min(0,...ys),haut=Math.max(...ys);
+ const X=x=>24+(x-x0)/((x1-x0)||1)*252,Y=y=>168-(y-bas)/((haut-bas)||1)*136,tous=pts.length<=6,montre=k=>tous||k===0||k===pts.length-1||ys[k]===haut;
+ const ecrit=(x,y,t,c)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" class="'+c+'">'+t+'</text>';
+ const d=$('div','courbe');
+ d.innerHTML='<svg viewBox="0 0 300 196" role="img"><path class="base" d="M12 '+Y(0)+'H288"/><path class="trace" pathLength="1" d="M'+pts.map(q=>X(q[0])+' '+Y(q[1])).join('L')+'"/>'
+  +pts.map((q,k)=>'<rect x="'+(X(q[0])-3.5)+'" y="'+(Y(q[1])-3.5)+'" width="7" height="7"'+(k===pts.length-1?' class="fin"':'')+'/>'+(montre(k)?ecrit(X(q[0]),Y(q[1])-10,nombre(q[1]),'v')+ecrit(X(q[0]),188,Number(q[0]),'a'):'')).join('')+'</svg>';
+ d.firstChild.setAttribute('aria-label',pts.map(q=>q[0]+T.mot+nombre(q[1])+' '+p.unite).join(', '));return d};
 const TYPES={
+ courbe:p=>[lab(p.unite),courbe(p),...legende(p)],
+ symbole:p=>[$('div','symbole',typo(p.symbole)),P(p.texte)],
  texte:p=>p.paragraphes.map(x=>P(x)),
  tableau:p=>[...p.lignes.map(ligne),...legende(p)],
  etapes:p=>p.etapes.map(etape),
