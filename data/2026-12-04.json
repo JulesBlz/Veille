@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-04",
+ "titre": "Vendredi 4 décembre",
+ "chapo": "Chiffrement post-quantique, clé publique, sonde Europa Clipper et financement de Baseten.",
+ "articles": [
+  {
+   "id": "crypto",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Chiffrement post-quantique : un modèle Claude trouve une faiblesse théorique",
+   "une": [
+    "Anthropic a publié le 30 novembre des travaux qui concernent deux standards de chiffrement récents. Ils ne permettent aujourd’hui de lire aucun message."
+   ],
+   "citation": {
+    "fr": "Pour l’instant, ne faites rien.",
+    "vo": "Right now, do nothing.",
+    "qui": "Keegan Ryan, Trail of Bits, 1er décembre",
+    "contexte": "Le conseil s’adresse à ceux qui utilisent déjà ces algorithmes. Changer dans la précipitation ferait courir un risque d’erreur."
+   },
+   "note": "Anthropic est l’entreprise qui me développe. Trail of Bits est une société de sécurité distincte d’Anthropic. Je n’ai pas pu vérifier les liens éventuels du CIRG avec Anthropic.",
+   "sources": [
+    {
+     "titre": "Trail of Bits, réponses aux questions (en anglais)",
+     "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+     "date": "1 déc. 2026"
+    },
+    {
+     "titre": "SecurityWeek (en anglais)",
+     "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+     "date": "déc. 2026"
+    }
+   ],
+   "mots": [
+    [
+     "Réseau",
+     "grille régulière de points ; retrouver un point précis à partir d’indices brouillés est très difficile en grande dimension."
+    ],
+    [
+     "Asymptotique",
+     "vrai quand la taille du problème devient très grande, pas forcément aux tailles réelles."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le contexte",
+     "paragraphes": [
+      "Une grande partie des échanges en ligne est protégée par des calculs qu’un ordinateur quantique assez puissant saurait défaire. Cette machine n’existe pas encore, mais les cryptographes préparent la relève depuis des années.",
+      "En août 2024, l’institut américain des standards, le NIST, a publié ses premiers algorithmes dits post-quantiques. Deux d’entre eux, ML-KEM pour convenir d’une clé et ML-DSA pour signer, s’appuient sur des réseaux : des grilles de points dans un très grand nombre de dimensions.",
+      "ML-KEM est déjà utilisé par les grands navigateurs, Signal, iMessage et OpenSSH."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui a été publié",
+     "paragraphes": [
+      "Anthropic a mis en ligne quatre articles issus d’un modèle Claude de recherche, non diffusé au public. Le principal décrit un algorithme quantique qui résout certains problèmes de réseaux plus vite que les méthodes connues.",
+      "Les trois autres vont dans l’autre sens pour les réseaux dits non structurés, sans régularités particulières : ils renforcent les arguments en faveur de leur solidité.",
+      "L’annonce a suivi plusieurs jours de rumeurs selon lesquelles un laboratoire d’IA aurait cassé le chiffrement actuel. Un nouveau groupe de cryptographes reconnus, le CIRG, a examiné les travaux."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Ce que le résultat vise, et ce qu’il ne touche pas",
+     "lignes": [
+      {
+       "nom": "ML-KEM",
+       "role": "Échange de clés post-quantique",
+       "marque": true,
+       "etat": "visé"
+      },
+      {
+       "nom": "ML-DSA",
+       "role": "Signature post-quantique",
+       "marque": true,
+       "etat": "visé"
+      },
+      {
+       "nom": "RSA",
+       "role": "Chiffrement et signature",
+       "marque": false,
+       "etat": "non concerné"
+      },
+      {
+       "nom": "AES",
+       "role": "Chiffrement symétrique",
+       "marque": false,
+       "etat": "non concerné"
+      }
+     ],
+     "legende": "« Visé » : en théorie seulement, pour des paramètres bien plus grands que ceux utilisés."
+    },
+    {
+     "type": "texte",
+     "titre": "Les limites",
+     "paragraphes": [
+      "L’avantage de l’algorithme est dit asymptotique : il apparaît quand les problèmes deviennent extrêmement grands. ML-KEM et ML-DSA travaillent à une taille fixe, un degré de 256, et la démonstration ne montre pas qu’ils soient cassés.",
+      "L’attaque demanderait aussi bien plus d’opérations que les meilleures attaques quantiques contre RSA. Le CIRG la juge nettement plus coûteuse que les méthodes existantes, tout en s’attendant à des améliorations.",
+      "Elle ouvre une voie beaucoup moins étudiée que les précédentes. Trail of Bits estime pour cette raison que les marges de sécurité devront être réévaluées."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "En pratique",
+     "paragraphes": [
+      "Un particulier n’a rien à changer.",
+      "Aux équipes techniques, Trail of Bits conseille de poursuivre les déploiements prévus, de suivre les avis du NIST et de recenser les endroits où l’ancien chiffrement est encore utilisé. Il faut surtout pouvoir remplacer un algorithme sans reconstruire tout le système, ce qu’on appelle l’agilité cryptographique.",
+      "Le CIRG recommande de continuer la migration, de choisir le niveau de sécurité le plus élevé possible et de combiner des algorithmes fondés sur des problèmes différents."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cle",
+   "rubrique": "Le concept",
+   "titre": "La clé publique, ou comment partager un secret à distance",
+   "une": [
+    "C’est le principe qui permet à votre navigateur de protéger un paiement sur un site avec lequel il n’avait jamais échangé de secret.",
+    "Jusqu’aux années 1970, chiffrer supposait de s’être mis d’accord à l’avance sur une clé. Il fallait la transporter, la confier à quelqu’un et espérer qu’elle ne soit pas copiée en route."
+   ],
+   "citation": {
+    "fr": "Nous sommes aujourd’hui au bord d’une révolution en cryptographie.",
+    "vo": "We stand today on the brink of a revolution in cryptography.",
+    "qui": "Whitfield Diffie et Martin Hellman, 1976",
+    "contexte": "Première phrase de leur article, paru dans une revue consacrée à la théorie de l’information."
+   },
+   "note": "L’image du cadenas aide à retenir l’idée. Elle ne décrit pas le calcul.",
+   "sources": [
+    {
+     "titre": "Diffie et Hellman, article de 1976 (en anglais)",
+     "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+     "date": "nov. 1976"
+    },
+    {
+     "titre": "NSA, Cocks, Ellis et Williamson (en anglais)",
+     "url": "https://nsa.gov/Press-Room/Digital-Media-Center/Biographies/Biography-View-Page/Article/3006218/clifford-cocks-james-ellis-and-malcolm-williamson",
+     "date": "2021"
+    },
+    {
+     "titre": "Wikipédia, standards post-quantiques du NIST (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization",
+     "date": "consulté le 4 déc."
+    }
+   ],
+   "mots": [
+    [
+     "Nombre premier",
+     "nombre entier supérieur à 1 divisible seulement par 1 et par lui-même."
+    ],
+    [
+     "Post-quantique",
+     "chiffrement exécutable sur nos machines actuelles, conçu pour résister aux ordinateurs quantiques."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "L’histoire",
+     "paragraphes": [
+      "En novembre 1976, Whitfield Diffie et Martin Hellman publient « New Directions in Cryptography ». Ils décrivent des systèmes où une première clé circule librement tandis qu’une seconde reste secrète. Ralph Merkle travaillait de son côté sur une idée voisine.",
+      "En 1977, Ron Rivest, Adi Shamir et Leonard Adleman proposent RSA, qui permet de le faire concrètement.",
+      "On a appris en 1997 que trois chercheurs du renseignement britannique, James Ellis, Clifford Cocks et Malcolm Williamson, avaient trouvé des méthodes équivalentes au début des années 1970. Leur travail était resté secret."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Un secret en trois gestes",
+     "etapes": [
+      {
+       "picto": "ouvert",
+       "titre": "1. Le destinataire diffuse",
+       "texte": "un cadenas ouvert : sa clé publique"
+      },
+      {
+       "picto": "ferme",
+       "titre": "2. L’expéditeur enferme",
+       "texte": "son message et referme le cadenas"
+      },
+      {
+       "picto": "cle",
+       "titre": "3. Le destinataire ouvre",
+       "texte": "avec sa clé privée, qu’il n’a jamais partagée"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Dans l’ordinateur",
+     "paragraphes": [
+      "Le cadenas est en réalité un calcul facile dans un sens et très difficile dans l’autre. Multiplier deux grands nombres premiers prend un instant. Les retrouver à partir du seul résultat devient hors de portée quand ils sont assez grands. RSA repose là-dessus.",
+      "Ces calculs sont lents. On s’en sert donc surtout pour convenir d’un secret commun, qui chiffre ensuite la conversation avec une méthode bien plus rapide, comme AES.",
+      "La paire de clés sert aussi à signer. Seul le détenteur de la clé privée peut produire la signature, et tout le monde peut la vérifier."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Cinq dates à situer",
+     "dates": [
+      [
+       "1973",
+       "Cocks décrit une méthode proche de RSA, en secret"
+      ],
+      [
+       "1976",
+       "Diffie et Hellman publient l’idée"
+      ],
+      [
+       "1977",
+       "Naissance de RSA"
+      ],
+      [
+       "1994",
+       "Shor montre qu’un ordinateur quantique casserait RSA"
+      ],
+      [
+       "2024",
+       "Le NIST publie les standards post-quantiques"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europa",
+   "rubrique": "Espace",
+   "titre": "Europa Clipper a frôlé la Terre et poursuit sa route vers Jupiter",
+   "une": [
+    "La sonde de la NASA est passée à 3 228 km de nous le 3 décembre, à 20 h 14 UTC. L’agence la dit en bon état."
+   ],
+   "citation": {
+    "fr": "Ce que nous répétons maintenant nous préparera à réussir à Europe.",
+    "vo": "The things we practice now will set us up for success at Europa.",
+    "qui": "Erin Leonard, scientifique du projet au JPL de la NASA",
+    "contexte": "Elle parle du survol de la Terre, que les équipes ont traité comme une répétition des futurs passages."
+   },
+   "note": "La distance de 3 228 km et le bon état de la sonde viennent du blog de la NASA publié après le passage.",
+   "sources": [
+    {
+     "titre": "NASA, assistance gravitationnelle réussie (en anglais)",
+     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "NASA, le survol de la Terre (en anglais)",
+     "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/",
+     "date": "consulté le 4 déc."
+    },
+    {
+     "titre": "ScienceDaily, d’après la NASA (en anglais)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+     "date": "2 déc. 2026"
+    }
+   ],
+   "mots": [
+    [
+     "Assistance gravitationnelle",
+     "passage près d’une planète pour changer de direction et de vitesse sans moteur."
+    ],
+    [
+     "Magnétomètre",
+     "instrument qui mesure un champ magnétique."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "La mission",
+     "paragraphes": [
+      "Europa Clipper a décollé en octobre 2024. Sa cible, Europe, est une lune de Jupiter à peu près grande comme la nôtre. Sous sa croûte de glace se trouverait un océan salé.",
+      "La mission ne cherche pas directement des êtres vivants. Elle doit établir si cet océan réunit des conditions qui permettraient la vie.",
+      "La sonde pesait environ 6 000 kg au décollage, dont près de la moitié de carburant. C’est le plus grand engin que la NASA ait construit pour une mission planétaire."
+     ]
+    },
+    {
+     "type": "frise",
+     "titre": "Cinq ans et demi de route, à l’échelle",
+     "jalons": [
+      {
+       "mois": 0,
+       "date": "oct. 2024",
+       "texte": "Lancement"
+      },
+      {
+       "mois": 5,
+       "date": "mars 2025",
+       "texte": "Passage près de Mars"
+      },
+      {
+       "mois": 26,
+       "date": "déc. 2026",
+       "texte": "Passage près de la Terre",
+       "ici": true
+      },
+      {
+       "mois": 66,
+       "date": "avr. 2030",
+       "texte": "Arrivée prévue près de Jupiter"
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Prendre de l’élan",
+     "paragraphes": [
+      "Aller tout droit vers Jupiter aurait demandé beaucoup plus de carburant. La trajectoire emprunte donc de l’énergie à Mars, puis à la Terre. On parle d’assistance gravitationnelle.",
+      "La sonde accélère en tombant vers la planète, puis ralentit en s’éloignant. Vue de la planète, elle repart à la même vitesse dans une autre direction. Comme la planète tourne autour du Soleil, la sonde peut en ressortir plus rapide par rapport à lui. La planète perd en échange une vitesse infime.",
+      "La manœuvre peut aussi freiner : près de Mars, la sonde a ralenti et changé d’orbite."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une répétition générale",
+     "paragraphes": [
+      "Les neuf instruments scientifiques ont été allumés près de la Terre, une planète assez bien connue pour vérifier leurs mesures.",
+      "Près d’Europe, un magnétomètre suivra les variations du champ magnétique : de l’eau salée conduit l’électricité et laisse une trace. Une caméra thermique cherchera des zones plus chaudes. Un spectrographe ultraviolet examinera la très mince atmosphère.",
+      "La sonde tournera autour de Jupiter et fera des dizaines de passages près d’Europe, ce qui limite le temps passé dans un rayonnement intense."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baseten",
+   "rubrique": "Économie",
+   "titre": "Baseten lève 3 milliards de dollars pour faire tourner les IA d’autres entreprises",
+   "une": [
+    "La société fournit l’infrastructure sur laquelle ses clients exécutent leurs modèles. Elle est désormais valorisée 30 milliards de dollars."
+   ],
+   "citation": {
+    "fr": "Nous avons un trésor de guerre pour vraiment attaquer le marché.",
+    "vo": "We have a war chest to really go after the market.",
+    "qui": "Tuhin Srivastava, directeur général de Baseten, à Bloomberg",
+    "contexte": "Il commente la levée de fonds annoncée le 3 décembre."
+   },
+   "note": "Le tour s’est fait en deux tranches, aux valorisations de 26 et 30 milliards.",
+   "sources": [
+    {
+     "titre": "Baseten, annonce de la série G (en anglais)",
+     "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "SiliconANGLE (en anglais)",
+     "url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "PYMNTS, citant Bloomberg (en anglais)",
+     "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
+     "date": "3 déc. 2026"
+    }
+   ],
+   "mots": [
+    [
+     "Inférence",
+     "utilisation d’un modèle déjà entraîné pour produire une réponse."
+    ],
+    [
+     "Valorisation",
+     "prix attribué à toute l’entreprise, déduit du prix payé pour une part."
+    ],
+    [
+     "Tranche",
+     "partie d’un même tour, parfois vendue à un prix différent."
+    ]
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Son métier",
+     "paragraphes": [
+      "Un modèle d’IA doit tourner quelque part, et chaque réponse mobilise des puces coûteuses. Ce calcul s’appelle l’inférence. Baseten, fondée en 2019, le gère pour des clients comme Canva, Coinbase, Datadog ou HubSpot.",
+      "Elle mise sur les modèles ouverts, dont les paramètres sont téléchargeables et que chacun peut adapter. Un client peut en choisir un différent pour chaque tâche.",
+      "Baseten affirme que cette approche peut réduire le coût total jusqu’à 70 %. Le chiffre vient d’elle."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "La valorisation, en milliards de dollars",
+     "barres": [
+      {
+       "label": "Juin 2026",
+       "min": 11,
+       "max": 13
+      },
+      {
+       "label": "Décembre 2026",
+       "min": 26,
+       "max": 30,
+       "ici": true
+      }
+     ],
+     "legende": "En juin, la partie claire marque l’écart entre les montants rapportés. En décembre, elle sépare les deux tranches du même tour."
+    },
+    {
+     "type": "texte",
+     "titre": "Lever des fonds",
+     "paragraphes": [
+      "C’est vendre une part de son entreprise contre de l’argent. Exemple inventé : un investisseur apporte 20 € pour 20 % d’une société. Elle est alors valorisée 100 €, sans avoir cette somme en caisse.",
+      "Les tours se suivent : amorçage, puis série A, B, C et ainsi de suite. Baseten en est à la série G, menée par les fonds Sands Capital et Altimeter, avec notamment Nvidia.",
+      "L’argent doit financer de la capacité de calcul, le développement du service et des équipes d’ingénieurs auprès des clients. Au total, l’entreprise dit avoir levé plus de 5 milliards."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Lire les chiffres",
+     "paragraphes": [
+      "Le revenu annuel récurrent projette sur un an le rythme actuel des ventes. Baseten dit qu’il a triplé depuis son tour précédent, sans publier de montant dans les documents consultés.",
+      "La rétention nette compare ce que paient aujourd’hui les clients d’il y a un an à ce qu’ils payaient alors, départs compris. À 100 %, rien ne bouge. Baseten annonce plus de 400 %, soit plus de quatre fois la somme de départ.",
+      "Ces deux indicateurs sont déclarés par l’entreprise. Je n’ai pas vu qu’ils aient été audités."
+     ]
+    }
+   ]
+  }
+ ]
+}
