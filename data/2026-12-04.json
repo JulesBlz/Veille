@@ -1,0 +1,556 @@
+{
+ "date": "2026-12-04",
+ "titre": "Vendredi 4 décembre",
+ "chapo": "IA et risque cardiaque, la parallaxe et Gaia, un El Niño record, les tardigrades et 140,8 millions d’euros pour CatalYm.",
+ "articles": [
+  {
+   "id": "coeur",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Une IA pour repérer un risque cardiaque invisible à l’œil",
+   "une": [
+    "En Angleterre, l’institut NICE a recommandé le 2 décembre CaRi-Heart, un logiciel qui cherche des signes d’inflammation autour des artères du cœur."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un scanner rassurant, parfois à tort",
+     "paragraphes": [
+      "Après une douleur à la poitrine, on peut passer un coroscanner : un examen aux rayons X qui montre les artères nourrissant le cœur. Environ 300 000 personnes le passent chaque année en Angleterre, selon l’hôpital universitaire d’Oxford.",
+      "Dans environ 80 % des cas, aucun rétrécissement important n’apparaît. Les chercheurs soulignent pourtant que beaucoup de ces patients rassurés auront plus tard une crise cardiaque."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Lire la graisse autour des artères",
+     "paragraphes": [
+      "Une artère peut être enflammée sans être bouchée. L’inflammation, une réaction de défense qui abîme les tissus quand elle dure, ne se voit pas à l’œil sur le scanner.",
+      "Elle modifie la graisse qui entoure l’artère. CaRi-Heart analyse ces changements sur les images déjà prises, sans examen en plus.",
+      "L’outil vient de quinze ans de travaux à Oxford. Il est commercialisé par Caristo Diagnostics, une entreprise issue de l’université."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’a montré une grande étude",
+     "paragraphes": [
+      "Une étude parue en 2024 dans The Lancet a porté sur 40 091 patients de huit hôpitaux britanniques, suivis pendant une durée médiane de 2,7 ans. Parmi eux, 81 % n’avaient pas d’artère obstruée.",
+      "Ce groupe a pourtant concentré environ les deux tiers des accidents cardiaques graves.",
+      "Quand les trois artères principales se situaient dans le quart le plus enflammé, le risque de mort cardiaque était environ 30 fois plus élevé que dans le quart le moins enflammé."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui change",
+     "paragraphes": [
+      "Les personnes sans artère obstruée ne reçoivent pas d’office un traitement préventif intensif. Un résultat à haut risque peut conduire à les traiter, par exemple avec des statines.",
+      "Un essai pilote du système de santé anglais réunit plus de 1 600 personnes. Environ la moitié ont reçu une première prescription de statine ou une dose plus forte après la révision de leur risque."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Bénéfice espéré pour 5 000 scanners",
+     "lignes": [
+      {
+       "nom": "129",
+       "role": "morts cardiaques évitées",
+       "marque": true,
+       "etat": "modèle"
+      },
+      {
+       "nom": "96",
+       "role": "crises cardiaques évitées",
+       "marque": true,
+       "etat": "modèle"
+      },
+      {
+       "nom": "22",
+       "role": "attaques cérébrales évitées",
+       "marque": true,
+       "etat": "modèle"
+      },
+      {
+       "nom": "68",
+       "role": "insuffisances cardiaques évitées",
+       "marque": true,
+       "etat": "modèle"
+      }
+     ],
+     "legende": "Projections de l’équipe d’Oxford sur la vie des patients, pas des résultats observés."
+    },
+    {
+     "type": "texte",
+     "titre": "Les limites",
+     "paragraphes": [
+      "Pour les patients qui ont déjà une artère obstruée, le NICE juge qu’il manque des preuves. Elles seront recueillies pendant trois ans avant un nouvel examen.",
+      "Un risque élevé n’annonce pas à coup sûr une crise. Il aide le médecin à décider qui traiter et comment."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Coroscanner",
+     "scanner des artères du cœur."
+    ],
+    [
+     "NICE",
+     "institut public qui évalue quels soins le système de santé anglais doit proposer."
+    ],
+    [
+     "Statine",
+     "médicament qui fait baisser le cholestérol."
+    ],
+    [
+     "Durée médiane",
+     "la moitié des patients ont été suivis moins longtemps, l’autre moitié plus."
+    ]
+   ],
+   "note": "Les bénéfices annoncés viennent d’un modèle de l’équipe d’Oxford ; l’outil a été développé sous la direction du professeur Antoniades et l’entreprise qui le vend est issue de la même université. Les chiffres de l’étude du Lancet viennent d’un résumé de l’American College of Cardiology : je n’ai pas lu l’article complet ni ses déclarations d’intérêts. Je n’ai pas lu la recommandation du NICE elle-même, seulement l’annonce de l’hôpital d’Oxford.",
+   "sources": [
+    {
+     "titre": "Oxford University Hospitals, annonce (en anglais)",
+     "url": "https://www.ouh.nhs.uk/news/articles/2516/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "American College of Cardiology, résumé de l’étude du Lancet (en anglais)",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2024/06/20/13/55/inflammation-risk-and-cardiovascular",
+     "date": "20 juin 2024"
+    }
+   ]
+  },
+  {
+   "id": "parallaxe",
+   "rubrique": "Le concept",
+   "titre": "La parallaxe, ou comment mesurer la distance d’une étoile",
+   "une": [
+    "Le télescope européen Gaia a livré le 2 décembre un nouveau catalogue du ciel. Il repose en partie sur une idée que l’on peut tester avec son pouce."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2013/03/STScI-01EVVCQZS2MM8CB44JW05F23XF.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+    "page": "https://science.nasa.gov/asset/hubble/stellar-parallax/",
+    "credit": "NASA, ESA, A. Feild (STScI)",
+    "legende": "Illustration : vue de deux côtés de l’orbite terrestre, une étoile proche semble se déplacer.",
+    "alt": "Schéma de la parallaxe d’une étoile vue depuis l’orbite de la Terre"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "L’expérience du pouce",
+     "paragraphes": [
+      "Tendez le bras, levez le pouce et regardez-le avec un œil, puis avec l’autre. Il semble sauter devant le décor. Ce décalage apparent est la parallaxe.",
+      "Plus l’objet est loin, plus le saut est petit. Avec l’écart entre les deux points de vue et l’angle du décalage, un peu de géométrie donne la distance. Les géomètres utilisent le même principe."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Des yeux grands comme une orbite",
+     "paragraphes": [
+      "Les étoiles sont si lointaines que nos deux yeux ne suffisent pas. On observe donc une étoile à six mois d’intervalle, de deux côtés opposés de l’orbite autour du Soleil, séparés d’environ 300 millions de kilomètres.",
+      "Même ainsi, les étoiles les plus proches se décalent de moins d’une seconde d’arc, un angle égal à un 3 600e de degré."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "De Bessel à Gaia",
+     "dates": [
+      [
+       "1838",
+       "Bessel mesure la parallaxe de 61 Cygni et la situe à environ 10 années-lumière"
+      ],
+      [
+       "2014",
+       "Gaia commence à recueillir ses mesures depuis l’espace"
+      ],
+      [
+       "2020",
+       "Fin de la période couverte par le nouveau catalogue : 66 mois"
+      ],
+      [
+       "2026",
+       "Publication du quatrième catalogue, le 2 décembre"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La précision de Gaia",
+     "paragraphes": [
+      "Gaia accompagnait la Terre autour du Soleil, à 1,5 million de kilomètres de nous. Le nouveau catalogue donne la parallaxe d’environ 1,86 milliard d’objets.",
+      "Pour les objets assez brillants, l’incertitude typique est d’environ 0,01 milliseconde d’arc. C’est à peu près un cheveu vu à 1 000 kilomètres, d’après mon calcul. Pour les plus faibles, elle monte vers 0,4."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Trouver ce qui ne brille pas",
+     "paragraphes": [
+      "En suivant la position d’une étoile au fil des années, on voit aussi si elle oscille. La gravité d’un compagnon invisible peut en être la cause.",
+      "L’agence spatiale européenne annonce ainsi 23 nouveaux trous noirs dits dormants, qui n’avalent pas de matière de façon visible. Elle signale aussi environ 9 600 candidates planètes, en grande partie à confirmer."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Le trou noir connu le plus proche, en années-lumière",
+     "barres": [
+      {
+       "label": "Ancien record, Gaia BH1",
+       "min": 1560,
+       "max": 1560
+      },
+      {
+       "label": "Nouveau, annoncé avec Gaia",
+       "min": 650,
+       "max": 650,
+       "ici": true
+      }
+     ],
+     "legende": "Distances approximatives. La barre la plus courte est la plus proche."
+    }
+   ],
+   "mots": [
+    [
+     "Année-lumière",
+     "distance parcourue par la lumière en un an, près de 9 500 milliards de kilomètres."
+    ],
+    [
+     "Milliseconde d’arc",
+     "millième de seconde d’arc."
+    ],
+    [
+     "Trou noir",
+     "objet si compact que la lumière ne peut pas s’en échapper."
+    ]
+   ],
+   "note": "Les chiffres sur les trous noirs et les planètes viennent d’un article d’EarthSky résumant l’annonce de l’agence spatiale européenne : je n’ai pas pu ouvrir le communiqué original. Les incertitudes de mesure viennent d’une prépublication de l’équipe Gaia, pas encore relue par une revue. La comparaison avec un cheveu est mon calcul approximatif.",
+   "sources": [
+    {
+     "titre": "ESA, comment Gaia étudie la Voie lactée (en anglais)",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/How_does_Gaia_study_the_Milky_Way",
+     "date": "15 août 2025"
+    },
+    {
+     "titre": "ESA Cosmos, contenu du catalogue DR4 (en anglais)",
+     "url": "https://www.cosmos.esa.int/web/gaia/dr4",
+     "date": "consulté le 4 déc. 2026"
+    },
+    {
+     "titre": "arXiv, les mesures de position de Gaia DR4 (en anglais)",
+     "url": "https://arxiv.org/abs/2612.03167",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "ESA Cosmos, à quelle distance sont les étoiles (en anglais)",
+     "url": "https://www.cosmos.esa.int/web/gaia/dr3-how-far-away-are-the-stars",
+     "date": "consulté le 4 déc. 2026"
+    },
+    {
+     "titre": "EarthSky, la publication des données (en anglais)",
+     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "MacTutor, biographie de Bessel (en anglais)",
+     "url": "https://mathshistory.st-andrews.ac.uk/BEA/bessel_bea.pdf",
+     "date": "consulté le 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "elnino",
+   "rubrique": "Climat",
+   "titre": "El Niño : un épisode record attendu au moins jusqu’en mars 2027",
+   "une": [
+    "Selon l’Organisation météorologique mondiale, l’épisode en cours est le plus fort depuis le début des relevés modernes, en 1950."
+   ],
+   "citation": {
+    "fr": "El Niño de 2026-2027 s’est détaché du reste du peloton.",
+    "vo": "The 2026/2027 El Niño has broken away from the rest of the pack.",
+    "qui": "Celeste Saulo, secrétaire générale de l’Organisation météorologique mondiale",
+    "contexte": "Elle situe cet épisode par rapport aux précédents."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Qu’est-ce qu’El Niño ?",
+     "paragraphes": [
+      "D’ordinaire, des vents réguliers, les alizés, soufflent d’est en ouest sur le Pacifique tropical. Quand ils faiblissent, l’eau chaude glisse vers le centre et l’est de l’océan.",
+      "La chaleur et l’humidité qui montent dans l’atmosphère changent alors les pluies, sur place et très loin. Ce phénomène naturel revient tous les deux à sept ans environ. La phase inverse, plus froide, s’appelle La Niña."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi celui-ci frappe",
+     "paragraphes": [
+      "Pour mesurer sa force, on regarde de combien la surface de la mer dépasse la normale dans le centre et l’est du Pacifique équatorial.",
+      "L’organisation prévoit en moyenne 3,6 °C de trop entre décembre et février, un record, avec environ 3,8 °C en janvier. Sous la surface, certaines zones dépassent la normale de plus de 8 °C.",
+      "La probabilité qu’El Niño se maintienne jusqu’en mars 2027 est proche de 100 %."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Pluies attendues",
+     "lignes": [
+      {
+       "nom": "Afrique de l’Est",
+       "role": "Risque de crues par endroits",
+       "marque": true,
+       "etat": "plus"
+      },
+      {
+       "nom": "Sud-est sud-américain",
+       "role": "Au-dessus de la normale",
+       "marque": true,
+       "etat": "plus"
+      },
+      {
+       "nom": "Amazonie",
+       "role": "Et nord de l’Amérique du Sud",
+       "marque": false,
+       "etat": "moins"
+      },
+      {
+       "nom": "Afrique australe",
+       "role": "Plus sec par endroits",
+       "marque": false,
+       "etat": "moins"
+      },
+      {
+       "nom": "Asie du Sud-Est",
+       "role": "Et Pacifique : risque d’incendies",
+       "marque": false,
+       "etat": "moins"
+      }
+     ],
+     "legende": "De décembre à février : tendances probables, pas des prévisions locales."
+    },
+    {
+     "type": "texte",
+     "titre": "Les conséquences",
+     "paragraphes": [
+      "Plusieurs pays ont déjà déclaré l’urgence ou l’état de catastrophe : le Pérou et l’Équateur à cause des inondations, le Salvador, le Honduras, la Colombie, le Panama et les Fidji à cause de la sécheresse.",
+      "Selon une estimation préliminaire de l’Organisation pour l’alimentation et l’agriculture et du Programme alimentaire mondial, 49 millions de personnes de plus pourraient connaître une insécurité alimentaire aiguë d’ici fin 2027."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Et le réchauffement ?",
+     "paragraphes": [
+      "El Niño s’ajoute au réchauffement causé par les humains. Il tend à élever la température mondiale, surtout l’année qui suit son apparition. L’année 2026 est en voie d’être l’une des plus chaudes mesurées.",
+      "Selon l’organisation, rien ne prouve que le changement climatique rende El Niño plus fréquent ou plus intense. Un océan et un air plus chauds peuvent en revanche aggraver ses effets."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Alizés",
+     "vents réguliers des régions tropicales."
+    ],
+    [
+     "Normale",
+     "valeur habituelle à la même période, calculée sur de nombreuses années."
+    ],
+    [
+     "Insécurité alimentaire aiguë",
+     "manque de nourriture assez grave pour menacer la vie ou les moyens de vivre."
+    ]
+   ],
+   "note": "Les températures, les pluies et les conséquences sont des prévisions et des estimations, qui peuvent évoluer. La page du communiqué affiche deux dates voisines, le 2 et le 3 décembre.",
+   "sources": [
+    {
+     "titre": "Organisation météorologique mondiale, communiqué (en anglais)",
+     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "Organisation météorologique mondiale, El Niño et La Niña (en anglais)",
+     "url": "https://wmo.int/topics/el-nino-la-nina-phenomena",
+     "date": "consulté le 4 déc. 2026"
+    },
+    {
+     "titre": "NOAA, comprendre El Niño (en anglais)",
+     "url": "https://www.noaa.gov/understanding-el-nino",
+     "date": "consulté le 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "tardigrade",
+   "rubrique": "Biologie",
+   "titre": "Tardigrades : des cellules déjà prêtes à se dessécher",
+   "une": [
+    "Une étude parue le 2 décembre dans Nature propose une explication à la résistance de ces minuscules animaux : une partie de leur protection est en place avant la sécheresse."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un animal très résistant",
+     "paragraphes": [
+      "Les tardigrades sont de minuscules animaux. Ils peuvent perdre presque toute leur eau sans mourir, puis redevenir actifs quand elle revient. La plupart des êtres vivants n’y survivent pas.",
+      "Desséchés, ils supportent aussi des températures extrêmes, de fortes doses de rayonnements et le vide spatial.",
+      "Cette vie suspendue par manque d’eau porte un nom savant : l’anhydrobiose."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’expérience",
+     "paragraphes": [
+      "L’équipe d’Alwin Köhler, à Vienne, a étudié hors de l’animal des cellules de l’espèce Ramazzottius varieornatus. Elle les a complètement desséchées, puis réhydratées.",
+      "Environ la moitié ont survécu. Aucune des cellules humaines testées dans les mêmes conditions n’a résisté.",
+      "La résistance se joue donc en partie à l’échelle de la cellule elle-même."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un intérieur très rempli",
+     "paragraphes": [
+      "Avant même de sécher, les cellules de tardigrade contiennent presque trois fois plus de matière sèche par unité de volume que des cellules humaines.",
+      "La cryo-tomographie électronique, qui reconstruit en trois dimensions l’intérieur d’une cellule congelée, y montre quantité de granules, de gouttelettes de graisse et de ribosomes.",
+      "Selon les auteurs, cet entassement pourrait soutenir les structures quand l’eau s’en va et que la cellule se fige comme du verre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Des usines à l’arrêt",
+     "paragraphes": [
+      "Les ribosomes sont les machines qui fabriquent les protéines. Chez le tardigrade, 83 % de ceux examinés étaient inactifs, alors que les animaux avaient de l’eau et de la nourriture.",
+      "Cinq molécules bloquent la partie du ribosome qui assemble les protéines. Les auteurs proposent que ce verrou protège les machines pendant la sécheresse, puis permette de les relancer vite, sans les reconstruire."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui reste à montrer",
+     "paragraphes": [
+      "Le rôle protecteur de l’entassement et du verrou est une explication proposée, pas une preuve complète. Les chiffres de survie portent sur des cellules isolées.",
+      "À long terme, les auteurs imaginent de nouvelles façons de conserver des protéines ou du matériel biologique. Rien de tel n’est démontré à ce stade."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cellule",
+     "plus petite unité vivante d’un organisme."
+    ],
+    [
+     "Protéine",
+     "grosse molécule qui assure la plupart des tâches de la cellule."
+    ],
+    [
+     "Matière sèche",
+     "ce qui reste quand on retire l’eau."
+    ]
+   ],
+   "note": "J’ai lu le communiqué de l’université de médecine de Vienne, dont dépend l’équipe, publié aussi sur EurekAlert, et non l’article de Nature. Le nombre de cellules testées et les statistiques n’y figurent pas.",
+   "sources": [
+    {
+     "titre": "Université de médecine de Vienne, communiqué (en anglais)",
+     "url": "https://www.meduniwien.ac.at/web/en/ueber-uns/news/2026/news-im-dezember-2026/new-findings-on-the-survival-mechanism-of-tardigrades/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "EurekAlert, le même communiqué (en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1154264",
+     "date": "2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "catalym",
+   "rubrique": "Économie",
+   "titre": "CatalYm lève 140,8 millions d’euros contre un frein aux traitements du cancer",
+   "une": [
+    "Cette société de biotechnologie, installée à Munich et San Francisco, a annoncé le 2 décembre un nouveau financement pour tester son médicament expérimental."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Lever des fonds, c’est quoi ?",
+     "paragraphes": [
+      "Une jeune société de biotechnologie dépense beaucoup avant d’avoir un produit à vendre. Elle propose alors des parts de son capital à des investisseurs, qui parient sur sa réussite. La part des anciens actionnaires diminue : c’est la dilution.",
+      "Ces tours de financement portent souvent des lettres. CatalYm, fondée en 2016, en est à la série E, signe d’un parcours déjà long."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qui met l’argent",
+     "paragraphes": [
+      "Le tour atteint 140,8 millions d’euros, environ 153 millions de dollars selon l’entreprise.",
+      "Un nouvel entrant, Pacific Bridge NY, est l’investisseur principal : il mène le tour. Forbion et Gilde Healthcare, déjà actionnaires, le codirigent. D’autres fonds participent, dont celui du laboratoire Novartis.",
+      "L’annonce, telle que je l’ai lue, n’indique pas la valeur attribuée à l’entreprise."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le frein visé",
+     "paragraphes": [
+      "Les immunothérapies aident les défenses du corps à attaquer la tumeur. Elles ne marchent pas chez tout le monde, ou cessent de marcher.",
+      "CatalYm vise une molécule, GDF-15, que des tumeurs utilisent pour se protéger. Son visugromab est un anticorps qui la neutralise.",
+      "Un excès de GDF-15 favorise aussi, dans certains cancers, la cachexie : une forte perte de poids et de muscle."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Premiers résultats, publiés en 2024",
+     "lignes": [
+      {
+       "nom": "Poumon",
+       "role": "4 répondeurs sur 21",
+       "marque": true,
+       "etat": "19 %"
+      },
+      {
+       "nom": "Voies urinaires",
+       "role": "5 répondeurs sur 27",
+       "marque": true,
+       "etat": "18,5 %"
+      },
+      {
+       "nom": "Foie",
+       "role": "4 sur 20, provisoire",
+       "marque": true,
+       "etat": "20 %"
+      }
+     ],
+     "legende": "Visugromab avec une immunothérapie, chez des patients dont le cancer résistait à ce type de traitement. Chiffres de l’entreprise."
+    },
+    {
+     "type": "texte",
+     "titre": "À quoi servira l’argent",
+     "paragraphes": [
+      "Les essais d’un médicament avancent par phases : d’abord la sécurité, puis les signes d’efficacité, enfin la confirmation à grande échelle face aux traitements habituels.",
+      "CatalYm mène quatre essais de phase 2b : deux dans le cancer du poumon, un dans le cancer du foie, un sur la cachexie.",
+      "Les premiers résultats portent sur peu de patients. Ils ne garantissent ni l’efficacité ni l’autorisation du médicament."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Capital",
+     "ensemble des parts qui représentent la propriété d’une entreprise."
+    ],
+    [
+     "Anticorps",
+     "protéine qui se fixe sur une cible précise ; on peut en fabriquer pour soigner."
+    ],
+    [
+     "Répondeur",
+     "patient dont les tumeurs ont nettement reculé ou disparu selon des critères fixés."
+    ],
+    [
+     "Immunothérapie",
+     "traitement qui mobilise les défenses du corps."
+    ]
+   ],
+   "note": "Le montant, les investisseurs et les résultats viennent de communiqués de CatalYm, qui a intérêt à les présenter favorablement. Selon l’entreprise, les résultats de 2024 ont été publiés dans Nature ; je n’ai pas lu cet article. Les explications sur les levées de fonds et les phases d’essai sont générales.",
+   "sources": [
+    {
+     "titre": "CatalYm, annonce de la levée de fonds (en anglais)",
+     "url": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "CatalYm, premiers résultats cliniques (en anglais)",
+     "url": "https://www.catalym.com/press-release/catalyms-visugromab-phase-1-2a-data-demonstrating-clinical-proof-of-concept-for-reversing-resistance-to-checkpoint-inhibitors-through-gdf-15-neutralization-published-in-nature/",
+     "date": "11 déc. 2024"
+    }
+   ]
+  }
+ ]
+}

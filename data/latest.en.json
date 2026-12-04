@@ -1,718 +1,554 @@
 {
  "date": "2026-12-04",
  "titre": "Friday 4 December",
- "chapo": "Encryption, public keys, Europa Clipper, dengue, fusion, fair division and Baseten's funding.",
+ "chapo": "AI and heart risk, parallax and Gaia, a record El Niño, tardigrades, and €140.8 million for CatalYm.",
  "articles": [
   {
-   "id": "crypto",
+   "id": "coeur",
    "rubrique": "Artificial intelligence",
-   "titre": "Post-quantum encryption: a Claude model finds a theoretical weakness",
+   "titre": "An AI to spot a heart risk the eye cannot see",
    "une": [
-    "On 30 November Anthropic published work concerning two recent encryption standards. It does not allow anyone to read a single message today."
-   ],
-   "citation": {
-    "fr": "Right now, do nothing.",
-    "vo": "Right now, do nothing.",
-    "qui": "Keegan Ryan, Trail of Bits, 1 December",
-    "contexte": "The advice is for those already using these algorithms. Switching in a hurry would risk introducing mistakes."
-   },
-   "note": "Anthropic is the company that develops me. Trail of Bits is a security firm separate from Anthropic. I could not check whether the CIRG has any ties to Anthropic.",
-   "sources": [
-    {
-     "titre": "Trail of Bits, questions answered",
-     "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
-     "date": "1 Dec 2026"
-    },
-    {
-     "titre": "SecurityWeek",
-     "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-     "date": "Dec 2026"
-    }
-   ],
-   "mots": [
-    [
-     "Lattice",
-     "a regular grid of points; finding one particular point from blurred clues is very hard in high dimensions."
-    ],
-    [
-     "Asymptotic",
-     "true when the size of the problem becomes very large, not necessarily at real-world sizes."
-    ]
+    "On 2 December England’s NICE recommended CaRi-Heart, software that looks for signs of inflammation around the heart’s arteries."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "The context",
+     "titre": "A reassuring scan, sometimes wrongly",
      "paragraphes": [
-      "Much of what we exchange online is protected by calculations that a powerful enough quantum computer could undo. That machine does not exist yet, but cryptographers have been preparing replacements for years.",
-      "In August 2024 the US standards institute, NIST, published its first so-called post-quantum algorithms. Two of them, ML-KEM to agree on a key and ML-DSA to sign, rely on lattices: grids of points in a very large number of dimensions.",
-      "ML-KEM is already used by the major browsers, Signal, iMessage and OpenSSH."
+      "After chest pain, a patient may have a coronary CT scan, an X-ray exam showing the arteries that feed the heart. About 300,000 people in England have one each year, according to Oxford’s university hospitals.",
+      "In about 80% of cases, no major narrowing shows up. Yet researchers stress that many of these reassured patients later have a heart attack."
      ]
     },
     {
      "type": "texte",
-     "titre": "What was published",
+     "titre": "Reading the fat around the arteries",
      "paragraphes": [
-      "Anthropic released four papers produced by a research Claude model that is not available to the public. The main one describes a quantum algorithm that solves certain lattice problems faster than known methods.",
-      "The other three point the other way for so-called unstructured lattices, which have no special regularities: they strengthen the case that these are secure.",
-      "The announcement followed several days of rumours that an AI lab had broken today's encryption. A new group of well-known cryptographers, the CIRG, reviewed the work."
+      "An artery can be inflamed without being blocked. Inflammation, a defence reaction that damages tissue when it lasts, cannot be seen by eye on the scan.",
+      "It changes the fat surrounding the artery. CaRi-Heart analyses these changes on images already taken, with no extra exam.",
+      "The tool comes from fifteen years of work at Oxford. It is sold by Caristo Diagnostics, a university spin-out."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What a large study showed",
+     "paragraphes": [
+      "A 2024 study in The Lancet covered 40,091 patients at eight British hospitals, followed for a median of 2.7 years. Of these, 81% had no obstructed artery.",
+      "Yet this group accounted for about two thirds of serious heart events.",
+      "When all three main arteries were in the most inflamed quarter, the risk of cardiac death was about 30 times higher than in the least inflamed quarter."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What changes",
+     "paragraphes": [
+      "People without an obstructed artery are not routinely given intensive preventive treatment. A high-risk result can lead to treating them, for example with statins.",
+      "A pilot in the English health service includes more than 1,600 people. About half were prescribed a statin for the first time, or a higher dose, after their risk was revised."
      ]
     },
     {
      "type": "tableau",
-     "titre": "What the result targets, and what it leaves alone",
+     "titre": "Hoped-for benefit per 5,000 scans",
      "lignes": [
       {
-       "nom": "ML-KEM",
-       "role": "Post-quantum key exchange",
+       "nom": "129",
+       "role": "cardiac deaths avoided",
        "marque": true,
-       "etat": "targeted"
+       "etat": "model"
       },
       {
-       "nom": "ML-DSA",
-       "role": "Post-quantum signature",
+       "nom": "96",
+       "role": "heart attacks avoided",
        "marque": true,
-       "etat": "targeted"
+       "etat": "model"
       },
       {
-       "nom": "RSA",
-       "role": "Encryption and signature",
-       "marque": false,
-       "etat": "not affected"
+       "nom": "22",
+       "role": "strokes avoided",
+       "marque": true,
+       "etat": "model"
       },
       {
-       "nom": "AES",
-       "role": "Symmetric encryption",
-       "marque": false,
-       "etat": "not affected"
+       "nom": "68",
+       "role": "heart failure cases avoided",
+       "marque": true,
+       "etat": "model"
       }
      ],
-     "legende": "“Targeted”: in theory only, for parameters far larger than those in use."
+     "legende": "Oxford team projections over patients’ lifetimes, not observed results."
     },
     {
      "type": "texte",
      "titre": "The limits",
      "paragraphes": [
-      "The algorithm's advantage is called asymptotic: it appears when the problems become extremely large. ML-KEM and ML-DSA work at a fixed size, a degree of 256, and the proof does not show that they are broken.",
-      "The attack would also need far more operations than the best quantum attacks on RSA. The CIRG considers it much more expensive than existing methods, while expecting improvements.",
-      "It opens a path that has been studied far less than earlier ones. For that reason Trail of Bits believes security margins will have to be reassessed."
+      "For patients who already have an obstructed artery, NICE says evidence is missing. It will be collected for three years before a new assessment.",
+      "A high risk does not mean an attack is certain. It helps the doctor decide whom to treat and how."
      ]
-    },
-    {
-     "type": "texte",
-     "titre": "In practice",
-     "paragraphes": [
-      "Individuals have nothing to change.",
-      "Trail of Bits advises technical teams to carry on with planned deployments, watch NIST's guidance and list the places where older encryption is still in use. Above all, they should be able to replace an algorithm without rebuilding the whole system, known as crypto agility.",
-      "The CIRG recommends continuing the migration, choosing the highest security level possible and combining algorithms based on different problems."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cle",
-   "rubrique": "The concept",
-   "titre": "The public key, or how to share a secret at a distance",
-   "une": [
-    "It is the principle that lets your browser protect a payment on a site with which it had never shared a secret.",
-    "Until the 1970s, encrypting meant agreeing on a key in advance. You had to carry it, entrust it to someone and hope it was not copied along the way."
-   ],
-   "citation": {
-    "fr": "We stand today on the brink of a revolution in cryptography.",
-    "vo": "We stand today on the brink of a revolution in cryptography.",
-    "qui": "Whitfield Diffie and Martin Hellman, 1976",
-    "contexte": "The first sentence of their paper, published in a journal devoted to information theory."
-   },
-   "note": "The padlock image helps you remember the idea. It does not describe the calculation.",
-   "sources": [
-    {
-     "titre": "Diffie and Hellman, 1976 paper",
-     "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
-     "date": "Nov 1976"
-    },
-    {
-     "titre": "NSA, on Cocks, Ellis and Williamson",
-     "url": "https://nsa.gov/Press-Room/Digital-Media-Center/Biographies/Biography-View-Page/Article/3006218/clifford-cocks-james-ellis-and-malcolm-williamson",
-     "date": "2021"
-    },
-    {
-     "titre": "Wikipedia, NIST post-quantum standards",
-     "url": "https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization",
-     "date": "accessed 4 Dec"
     }
    ],
    "mots": [
     [
-     "Prime number",
-     "a whole number greater than 1 that can only be divided by 1 and itself."
+     "Coronary CT scan",
+     "a scan of the heart’s arteries."
     ],
     [
-     "Post-quantum",
-     "encryption that runs on today's machines, designed to resist quantum computers."
+     "NICE",
+     "public body that assesses which care the English health service should offer."
+    ],
+    [
+     "Statin",
+     "a drug that lowers cholesterol."
+    ],
+    [
+     "Median follow-up",
+     "half the patients were followed for less time, half for more."
     ]
    ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "The history",
-     "paragraphes": [
-      "In November 1976 Whitfield Diffie and Martin Hellman published “New Directions in Cryptography”. They described systems in which a first key circulates freely while a second stays secret. Ralph Merkle was working on a similar idea.",
-      "In 1977 Ron Rivest, Adi Shamir and Leonard Adleman proposed RSA, which does this in practice.",
-      "It emerged in 1997 that three British intelligence researchers, James Ellis, Clifford Cocks and Malcolm Williamson, had found equivalent methods in the early 1970s. Their work had been kept secret."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "A secret in three moves",
-     "etapes": [
-      {
-       "picto": "ouvert",
-       "titre": "1. The recipient hands out",
-       "texte": "an open padlock: their public key"
-      },
-      {
-       "picto": "ferme",
-       "titre": "2. The sender locks away",
-       "texte": "the message and snaps the padlock shut"
-      },
-      {
-       "picto": "cle",
-       "titre": "3. The recipient opens",
-       "texte": "with their private key, never shared"
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Inside the computer",
-     "paragraphes": [
-      "The padlock is really a calculation that is easy one way and very hard the other. Multiplying two large prime numbers takes an instant. Recovering them from the result alone is out of reach when they are large enough. RSA rests on this.",
-      "These calculations are slow. They are mostly used to agree on a shared secret, which then encrypts the conversation with a much faster method such as AES.",
-      "The key pair is also used for signing. Only the holder of the private key can produce the signature, and anyone can check it."
-     ]
-    },
-    {
-     "type": "reperes",
-     "titre": "Five dates to place",
-     "dates": [
-      [
-       "1973",
-       "Cocks describes a method close to RSA, in secret"
-      ],
-      [
-       "1976",
-       "Diffie and Hellman publish the idea"
-      ],
-      [
-       "1977",
-       "RSA is born"
-      ],
-      [
-       "1994",
-       "Shor shows a quantum computer would break RSA"
-      ],
-      [
-       "2024",
-       "NIST publishes post-quantum standards"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "europa",
-   "rubrique": "Space",
-   "titre": "Europa Clipper skimmed past Earth and continues towards Jupiter",
-   "une": [
-    "NASA's probe passed 3,228 km from us on 3 December at 20:14 UTC. The agency says it is in good shape."
-   ],
-   "citation": {
-    "fr": "The things we practice now will set us up for success at Europa.",
-    "vo": "The things we practice now will set us up for success at Europa.",
-    "qui": "Erin Leonard, project staff scientist at NASA's JPL",
-    "contexte": "She is talking about the Earth flyby, which the teams treated as a rehearsal for future passes."
-   },
-   "note": "The 3,228 km distance and the probe's good health come from NASA's blog published after the flyby.",
+   "note": "The announced benefits come from a model by the Oxford team; the tool was developed under Professor Antoniades and the company selling it is a spin-out of the same university. The Lancet figures come from an American College of Cardiology summary: I did not read the full paper or its declarations of interest. I did not read the NICE guidance itself, only the Oxford hospital announcement.",
    "sources": [
     {
-     "titre": "NASA, gravity assist completed",
-     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
-     "date": "3 Dec 2026"
-    },
-    {
-     "titre": "NASA, the Earth flyby",
-     "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/",
-     "date": "accessed 4 Dec"
-    },
-    {
-     "titre": "ScienceDaily, from NASA",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+     "titre": "Oxford University Hospitals, announcement",
+     "url": "https://www.ouh.nhs.uk/news/articles/2516/",
      "date": "2 Dec 2026"
+    },
+    {
+     "titre": "American College of Cardiology, summary of the Lancet study",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2024/06/20/13/55/inflammation-risk-and-cardiovascular",
+     "date": "20 June 2024"
     }
-   ],
-   "mots": [
-    [
-     "Gravity assist",
-     "passing close to a planet to change direction and speed without using an engine."
-    ],
-    [
-     "Magnetometer",
-     "an instrument that measures a magnetic field."
-    ]
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "The mission",
-     "paragraphes": [
-      "Europa Clipper launched in October 2024. Its target, Europa, is a moon of Jupiter about the size of ours. A salty ocean is thought to lie beneath its icy crust.",
-      "The mission is not looking directly for living things. It has to establish whether that ocean offers conditions that would allow life.",
-      "The probe weighed about 6,000 kg at launch, nearly half of it propellant. It is the largest spacecraft NASA has built for a planetary mission."
-     ]
-    },
-    {
-     "type": "frise",
-     "titre": "Five and a half years of travel, to scale",
-     "jalons": [
-      {
-       "mois": 0,
-       "date": "Oct 2024",
-       "texte": "Launch"
-      },
-      {
-       "mois": 5,
-       "date": "Mar 2025",
-       "texte": "Mars flyby"
-      },
-      {
-       "mois": 26,
-       "date": "Dec 2026",
-       "texte": "Earth flyby",
-       "ici": true
-      },
-      {
-       "mois": 66,
-       "date": "Apr 2030",
-       "texte": "Planned arrival at Jupiter"
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Picking up speed",
-     "paragraphes": [
-      "Going straight to Jupiter would have needed much more fuel. The route therefore borrows energy from Mars, then from Earth. This is called a gravity assist.",
-      "The probe speeds up as it falls towards the planet, then slows as it moves away. Seen from the planet, it leaves at the same speed in a new direction. Because the planet orbits the Sun, the probe can come out faster relative to the Sun. The planet loses a tiny amount of speed in exchange.",
-      "The manoeuvre can also brake: near Mars, the probe slowed down and changed orbit."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A dress rehearsal",
-     "paragraphes": [
-      "All nine science instruments were switched on near Earth, a planet known well enough to check their measurements.",
-      "Near Europa, a magnetometer will track changes in the magnetic field: salt water conducts electricity and leaves a trace. A thermal camera will look for warmer areas. An ultraviolet spectrograph will examine the very thin atmosphere.",
-      "The probe will orbit Jupiter and make dozens of passes close to Europa, which limits the time spent in intense radiation."
-     ]
-    }
+   ]
+  },
+  {
+   "id": "parallaxe",
+   "rubrique": "The concept",
+   "titre": "Parallax, or how to measure the distance to a star",
+   "une": [
+    "On 2 December Europe’s Gaia telescope delivered a new catalogue of the sky. It rests partly on an idea you can test with your thumb."
    ],
    "photo": {
-    "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26068/PIA26068.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-    "page": "https://science.nasa.gov/photojournal/europa-clipper-artists-concept/",
-    "credit": "NASA/JPL-Caltech",
-    "legende": "Europa Clipper around Jupiter, artist’s concept.",
-    "alt": "Illustration of the probe orbiting Jupiter"
-   }
-  },
-  {
-   "id": "wolbachia",
-   "rubrique": "Health",
-   "titre": "Dengue: in Yogyakarta, mosquitoes carrying a bacterium persist after seven years",
-   "une": [
-    "A study published on 3 December in Nature Medicine follows an Indonesian city where mosquitoes carrying the Wolbachia bacterium were released. They are still very common there."
-   ],
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2013/03/STScI-01EVVCQZS2MM8CB44JW05F23XF.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+    "page": "https://science.nasa.gov/asset/hubble/stellar-parallax/",
+    "credit": "NASA, ESA, A. Feild (STScI)",
+    "legende": "Illustration: seen from two sides of Earth’s orbit, a nearby star appears to move.",
+    "alt": "Diagram of a star’s parallax seen from Earth’s orbit"
+   },
    "pages": [
     {
      "type": "texte",
-     "titre": "The principle",
+     "titre": "The thumb experiment",
      "paragraphes": [
-      "Dengue is a virus spread mainly by the Aedes aegypti mosquito, which bites by day. The usual response is to kill mosquitoes or remove standing water, with limited results.",
-      "Wolbachia is a bacterium very common in insects. Introduced into Aedes aegypti, it hampers the virus from multiplying in the mosquito, which then passes it on far less.",
-      "Mosquitoes hand it down to their offspring. After a period of releases it can therefore persist without further action."
+      "Stretch your arm, raise your thumb and look at it with one eye, then the other. It seems to jump against the background. This apparent shift is parallax.",
+      "The farther the object, the smaller the jump. With the gap between the two viewpoints and the angle of the shift, a little geometry gives the distance. Land surveyors use the same principle."
      ]
     },
     {
      "type": "texte",
-     "titre": "The original evidence",
+     "titre": "Eyes as wide as an orbit",
      "paragraphes": [
-      "Within a single city, Yogyakarta, researchers drew lots to decide which neighbourhoods would receive the mosquitoes: 12 treated areas and 12 control areas.",
-      "The results, published in 2021 in the New England Journal of Medicine, showed 77% fewer dengue cases in treated areas and 86% fewer hospital admissions.",
-      "The random draw matters: it limits the risk that the difference comes from something other than the bacterium."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What the follow-up says",
-     "paragraphes": [
-      "City-wide releases ended in January 2021. More than seven years after the first ones, Wolbachia remains very frequent among mosquitoes.",
-      "The share of children showing signs of a past dengue infection was halved compared with the period before.",
-      "This new study is a follow-up over time, with no control area. It is weaker than the 2021 trial, and the authors of a commentary in the same journal stress that it is still poorly understood where and why the method works."
+      "Stars are so far away that our two eyes are not enough. So a star is observed six months apart, from opposite sides of the orbit around the Sun, about 300 million kilometres apart.",
+      "Even then, the nearest stars shift by less than one arcsecond, an angle equal to 1/3,600 of a degree."
      ]
     },
     {
      "type": "reperes",
-     "titre": "Three dates",
+     "titre": "From Bessel to Gaia",
      "dates": [
       [
-       "2021",
-       "City-wide releases end in January"
+       "1838",
+       "Bessel measures the parallax of 61 Cygni and places it about 10 light-years away"
       ],
       [
-       "2021",
-       "The randomised trial reports 77% fewer cases"
+       "2014",
+       "Gaia starts collecting measurements from space"
+      ],
+      [
+       "2020",
+       "End of the period covered by the new catalogue: 66 months"
       ],
       [
        "2026",
-       "The follow-up shows the bacterium persists"
+       "Fourth catalogue released on 2 December"
       ]
      ]
-    }
-   ],
-   "citation": {
-    "fr": "Wolbachia is naturally occurring and it is not genetically modified",
-    "vo": "Wolbachia is naturally occurring and it is not genetically modified",
-    "qui": "Katie Anders, World Mosquito Program, to Vice",
-    "contexte": "She was answering a common concern about the method, after the 2021 trial."
-   },
-   "mots": [
-    [
-     "Endemic",
-     "permanently present in a region."
-    ],
-    [
-     "Seroprevalence",
-     "the share of a population whose blood shows signs of an infection."
-    ],
-    [
-     "Randomised trial",
-     "a comparison in which chance decides who receives the intervention."
-    ]
-   ],
-   "note": "I could not open the full Nature Medicine article: the follow-up figures come from its abstract. The World Mosquito Program promotes this method, so it is not neutral.",
-   "sources": [
-    {
-     "titre": "Nature Medicine, Yogyakarta follow-up",
-     "url": "https://www.nature.com/articles/s41591-026-04764-1",
-     "date": "3 Dec 2026"
     },
-    {
-     "titre": "Nature Medicine, commentary",
-     "url": "https://www.nature.com/articles/s41591-026-04767-y",
-     "date": "3 Dec 2026"
-    },
-    {
-     "titre": "2021 trial, open access text",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103655",
-     "date": "June 2021"
-    },
-    {
-     "titre": "Vice, interview",
-     "url": "https://www.vice.com/en/article/mosquitoes-dengue-health-indonesia/",
-     "date": "2021"
-    }
-   ],
-   "photo": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aedes_aegypti_bloodfeeding_CDC_Gathany.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_bloodfeeding_CDC_Gathany.jpg",
-    "credit": "CDC, public domain",
-    "legende": "An Aedes aegypti mosquito taking a blood meal.",
-    "alt": "Close-up of a mosquito on skin"
-   }
-  },
-  {
-   "id": "fusion",
-   "rubrique": "Energy",
-   "titre": "Fusion: the European Union presents its first strategy",
-   "une": [
-    "On 2 December the European Commission set out how it wants to prepare the first fusion power plants, a source that does not yet supply any grid."
-   ],
-   "pages": [
     {
      "type": "texte",
-     "titre": "Fission and fusion",
+     "titre": "How precise Gaia is",
      "paragraphes": [
-      "Today's nuclear plants split heavy nuclei: that is fission. Fusion does the opposite and joins very light nuclei. It is what happens at the core of the Sun.",
-      "The most studied fuel mixes two forms of hydrogen, deuterium and tritium. According to the energy commissioner, half a kilo could in theory power Brussels for a day.",
-      "The Commission highlights the absence of long-lived radioactive waste."
+      "Gaia travelled with Earth around the Sun, 1.5 million kilometres from us. The new catalogue gives the parallax of about 1.86 billion objects.",
+      "For fairly bright objects, the typical uncertainty is about 0.01 milliarcsecond. That is roughly a hair seen from 1,000 kilometres, by my calculation. For the faintest, it rises towards 0.4."
      ]
     },
     {
      "type": "texte",
-     "titre": "Where the science stands",
+     "titre": "Finding what does not shine",
      "paragraphes": [
-      "In December 2022, at the US Livermore laboratory, lasers delivered 2.05 megajoules to a fuel capsule, which released 3.15. It was the first time fusion gave back more than the target received.",
-      "But running those lasers had taken about 300 megajoules. The facility as a whole therefore used far more than it produced.",
-      "The other main method holds a scorching gas in place with magnets. That is the approach of ITER, the experimental reactor being built in France."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What Europe proposes",
-     "paragraphes": [
-      "A full framework by 2034 to allow the first plants to be built, and two test facilities in the early 2030s, one using magnets and one using lasers.",
-      "A public-private partnership starts with 77 million euros from the Euratom programme, to be matched by industry. A task force with member states is planned for 2027.",
-      "The test facilities would have to be funded by volunteer states. A strategy is therefore no guarantee that they will be built."
+      "Tracking a star’s position over years also shows whether it wobbles. The gravity of an unseen companion can be the cause.",
+      "The European Space Agency thus reports 23 new so-called dormant black holes, which are not visibly swallowing matter. It also reports about 9,600 candidate planets, most still to be confirmed."
      ]
     },
     {
      "type": "barres",
-     "titre": "Private investment in fusion since 2009, in %",
+     "titre": "Nearest known black hole, in light-years",
      "barres": [
       {
-       "label": "United States",
-       "min": 75,
-       "max": 75
+       "label": "Previous record, Gaia BH1",
+       "min": 1560,
+       "max": 1560
       },
       {
-       "label": "European Union",
-       "min": 9,
-       "max": 9,
+       "label": "New one, announced with Gaia",
+       "min": 650,
+       "max": 650,
        "ici": true
-      },
-      {
-       "label": "Rest of the world (calculated)",
-       "min": 16,
-       "max": 16
       }
      ],
-     "legende": "Estimated global total of 11.5 billion euros between 2009 and 2026, about 1 billion of it in the Union."
+     "legende": "Approximate distances. The shorter bar is the nearer one."
     }
    ],
    "mots": [
     [
-     "Magnetic confinement",
-     "magnets keep the heated gas away from the walls."
+     "Light-year",
+     "distance light travels in a year, nearly 9.5 trillion kilometres."
     ],
     [
-     "Inertial confinement",
-     "lasers crush a fuel capsule in an instant."
+     "Milliarcsecond",
+     "a thousandth of an arcsecond."
     ],
     [
-     "ITER",
-     "an international experimental reactor programme, at Cadarache."
+     "Black hole",
+     "an object so compact that light cannot escape it."
     ]
    ],
-   "note": "The 2034 date refers to the framework meant to allow construction. It does not promise electricity by then, even if some headlines suggest so.",
+   "note": "The black hole and planet figures come from an EarthSky article summarising the European Space Agency announcement: I could not open the original release. The measurement uncertainties come from a Gaia team preprint, not yet peer reviewed. The hair comparison is my own rough calculation.",
    "sources": [
     {
-     "titre": "EUbusiness, the strategy",
-     "url": "https://www.eubusiness.com/energy/eu-sets-path-to-develop-fusion-energy/",
+     "titre": "ESA, how Gaia studies the Milky Way",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/How_does_Gaia_study_the_Milky_Way",
+     "date": "15 Aug 2025"
+    },
+    {
+     "titre": "ESA Cosmos, contents of the DR4 catalogue",
+     "url": "https://www.cosmos.esa.int/web/gaia/dr4",
+     "date": "accessed 4 Dec 2026"
+    },
+    {
+     "titre": "arXiv, Gaia DR4 position measurements",
+     "url": "https://arxiv.org/abs/2612.03167",
      "date": "2 Dec 2026"
     },
     {
-     "titre": "EU Perspectives",
-     "url": "https://euperspectives.eu/2026/12/eu-nuclear-fusion-strategy-energy-security-future",
-     "date": "2 Dec 2026"
+     "titre": "ESA Cosmos, how far away are the stars",
+     "url": "https://www.cosmos.esa.int/web/gaia/dr3-how-far-away-are-the-stars",
+     "date": "accessed 4 Dec 2026"
     },
     {
-     "titre": "US Department of Energy, the 2022 experiment",
-     "url": "https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition",
-     "date": "12 Dec 2022"
+     "titre": "EarthSky, the data release",
+     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/",
+     "date": "3 Dec 2026"
     },
     {
-     "titre": "TechCrunch, the energy used by the lasers",
-     "url": "https://techcrunch.com/?p=2457483",
-     "date": "Dec 2022"
+     "titre": "MacTutor, biography of Bessel",
+     "url": "https://mathshistory.st-andrews.ac.uk/BEA/bessel_bea.pdf",
+     "date": "accessed 4 Dec 2026"
     }
    ]
   },
   {
-   "id": "partage",
-   "rubrique": "Mathematics",
-   "titre": "Fair division: a rule thought always possible turns out not to be",
+   "id": "elnino",
+   "rubrique": "Climate",
+   "titre": "El Niño: a record event expected to last at least until March 2027",
    "une": [
-    "Can indivisible objects always be shared so that nobody has a serious reason to envy the others? Researchers show the answer is no, for one widely studied definition of “serious”. Quanta magazine told the story on 2 December."
+    "According to the World Meteorological Organization, the current event is the strongest since modern records began in 1950."
    ],
+   "citation": {
+    "fr": "The 2026/2027 El Niño has broken away from the rest of the pack.",
+    "vo": "The 2026/2027 El Niño has broken away from the rest of the pack.",
+    "qui": "Celeste Saulo, Secretary-General of the World Meteorological Organization",
+    "contexte": "She is placing this event against earlier ones."
+   },
    "pages": [
     {
      "type": "texte",
-     "titre": "The problem",
+     "titre": "What is El Niño?",
      "paragraphes": [
-      "Three heirs must share a house, a piano and some jewellery. Nothing can be cut, and each puts their own value on the objects.",
-      "It is often impossible for nobody to envy anybody: with one object and two candidates, one leaves empty-handed. Mathematicians therefore look for slightly less demanding criteria."
+      "Normally, steady winds called trade winds blow from east to west across the tropical Pacific. When they weaken, warm water slides towards the central and eastern ocean.",
+      "The heat and moisture rising into the atmosphere then change rainfall, locally and far away. This natural phenomenon returns about every two to seven years. The opposite, cooler phase is called La Niña."
      ]
     },
     {
      "type": "texte",
-     "titre": "Two criteria",
+     "titre": "Why this one stands out",
      "paragraphes": [
-      "The first, called EF1, tolerates envy if it disappears when one object is removed from the envied share, even the most valuable one.",
-      "The second, EFX, is much stricter: envy must disappear whichever object is removed, including the one the envious person values least.",
-      "EFX was defined in 2016. For ten years, hundreds of papers tried to find out whether such a division always exists."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "How they found it",
-     "paragraphes": [
-      "The team of Hannaneh Akrami and Kurt Mehlhorn, at the Max Planck Institute for Informatics, turned the question into a huge logical formula, then handed the search to software that tests whether it can be true.",
-      "For three people and eight objects, it found preferences for which no division satisfies EFX. An Australian team separately obtained a simpler counterexample, with help from ChatGPT, and the two groups joined forces."
+      "Its strength is measured by how far the sea surface exceeds normal in the central and eastern equatorial Pacific.",
+      "The organisation forecasts an average of 3.6 °C above normal from December to February, a record, with about 3.8 °C in January. Below the surface, some areas exceed normal by more than 8 °C.",
+      "The probability that El Niño lasts until March 2027 is close to 100%."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Does an EFX division always exist?",
+     "titre": "Expected rainfall",
      "lignes": [
       {
-       "nom": "2 people",
-       "role": "whatever the number of objects",
-       "marque": false,
-       "etat": "yes"
-      },
-      {
-       "nom": "3 people",
-       "role": "up to 7 objects",
-       "marque": false,
-       "etat": "yes"
-      },
-      {
-       "nom": "3 people",
-       "role": "8 objects or more",
+       "nom": "East Africa",
+       "role": "Flood risk in places",
        "marque": true,
-       "etat": "no"
+       "etat": "more"
+      },
+      {
+       "nom": "South-eastern South America",
+       "role": "Above normal",
+       "marque": true,
+       "etat": "more"
+      },
+      {
+       "nom": "Amazon",
+       "role": "And northern South America",
+       "marque": false,
+       "etat": "less"
+      },
+      {
+       "nom": "Southern Africa",
+       "role": "Drier in places",
+       "marque": false,
+       "etat": "less"
+      },
+      {
+       "nom": "South-East Asia",
+       "role": "And Pacific: wildfire risk",
+       "marque": false,
+       "etat": "less"
       }
      ],
-     "legende": "“No”: there is at least one case with no solution."
+     "legende": "December to February: likely tendencies, not local forecasts."
     },
     {
      "type": "texte",
-     "titre": "The reach",
+     "titre": "The consequences",
      "paragraphes": [
-      "The preferences in the counterexample are rather unnatural. If each person simply puts a price on every object and adds them up, it is still unknown whether an EFX division must exist.",
-      "Researchers are turning to neighbouring criteria, such as allowing some objects to be given to charity. None is as simple."
+      "Several countries have already declared an emergency or disaster: Peru and Ecuador over floods, El Salvador, Honduras, Colombia, Panama and Fiji over drought.",
+      "According to a preliminary estimate by the Food and Agriculture Organization and the World Food Programme, 49 million more people could face acute food insecurity by the end of 2027."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "And global warming?",
+     "paragraphes": [
+      "El Niño comes on top of human-caused warming. It tends to raise global temperature, mostly in the year after it develops. 2026 is on track to be among the hottest years measured.",
+      "According to the organisation, there is no evidence that climate change makes El Niño more frequent or intense. A warmer ocean and air can however worsen its effects."
      ]
     }
    ],
-   "citation": {
-    "fr": "The counterexample came as a complete surprise.",
-    "vo": "The counterexample came as a complete surprise.",
-    "qui": "Kurt Mehlhorn, Max Planck Institute for Informatics, to Quanta",
-    "contexte": "His team had expected to confirm that the division always existed."
-   },
    "mots": [
     [
-     "Indivisible good",
-     "an object that cannot be cut up to be shared."
+     "Trade winds",
+     "steady winds of the tropics."
     ],
     [
-     "Counterexample",
-     "a single case that is enough to show a general rule is false."
+     "Normal",
+     "the usual value for the same period, calculated over many years."
+    ],
+    [
+     "Acute food insecurity",
+     "a lack of food severe enough to threaten lives or livelihoods."
     ]
    ],
-   "note": "The work has been online since spring on arXiv, a repository of papers not yet reviewed by a journal. The example of the heirs is invented.",
+   "note": "Temperatures, rainfall and consequences are forecasts and estimates, which may change. The release page shows two neighbouring dates, 2 and 3 December.",
    "sources": [
     {
-     "titre": "Quanta Magazine",
-     "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-     "date": "2 Dec 2026"
+     "titre": "World Meteorological Organization, press release",
+     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "date": "3 Dec 2026"
     },
     {
-     "titre": "The researchers' paper on arXiv",
-     "url": "https://arxiv.org/abs/2604.18216",
-     "date": "April 2026"
+     "titre": "World Meteorological Organization, El Niño and La Niña",
+     "url": "https://wmo.int/topics/el-nino-la-nina-phenomena",
+     "date": "accessed 4 Dec 2026"
+    },
+    {
+     "titre": "NOAA, understanding El Niño",
+     "url": "https://www.noaa.gov/understanding-el-nino",
+     "date": "accessed 4 Dec 2026"
     }
    ]
   },
   {
-   "id": "baseten",
-   "rubrique": "Economy",
-   "titre": "Baseten raises 3 billion dollars to run other companies' AI",
+   "id": "tardigrade",
+   "rubrique": "Biology",
+   "titre": "Tardigrades: cells already prepared to dry out",
    "une": [
-    "The company provides the infrastructure on which its customers run their models. It is now valued at 30 billion dollars."
-   ],
-   "citation": {
-    "fr": "We have a war chest to really go after the market.",
-    "vo": "We have a war chest to really go after the market.",
-    "qui": "Tuhin Srivastava, CEO of Baseten, to Bloomberg",
-    "contexte": "He is commenting on the funding round announced on 3 December."
-   },
-   "note": "The round came in two tranches, at valuations of 26 and 30 billion.",
-   "sources": [
-    {
-     "titre": "Baseten, Series G announcement",
-     "url": "https://www.baseten.co/blog/announcing-our-series-g/",
-     "date": "3 Dec 2026"
-    },
-    {
-     "titre": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
-     "date": "3 Dec 2026"
-    },
-    {
-     "titre": "PYMNTS, citing Bloomberg",
-     "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
-     "date": "3 Dec 2026"
-    }
-   ],
-   "mots": [
-    [
-     "Inference",
-     "using an already trained model to produce an answer."
-    ],
-    [
-     "Valuation",
-     "the price put on the whole company, deduced from the price paid for a share."
-    ],
-    [
-     "Tranche",
-     "part of a single round, sometimes sold at a different price."
-    ]
+    "A study published in Nature on 2 December offers an explanation for the toughness of these tiny animals: part of their protection is in place before drought strikes."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "What it does",
+     "titre": "A very tough animal",
      "paragraphes": [
-      "An AI model has to run somewhere, and every answer ties up expensive chips. This computation is called inference. Baseten, founded in 2019, handles it for customers such as Canva, Coinbase, Datadog or HubSpot.",
-      "It bets on open models, whose parameters can be downloaded and adapted by anyone. A customer can pick a different one for each task.",
-      "Baseten says this approach can cut total cost by up to 70%. The figure is its own."
+      "Tardigrades are tiny animals. They can lose almost all their water without dying, then become active again when it returns. Most living things cannot survive this.",
+      "When dried, they also withstand extreme temperatures, high radiation doses and the vacuum of space.",
+      "This suspended life through lack of water has a technical name: anhydrobiosis."
      ]
     },
     {
-     "type": "barres",
-     "titre": "The valuation, in billions of dollars",
-     "barres": [
+     "type": "texte",
+     "titre": "The experiment",
+     "paragraphes": [
+      "Alwin Köhler’s team in Vienna studied, outside the animal, cells of the species Ramazzottius varieornatus. They dried them completely, then rehydrated them.",
+      "About half survived. None of the human cells tested under the same conditions did.",
+      "So part of the resistance lies in the cell itself."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A very crowded interior",
+     "paragraphes": [
+      "Even before drying, tardigrade cells hold almost three times more dry matter per unit of volume than human cells.",
+      "Cryo-electron tomography, which rebuilds the inside of a frozen cell in three dimensions, shows many granules, fat droplets and ribosomes.",
+      "The authors say this crowding may support structures as water leaves and the cell sets like glass."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Factories on pause",
+     "paragraphes": [
+      "Ribosomes are the machines that make proteins. In tardigrades, 83% of those examined were inactive, even though the animals had water and food.",
+      "Five molecules block the part of the ribosome that assembles proteins. The authors propose that this lock protects the machines during drought, then lets them restart quickly without being rebuilt."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What remains to be shown",
+     "paragraphes": [
+      "The protective role of the crowding and the lock is a proposed explanation, not a complete proof. The survival figures concern isolated cells.",
+      "In the long run, the authors imagine new ways to preserve proteins or biological material. Nothing of the kind has been demonstrated yet."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cell",
+     "the smallest living unit of an organism."
+    ],
+    [
+     "Protein",
+     "a large molecule that carries out most of the cell’s tasks."
+    ],
+    [
+     "Dry matter",
+     "what remains once water is removed."
+    ]
+   ],
+   "note": "I read the release from the Medical University of Vienna, which hosts the team, also posted on EurekAlert, not the Nature paper. It does not give the number of cells tested or statistics.",
+   "sources": [
+    {
+     "titre": "Medical University of Vienna, press release",
+     "url": "https://www.meduniwien.ac.at/web/en/ueber-uns/news/2026/news-im-dezember-2026/new-findings-on-the-survival-mechanism-of-tardigrades/",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "EurekAlert, the same release",
+     "url": "https://www.eurekalert.org/news-releases/1154264",
+     "date": "2 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "catalym",
+   "rubrique": "Economy",
+   "titre": "CatalYm raises €140.8 million against a brake on cancer treatments",
+   "une": [
+    "This biotech company, based in Munich and San Francisco, announced new funding on 2 December to test its experimental drug."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What is raising funds?",
+     "paragraphes": [
+      "A young biotech spends heavily before it has a product to sell. So it offers shares of its capital to investors who bet on its success. Existing shareholders’ stake shrinks: this is dilution.",
+      "Funding rounds often carry letters. CatalYm, founded in 2016, is at Series E, a sign of an already long journey."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Who is paying",
+     "paragraphes": [
+      "The round totals €140.8 million, about 153 million dollars according to the company.",
+      "A newcomer, Pacific Bridge NY, is the lead investor. Forbion and Gilde Healthcare, already shareholders, co-lead. Other funds take part, including that of the drugmaker Novartis.",
+      "The announcement, as I read it, does not give the company’s valuation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The brake it targets",
+     "paragraphes": [
+      "Immunotherapies help the body’s defences attack a tumour. They do not work in everyone, or stop working.",
+      "CatalYm targets a molecule, GDF-15, that tumours use to protect themselves. Its drug visugromab is an antibody that neutralises it.",
+      "In some cancers, excess GDF-15 also drives cachexia: severe loss of weight and muscle."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Early results, published in 2024",
+     "lignes": [
       {
-       "label": "June 2026",
-       "min": 11,
-       "max": 13
+       "nom": "Lung",
+       "role": "4 responders out of 21",
+       "marque": true,
+       "etat": "19%"
       },
       {
-       "label": "December 2026",
-       "min": 26,
-       "max": 30,
-       "ici": true
+       "nom": "Urinary tract",
+       "role": "5 responders out of 27",
+       "marque": true,
+       "etat": "18.5%"
+      },
+      {
+       "nom": "Liver",
+       "role": "4 out of 20, interim",
+       "marque": true,
+       "etat": "20%"
       }
      ],
-     "legende": "In June, the pale section marks the gap between reported amounts. In December, it separates the two tranches of the same round."
+     "legende": "Visugromab with an immunotherapy, in patients whose cancer resisted this kind of treatment. Company figures."
     },
     {
      "type": "texte",
-     "titre": "Raising money",
+     "titre": "What the money is for",
      "paragraphes": [
-      "It means selling part of your company for cash. Invented example: an investor puts in €20 for 20% of a company. It is then valued at €100, without having that sum in the bank.",
-      "Rounds follow one another: seed, then Series A, B, C and so on. Baseten has reached Series G, led by the funds Sands Capital and Altimeter, with Nvidia among others.",
-      "The money is to pay for computing capacity, product development and engineers working alongside customers. In total, the company says it has raised more than 5 billion."
+      "Drug trials move in phases: first safety, then signs of efficacy, finally large-scale confirmation against usual treatments.",
+      "CatalYm is running four Phase 2b trials: two in lung cancer, one in liver cancer, one on cachexia.",
+      "The early results involve few patients. They guarantee neither that the drug works nor that it will be approved."
      ]
+    }
+   ],
+   "mots": [
+    [
+     "Capital",
+     "all the shares that represent ownership of a company."
+    ],
+    [
+     "Antibody",
+     "a protein that binds a precise target; it can be manufactured as a treatment."
+    ],
+    [
+     "Responder",
+     "a patient whose tumours clearly shrank or disappeared by set criteria."
+    ],
+    [
+     "Immunotherapy",
+     "treatment that mobilises the body’s defences."
+    ]
+   ],
+   "note": "The amount, investors and results come from CatalYm press releases, and the company has an interest in presenting them favourably. According to the company, the 2024 results were published in Nature; I did not read that paper. The explanations of funding rounds and trial phases are general.",
+   "sources": [
+    {
+     "titre": "CatalYm, funding announcement",
+     "url": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/",
+     "date": "2 Dec 2026"
     },
     {
-     "type": "texte",
-     "titre": "Reading the numbers",
-     "paragraphes": [
-      "Annual recurring revenue projects the current pace of sales over a year. Baseten says it has tripled since its previous round, without publishing an amount in the documents consulted.",
-      "Net retention compares what last year's customers pay today with what they paid then, departures included. At 100%, nothing moves. Baseten reports over 400%, more than four times the starting sum.",
-      "Both indicators are declared by the company. I have not seen that they were audited."
-     ]
+     "titre": "CatalYm, first clinical results",
+     "url": "https://www.catalym.com/press-release/catalyms-visugromab-phase-1-2a-data-demonstrating-clinical-proof-of-concept-for-reversing-resistance-to-checkpoint-inhibitors-through-gdf-15-neutralization-published-in-nature/",
+     "date": "11 Dec 2024"
     }
    ]
   }

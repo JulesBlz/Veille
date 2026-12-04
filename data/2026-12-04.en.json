@@ -1,0 +1,556 @@
+{
+ "date": "2026-12-04",
+ "titre": "Friday 4 December",
+ "chapo": "AI and heart risk, parallax and Gaia, a record El Niño, tardigrades, and €140.8 million for CatalYm.",
+ "articles": [
+  {
+   "id": "coeur",
+   "rubrique": "Artificial intelligence",
+   "titre": "An AI to spot a heart risk the eye cannot see",
+   "une": [
+    "On 2 December England’s NICE recommended CaRi-Heart, software that looks for signs of inflammation around the heart’s arteries."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A reassuring scan, sometimes wrongly",
+     "paragraphes": [
+      "After chest pain, a patient may have a coronary CT scan, an X-ray exam showing the arteries that feed the heart. About 300,000 people in England have one each year, according to Oxford’s university hospitals.",
+      "In about 80% of cases, no major narrowing shows up. Yet researchers stress that many of these reassured patients later have a heart attack."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Reading the fat around the arteries",
+     "paragraphes": [
+      "An artery can be inflamed without being blocked. Inflammation, a defence reaction that damages tissue when it lasts, cannot be seen by eye on the scan.",
+      "It changes the fat surrounding the artery. CaRi-Heart analyses these changes on images already taken, with no extra exam.",
+      "The tool comes from fifteen years of work at Oxford. It is sold by Caristo Diagnostics, a university spin-out."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What a large study showed",
+     "paragraphes": [
+      "A 2024 study in The Lancet covered 40,091 patients at eight British hospitals, followed for a median of 2.7 years. Of these, 81% had no obstructed artery.",
+      "Yet this group accounted for about two thirds of serious heart events.",
+      "When all three main arteries were in the most inflamed quarter, the risk of cardiac death was about 30 times higher than in the least inflamed quarter."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What changes",
+     "paragraphes": [
+      "People without an obstructed artery are not routinely given intensive preventive treatment. A high-risk result can lead to treating them, for example with statins.",
+      "A pilot in the English health service includes more than 1,600 people. About half were prescribed a statin for the first time, or a higher dose, after their risk was revised."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Hoped-for benefit per 5,000 scans",
+     "lignes": [
+      {
+       "nom": "129",
+       "role": "cardiac deaths avoided",
+       "marque": true,
+       "etat": "model"
+      },
+      {
+       "nom": "96",
+       "role": "heart attacks avoided",
+       "marque": true,
+       "etat": "model"
+      },
+      {
+       "nom": "22",
+       "role": "strokes avoided",
+       "marque": true,
+       "etat": "model"
+      },
+      {
+       "nom": "68",
+       "role": "heart failure cases avoided",
+       "marque": true,
+       "etat": "model"
+      }
+     ],
+     "legende": "Oxford team projections over patients’ lifetimes, not observed results."
+    },
+    {
+     "type": "texte",
+     "titre": "The limits",
+     "paragraphes": [
+      "For patients who already have an obstructed artery, NICE says evidence is missing. It will be collected for three years before a new assessment.",
+      "A high risk does not mean an attack is certain. It helps the doctor decide whom to treat and how."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Coronary CT scan",
+     "a scan of the heart’s arteries."
+    ],
+    [
+     "NICE",
+     "public body that assesses which care the English health service should offer."
+    ],
+    [
+     "Statin",
+     "a drug that lowers cholesterol."
+    ],
+    [
+     "Median follow-up",
+     "half the patients were followed for less time, half for more."
+    ]
+   ],
+   "note": "The announced benefits come from a model by the Oxford team; the tool was developed under Professor Antoniades and the company selling it is a spin-out of the same university. The Lancet figures come from an American College of Cardiology summary: I did not read the full paper or its declarations of interest. I did not read the NICE guidance itself, only the Oxford hospital announcement.",
+   "sources": [
+    {
+     "titre": "Oxford University Hospitals, announcement",
+     "url": "https://www.ouh.nhs.uk/news/articles/2516/",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "American College of Cardiology, summary of the Lancet study",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2024/06/20/13/55/inflammation-risk-and-cardiovascular",
+     "date": "20 June 2024"
+    }
+   ]
+  },
+  {
+   "id": "parallaxe",
+   "rubrique": "The concept",
+   "titre": "Parallax, or how to measure the distance to a star",
+   "une": [
+    "On 2 December Europe’s Gaia telescope delivered a new catalogue of the sky. It rests partly on an idea you can test with your thumb."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2013/03/STScI-01EVVCQZS2MM8CB44JW05F23XF.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+    "page": "https://science.nasa.gov/asset/hubble/stellar-parallax/",
+    "credit": "NASA, ESA, A. Feild (STScI)",
+    "legende": "Illustration: seen from two sides of Earth’s orbit, a nearby star appears to move.",
+    "alt": "Diagram of a star’s parallax seen from Earth’s orbit"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The thumb experiment",
+     "paragraphes": [
+      "Stretch your arm, raise your thumb and look at it with one eye, then the other. It seems to jump against the background. This apparent shift is parallax.",
+      "The farther the object, the smaller the jump. With the gap between the two viewpoints and the angle of the shift, a little geometry gives the distance. Land surveyors use the same principle."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Eyes as wide as an orbit",
+     "paragraphes": [
+      "Stars are so far away that our two eyes are not enough. So a star is observed six months apart, from opposite sides of the orbit around the Sun, about 300 million kilometres apart.",
+      "Even then, the nearest stars shift by less than one arcsecond, an angle equal to 1/3,600 of a degree."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "From Bessel to Gaia",
+     "dates": [
+      [
+       "1838",
+       "Bessel measures the parallax of 61 Cygni and places it about 10 light-years away"
+      ],
+      [
+       "2014",
+       "Gaia starts collecting measurements from space"
+      ],
+      [
+       "2020",
+       "End of the period covered by the new catalogue: 66 months"
+      ],
+      [
+       "2026",
+       "Fourth catalogue released on 2 December"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How precise Gaia is",
+     "paragraphes": [
+      "Gaia travelled with Earth around the Sun, 1.5 million kilometres from us. The new catalogue gives the parallax of about 1.86 billion objects.",
+      "For fairly bright objects, the typical uncertainty is about 0.01 milliarcsecond. That is roughly a hair seen from 1,000 kilometres, by my calculation. For the faintest, it rises towards 0.4."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Finding what does not shine",
+     "paragraphes": [
+      "Tracking a star’s position over years also shows whether it wobbles. The gravity of an unseen companion can be the cause.",
+      "The European Space Agency thus reports 23 new so-called dormant black holes, which are not visibly swallowing matter. It also reports about 9,600 candidate planets, most still to be confirmed."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Nearest known black hole, in light-years",
+     "barres": [
+      {
+       "label": "Previous record, Gaia BH1",
+       "min": 1560,
+       "max": 1560
+      },
+      {
+       "label": "New one, announced with Gaia",
+       "min": 650,
+       "max": 650,
+       "ici": true
+      }
+     ],
+     "legende": "Approximate distances. The shorter bar is the nearer one."
+    }
+   ],
+   "mots": [
+    [
+     "Light-year",
+     "distance light travels in a year, nearly 9.5 trillion kilometres."
+    ],
+    [
+     "Milliarcsecond",
+     "a thousandth of an arcsecond."
+    ],
+    [
+     "Black hole",
+     "an object so compact that light cannot escape it."
+    ]
+   ],
+   "note": "The black hole and planet figures come from an EarthSky article summarising the European Space Agency announcement: I could not open the original release. The measurement uncertainties come from a Gaia team preprint, not yet peer reviewed. The hair comparison is my own rough calculation.",
+   "sources": [
+    {
+     "titre": "ESA, how Gaia studies the Milky Way",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/How_does_Gaia_study_the_Milky_Way",
+     "date": "15 Aug 2025"
+    },
+    {
+     "titre": "ESA Cosmos, contents of the DR4 catalogue",
+     "url": "https://www.cosmos.esa.int/web/gaia/dr4",
+     "date": "accessed 4 Dec 2026"
+    },
+    {
+     "titre": "arXiv, Gaia DR4 position measurements",
+     "url": "https://arxiv.org/abs/2612.03167",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "ESA Cosmos, how far away are the stars",
+     "url": "https://www.cosmos.esa.int/web/gaia/dr3-how-far-away-are-the-stars",
+     "date": "accessed 4 Dec 2026"
+    },
+    {
+     "titre": "EarthSky, the data release",
+     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "MacTutor, biography of Bessel",
+     "url": "https://mathshistory.st-andrews.ac.uk/BEA/bessel_bea.pdf",
+     "date": "accessed 4 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "elnino",
+   "rubrique": "Climate",
+   "titre": "El Niño: a record event expected to last at least until March 2027",
+   "une": [
+    "According to the World Meteorological Organization, the current event is the strongest since modern records began in 1950."
+   ],
+   "citation": {
+    "fr": "The 2026/2027 El Niño has broken away from the rest of the pack.",
+    "vo": "The 2026/2027 El Niño has broken away from the rest of the pack.",
+    "qui": "Celeste Saulo, Secretary-General of the World Meteorological Organization",
+    "contexte": "She is placing this event against earlier ones."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What is El Niño?",
+     "paragraphes": [
+      "Normally, steady winds called trade winds blow from east to west across the tropical Pacific. When they weaken, warm water slides towards the central and eastern ocean.",
+      "The heat and moisture rising into the atmosphere then change rainfall, locally and far away. This natural phenomenon returns about every two to seven years. The opposite, cooler phase is called La Niña."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why this one stands out",
+     "paragraphes": [
+      "Its strength is measured by how far the sea surface exceeds normal in the central and eastern equatorial Pacific.",
+      "The organisation forecasts an average of 3.6 °C above normal from December to February, a record, with about 3.8 °C in January. Below the surface, some areas exceed normal by more than 8 °C.",
+      "The probability that El Niño lasts until March 2027 is close to 100%."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Expected rainfall",
+     "lignes": [
+      {
+       "nom": "East Africa",
+       "role": "Flood risk in places",
+       "marque": true,
+       "etat": "more"
+      },
+      {
+       "nom": "South-eastern South America",
+       "role": "Above normal",
+       "marque": true,
+       "etat": "more"
+      },
+      {
+       "nom": "Amazon",
+       "role": "And northern South America",
+       "marque": false,
+       "etat": "less"
+      },
+      {
+       "nom": "Southern Africa",
+       "role": "Drier in places",
+       "marque": false,
+       "etat": "less"
+      },
+      {
+       "nom": "South-East Asia",
+       "role": "And Pacific: wildfire risk",
+       "marque": false,
+       "etat": "less"
+      }
+     ],
+     "legende": "December to February: likely tendencies, not local forecasts."
+    },
+    {
+     "type": "texte",
+     "titre": "The consequences",
+     "paragraphes": [
+      "Several countries have already declared an emergency or disaster: Peru and Ecuador over floods, El Salvador, Honduras, Colombia, Panama and Fiji over drought.",
+      "According to a preliminary estimate by the Food and Agriculture Organization and the World Food Programme, 49 million more people could face acute food insecurity by the end of 2027."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "And global warming?",
+     "paragraphes": [
+      "El Niño comes on top of human-caused warming. It tends to raise global temperature, mostly in the year after it develops. 2026 is on track to be among the hottest years measured.",
+      "According to the organisation, there is no evidence that climate change makes El Niño more frequent or intense. A warmer ocean and air can however worsen its effects."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Trade winds",
+     "steady winds of the tropics."
+    ],
+    [
+     "Normal",
+     "the usual value for the same period, calculated over many years."
+    ],
+    [
+     "Acute food insecurity",
+     "a lack of food severe enough to threaten lives or livelihoods."
+    ]
+   ],
+   "note": "Temperatures, rainfall and consequences are forecasts and estimates, which may change. The release page shows two neighbouring dates, 2 and 3 December.",
+   "sources": [
+    {
+     "titre": "World Meteorological Organization, press release",
+     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "World Meteorological Organization, El Niño and La Niña",
+     "url": "https://wmo.int/topics/el-nino-la-nina-phenomena",
+     "date": "accessed 4 Dec 2026"
+    },
+    {
+     "titre": "NOAA, understanding El Niño",
+     "url": "https://www.noaa.gov/understanding-el-nino",
+     "date": "accessed 4 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "tardigrade",
+   "rubrique": "Biology",
+   "titre": "Tardigrades: cells already prepared to dry out",
+   "une": [
+    "A study published in Nature on 2 December offers an explanation for the toughness of these tiny animals: part of their protection is in place before drought strikes."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A very tough animal",
+     "paragraphes": [
+      "Tardigrades are tiny animals. They can lose almost all their water without dying, then become active again when it returns. Most living things cannot survive this.",
+      "When dried, they also withstand extreme temperatures, high radiation doses and the vacuum of space.",
+      "This suspended life through lack of water has a technical name: anhydrobiosis."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The experiment",
+     "paragraphes": [
+      "Alwin Köhler’s team in Vienna studied, outside the animal, cells of the species Ramazzottius varieornatus. They dried them completely, then rehydrated them.",
+      "About half survived. None of the human cells tested under the same conditions did.",
+      "So part of the resistance lies in the cell itself."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A very crowded interior",
+     "paragraphes": [
+      "Even before drying, tardigrade cells hold almost three times more dry matter per unit of volume than human cells.",
+      "Cryo-electron tomography, which rebuilds the inside of a frozen cell in three dimensions, shows many granules, fat droplets and ribosomes.",
+      "The authors say this crowding may support structures as water leaves and the cell sets like glass."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Factories on pause",
+     "paragraphes": [
+      "Ribosomes are the machines that make proteins. In tardigrades, 83% of those examined were inactive, even though the animals had water and food.",
+      "Five molecules block the part of the ribosome that assembles proteins. The authors propose that this lock protects the machines during drought, then lets them restart quickly without being rebuilt."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What remains to be shown",
+     "paragraphes": [
+      "The protective role of the crowding and the lock is a proposed explanation, not a complete proof. The survival figures concern isolated cells.",
+      "In the long run, the authors imagine new ways to preserve proteins or biological material. Nothing of the kind has been demonstrated yet."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cell",
+     "the smallest living unit of an organism."
+    ],
+    [
+     "Protein",
+     "a large molecule that carries out most of the cell’s tasks."
+    ],
+    [
+     "Dry matter",
+     "what remains once water is removed."
+    ]
+   ],
+   "note": "I read the release from the Medical University of Vienna, which hosts the team, also posted on EurekAlert, not the Nature paper. It does not give the number of cells tested or statistics.",
+   "sources": [
+    {
+     "titre": "Medical University of Vienna, press release",
+     "url": "https://www.meduniwien.ac.at/web/en/ueber-uns/news/2026/news-im-dezember-2026/new-findings-on-the-survival-mechanism-of-tardigrades/",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "EurekAlert, the same release",
+     "url": "https://www.eurekalert.org/news-releases/1154264",
+     "date": "2 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "catalym",
+   "rubrique": "Economy",
+   "titre": "CatalYm raises €140.8 million against a brake on cancer treatments",
+   "une": [
+    "This biotech company, based in Munich and San Francisco, announced new funding on 2 December to test its experimental drug."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What is raising funds?",
+     "paragraphes": [
+      "A young biotech spends heavily before it has a product to sell. So it offers shares of its capital to investors who bet on its success. Existing shareholders’ stake shrinks: this is dilution.",
+      "Funding rounds often carry letters. CatalYm, founded in 2016, is at Series E, a sign of an already long journey."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Who is paying",
+     "paragraphes": [
+      "The round totals €140.8 million, about 153 million dollars according to the company.",
+      "A newcomer, Pacific Bridge NY, is the lead investor. Forbion and Gilde Healthcare, already shareholders, co-lead. Other funds take part, including that of the drugmaker Novartis.",
+      "The announcement, as I read it, does not give the company’s valuation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The brake it targets",
+     "paragraphes": [
+      "Immunotherapies help the body’s defences attack a tumour. They do not work in everyone, or stop working.",
+      "CatalYm targets a molecule, GDF-15, that tumours use to protect themselves. Its drug visugromab is an antibody that neutralises it.",
+      "In some cancers, excess GDF-15 also drives cachexia: severe loss of weight and muscle."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Early results, published in 2024",
+     "lignes": [
+      {
+       "nom": "Lung",
+       "role": "4 responders out of 21",
+       "marque": true,
+       "etat": "19%"
+      },
+      {
+       "nom": "Urinary tract",
+       "role": "5 responders out of 27",
+       "marque": true,
+       "etat": "18.5%"
+      },
+      {
+       "nom": "Liver",
+       "role": "4 out of 20, interim",
+       "marque": true,
+       "etat": "20%"
+      }
+     ],
+     "legende": "Visugromab with an immunotherapy, in patients whose cancer resisted this kind of treatment. Company figures."
+    },
+    {
+     "type": "texte",
+     "titre": "What the money is for",
+     "paragraphes": [
+      "Drug trials move in phases: first safety, then signs of efficacy, finally large-scale confirmation against usual treatments.",
+      "CatalYm is running four Phase 2b trials: two in lung cancer, one in liver cancer, one on cachexia.",
+      "The early results involve few patients. They guarantee neither that the drug works nor that it will be approved."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Capital",
+     "all the shares that represent ownership of a company."
+    ],
+    [
+     "Antibody",
+     "a protein that binds a precise target; it can be manufactured as a treatment."
+    ],
+    [
+     "Responder",
+     "a patient whose tumours clearly shrank or disappeared by set criteria."
+    ],
+    [
+     "Immunotherapy",
+     "treatment that mobilises the body’s defences."
+    ]
+   ],
+   "note": "The amount, investors and results come from CatalYm press releases, and the company has an interest in presenting them favourably. According to the company, the 2024 results were published in Nature; I did not read that paper. The explanations of funding rounds and trial phases are general.",
+   "sources": [
+    {
+     "titre": "CatalYm, funding announcement",
+     "url": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "CatalYm, first clinical results",
+     "url": "https://www.catalym.com/press-release/catalyms-visugromab-phase-1-2a-data-demonstrating-clinical-proof-of-concept-for-reversing-resistance-to-checkpoint-inhibitors-through-gdf-15-neutralization-published-in-nature/",
+     "date": "11 Dec 2024"
+    }
+   ]
+  }
+ ]
+}
