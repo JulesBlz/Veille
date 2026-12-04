@@ -60,8 +60,12 @@ p:not(.s):not(.phrase),.dense p{font-weight:300;text-align:justify;hyphens:auto;
 dialog{position:fixed;inset:auto 0 0 0;width:100%;max-width:36rem;margin:0 auto;max-height:74%;border:0;border-top:1px solid var(--ink);padding:0 32px 28px;background:#fff;color:var(--ink);overflow-y:auto;overscroll-behavior:contain}
 dialog:focus,dialog:focus-visible{outline:0}
 dialog::backdrop{background:rgba(255,255,255,.72)}
-dialog .tete{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;min-height:56px}dialog .tete b{font:600 16px var(--t)}dialog .tete button{min-height:44px;font-size:11.5px}
-dialog p{margin:0 0 10px}dialog a{display:block;padding:11px 0;border-top:1px solid var(--filet);color:var(--ink)}
+dialog .tete{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;min-height:56px}dialog .tete b{font:600 16px var(--t)}
+#feuille h2{font:600 13px var(--t);margin:24px 0 8px}
+.entree{display:block;padding:12px 0;border-top:1px solid var(--filet);color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.5}
+.entree b{display:block;font:600 15px var(--t);margin-bottom:2px}.entree p{font-size:12.5px;text-align:left}.entree span{display:block}.entree .s{margin-top:3px}
+a.entree:hover span:first-child{color:var(--rouge)}
+dialog .tete .burger{min-height:44px;margin-right:-12px}
 /* fond : trame de points traversée par une onde lente */
 #onde{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 #fil{position:relative;z-index:1}header{background:transparent}
@@ -89,12 +93,14 @@ header{padding-top:env(safe-area-inset-top)}
  .une h2{font-size:34px;line-height:1.12}
  .page h3{margin-top:0}
  .ret{justify-content:flex-start}.ret .phrase{font-size:30px}
- .commandes{grid-column:2;grid-row:2;display:flex;align-items:center;gap:20px;height:76px}
+ .commandes{grid-column:2;grid-row:2;display:flex;align-items:center;gap:8px;height:76px}
+ .commandes .rep{margin-left:20px}.commandes .num{margin-left:12px}
  .rep,.num{position:static}.rep button{cursor:pointer}
  .fleche{width:44px;height:44px;border:1px solid var(--filet);font-size:16px;background:#fff}
  .fleche:hover:not(:disabled){border-color:var(--ink)}.fleche:disabled{opacity:.3;cursor:default}
- .commandes .fleche:last-child{margin-left:auto}
- dialog{max-height:80%;border:1px solid var(--ink);border-bottom:0}
+ /* sources et notes : un panneau à droite, comme le menu */
+ #feuille{inset:0 0 0 auto;margin:0;width:440px;max-width:none;height:100%;max-height:none;border:0;border-left:1px solid var(--ink);padding:0 44px 40px 36px}
+ #feuille .tete{min-height:64px}
 }
 @media (min-width:1360px){
  .art[id]{grid-template-columns:minmax(300px,.9fr) minmax(0,2fr)}
@@ -112,7 +118,7 @@ header{padding-top:env(safe-area-inset-top)}
 .burger{width:44px;height:44px;margin-right:-12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
 .burger i{display:block;width:20px;height:1px;background:var(--ink)}
 #menu{position:fixed;inset:0 0 0 auto;margin:0;width:min(84vw,340px);max-width:none;height:100%;max-height:none;border:0;border-left:1px solid var(--ink);padding:env(safe-area-inset-top) 28px 32px;overflow-x:hidden}
-#menu .tete .burger{min-height:44px;margin-right:-8px}
+#menu .tete .burger{margin-right:-8px}
 #menu .tete{min-height:64px}#menu h2{font:600 13px var(--t);margin:28px 0 6px}
 #menu nav a{display:grid;grid-template-columns:5px 1fr;gap:12px;padding:13px 0;border-top:1px solid var(--filet);text-decoration:none}
 #menu nav a>i{width:5px;height:5px;margin-top:9px}#menu nav a[aria-current]>i{background:var(--rouge)}
@@ -120,7 +126,7 @@ header{padding-top:env(safe-area-inset-top)}
 .langues button{display:flex;gap:12px;align-items:center;width:100%;min-height:46px;border-top:1px solid var(--filet);text-align:left;color:var(--gris)}
 .langues i{width:5px;height:5px}.langues button[aria-pressed=true]{color:var(--ink)}.langues button[aria-pressed=true] i{background:var(--rouge)}
 /* la croix reprend la place des trois barres */
-#menu .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}#menu .burger i:nth-child(2){opacity:0}#menu .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+dialog .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}dialog .burger i:nth-child(2){opacity:0}dialog .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
 @media (min-width:1000px){#menu{padding-left:36px;padding-right:44px}}
 @media (prefers-reduced-motion:no-preference){
 #menu[open]{animation:entre .42s cubic-bezier(.2,.8,.2,1)}@keyframes entre{from{transform:translateX(100%)}}
@@ -129,10 +135,24 @@ header{padding-top:env(safe-area-inset-top)}
 #menu[open]>h2,#menu[open] nav>*,#menu[open] .langues button{animation:glisse .45s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(.14s + min(var(--k,0),7)*55ms)}
 @keyframes glisse{from{opacity:0;transform:translateX(18px)}}
 #menu[open]>h2~h2{--k:3}#menu[open] .langues button{--k:4}#menu[open] .langues button+button{--k:5}
-#menu[open] .burger i{transition:none}
-#menu[open] .burger i:nth-child(1){animation:haut .45s .12s cubic-bezier(.3,1.4,.5,1) backwards}
-#menu[open] .burger i:nth-child(2){animation:milieu .25s .12s backwards}
-#menu[open] .burger i:nth-child(3){animation:bas .45s .12s cubic-bezier(.3,1.4,.5,1) backwards}
+dialog[open] .burger i{transition:none}
+dialog[open] .burger i:nth-child(1){animation:haut .45s .12s cubic-bezier(.3,1.4,.5,1) backwards}
+dialog[open] .burger i:nth-child(2){animation:milieu .25s .12s backwards}
+dialog[open] .burger i:nth-child(3){animation:bas .45s .12s cubic-bezier(.3,1.4,.5,1) backwards}
 @keyframes haut{from{transform:none}}@keyframes milieu{from{opacity:1}}@keyframes bas{from{transform:none}}
 #menu nav a[aria-current]>i{animation:tic .45s .35s ease backwards}
+}
+
+@media (prefers-reduced-motion:no-preference){
+#feuille[open]{animation:monte .4s cubic-bezier(.2,.8,.2,1)}#feuille.sort{animation:descend .26s cubic-bezier(.5,0,.8,.4) forwards}
+@keyframes monte{from{transform:translateY(100%)}}@keyframes descend{to{transform:translateY(100%)}}
+#feuille::backdrop{transition:opacity .26s}#feuille.sort::backdrop{opacity:0}
+}
+@media (min-width:1000px) and (prefers-reduced-motion:no-preference){
+#feuille[open]{animation:entre .42s cubic-bezier(.2,.8,.2,1)}#feuille.sort{animation:part .26s cubic-bezier(.5,0,.8,.4) forwards}
+}
+.entree p::first-letter{text-transform:uppercase}
+@media (min-width:1000px){
+ .page>.ouvrir{width:auto;align-self:flex-start;flex:none;padding:0 18px;border:1px solid var(--filet);font-size:12px;margin-top:4px}
+ .page>.ouvrir:hover{border-color:var(--ink)}
 }
