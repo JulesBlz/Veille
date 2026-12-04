@@ -161,4 +161,4 @@ dialog[open] .burger i:nth-child(3){animation:bas .45s .12s cubic-bezier(.3,1.4,
 .page.une>figure{flex:1 1 0;min-height:110px;max-height:46vh;margin:0 0 auto;display:flex;flex-direction:column;padding-bottom:18px}
 .page.une>figure img{flex:1;height:0;min-height:0;width:100%;object-fit:cover;background:var(--fond)}
 .page.une>figure figcaption{margin-top:8px}figcaption a{color:inherit}
-@media (min-width:1000px){.page.une>figure{order:1;margin:22px 0 0;padding-bottom:0;max-height:42vh}}
+@media (min-width:1000px){.page.une>figure{margin:0 0 22px;padding-bottom:0;max-height:40vh}}

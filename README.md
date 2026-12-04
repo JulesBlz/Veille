@@ -9,7 +9,7 @@ Veille quotidienne tech, IA et sciences, en français et en anglais. Application
 4. Lancer `python3 outils/valider.py data/latest.json` puis `python3 -I outils/tester.py`.
 
 ## Ligne éditoriale
-Une édition par jour, 5 articles, environ 12 minutes de lecture (la première, du 4 décembre, en compte 7). Culture générale tech, IA et sciences, pour un lecteur curieux et non spécialiste : des idées larges et de grandes avancées, le technique seulement quand il s'explique simplement. Chaque édition comprend :
+Une édition par jour, 5 articles, environ 12 minutes de lecture. Culture générale tech, IA et sciences, pour un lecteur curieux et non spécialiste : des idées larges et de grandes avancées, le technique seulement quand il s'explique simplement. Chaque édition comprend :
 - un article sur l'IA ;
 - un article `Le concept`, qui explique de zéro une notion durable, si possible liée à l'actualité du jour ;
 - un article `Économie` (entreprise, levée de fonds), avec le vocabulaire expliqué à un débutant ;
@@ -28,4 +28,4 @@ Parfois, une ou deux par édition, quand l'image aide à comprendre. Champ `phot
 ## Types de page
 `texte`, `tableau`, `etapes` (pictos : `ouvert`, `ferme`, `cle`), `frise`, `barres`, `reperes`. Choisir selon le contenu. Environ 120 mots par page.
 
-Chaque article : `une` (résumé court), 4 à 6 pages, et au maximum environ 120 mots par page pour tenir sur un petit écran. Voir `data/2026-12-04.json` comme modèle.
+Chaque article : `une` (résumé court), 4 à 6 pages, et au maximum environ 120 mots par page pour tenir sur un petit écran. Voir les éditions existantes comme modèle (ou `data/latest.json`).

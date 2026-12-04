@@ -16,8 +16,7 @@ if not anglais:
 REQUIS={'texte':['paragraphes'],'tableau':['lignes'],'etapes':['etapes'],'frise':['jalons'],'barres':['barres'],'reperes':['dates']}
 for k in ('date','titre','chapo','articles'):
     if not d.get(k): err.append('champ manquant : '+k)
-attendu=7 if d.get('date')<='2026-12-04' else 5
-if len(d.get('articles',[]))!=attendu: err.append(f'une édition compte {attendu} articles')
+if len(d.get('articles',[]))!=5: err.append('une édition compte 5 articles')
 HOTES=('https://commons.wikimedia.org/','https://upload.wikimedia.org/','https://assets.science.nasa.gov/','https://science.nasa.gov/','https://images-assets.nasa.gov/')
 for a in d.get('articles',[]):
     i=a.get('id','?')
