@@ -5,6 +5,7 @@
  "articles": [
   {
    "id": "coeur",
+   "categorie": "ia",
    "rubrique": "Artificial intelligence",
    "titre": "An AI to spot a heart risk the eye cannot see",
    "une": [
@@ -119,6 +120,7 @@
   },
   {
    "id": "parallaxe",
+   "categorie": "concept",
    "rubrique": "The concept",
    "titre": "Parallax, or how to measure the distance to a star",
    "une": [
@@ -255,6 +257,7 @@
   },
   {
    "id": "elnino",
+   "categorie": "climat",
    "rubrique": "Climate",
    "titre": "El Niño: a record event expected to last at least until March 2027",
    "une": [
@@ -373,6 +376,7 @@
   },
   {
    "id": "tardigrade",
+   "categorie": "biologie",
    "rubrique": "Biology",
    "titre": "Tardigrades: cells already prepared to dry out",
    "une": [
@@ -453,6 +457,7 @@
   },
   {
    "id": "catalym",
+   "categorie": "economie",
    "rubrique": "Economy",
    "titre": "CatalYm raises €140.8 million against a brake on cancer treatments",
    "une": [

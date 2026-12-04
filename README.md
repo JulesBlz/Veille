@@ -6,7 +6,10 @@ Veille quotidienne tech, IA et sciences, en français et en anglais. Application
 1. Écrire `data/AAAA-MM-JJ.json` sur le modèle des éditions existantes et le copier dans `data/latest.json`.
 2. Écrire sa version anglaise `data/AAAA-MM-JJ.en.json` (même structure, mêmes sources) et la copier dans `data/latest.en.json`. En anglais, `citation.fr` reprend la citation originale.
 3. Ajouter l'édition en tête de `data/index.json` : `{"date": "AAAA-MM-JJ", "resume": {"fr": chapo, "en": chapo anglais}}`. Ne jamais supprimer les anciennes éditions.
-4. Lancer `python3 outils/valider.py data/latest.json` puis `python3 -I outils/tester.py`.
+4. Donner à chaque article un champ `categorie`, identique dans les deux langues, parmi `ia`, `tech`, `espace`, `sante`, `energie`, `maths`, `climat`, `biologie`, `materiaux`, `societe`, `economie`, `concept`, `autre`.
+5. Ajouter à la fin de `data/sujets.txt` une ligne par article : `AAAA-MM-JJ | categorie | id | titre français`.
+6. Faire relire l'édition par un second lecteur qui n'a pas participé à la rédaction : chaque chiffre, date, nom, citation et lien est comparé à sa source ; ce qui ne se confirme pas est corrigé ou retiré.
+7. Lancer `python3 outils/valider.py data/latest.json` puis `python3 -I outils/tester.py`.
 
 ## Ligne éditoriale
 Une édition par jour, 5 articles, environ 12 minutes de lecture. Culture générale tech, IA et sciences, pour un lecteur curieux et non spécialiste : des idées larges et de grandes avancées, le technique seulement quand il s'explique simplement. Chaque édition comprend, dans cet ordre :
@@ -16,7 +19,7 @@ Une édition par jour, 5 articles, environ 12 minutes de lecture. Culture géné
 
 Un article `Le concept`, qui explique de zéro une notion durable, ou `Économie` (entreprise, levée de fonds, vocabulaire expliqué à un débutant) peut occuper une des trois places libres quand le sujet le mérite. Aucun des deux n'est obligatoire. La rubrique des deux articles fixes s'écrit exactement comme ci-dessus (`Artificial intelligence` et `Tech` en anglais).
 
-Le lecteur retient difficilement : chaque article redonne le contexte, définit ses termes dans `mots` et ne suppose pas les éditions précédentes lues. Aucun sujet ni concept déjà traité, sauf fait nouveau important (lire les anciennes éditions dans `data/`). La `note` dit ce qui n'a pas pu être vérifié et d'où vient un possible biais. Quand l'article concerne Anthropic, dire que la veille est rédigée par Claude, développé par Anthropic.
+Le lecteur retient difficilement : chaque article redonne le contexte, définit ses termes dans `mots` et ne suppose pas les éditions précédentes lues. Aucun sujet ni concept déjà traité, sauf fait nouveau important : lire `data/sujets.txt`, le registre, plutôt que les anciennes éditions (n'en ouvrir une qu'en cas de doute, ou comme modèle). La `note` dit ce qui n'a pas pu être vérifié et d'où vient un possible biais. Quand l'article concerne Anthropic, dire que la veille est rédigée par Claude, développé par Anthropic.
 
 ## Règles de rédaction
 Faits vérifiés sur des sources datées, primaires quand c'est possible, liées sous chaque article. Phrases directes, sans accroche ni formule de chute, sans tiret long. Chaque chiffre dit qui l'a produit. Une citation seulement si elle est réelle, intéressante, de moins de 15 mots, avec son original. Une seule citation par source.

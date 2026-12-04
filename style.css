@@ -122,7 +122,8 @@ header{padding-top:env(safe-area-inset-top)}
 #menu .tete{min-height:64px}#menu h2{font:600 13px var(--t);margin:28px 0 6px}
 #menu nav a{display:grid;grid-template-columns:5px 1fr;gap:12px;padding:13px 0;border-top:1px solid var(--filet);text-decoration:none}
 #menu nav a>i{width:5px;height:5px;margin-top:9px}#menu nav a[aria-current]>i{background:var(--rouge)}
-#menu nav b{display:block;font:600 15px var(--t)}#menu nav .s{display:block;margin-top:2px}#menu nav p{padding-top:10px;border-top:1px solid var(--filet);text-align:left;hyphens:manual}
+#menu nav b{display:block;font:600 15px var(--t)}#menu nav .s{display:block;margin-top:2px}#menu summary{min-height:40px;text-transform:capitalize;border-top:1px solid var(--filet)}#menu summary::after{content:"+";margin-left:auto}#menu details[open] summary::after{content:"−"}#menu details a{padding:13px 0;color:var(--ink)}
+#menu nav p{padding-top:10px;border-top:1px solid var(--filet);text-align:left;hyphens:manual}
 .langues button{display:flex;gap:12px;align-items:center;width:100%;min-height:46px;border-top:1px solid var(--filet);text-align:left;color:var(--gris)}
 .langues i{width:5px;height:5px}.langues button[aria-pressed=true]{color:var(--ink)}.langues button[aria-pressed=true] i{background:var(--rouge)}
 /* la croix reprend la place des trois barres */
@@ -172,3 +173,5 @@ body{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:break-word}
 .symbole{font:400 64px/1.1 var(--t);margin:8px 0 22px;padding-bottom:18px;border-bottom:1px solid var(--filet);overflow-wrap:anywhere}
 .symbole::after{content:"";display:inline-block;width:8px;height:8px;margin-left:8px;background:var(--rouge)}
 @media (prefers-reduced-motion:no-preference){.courbe .trace{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s ease .35s}.la .courbe .trace{stroke-dashoffset:0}}
+.couv .retard{display:flex;gap:10px;align-items:baseline;margin-top:22px;color:var(--ink)}.couv .retard i{width:6px;height:6px;flex:none;background:var(--rouge)}
+#menu nav summary.s{display:flex;margin:0}

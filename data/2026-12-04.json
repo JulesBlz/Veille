@@ -5,6 +5,7 @@
  "articles": [
   {
    "id": "coeur",
+   "categorie": "ia",
    "rubrique": "Intelligence artificielle",
    "titre": "Une IA pour repérer un risque cardiaque invisible à l’œil",
    "une": [
@@ -119,6 +120,7 @@
   },
   {
    "id": "parallaxe",
+   "categorie": "concept",
    "rubrique": "Le concept",
    "titre": "La parallaxe, ou comment mesurer la distance d’une étoile",
    "une": [
@@ -255,6 +257,7 @@
   },
   {
    "id": "elnino",
+   "categorie": "climat",
    "rubrique": "Climat",
    "titre": "El Niño : un épisode record attendu au moins jusqu’en mars 2027",
    "une": [
@@ -373,6 +376,7 @@
   },
   {
    "id": "tardigrade",
+   "categorie": "biologie",
    "rubrique": "Biologie",
    "titre": "Tardigrades : des cellules déjà prêtes à se dessécher",
    "une": [
@@ -453,6 +457,7 @@
   },
   {
    "id": "catalym",
+   "categorie": "economie",
    "rubrique": "Économie",
    "titre": "CatalYm lève 140,8 millions d’euros contre un frein aux traitements du cancer",
    "une": [

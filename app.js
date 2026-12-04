@@ -2,9 +2,9 @@ const lire=(s,k)=>{try{return window[s].getItem(k)}catch(e){return null}},noter=
 const langue=lire('localStorage','langue')==='en'?'en':'fr',en=langue==='en';
 document.documentElement.lang=langue;
 const demande=new URLSearchParams(location.search).get('ed'),edition=/^\d{4}-\d{2}-\d{2}$/.test(demande)?demande:null;
-const T=en?{menu:'Menu',editions:'Editions',langue:'Language',fermer:'Close',sources:'Sources and notes',aime:'Like',naime:'Dislike',a:' to ',mot:': ',page:'Page ',articles:'Articles',avant:'Previous page',apres:'Next page',mots:'Words',note:'Worth knowing',
+const T=en?{menu:'Menu',editions:'Editions',langue:'Language',fermer:'Close',sources:'Sources and notes',aime:'Like',naime:'Dislike',a:' to ',mot:': ',page:'Page ',articles:'Articles',retard:'No new edition has arrived. The latest one is from ',avant:'Previous page',apres:'Next page',mots:'Words',note:'Worth knowing',
  suite:'Earlier editions will appear here as new ones are published.',panne:'This edition is unavailable. Check your connection, then reopen the app.',liste:'The list of editions is unavailable offline.'}
-:{menu:'Menu',editions:'Éditions',langue:'Langue',fermer:'Fermer',sources:'Sources et notes',aime:'J’aime',naime:'Je n’aime pas',a:' à ',mot:' : ',page:'Page ',articles:'Articles',avant:'Page précédente',apres:'Page suivante',mots:'Les mots',note:'À savoir',
+:{menu:'Menu',editions:'Éditions',langue:'Langue',fermer:'Fermer',sources:'Sources et notes',aime:'J’aime',naime:'Je n’aime pas',a:' à ',mot:' : ',page:'Page ',articles:'Articles',retard:'La nouvelle édition n’est pas arrivée. La dernière date du ',avant:'Page précédente',apres:'Page suivante',mots:'Les mots',note:'À savoir',
  suite:'Les éditions précédentes s’ajouteront ici au fil des publications.',panne:'Édition indisponible. Vérifie ta connexion puis rouvre l’application.',liste:'La liste des éditions est indisponible hors ligne.'};
 const jour=(iso,o)=>new Intl.DateTimeFormat(en?'en-GB':'fr-FR',{...o,timeZone:'UTC'}).format(new Date(iso+'T00:00:00Z'));
 const $=(t,c,...k)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...k);return e};
@@ -31,9 +31,18 @@ const replier=fermable(menu,clore);
 bouton.onclick=()=>{menu.showModal();menu.focus()};
 fetch('data/index.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>{
  l.sort((x,y)=>y.date.localeCompare(x.date));
- l.forEach((e,k)=>{const lien=$('a','',$('i'),$('div','',$('b','',jour(e.date,{day:'numeric',month:'long',year:'numeric'})),$('span','s',e.resume[langue])));
-  lien.href=k?'?ed='+e.date:'./';if(edition?e.date===edition:!k)lien.setAttribute('aria-current','page');lien.style.setProperty('--k',k+1);liste.append(lien)});
+ const mois=new Map();
+ l.forEach((e,k)=>{const lien=$('a','',$('i'),$('div','',$('b','',jour(e.date,{day:'numeric',month:'long'})),$('span','s',e.resume[langue])));
+  lien.href=k?'?ed='+e.date:'./';const ici=edition?e.date===edition:!k;if(ici)lien.setAttribute('aria-current','page');
+  const cle=e.date.slice(0,7);if(!mois.has(cle)){const m=$('details','',$('summary','s',jour(cle+'-01',{month:'long',year:'numeric'})));m.open=!mois.size;m.style.setProperty('--k',mois.size+1);mois.set(cle,m);liste.append(m)}
+  const m=mois.get(cle);if(ici)m.open=true;m.append(lien)});
  if(l.length<2)liste.append($('p','s',T.suite))}).catch(()=>liste.append($('p','s',T.liste)));
+
+// décompte des pouces par catégorie, conservé sur l'appareil ; rien ne s'en sert pour l'instant
+const noterAvis=(cle,categorie,v)=>{let j={};try{j=JSON.parse(lire('localStorage','avis-journal'))||{}}catch(e){}
+ if(v===null)delete j[cle];else j[cle]={c:categorie,v};
+ const stats={};Object.values(j).forEach(x=>{const s=stats[x.c]||(stats[x.c]={aime:0,naimepas:0});s[x.v?'naimepas':'aime']++});
+ noter('localStorage','avis-journal',JSON.stringify(j));noter('localStorage','avis-stats',JSON.stringify(stats))};
 
 const afficher=N=>{
 document.getElementById('date').textContent=en?jour(N.date,{day:'numeric',month:'short'}):N.date.slice(8)+'.'+N.date.slice(5,7);
@@ -43,6 +52,10 @@ const P=(t,c)=>$('p',c||'',typo(t)),lab=t=>P(t,'s'),H3=t=>$('h3','',typo(t));
 const fil=document.getElementById('fil');
 const page=(c,...k)=>$('section','page '+c,...k);
 fil.append($('article','art couv',$('h2','',typo(N.titre)),$('p','s',typo(N.chapo))));
+// après 8 h, une dernière édition d'hier signale une publication manquée ; plus ancienne, à toute heure
+if(!edition){const h=new Date(),iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+ const attendue=iso(new Date(h.getFullYear(),h.getMonth(),h.getDate()-(h.getHours()<8?1:0)));
+ if(N.date<attendue)fil.firstChild.append($('p','s retard',$('i'),typo(T.retard+jour(N.date,{day:'numeric',month:'long'})+'.')))}
 const R='#d7261e';
 const rc=(x,y,w,h,f)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(f||'currentColor')+'"/>';
 const anse=d=>'<path d="'+d+'" fill="none" stroke="currentColor" stroke-width="5"/>';
@@ -96,7 +109,7 @@ const ouvrir=a=>{corps.replaceChildren(
   partie('Sources',...a.sources.map(x=>{const l=$('a','entree',$('span','',x.titre),$('span','s',x.date));l.href=x.url;l.target='_blank';l.rel='noopener';return l})));
  feuille.showModal();feuille.focus();feuille.scrollTop=0};
 N.articles.forEach(a=>{
- const avis=[T.aime,T.naime].map((l,k)=>{const b=$('button','',pouce(k));b.setAttribute('aria-label',l);b.setAttribute('aria-pressed','false');const cle='avis:'+N.date+':'+a.id;try{if(localStorage.getItem(cle)===String(k))b.setAttribute('aria-pressed','true')}catch(e){}b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';avis.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',on);try{on?localStorage.setItem(cle,k):localStorage.removeItem(cle)}catch(e){}};return b});
+ const avis=[T.aime,T.naime].map((l,k)=>{const b=$('button','',pouce(k));b.setAttribute('aria-label',l);b.setAttribute('aria-pressed','false');const cle='avis:'+N.date+':'+a.id;const ref=N.date+':'+a.id,categorie=a.categorie||a.rubrique;if(lire('localStorage',cle)===String(k)){b.setAttribute('aria-pressed','true');noterAvis(ref,categorie,k)}b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';avis.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',on);try{on?localStorage.setItem(cle,k):localStorage.removeItem(cle)}catch(e){}noterAvis(ref,categorie,on?k:null)};return b});
  const couv=page('une',lab(a.rubrique),$('h2','',typo(a.titre)),...a.une.map(t=>P(t)));
  if(a.photo){const f=a.photo,img=$('img'),lien=$('a','',f.credit);img.src=f.url;img.alt=f.alt;img.referrerPolicy='no-referrer';lien.href=f.page;lien.target='_blank';lien.rel='noopener';
   const cadre=$('figure','',img,$('figcaption','s',typo(f.legende)+' ',lien));img.onerror=()=>cadre.remove();couv.prepend(cadre)} // hors ligne ou image disparue : la page reste lisible

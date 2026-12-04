@@ -1,0 +1,13 @@
+# Un article par ligne : date | catégorie | identifiant | titre. À lire avant de choisir les sujets, à compléter à chaque édition.
+2026-12-04 | ia | crypto | Chiffrement post-quantique : un modèle Claude trouve une faiblesse théorique
+2026-12-04 | concept | cle | La clé publique, ou comment partager un secret à distance
+2026-12-04 | espace | europa | Europa Clipper a frôlé la Terre et poursuit sa route vers Jupiter
+2026-12-04 | sante | wolbachia | Dengue : à Yogyakarta, les moustiques porteurs d’une bactérie persistent après sept ans
+2026-12-04 | energie | fusion | Fusion : l’Union européenne présente sa première stratégie
+2026-12-04 | maths | partage | Partage équitable : une règle que l’on croyait toujours possible ne l’est pas
+2026-12-04 | economie | baseten | Baseten lève 3 milliards de dollars pour faire tourner les IA d’autres entreprises
+2026-12-04 | ia | coeur | Une IA pour repérer un risque cardiaque invisible à l’œil
+2026-12-04 | concept | parallaxe | La parallaxe, ou comment mesurer la distance d’une étoile
+2026-12-04 | climat | elnino | El Niño : un épisode record attendu au moins jusqu’en mars 2027
+2026-12-04 | biologie | tardigrade | Tardigrades : des cellules déjà prêtes à se dessécher
+2026-12-04 | economie | catalym | CatalYm lève 140,8 millions d’euros contre un frein aux traitements du cancer

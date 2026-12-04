@@ -8,7 +8,7 @@ if not anglais:
     if not os.path.exists(chemin): err.append('version anglaise manquante : '+chemin)
     else:
         e=json.load(open(chemin,encoding='utf-8'))
-        forme=lambda x:(x.get('date'),[(a.get('id'),[p.get('type') for p in a.get('pages',[])],bool(a.get('citation')),(a.get('photo') or {}).get('url'),[s.get('url') for s in a.get('sources',[])]) for a in x.get('articles',[])])
+        forme=lambda x:(x.get('date'),[(a.get('id'),a.get('categorie'),[p.get('type') for p in a.get('pages',[])],bool(a.get('citation')),(a.get('photo') or {}).get('url'),[s.get('url') for s in a.get('sources',[])]) for a in x.get('articles',[])])
         if forme(d)!=forme(e): err.append('la version anglaise ne correspond pas à la française')
         if '—' in json.dumps(e,ensure_ascii=False): err.append('tiret long dans la version anglaise')
     index=json.load(open(os.path.join(dossier,'index.json'),encoding='utf-8'))
@@ -23,6 +23,11 @@ if not anglais and d.get('date','')>'2026-12-04':
     r=[a.get('rubrique') for a in d.get('articles',[])]
     for k in ('Intelligence artificielle','Tech'):
         if k not in r: err.append('rubrique fixe manquante : '+k)
+CATEGORIES={'ia','tech','espace','sante','energie','maths','climat','biologie','materiaux','societe','economie','concept','autre'}
+registre=open(os.path.join(dossier,'sujets.txt'),encoding='utf-8').read().splitlines() if os.path.exists(os.path.join(dossier,'sujets.txt')) else []
+for a in d.get('articles',[]):
+    if a.get('categorie') not in CATEGORIES: err.append(f"{a.get('id')} : catégorie inconnue")
+    if not any(l.startswith(f"{d.get('date')} | {a.get('categorie')} | {a.get('id')} | ") for l in registre): err.append(f"{a.get('id')} : absent de sujets.txt")
 def mots(o,cle=None):
     if cle in ('type','picto'): return 0
     if isinstance(o,dict): return sum(mots(v,k) for k,v in o.items())
