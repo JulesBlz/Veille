@@ -18,8 +18,16 @@ for k in ('date','titre','chapo','articles'):
     if not d.get(k): err.append('champ manquant : '+k)
 if len(d.get('articles',[]))!=5: err.append('une édition compte 5 articles')
 HOTES=('https://commons.wikimedia.org/','https://upload.wikimedia.org/','https://assets.science.nasa.gov/','https://science.nasa.gov/','https://images-assets.nasa.gov/')
+def mots(o,cle=None):
+    if cle in ('type','picto'): return 0
+    if isinstance(o,dict): return sum(mots(v,k) for k,v in o.items())
+    if isinstance(o,list): return sum(mots(v) for v in o)
+    return len(o.split()) if isinstance(o,str) else 0
 for a in d.get('articles',[]):
     i=a.get('id','?')
+    # longueur : résumé et pages, en français, hors citation, mots définis, note et sources
+    n=mots([a.get('une'),a.get('pages')])
+    if not anglais and d.get('date','')>'2026-12-04' and n<450: err.append(f'{i} : {n} mots, 450 au minimum')
     for k in ('id','rubrique','titre','une','pages','sources'):
         if not a.get(k): err.append(f'{i} : champ manquant {k}')
     for p in a.get('pages',[]):

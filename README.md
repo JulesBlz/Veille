@@ -28,4 +28,4 @@ Parfois, une ou deux par édition, quand l'image aide à comprendre. Champ `phot
 ## Types de page
 `texte`, `tableau`, `etapes` (pictos : `ouvert`, `ferme`, `cle`), `frise`, `barres`, `reperes`. Choisir selon le contenu. Environ 120 mots par page.
 
-Chaque article : `une` (résumé court), 4 à 6 pages, et au maximum environ 120 mots par page pour tenir sur un petit écran. Voir les éditions existantes comme modèle (ou `data/latest.json`).
+Chaque article : `une` (résumé court), 4 à 6 pages, au moins 450 mots en français (résumé et pages, hors citation, note et sources) et au maximum environ 120 mots par page pour tenir sur un petit écran. La longueur vient de contexte, d'explications et d'exemples utiles, jamais de répétitions. Voir les éditions existantes comme modèle (ou `data/latest.json`).
