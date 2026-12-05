@@ -17,3 +17,9 @@
 2026-12-05 | espace | roman | Le télescope Roman dévoile lundi ses premières images
 2026-12-05 | materiaux | coquille | Pourquoi un œuf résiste dehors et cède sous le bec
 2026-12-05 | pratique | preuves | Faire citer le document avant de conclure
+2026-12-06 | ia | poincare | OpenAI dit que son IA a tranché un grand problème de géométrie
+2026-12-06 | tech | p256 | Chrome et Firefox s’éloignent d’un pilier du chiffrement du web
+2026-12-06 | climat | novembre | Novembre 2026, premier mois à 2 °C au-dessus de l’ère préindustrielle
+2026-12-06 | espace | bennu | Sur l’astéroïde Bennu, une liaison chimique clé du vivant, née sans vie
+2026-12-06 | biologie | neige | La mouche des neiges, qui marche par grand froid et se réchauffe un peu
+2026-12-06 | pratique | plan | Claude Code : demander un plan avant toute modification

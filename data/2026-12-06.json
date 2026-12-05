@@ -1,0 +1,772 @@
+{
+ "date": "2026-12-06",
+ "titre": "Dimanche 6 décembre",
+ "chapo": "Un résultat de maths annoncé par une IA, une courbe de chiffrement délaissée, un mois de novembre record, Bennu et la mouche des neiges.",
+ "articles": [
+  {
+   "id": "poincare",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "OpenAI dit que son IA a tranché un grand problème de géométrie",
+   "une": [
+    "Six manuscrits publiés dans la nuit du 4 au 5 décembre (heure d’Europe) affirment qu’une célèbre conjecture sur les formes à quatre dimensions est fausse. Personne ne l’a encore confirmé."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une question de formes",
+     "paragraphes": [
+      "La topologie étudie les formes que l’on peut étirer ou tordre sans les déchirer. En 1904, le Français Henri Poincaré a posé une question sur la façon de reconnaître une sphère.",
+      "Prenez la surface d’un ballon : toute boucle de ficelle posée dessus peut se resserrer jusqu’à un point. Sur une bouée, une boucle passée autour du trou ne le peut pas.",
+      "La conjecture demande, en substance, si ce genre de test suffit à reconnaître une sphère. Une conjecture est une affirmation que l’on croit peut-être vraie, sans l’avoir démontrée."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Un siècle de réponses partielles",
+     "dates": [
+      [
+       "1904",
+       "Poincaré pose sa question"
+      ],
+      [
+       "1961",
+       "Smale règle le cas des dimensions 5 et plus"
+      ],
+      [
+       "1982",
+       "Freedman règle la version « souple » en dimension 4"
+      ],
+      [
+       "2002-2003",
+       "Perelman démontre le cas de la dimension 3"
+      ],
+      [
+       "2010",
+       "L’institut Clay lui attribue son prix, qu’il refuse"
+      ],
+      [
+       "Déc. 2026",
+       "OpenAI affirme que la version « lisse » en dimension 4 est fausse"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Souple ou lisse",
+     "paragraphes": [
+      "Il restait une version précise du problème. Deux formes peuvent être équivalentes si l’on accepte de les déformer en créant des plis ou des angles, mais pas si la déformation doit rester parfaitement lisse.",
+      "La conjecture « lisse » en dimension 4 disait que cela n’arrive pas pour la sphère : toute forme équivalente à elle au sens souple le serait aussi au sens lisse.",
+      "OpenAI affirme le contraire. Il existerait des sphères dites exotiques : identiques à la sphère ordinaire au sens souple, différentes au sens lisse. De telles sphères sont connues en dimension 7 depuis 1956, grâce à John Milnor."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui a été publié",
+     "paragraphes": [
+      "Un modèle interne d’OpenAI, non accessible au public, aurait produit les résultats. Les six manuscrits totalisent 465 pages, dont 177 pour le principal, et sont signés du seul nom de l’entreprise.",
+      "Ils suivent deux voies mathématiques différentes. L’une vient de la théorie des nœuds et avait été suggérée dès 2009 par des chercheurs comme une façon possible de repérer ces fausses jumelles de la sphère.",
+      "Ils rejoignent un dépôt public où OpenAI range ses résultats : 736 manuscrits à ce jour. L’entreprise le présente comme des données de recherche brutes et prévient que les résultats non formalisés peuvent contenir des erreurs."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qu’a-t-on vérifié ?",
+     "paragraphes": [
+      "Une partie du travail est traduite en Lean, un langage qui permet à un ordinateur de contrôler chaque étape d’une démonstration. Mais cette traduction ne porte que sur l’affirmation principale, l’existence d’une sphère exotique.",
+      "Elle suit en outre un autre raisonnement que les manuscrits : elle ne valide donc pas leurs étapes. Et la proposition de modification qui l’a ajoutée précise que Lean n’a pas été lancé à cette occasion.",
+      "Le 5 décembre, les sources consultées ne relevaient aucun avis publié par un spécialiste de ces formes."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi attendre",
+     "paragraphes": [
+      "Une preuve n’est pas acceptée parce qu’elle est longue ou annoncée avec assurance. D’autres mathématiciens doivent la lire, comprendre les idées et chercher la faille.",
+      "Le précédent invite à la prudence : en octobre, OpenAI avait retiré trois manuscrits de son dépôt à cause d’une erreur de signe et en avait révisé quatorze.",
+      "Si le résultat tient, un problème ouvert célèbre serait tombé, et l’on saurait que la dimension 4 cache des formes plus étranges qu’espéré. Pour l’instant, il faut parler d’une annonce."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Topologie",
+     "étude des propriétés des formes qui résistent aux déformations."
+    ],
+    [
+     "Conjecture",
+     "énoncé mathématique ni démontré ni réfuté."
+    ],
+    [
+     "Sphère exotique",
+     "forme équivalente à la sphère au sens souple, mais pas au sens lisse."
+    ],
+    [
+     "Lean",
+     "langage informatique qui sert à vérifier des démonstrations."
+    ]
+   ],
+   "note": "Je n’ai lu ni les manuscrits ni le dépôt d’OpenAI, et les articles de Nature et de Scientific American n’ont pas pu être ouverts. Les détails viennent de sites spécialisés secondaires, qui n’ont pas vérifié les mathématiques. Les images du ballon et de la bouée et l’explication de « souple » et « lisse » sont simplifiées et de moi. OpenAI est un concurrent d’Anthropic, développeur de Claude qui rédige cette veille.",
+   "sources": [
+    {
+     "titre": "OfficeChai, l’annonce et son contexte (en anglais)",
+     "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
+     "date": "5 déc. 2026"
+    },
+    {
+     "titre": "i10X, ce que couvre la vérification Lean (en anglais)",
+     "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean",
+     "date": "5 déc. 2026"
+    },
+    {
+     "titre": "Pasquale Pillitteri, le détail des six manuscrits (en anglais)",
+     "url": "https://pasqualepillitteri.it/en/news/39335/openai-4d-poincare-conjecture-disproof-claim",
+     "date": "déc. 2026, consulté le 6 déc."
+    },
+    {
+     "titre": "Institut Clay, le prix de la conjecture de Poincaré (en anglais)",
+     "url": "https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf",
+     "date": "18 mars 2010"
+    }
+   ]
+  },
+  {
+   "id": "p256",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Chrome et Firefox s’éloignent d’un pilier du chiffrement du web",
+   "une": [
+    "Au lendemain d’une alerte de l’agence de renseignement américaine, Google et Mozilla ont annoncé le 3 décembre qu’ils prennent leurs distances avec P-256, une brique très répandue de la sécurité en ligne."
+   ],
+   "citation": {
+    "fr": "La nature des découvertes n’a pas été communiquée à Mozilla.",
+    "vo": "The nature of the discoveries has not been disclosed to Mozilla.",
+    "qui": "Dennis Jackson et John Schanck, ingénieurs de Mozilla",
+    "contexte": "Ils agissent par précaution, sans connaître la faille évoquée."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le cadenas et ses certificats",
+     "paragraphes": [
+      "Quand une adresse commence par https, la liaison avec le site est chiffrée et le site doit prouver son identité. Il présente pour cela un certificat, une sorte de carte d’identité numérique.",
+      "Ce certificat est signé par une autorité de certification, un organisme auquel le navigateur fait confiance. Les signatures reposent sur des problèmes mathématiques réputés impossibles à résoudre en pratique.",
+      "P-256 est l’une de ces recettes. Elle appartient à la famille des courbes elliptiques, appréciée pour ses clés courtes et rapides."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’alerte du 2 décembre",
+     "paragraphes": [
+      "La NSA, agence américaine chargée entre autres de la sécurité des communications sensibles, a demandé aux responsables des systèmes de sécurité nationale d’accélérer leur passage au chiffrement post-quantique, conçu pour résister aussi aux futurs ordinateurs quantiques.",
+      "Elle invoque des découvertes signalées par des entreprises d’IA de pointe, sans nommer ni les entreprises ni les algorithmes. Elle ajoute que des adversaires collectent déjà des données chiffrées pour les lire plus tard.",
+      "Le même jour, la NSA, l’agence de cybersécurité CISA et un bureau de la Maison-Blanche ont jugé qu’il n’y avait pas de menace immédiate et généralisée."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Ce que font les navigateurs",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "Chrome fixe une date",
+       "texte": "À partir du 15 mars 2027, il ne fera plus confiance aux autorités dont la clé utilise P-256. Les sites concernés afficheront un avertissement en pleine page."
+      },
+      {
+       "picto": "cle",
+       "titre": "Firefox réordonne ses préférences",
+       "texte": "Mozilla privilégie une méthode hybride, qui combine ancien et post-quantique, puis une courbe plus grande, P-384. Aucune échéance n’est fixée."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Les sites doivent vérifier",
+       "texte": "Google leur demande d’examiner toute la chaîne de certificats et d’obtenir à temps un remplacement qui ne dépend pas de clés P-256."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Cassé ou non ?",
+     "paragraphes": [
+      "Personne n’a montré publiquement que P-256 était cassé. Mozilla suppose qu’au moins un système à clé publique très utilisé pourrait être à portée d’États bien équipés : une menace urgente mais étroite, visant des cibles de grande valeur.",
+      "Le cryptographe Filippo Valsorda déduit de l’avis de la NSA que P-256 est probablement cassé ou affaibli. La NSA ne l’a pas confirmé. Un autre spécialiste, Nadim Kobeissi, estime que rien dans ces décisions n’indique que Google et Mozilla croient P-256 cassable en pratique aujourd’hui.",
+      "Google, de son côté, n’a pas relié explicitement sa décision à l’alerte."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un chantier déjà ouvert",
+     "paragraphes": [
+      "Le changement ne part pas de zéro. Mozilla indique que 52 % des connexions chiffrées lancées par Firefox bénéficient déjà d’un échange de clés post-quantique.",
+      "Prouver l’identité des sites avec des signatures post-quantiques est moins avancé : aucune autorité publique n’en délivre encore. Google et Mozilla misent sur un nouveau format de certificats, dit à arbre de Merkle, plus adapté à ces signatures volumineuses.",
+      "Au Royaume-Uni, le centre national de cybersécurité demande de terminer les actions les plus prioritaires avant le 1er janvier 2031."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Et pour vous ?",
+     "paragraphes": [
+      "Un particulier n’a pas de réglage compliqué à changer. Le plus utile est de garder son navigateur et ses appareils à jour, et de ne pas passer outre un avertissement de certificat.",
+      "Pour qui gère un site, la date à retenir est le 15 mars 2027. Il faut vérifier non seulement son propre certificat, mais aussi ceux des autorités intermédiaires qui le relient à une autorité de confiance.",
+      "Cette histoire montre aussi une qualité recherchée en sécurité : pouvoir remplacer vite un algorithme quand un doute apparaît."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Chiffrement",
+     "transformation d’un message pour que seul son destinataire puisse le lire."
+    ],
+    [
+     "Certificat",
+     "fichier qui atteste l’identité d’un site."
+    ],
+    [
+     "Autorité de certification",
+     "organisme qui signe les certificats."
+    ],
+    [
+     "Post-quantique",
+     "conçu pour résister aussi aux attaques d’un ordinateur quantique."
+    ]
+   ],
+   "note": "Je n’ai pas lu l’annonce originale de Google : ses détails viennent de Help Net Security, BleepingComputer et The Register. Les conseils aux particuliers, la description des courbes elliptiques et l’explication de https sont généraux et de moi. La taille des signatures post-quantiques, citée pour expliquer le nouveau format, relève aussi de mes connaissances générales. Selon Reuters, le Financial Times attribue les découvertes à OpenAI et Anthropic ; je n’ai pas lu cet article et la NSA ne nomme personne. Anthropic, qui développe Claude, l’IA qui rédige cette veille, a publié le 30 novembre des travaux de cryptanalyse et signé le 2 décembre un appel à accélérer la transition.",
+   "sources": [
+    {
+     "titre": "NSA, appel à passer au post-quantique (en anglais)",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "Mozilla, accélérer la transition post-quantique (en anglais)",
+     "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "Help Net Security, le changement dans Chrome (en anglais)",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "The Register, Google et Mozilla (en anglais)",
+     "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "BleepingComputer, calendrier et déclaration commune (en anglais)",
+     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "VentureBeat, l’alerte et les avis d’experts (en anglais)",
+     "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "The Star, dépêche Reuters (en anglais)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
+     "date": "5 déc. 2026"
+    },
+    {
+     "titre": "NCSC britannique, déclaration (en anglais)",
+     "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+     "date": "2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "novembre",
+   "categorie": "climat",
+   "rubrique": "Climat",
+   "titre": "Novembre 2026, premier mois à 2 °C au-dessus de l’ère préindustrielle",
+   "une": [
+    "Selon des données préliminaires du service européen Copernicus, la planète a dépassé en novembre d’environ 2,05 °C la température d’avant l’industrialisation. Un seul mois ne suffit pas à enterrer l’accord de Paris, mais le signal est fort."
+   ],
+   "citation": {
+    "fr": "Il est choquant de franchir ce seuil, même pour un seul mois.",
+    "vo": "It is shocking to be crossing this threshold, if only for one month.",
+    "qui": "Kim Cobb, université Brown, citée par AP",
+    "contexte": "Elle réagit aux données de novembre."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Ce qui a été mesuré",
+     "paragraphes": [
+      "Pour parler de réchauffement, on compare la température moyenne de la planète à celle de la période 1850-1900, avant l’essentiel des émissions industrielles. L’écart s’appelle une anomalie.",
+      "En novembre 2026, cet écart a atteint environ 2,05 °C, d’après les données quotidiennes de Copernicus publiées le 2 décembre. C’est la première fois qu’un mois entier dépasse 2 °C dans cette série.",
+      "Le précédent record, en décembre 2023, est battu d’environ 0,27 °C. Pour une moyenne mondiale mensuelle, c’est une marche très haute."
+     ]
+    },
+    {
+     "type": "courbe",
+     "titre": "L’écart mois par mois en 2026, en °C",
+     "unite": "°C au-dessus de 1850-1900, en 2026 (6 = juin, 11 = novembre)",
+     "points": [
+      [
+       6,
+       1.39
+      ],
+      [
+       7,
+       1.47
+      ],
+      [
+       8,
+       1.65
+      ],
+      [
+       9,
+       1.63
+      ],
+      [
+       10,
+       1.75
+      ],
+      [
+       11,
+       2.05
+      ]
+     ],
+     "legende": "Température mondiale comparée à la moyenne 1850-1900 du même mois. Copernicus : bulletins mensuels de juin à octobre, données quotidiennes préliminaires pour novembre."
+    },
+    {
+     "type": "texte",
+     "titre": "Le rôle d’El Niño",
+     "paragraphes": [
+      "Deux phénomènes s’additionnent. Le premier est le réchauffement de fond, causé par les gaz à effet de serre. Le second est El Niño, un réchauffement temporaire d’une partie du Pacifique tropical qui élève aussi la moyenne mondiale.",
+      "Samantha Burgess, climatologue de Copernicus, indique qu’un épisode ordinaire ajoute environ 0,2 °C et que celui-ci, exceptionnel, pourrait en ajouter le double.",
+      "L’Organisation météorologique mondiale juge presque certain qu’il dure au moins jusqu’en mars 2027. Copernicus a aussi relevé cet automne, dans des zones de l’Arctique, 12 à 16 °C de plus que la normale."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’accord de Paris est-il dépassé ?",
+     "paragraphes": [
+      "L’accord de Paris, signé en 2015, vise à rester nettement sous 2 °C et à poursuivre l’effort pour 1,5 °C. Ces seuils concernent le climat sur la durée, généralement évalué sur une vingtaine d’années.",
+      "Un mois à plus de 2 °C ne signifie donc pas que la limite est franchie. Zeke Hausfather, de l’institut Berkeley Earth, estime le réchauffement de fond actuel à environ 1,4 à 1,5 °C.",
+      "La différence ressemble à celle entre une journée de canicule et le climat d’une région."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Plus tôt que prévu",
+     "paragraphes": [
+      "Andrew Dessler, de l’université Texas A&M, a repris 45 modèles climatiques datant d’environ sept ans. La moitié d’entre eux plaçaient le premier mois à 2 °C avant 2034, l’autre après. Il est arrivé en 2026.",
+      "Cela ne prouve pas à lui seul que les modèles se trompent sur la tendance de long terme : un épisode naturel comme El Niño peut avancer la date d’un premier dépassement.",
+      "Des chercheurs interrogés se disent toutefois surpris par le moment, et débattent d’une possible accélération du réchauffement."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’il faut suivre",
+     "paragraphes": [
+      "Les chiffres de novembre restent préliminaires : le bulletin mensuel officiel de Copernicus peut les ajuster.",
+      "Pour l’année entière, le service estimait début novembre, avant ce record, que 2026 finirait entre 1,56 et 1,61 °C au-dessus de l’ère préindustrielle, avec une probabilité de plus de 99 % de dépasser 1,5 °C.",
+      "L’effet d’El Niño sur la température mondiale peut se prolonger, et le service météorologique britannique prévient que 2027 pourrait devenir l’année la plus chaude mesurée."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Anomalie",
+     "écart entre une mesure et une valeur de référence."
+    ],
+    [
+     "Ère préindustrielle",
+     "ici, la période de référence 1850-1900."
+    ],
+    [
+     "El Niño",
+     "réchauffement périodique du Pacifique tropical qui perturbe la météo mondiale."
+    ],
+    [
+     "Gaz à effet de serre",
+     "gaz, comme le CO2, qui retiennent la chaleur."
+    ]
+   ],
+   "note": "Novembre repose sur des données préliminaires, dont je n’ai pas lu la publication par Copernicus : le chiffre vient d’AP et d’autres médias. Les valeurs de juin à octobre viennent des bulletins mensuels, à la méthode de publication différente. Les réactions et les avertissements sont repris d’AP et de The Nation (Thaïlande). La comparaison avec la canicule et la remarque sur les modèles sont de moi.",
+   "sources": [
+    {
+     "titre": "AP, reprise par WVUE : le record de novembre (en anglais)",
+     "url": "https://www.fox8live.com/2026/12/02/november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-2030s/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "The Nation Thailand, record et réactions (en anglais)",
+     "url": "https://www.nationthailand.com/sustaination/40074248",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "Copernicus, bulletin d’octobre (en anglais)",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-october-2026",
+     "date": "5 nov. 2026"
+    },
+    {
+     "titre": "Copernicus, bulletin de septembre (en anglais)",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-september-2026",
+     "date": "oct. 2026"
+    },
+    {
+     "titre": "Copernicus, communiqué sur août (en anglais)",
+     "url": "https://climate.copernicus.eu/copernicus-august-was-worlds-joint-hottest-month-record-pushing-global-temperatures-back-above",
+     "date": "sept. 2026"
+    },
+    {
+     "titre": "Copernicus, bulletin de juillet (en anglais)",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-july-2026",
+     "date": "août 2026"
+    },
+    {
+     "titre": "Copernicus, bulletin de juin (en anglais)",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-june-2026",
+     "date": "juil. 2026"
+    },
+    {
+     "titre": "Copernicus, prévision pour 2026 (en anglais)",
+     "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc",
+     "date": "5 nov. 2026"
+    },
+    {
+     "titre": "Nature World News, prévision de l’OMM sur El Niño (en anglais)",
+     "url": "https://www.natureworldnews.com/articles/74232/20261203/wmo-says-record-strength-el-nino-will-last-until-least-march-2027.htm",
+     "date": "3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "bennu",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Sur l’astéroïde Bennu, une liaison chimique clé du vivant, née sans vie",
+   "une": [
+    "Une étude parue le 2 décembre dans Nature signale, dans la poussière rapportée de Bennu, des molécules qui unissent phosphore et carbone par l’intermédiaire de l’oxygène, comme dans l’ADN. Elles ne sont pas un signe de vie."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/b/bennu_dec10.jpg?w=1024&h=968&fit=clip",
+    "page": "https://science.nasa.gov/resource/bennu-mosaic/",
+    "credit": "NASA/Goddard/University of Arizona",
+    "legende": "Bennu, mosaïque de 12 images prises par la sonde OSIRIS-REx en décembre 2018 à environ 24 km.",
+    "alt": "Astéroïde Bennu, gris et couvert de rochers, sur fond noir"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un échantillon venu de loin",
+     "paragraphes": [
+      "Bennu est un petit astéroïde, un reste des matériaux anciens du Système solaire. La sonde OSIRIS-REx de la NASA, partie en septembre 2016, y a prélevé de la poussière et des cailloux.",
+      "La capsule est revenue sur Terre le 24 septembre 2023 avec 121,6 grammes de matière. Contrairement à une météorite ramassée au sol, cet échantillon a été protégé de la pluie, des microbes et de l’air.",
+      "C’est essentiel quand on cherche des molécules en traces infimes : il faut pouvoir écarter une contamination terrestre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La liaison recherchée",
+     "paragraphes": [
+      "Le phosphore est indispensable au vivant. Dans l’ADN, il relie les maillons de la longue chaîne. Dans l’ATP, la molécule qui transporte l’énergie dans nos cellules, il joue aussi un rôle central.",
+      "Dans les deux cas, on trouve une liaison appelée phosphoester : un atome de phosphore accroché à du carbone par un atome d’oxygène.",
+      "La former dans l’eau, sans les outils d’une cellule, est difficile. D’où la question : la nature savait-elle le faire avant l’apparition de la vie ? Selon les auteurs, aucun exemple naturel formé sans vie n’était connu."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Ce que contient la poussière",
+     "lignes": [
+      {
+       "nom": "Grain tacheté",
+       "role": "phosphate de méthyle",
+       "marque": true,
+       "etat": "219 pmol/g"
+      },
+      {
+       "nom": "Grain tacheté",
+       "role": "phosphate d’éthyle",
+       "marque": true,
+       "etat": "130 pmol/g"
+      },
+      {
+       "nom": "Mélange",
+       "role": "phosphate de méthyle",
+       "marque": false,
+       "etat": "128 pmol/g"
+      },
+      {
+       "nom": "Mélange",
+       "role": "phosphate d’éthyle",
+       "marque": false,
+       "etat": "33,9 pmol/g"
+      }
+     ],
+     "legende": "Hirakawa et collègues, Nature, 2026, valeurs relevées par SciQuest. Premier extrait à l’eau. pmol/g : millièmes de milliardième de mole par gramme."
+    },
+    {
+     "type": "texte",
+     "titre": "Des traces, mais mesurables",
+     "paragraphes": [
+      "Deux molécules ont été identifiées, les plus simples de leur famille. L’équipe, menée par Yuta Hirakawa, de l’agence japonaise des sciences marines et terrestres, a analysé deux portions d’environ 20 milligrammes chacune.",
+      "La première est un mélange de grains, la seconde un fragment tacheté riche en phosphate, qui en contient davantage.",
+      "Les chercheurs ont comparé leurs signaux à des produits de référence et à des essais à blanc, c’est-à-dire sans échantillon, pour repérer une pollution du laboratoire. La même recherche sur la météorite d’Orgueil n’a rien trouvé."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une saumure qui sèche",
+     "paragraphes": [
+      "Comment ces liaisons seraient-elles nées ? L’hypothèse des auteurs : sur le corps plus grand dont Bennu provient, des eaux salées chargées en phosphate et en matière organique se seraient évaporées.",
+      "En retirant l’eau, on favorise l’assemblage. En laboratoire, du phosphate chauffé avec du méthanol à 80 °C pendant 24 heures a bien donné du phosphate de méthyle.",
+      "Cette expérience montre qu’un chemin est possible. Elle ne prouve pas qu’il a été suivi dans l’espace, et aucun alcool de ce type n’a encore été détecté dans les échantillons."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que cela change",
+     "paragraphes": [
+      "Des analyses précédentes avaient trouvé dans Bennu du phosphate en 2024, des acides aminés et des bases de l’ADN et de l’ARN en 2025, puis des sucres fin 2025. La nouvelle étude montre que la liaison phosphoester, où un oxygène relie le phosphore au carbone, peut aussi apparaître sans vie.",
+      "On reste loin d’un brin d’ADN : ces molécules n’ont ni sucre ni base attachés. Et seules deux petites portions ont été mesurées, avec des valeurs uniques, sans marge d’erreur.",
+      "L’intérêt est de mieux savoir quels ingrédients la jeune Terre aurait pu recevoir."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Phosphoester",
+     "liaison unissant un phosphore à un carbone par un oxygène."
+    ],
+    [
+     "Abiotique",
+     "produit sans intervention d’êtres vivants."
+    ],
+    [
+     "Saumure",
+     "eau très chargée en sels."
+    ],
+    [
+     "Mole",
+     "unité de comptage des molécules, environ 600 000 milliards de milliards."
+    ]
+   ],
+   "note": "Je n’ai pas pu ouvrir l’article de Nature : j’ai lu un court extrait de son résumé et le compte rendu détaillé de SciQuest, qui n’a pas été relu par un expert indépendant. Les rappels sur l’ADN et l’ATP et la remarque sur la Terre primitive sont des explications générales. Le résumé annonce environ 30 à 200 pmol/g, alors que SciQuest relève une valeur de 219.",
+   "sources": [
+    {
+     "titre": "Astrobiology, extrait du résumé de l’étude (en anglais)",
+     "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "SciQuest, détail des mesures et des limites (en anglais)",
+     "url": "https://sciquest.org/bennu-samples-phosphoesters-abiotic-phosphorylation/",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "NASA, la mosaïque de Bennu (en anglais)",
+     "url": "https://science.nasa.gov/resource/bennu-mosaic/",
+     "date": "10 déc. 2018"
+    }
+   ]
+  },
+  {
+   "id": "neige",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "La mouche des neiges, qui marche par grand froid et se réchauffe un peu",
+   "une": [
+    "La plupart des insectes ne résistent pas au gel. La mouche des neiges, sans ailes, reste active jusqu’à -6 °C. Une étude parue en mars, sur laquelle Quanta Magazine revient le 4 décembre, éclaire ses ruses."
+   ],
+   "citation": {
+    "fr": "Au début, j’ai cru que nous avions séquencé une espèce extraterrestre.",
+    "vo": "Initially, I thought we must have sequenced some alien species.",
+    "qui": "Marco Gallio, université Northwestern",
+    "contexte": "Beaucoup de gènes de la mouche ne ressemblaient à rien dans les bases de données."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un insecte sur la neige",
+     "paragraphes": [
+      "Un insecte prend à peu près la température de son environnement. Quand il gèle, des cristaux de glace peuvent se former dans son corps et abîmer ses cellules.",
+      "La mouche des neiges, du genre Chionea, se promène pourtant en hiver sur la neige. Elle n’a pas d’ailes. Des observations et des expériences montrent qu’elle préfère les températures négatives.",
+      "Elle finit par geler vers -8 °C. Des travaux de 2023 ont montré que, lorsqu’une patte commence à geler, elle peut s’en séparer pour empêcher la glace de gagner le corps."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Lire son génome",
+     "paragraphes": [
+      "Pour comprendre, des équipes menées par Marco Gallio, à Northwestern, et Marcus Stensmyr, à l’université de Lund en Suède, ont séquencé pour la première fois le génome d’une de ces mouches.",
+      "Le génome est l’ensemble des instructions héréditaires. Ils l’ont comparé à celui d’insectes proches mais moins adaptés au froid, et ont regardé quels gènes la mouche utilise réellement.",
+      "L’étude est parue le 24 mars 2026 dans la revue Current Biology."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Trois parades",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "Des antigels",
+       "texte": "Des protéines se fixent aux cristaux de glace et freinent leur croissance. Certaines ressemblent, par leur structure, à celles de poissons des mers froides."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Un peu de chaleur",
+       "texte": "En refroidissant sous zéro, la mouche reste environ deux degrés au-dessus d’insectes témoins. On n’a pas vu de frissons."
+      },
+      {
+       "picto": "puce",
+       "titre": "Moins de douleur du froid",
+       "texte": "Un capteur d’irritation y est environ 30 fois moins sensible que chez les moustiques et les mouches du vinaigre."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La preuve par une autre mouche",
+     "paragraphes": [
+      "Comment savoir si une protéine protège vraiment ? Les chercheurs ont introduit le gène d’un des antigels de la mouche des neiges dans la mouche du vinaigre, un animal de laboratoire courant.",
+      "Les mouches ainsi modifiées ont survécu bien plus souvent au gel, en laboratoire, que les mouches ordinaires.",
+      "Pour la chaleur, la preuve est moins complète. Des gènes rappellent ceux de la graisse brune, qui réchauffe les mammifères hibernants. L’équipe pense à une production de chaleur dans les cellules, dont le mécanisme reste à établir."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "D’autres façons de tenir",
+     "lignes": [
+      {
+       "nom": "Agrile du frêne",
+       "role": "larve : fabrique du glycérol, un antigel",
+       "marque": true,
+       "etat": "-52 °C"
+      },
+      {
+       "nom": "Cucujide roux",
+       "role": "larve en Alaska : son eau devient comme du verre",
+       "marque": true,
+       "etat": "-100 °C"
+      },
+      {
+       "nom": "Moucheron antarctique",
+       "role": "se déshydrate pour passer l’hiver",
+       "marque": false,
+       "etat": "-70 % d’eau"
+      },
+      {
+       "nom": "Mouche des neiges",
+       "role": "reste active ; gèle vers -8 °C",
+       "marque": false,
+       "etat": "-6 °C"
+      }
+     ],
+     "legende": "Exemples rapportés par Quanta Magazine et l’université Northwestern. Les températures ne mesurent pas toutes la même chose : survie ou activité."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui reste à montrer",
+     "paragraphes": [
+      "Des chercheurs extérieurs, interrogés par Quanta, jugent ces idées prometteuses mais encore à l’état d’hypothèses sur certains points. Ils demandent des confirmations biochimiques, notamment pour les mitochondries qui produiraient la chaleur.",
+      "Les mitochondries sont les petites usines à énergie des cellules. L’une des spécialistes souhaite aussi que l’on mesure directement à quelle température gèle le liquide qui circule dans l’insecte.",
+      "L’intérêt dépasse la curiosité : comprendre comment un petit animal protège ses tissus montre combien le vivant a trouvé de solutions différentes au même problème."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Génome",
+     "ensemble des informations héréditaires d’un organisme."
+    ],
+    [
+     "Protéine antigel",
+     "protéine qui freine la croissance des cristaux de glace."
+    ],
+    [
+     "Mouche du vinaigre",
+     "la drosophile, insecte très étudié en génétique."
+    ],
+    [
+     "Mitochondrie",
+     "structure de la cellule qui libère l’énergie des aliments."
+    ]
+   ],
+   "note": "L’étude date de mars 2026 : ce n’est pas une nouveauté de la semaine. Je n’ai pas pu ouvrir l’article de Current Biology ; j’ai lu la présentation de l’université Northwestern et l’article de Quanta. Quanta donne un capteur près de 35 fois moins sensible, Northwestern 30 fois. Un article de 2023 de l’équipe Tuthill donne un gel moyen vers -6,6 °C, contre -8 °C chez Quanta. L’explication générale sur le gel chez les insectes est de moi.",
+   "sources": [
+    {
+     "titre": "Quanta Magazine, les insectes face au gel (en anglais)",
+     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "Université Northwestern, présentation de l’étude (en anglais)",
+     "url": "https://news.northwestern.edu/stories/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing",
+     "date": "24 mars 2026"
+    },
+    {
+     "titre": "Article de 2023 sur le gel des mouches des neiges, équipe Tuthill (en anglais)",
+     "url": "https://faculty.washington.edu/tuthill/docs/snowflies.pdf",
+     "date": "2023"
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Claude Code : demander un plan avant toute modification",
+   "une": [
+    "Le mode plan fait d’abord explorer un projet et proposer une marche à suivre. Les fichiers ne sont modifiés qu’après votre accord."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Claude Code est un outil d’Anthropic qui travaille directement dans les fichiers d’un projet. Sur une demande un peu large, il peut partir dans une direction que vous n’aviez pas en tête.",
+      "Exemple : vous voulez ajouter un bouton d’export à une petite application. En mode plan, Claude lit les fichiers concernés puis écrit ce qu’il compte faire. Vous corrigez l’idée avant que le code change.",
+      "Pendant une session, la touche Maj+Tab fait défiler les modes jusqu’à « plan mode on »."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "/plan Ajoute un export CSV à la liste des contacts. Indique les fichiers à modifier, les étapes, les risques et comment vérifier le résultat. Pose-moi une question si un point est ambigu.",
+     "texte": "Tapez cette demande dans Claude Code, en remplaçant l’export par votre besoin. Le préfixe /plan met cette demande en mode plan. On peut aussi démarrer ainsi toute la session : claude --permission-mode plan."
+    },
+    {
+     "type": "texte",
+     "titre": "Approuver, et les limites",
+     "paragraphes": [
+      "Quand le plan est prêt, vous l’approuvez ou continuez à le travailler. « Yes, manually approve edits » permet de relire ensuite chaque modification, « No, keep planning » de demander des changements.",
+      "Les fichiers sources restent bloqués jusqu’à l’accord, sauf dans un terminal où le contournement des autorisations est activable. Des commandes d’exploration peuvent s’exécuter, parfois sans vous demander. Testez toujours le résultat.",
+      "Il faut Claude Code et un accès, par exemple un abonnement Pro, Max, Team ou Enterprise."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Mode plan",
+     "réglage où l’outil étudie et propose avant de modifier."
+    ],
+    [
+     "CSV",
+     "fichier texte en colonnes, lisible par un tableur."
+    ]
+   ],
+   "note": "Fiche sur un produit d’Anthropic, qui développe Claude, l’IA qui rédige cette veille. D’autres assistants de programmation proposent des approches comparables, que je n’ai pas vérifiées ici. Fonctions et commandes vérifiées dans la documentation officielle le 6 décembre 2026 ; l’exemple d’export est de moi et je ne l’ai pas exécuté.",
+   "sources": [
+    {
+     "titre": "Claude Code, choisir un mode d’autorisation (en anglais)",
+     "url": "https://code.claude.com/docs/en/permission-modes",
+     "date": "consulté le 6 déc. 2026"
+    },
+    {
+     "titre": "Centre d’aide Claude, Claude Code avec Pro ou Max (en anglais)",
+     "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan",
+     "date": "consulté le 6 déc. 2026"
+    },
+    {
+     "titre": "Centre d’aide Claude, Claude Code avec Team ou Enterprise (en anglais)",
+     "url": "https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan",
+     "date": "consulté le 6 déc. 2026"
+    }
+   ]
+  }
+ ]
+}

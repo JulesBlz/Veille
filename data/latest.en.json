@@ -1,669 +1,770 @@
 {
- "date": "2026-12-05",
- "titre": "Saturday, December 5",
- "chapo": "Attacks run by AI agents, chips designed in Europe, breast cancer, the Roman telescope and the eggshell.",
+ "date": "2026-12-06",
+ "titre": "Sunday, December 6",
+ "chapo": "A maths result announced by an AI, browsers moving away from an encryption curve, a record November, asteroid Bennu and the snow fly.",
  "articles": [
   {
-   "id": "agents",
+   "id": "poincare",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "When AI agents run cyberattacks",
+   "titre": "OpenAI says its AI has settled a major geometry problem",
    "une": [
-    "Two companies have just described intrusions carried out with AI tools: Perplexity says it blocked the one aimed at it, DoorDash says customer data was accessed."
+    "Six manuscripts released overnight from December 4 to 5 (European time) state that a famous conjecture about four-dimensional shapes is false. No one has confirmed it yet."
    ],
-   "citation": {
-    "fr": "We were one of at least three targets",
-    "vo": "We were one of at least three targets",
-    "qui": "Perplexity, account published by the company",
-    "contexte": "The attack it detected also targeted other companies."
-   },
    "pages": [
     {
      "type": "texte",
-     "titre": "From advice to action",
+     "titre": "A question about shapes",
      "paragraphes": [
-      "An ordinary AI assistant answers a question. An agent is given a goal and chains actions together: run a command, read the result, try something else. It can carry out many tasks in parallel.",
-      "That ability helps with programming or tracking down a fault. It can also be used to test thousands of ways into an online service, without a human's fatigue.",
-      "This week, two companies published real cases, in very different levels of detail."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The attack on Perplexity",
-     "paragraphes": [
-      "Perplexity, which makes an AI-based search engine, described on December 2 a campaign active from about October 24 to November 8.",
-      "At its peak, the company counted some 48,000 requests in 13 minutes, across 28,000 guessed access paths. The attacker used more than 40 throwaway accounts and about 290 proxy addresses, intermediaries that hide where traffic comes from.",
-      "The goal: to obtain credentials that would allow use of two frontier AI models through Bedrock, an Amazon service. In other words, to use expensive AI with other people's access."
+      "Topology studies shapes that can be stretched or twisted without being torn. In 1904, the Frenchman Henri Poincaré asked a question about how to recognise a sphere.",
+      "Take the surface of a ball: any loop of string laid on it can be tightened down to a point. On a rubber ring, a loop passing around the hole cannot.",
+      "The conjecture asks, in essence, whether this kind of test is enough to recognise a sphere. A conjecture is a statement thought to be possibly true but not proven."
      ]
     },
     {
      "type": "reperes",
-     "titre": "The response, day by day",
+     "titre": "A century of partial answers",
      "dates": [
       [
-       "Oct. 24",
-       "Approximate start of the activity later detected"
+       "1904",
+       "Poincaré asks his question"
       ],
       [
-       "Nov. 2",
-       "Requests peak; Computer, Perplexity's agent, raises the alert"
+       "1961",
+       "Smale settles dimensions 5 and higher"
       ],
       [
-       "Nov. 3",
-       "Dedicated monitoring starts and lasts more than five days"
+       "1982",
+       "Freedman settles the “flexible” version in dimension 4"
       ],
       [
-       "Nov. 4",
-       "The team finds an attacker server left open and warns two other targeted companies"
+       "2002-2003",
+       "Perelman proves the case of dimension 3"
       ],
       [
-       "Nov. 8",
-       "Approximate end of the period described"
+       "2010",
+       "The Clay Institute awards him its prize, which he declines"
+      ],
+      [
+       "Dec. 2026",
+       "OpenAI states that the “smooth” version in dimension 4 is false"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "What held and what did not",
+     "titre": "Flexible or smooth",
      "paragraphes": [
-      "According to Perplexity, every attempt against its systems was blocked by protections already in place: no internal service, private customer data or secret was reached.",
-      "The two other companies, not named, fared less well. At one, the attacker took administrator control of a customer's workspace. At the other, it collected credentials. In neither case did it gain access to the targeted models.",
-      "The tool used, Cairn, is open-source software that orchestrates agents, already seen in other offensive campaigns."
+      "One precise version of the problem remained. Two shapes can be equivalent if you allow deformations that create folds or corners, but not if the deformation must stay perfectly smooth.",
+      "The “smooth” conjecture in dimension 4 said this never happens for the sphere: any shape equivalent to it in the flexible sense would also be equivalent in the smooth sense.",
+      "OpenAI says otherwise. There would be so-called exotic spheres: identical to the ordinary sphere in the flexible sense, different in the smooth sense. Such spheres have been known in dimension 7 since 1956, thanks to John Milnor."
      ]
     },
     {
      "type": "texte",
-     "titre": "DoorDash: customers affected",
+     "titre": "What was published",
      "paragraphes": [
-      "DoorDash, a delivery app, says intruders used automated AI tools to access user information. Mostly contact details: names, email addresses, phone numbers, delivery addresses.",
-      "According to the company, no full bank account information, payment card information or passwords were accessed. It says it has fixed the flaw and does not know who is responsible. Neither its page nor the Spectrum News article gives the number affected."
+      "An internal OpenAI model, not available to the public, reportedly produced the results. The six manuscripts total 465 pages, 177 of them for the main one, and are signed only with the company’s name.",
+      "They follow two different mathematical routes. One comes from knot theory and had been suggested by researchers as early as 2009 as a possible way to spot these false twins of the sphere.",
+      "They join a public repository where OpenAI files its results: 736 manuscripts to date. The company presents it as raw research data and warns that results not formalised may contain errors."
      ]
     },
     {
      "type": "texte",
-     "titre": "What to take away",
+     "titre": "What has been checked?",
      "paragraphes": [
-      "These accounts come from the targeted companies. According to Perplexity, once launched the agent worked with a high degree of autonomy; human intervention is not detailed. Nothing says this kind of attack is becoming common. Perplexity says it sees only part of the operation and does not know its author's ultimate purpose.",
-      "For an individual, the most direct risk after a leak of contact details is phishing: a fake message that looks believable because it knows your name or address. DoorDash advises never sharing a sign-in code, and turning on two-step verification or a passkey."
+      "Part of the work is translated into Lean, a language that lets a computer check every step of a proof. But this translation covers only the main statement, the existence of an exotic sphere.",
+      "It also follows a different argument from the manuscripts, so it does not validate their steps. And the change request that added it states that Lean was not run on that occasion.",
+      "As of December 5, the sources consulted reported no published opinion from a specialist of these shapes."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why wait",
+     "paragraphes": [
+      "A proof is not accepted because it is long or announced with confidence. Other mathematicians have to read it, understand the ideas and look for the flaw.",
+      "A precedent calls for caution: in October, OpenAI withdrew three manuscripts from its repository because of a sign error and revised fourteen.",
+      "If the result holds, a famous open problem will have fallen, and we will know that dimension 4 hides stranger shapes than hoped. For now, it should be called an announcement."
      ]
     }
    ],
    "mots": [
     [
-     "Agent",
-     "an AI-based program that chains actions on its own to reach a goal."
+     "Topology",
+     "the study of properties of shapes that survive deformation."
     ],
     [
-     "Request",
-     "a message sent to a server, for example to open a page."
+     "Conjecture",
+     "a mathematical statement neither proven nor disproven."
     ],
     [
-     "Credentials",
-     "names, passwords or keys that prove you are allowed in."
+     "Exotic sphere",
+     "a shape equivalent to the sphere in the flexible sense but not the smooth one."
     ],
     [
-     "Passkey",
-     "a way to sign in without a password, tied to a device."
+     "Lean",
+     "a computer language used to check proofs."
     ]
    ],
-   "note": "The figures and sequence of events come from Perplexity and DoorDash; I have read no independent verification. Perplexity highlights its own product, Computer, as the detector of the attack. Part of what it knows about the two other companies comes from the attacking agent's notes, which may be wrong. This digest is written by Claude, an AI developed by Anthropic.",
+   "note": "I read neither the manuscripts nor OpenAI’s repository, and the articles in Nature and Scientific American could not be opened. The details come from secondary specialist sites, which did not check the mathematics. The ball and ring images and the explanation of “flexible” and “smooth” are simplified and mine. OpenAI is a competitor of Anthropic, developer of Claude, which writes this digest.",
    "sources": [
     {
-     "titre": "Perplexity, account of the attack",
-     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-     "date": "Dec. 2, 2026"
+     "titre": "OfficeChai, the announcement and its background",
+     "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
+     "date": "Dec. 5, 2026"
     },
     {
-     "titre": "DoorDash, information page on the incident",
-     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
-     "date": "accessed Dec. 5, 2026"
+     "titre": "i10X, what the Lean check covers",
+     "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean",
+     "date": "Dec. 5, 2026"
     },
     {
-     "titre": "Spectrum News, DoorDash's announcement",
-     "url": "https://spectrumnews1.com/wi/milwaukee/business/2026/12/04/doordash-security-breach",
-     "date": "Dec. 4, 2026"
+     "titre": "Pasquale Pillitteri, details of the six manuscripts",
+     "url": "https://pasqualepillitteri.it/en/news/39335/openai-4d-poincare-conjecture-disproof-claim",
+     "date": "Dec. 2026, accessed Dec. 6"
+    },
+    {
+     "titre": "Clay Institute, the Poincaré conjecture prize",
+     "url": "https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf",
+     "date": "Mar. 18, 2010"
     }
    ]
   },
   {
-   "id": "puces",
+   "id": "p256",
    "categorie": "tech",
    "rubrique": "Tech",
-   "titre": "Europe wants a shared house to design its chips",
+   "titre": "Chrome and Firefox move away from a pillar of web encryption",
    "une": [
-    "Meeting in Paris on December 2, eight European groups presented joint projects, including a company to design chips for intelligent machines."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Designing is not manufacturing",
-     "paragraphes": [
-      "A chip is an electronic circuit etched on a small piece of silicon. Before it can be made, it has to be designed: decide what it computes, lay out its circuits, check that they work.",
-      "The two trades are often separate. Some companies design chips without owning a factory, and hand production to foundries, which specialise in manufacturing.",
-      "The announced project is first about the initial step, design. It is not the announcement of a new factory."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Who is at the table",
-     "paragraphes": [
-      "The eight signatories are Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP and Siemens. They bring aircraft, cars, networks, software, AI and, with ASML, the machines used to print chips.",
-      "The meeting was held at the Élysée Palace with Emmanuel Macron, Dutch Prime Minister Rob Jetten and European Commission President Ursula von der Leyen.",
-      "The groups presented eight projects on chips, computing power and industrial AI."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Chips for AI that moves",
-     "paragraphes": [
-      "The new design company would target what is called physical AI: AI built into machines that drive, fly or move around. The first targets are computers for software-defined vehicles, robots and autonomous systems.",
-      "Such chips often have to compute on the spot, without waiting for an answer from a distant data centre.",
-      "The idea comes from a report by Jim Hagemann Snabe, the Commission's special envoy for industrial AI. His argument: on its own, a company orders too few chips to justify the cost of designing them. Orders have to be pooled."
-     ]
-    },
-    {
-     "type": "reperes",
-     "titre": "The announced timeline",
-     "dates": [
-      [
-       "Nov. 30, 2026",
-       "Snabe report published"
-      ],
-      [
-       "Dec. 2, 2026",
-       "Projects presented in Paris"
-      ],
-      [
-       "Jan. 2027",
-       "An industrial alliance due to be formed"
-      ],
-      [
-       "March 2027",
-       "The Commission to consider next steps"
-      ],
-      [
-       "Spring 2027",
-       "Industry to put figures on its commitments and purchases"
-      ],
-      [
-       "2028",
-       "First chips designed, targeted for the second quarter"
-      ]
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The gap to close",
-     "paragraphes": [
-      "The Snabe report estimates that Europe holds less than 5% of the world's AI computing power. It proposes reaching 15% by 2030.",
-      "The French presidency, according to ActuIA, puts forward a possible gain of up to 150 billion euros of added economic output per year between 2030 and 2035. It is a political estimate, not a result or a budget.",
-      "Chip design is only one piece of the problem: the report also asks to assess and improve the conditions for making advanced components in Europe."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What is still missing",
-     "paragraphes": [
-      "No funding amount has been announced. Industrial companies would pay the largest share, with other investors taking minority stakes and possible public support.",
-      "The report does not represent the Commission's official position and does not commit it.",
-      "So three things are worth watching: the money actually pledged, the firm orders, then the ability to deliver a usable chip. Designing an advanced component takes time, and the 2028 date remains a target."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Chip",
-     "a small component that brings electronic circuits together."
-    ],
-    [
-     "Foundry",
-     "a company that manufactures chips designed by others."
-    ],
-    [
-     "Computing power",
-     "the amount of operations machines can perform in a given time."
-    ],
-    [
-     "Special envoy",
-     "a person given a specific mission, here advising the Commission."
-    ]
-   ],
-   "note": "I have not read the eight companies' joint declaration or the Élysée's: the summit details come from ActuIA and The Decoder, which attributes the 150 billion estimate to the companies rather than the Élysée. For the Snabe report, I consulted the executive summary. The explanation of chip design and manufacturing, and of ASML's role, is general. Mistral AI, a signatory, competes with Anthropic, developer of Claude, which writes this digest.",
-   "sources": [
-    {
-     "titre": "European Commission, summary of the Snabe report",
-     "url": "https://commission.europa.eu/document/download/c974cd7f-f282-4893-bc8b-0c24d52d74d3_en?filename=Europe-Industrial-AI-Opportunity-Part-A-A-Human-Centric-Blueprint-Executive-summary.pdf",
-     "date": "Nov. 2026"
-    },
-    {
-     "titre": "ActuIA, the summit and the design company",
-     "url": "https://www.actuia.com/en/news/european-industrialists-urged-to-fund-design-of-their-own-ai-chips/",
-     "date": "Dec. 3, 2026"
-    },
-    {
-     "titre": "The Decoder, the eight projects",
-     "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-     "date": "Dec. 4, 2026"
-    }
-   ]
-  },
-  {
-   "id": "giredestrant",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Breast cancer: a new hormone therapy approved in the United States",
-   "une": [
-    "On November 23 the US drug agency approved giredestrant for use after surgery, to lower the risk that certain breast cancers come back."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A cancer fed by hormones",
-     "paragraphes": [
-      "Some breast tumours carry estrogen receptors. These are proteins in the cells that catch this hormone; the signal then pushes the cancer cell to multiply.",
-      "After surgery, undetectable cells can remain. Hormone therapy aims to deprive them of this signal for several years, either by blocking the receptor (tamoxifen) or by reducing estrogen production (aromatase inhibitors).",
-      "Despite these treatments, the disease returns in some patients."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Block, then destroy",
-     "paragraphes": [
-      "Giredestrant, sold as Wilserdly by Genentech, part of the Roche group, is taken as a capsule once a day. It binds to the receptor, blocks it and causes it to be destroyed.",
-      "The approval covers adults operated on for stage I to III cancer with estrogen receptors, without an excess of another protein called HER2, and at intermediate or high risk of recurrence.",
-      "Women who have not reached menopause also receive a hormone-suppressing drug. According to the agency, it is the first new hormone therapy at this early stage in more than twenty years."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The trial in 4,170 people",
-     "paragraphes": [
-      "The trial, called lidERA, randomly assigned 4,170 people to the new drug or to usual hormone therapy, planned for up to five years.",
-      "Researchers counted returns of invasive cancer and deaths: 140 cases with giredestrant, 196 with usual treatment. The risk is reduced by 30%.",
-      "This percentage is relative: it compares the two groups with each other. It does not mean that 30 people in 100 are saved."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "At three years, in practice",
-     "lignes": [
-      {
-       "nom": "Giredestrant",
-       "role": "alive without invasive cancer",
-       "marque": true,
-       "etat": "92.4%"
-      },
-      {
-       "nom": "Usual treatment",
-       "role": "alive without invasive cancer",
-       "marque": false,
-       "etat": "89.6%"
-      },
-      {
-       "nom": "Difference",
-       "role": "about 28 people per 1,000",
-       "marque": true,
-       "etat": "+2.8 pts"
-      }
-     ],
-     "legende": "lidERA trial, figures published by the US Food and Drug Administration (FDA)."
-    },
-    {
-     "type": "texte",
-     "titre": "Side effects",
-     "paragraphes": [
-      "The most common effects, in at least one person in ten, include muscle and joint pain, hot flashes, tiredness, headache, nausea and a slower heart rate. Blood test abnormalities are also reported.",
-      "The drug can harm an unborn child if taken during pregnancy.",
-      "According to Roche, 5.3% of participants stopped giredestrant because of side effects, against 8.2% for usual treatment. This matters, since a treatment lasting several years only works if it is taken."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The question still open",
-     "paragraphes": [
-      "Do people live longer? We do not know yet. Overall survival data are not mature, and the company has committed to sending them to the agency.",
-      "The available result is an analysis with a median follow-up of about 32 months, just under three years. Yet this type of cancer can reappear much later.",
-      "The study, published in the New England Journal of Medicine, was funded by Roche. This approval applies to the United States; it says nothing about availability elsewhere. The choice of treatment is one to discuss with the medical team."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Receptor",
-     "a protein that catches a signal, as a lock receives a key."
-    ],
-    [
-     "Adjuvant",
-     "treatment given after surgery to limit the risk of return."
-    ],
-    [
-     "Invasive cancer",
-     "cancer that has crossed the limits of the tissue where it started."
-    ],
-    [
-     "Overall survival",
-     "how long people stay alive, whatever the cause of death."
-    ]
-   ],
-   "note": "I have not read the New England Journal of Medicine article. The figures come from the US agency, from Roche, which sells the drug, and from the University of Pittsburgh, where a doctor led the trial. The median follow-up of 32.3 months is reported by Tech Times. I have not checked the drug's status in Europe.",
-   "sources": [
-    {
-     "titre": "FDA, approval announcement",
-     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-     "date": "Nov. 23, 2026"
-    },
-    {
-     "titre": "Roche, press release",
-     "url": "https://www.roche.com/media/releases/med-cor-2026-11-23",
-     "date": "Nov. 23, 2026"
-    },
-    {
-     "titre": "University of Pittsburgh, the lidERA trial",
-     "url": "https://www.eurekalert.org/news-releases/1153243",
-     "date": "Nov. 30, 2026"
-    },
-    {
-     "titre": "Tech Times, survival and trial follow-up",
-     "url": "https://www.techtimes.com/articles/331454/20261124/fda-approves-wilserdly-first-early-breast-cancer-hormone-pill-20-years-survival-gain-unproven.htm",
-     "date": "Nov. 24, 2026"
-    }
-   ]
-  },
-  {
-   "id": "roman",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "The Roman telescope unveils its first images on Monday",
-   "une": [
-    "Launched on August 30, NASA's new space telescope is due to show what it sees on December 7. Its great strength: capturing vast stretches of sky at once."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A date on December 7",
-     "paragraphes": [
-      "NASA plans to unveil the images on Monday in San Francisco, during the American Geophysical Union meeting. The live broadcast starts at 20:30 universal time, or 9:30 p.m. in Paris.",
-      "At launch, the agency said these first images were expected by early 2027.",
-      "The telescope is named after Nancy Grace Roman. It took off from Florida on a SpaceX Falcon Heavy rocket, heading for an observing spot about 1.5 million kilometres from Earth."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A wide angle in space",
-     "paragraphes": [
-      "Roman's main mirror is 2.4 metres across, like that of the Hubble telescope. But it weighs 186 kilograms, less than a quarter as much as its elder's.",
-      "The key difference is the field of view, the patch of sky captured in one go. Roman's is at least 100 times larger than Hubble's, with comparable sharpness.",
-      "Its main camera combines 18 detectors, or about 300 million pixels. It observes the near infrared, light just beyond red that our eyes cannot see."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Roman in figures",
-     "lignes": [
-      {
-       "nom": "Mirror",
-       "role": "same size as Hubble's",
-       "marque": true,
-       "etat": "2.4 m"
-      },
-      {
-       "nom": "Field",
-       "role": "versus Hubble, at least",
-       "marque": true,
-       "etat": "× 100"
-      },
-      {
-       "nom": "Sky survey",
-       "role": "speed versus Hubble, planned",
-       "marque": true,
-       "etat": "× 1,000"
-      },
-      {
-       "nom": "Data",
-       "role": "sent each day",
-       "marque": false,
-       "etat": "1.4 TB"
-      },
-      {
-       "nom": "Mission",
-       "role": "main duration, extendable",
-       "marque": false,
-       "etat": "5 years"
-      }
-     ],
-     "legende": "Design values announced by NASA."
-    },
-    {
-     "type": "texte",
-     "titre": "What it is looking for",
-     "paragraphes": [
-      "Roman must first shed light on two unknowns. Dark energy is the name given to whatever speeds up the expansion of the Universe. Dark matter emits no light, but its gravity makes itself felt.",
-      "To do this, it will map large numbers of galaxies and follow thousands of exploding stars, which serve as distance markers.",
-      "It will also look for planets around other stars. When one star passes in front of another, its gravity magnifies the background light; a planet can add a brief spike. This is microlensing."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Hiding a star to see beside it",
-     "paragraphes": [
-      "Roman also carries a coronagraph, a system that blocks and corrects a star's glare in order to photograph what surrounds it: planets or discs of dust.",
-      "Imagine hiding a street lamp with your hand to make out an insect right next to it. Here, sensors adjust the correction in real time.",
-      "This instrument is a technology demonstration. It is meant to prepare a future telescope concept for studying potentially habitable worlds."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A lot of data to sort",
-     "paragraphes": [
-      "At about 1.4 terabytes a day, NASA calls this the highest data rate of its astrophysics missions so far. The main instrument should gather roughly 20 petabytes in five years, or 20,000 terabytes.",
-      "The agency plans to rely on machine learning, AI and volunteers to sort them. The data are to be public, with no period reserved for a few teams.",
-      "Monday's images will show a beginning. The big answers about the Universe will take years of measurements."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Field of view",
-     "the patch of sky visible in a single exposure."
-    ],
-    [
-     "Infrared",
-     "light with a longer wavelength than red."
-    ],
-    [
-     "Coronagraph",
-     "a device that blocks a star to see its surroundings."
-    ],
-    [
-     "Terabyte",
-     "a thousand billion bytes; the byte is used to measure data size."
-    ]
-   ],
-   "note": "The performance figures are those NASA announced before and during commissioning; I have not seen the images, which are not yet public at the date of this edition. The street lamp comparison is my own image. The explanations of dark energy, dark matter and microlensing are general. The 1.5 million km figure is the usual value for the destination; NASA speaks of about one million miles. Times may change.",
-   "sources": [
-    {
-     "titre": "NASA, first images schedule",
-     "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
-     "date": "Nov. 17, 2026"
-    },
-    {
-     "titre": "NASA, launch announcement",
-     "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
-     "date": "Aug. 30, 2026"
-    },
-    {
-     "titre": "NASA, Roman frequently asked questions",
-     "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/",
-     "date": "accessed Dec. 5, 2026"
-    },
-    {
-     "titre": "NASA, building Roman",
-     "url": "https://science.nasa.gov/missions/roman-space-telescope/building-roman",
-     "date": "accessed Dec. 5, 2026"
-    }
-   ]
-  },
-  {
-   "id": "coquille",
-   "categorie": "materiaux",
-   "rubrique": "Materials",
-   "titre": "Why an egg resists from outside and gives way to a beak",
-   "une": [
-    "A study published on December 2 in Nature explains how a shell can protect the embryo and still let the chick out: a thin membrane plays a large part."
+    "A day after a warning from the US intelligence agency, Google and Mozilla announced on December 3 that they are distancing themselves from P-256, a very widespread building block of online security."
    ],
    "citation": {
-    "fr": "the unsung hero of the biomechanical story of eggshells",
-    "vo": "the unsung hero of the biomechanical story of eggshells",
-    "qui": "Mary Caswell Stoddard, Princeton University",
-    "contexte": "She is speaking of the thin membrane lining the shell."
+    "fr": "The nature of the discoveries has not been disclosed to Mozilla.",
+    "vo": "The nature of the discoveries has not been disclosed to Mozilla.",
+    "qui": "Dennis Jackson and John Schanck, Mozilla engineers",
+    "contexte": "They are acting as a precaution, without knowing the flaw in question."
    },
    "pages": [
     {
      "type": "texte",
-     "titre": "Two opposite demands",
+     "titre": "The padlock and its certificates",
      "paragraphes": [
-      "A bird's egg has to bear the weight of the brooding parent, knocks and handling. The same egg must be openable from inside by a barely formed young bird, armed only with its beak.",
-      "Teams at Princeton and the University of Pennsylvania looked into how one object fills both roles.",
-      "The answer lies in the architecture: a hard mineral shell, lined inside with a thin, flexible membrane."
+      "When an address starts with https, the link to the site is encrypted and the site must prove who it is. To do so it presents a certificate, a kind of digital identity card.",
+      "That certificate is signed by a certificate authority, an organisation the browser trusts. Signatures rest on mathematical problems considered impossible to solve in practice.",
+      "P-256 is one of these recipes. It belongs to the elliptic curve family, valued for its short, fast keys."
      ]
     },
     {
      "type": "texte",
-     "titre": "Cones under the shell",
+     "titre": "The December 2 warning",
      "paragraphes": [
-      "The shell is mostly calcium carbonate, the substance of chalk. Its inner face is not smooth: it carries a multitude of small cones, called mammillary cones, to which the membrane is attached.",
-      "These cones concentrate stress, a little as a notch shows where a packet will tear. The gaps between them give cracks a path.",
-      "They also help dissipate energy and let the membrane come unstuck in places, which spreads the load."
+      "The NSA, the US agency in charge among other things of securing sensitive communications, asked those responsible for national security systems to speed up their move to post-quantum cryptography, designed to also resist future quantum computers.",
+      "It cites discoveries reported by frontier AI companies, without naming the companies or the algorithms. It adds that adversaries are already collecting encrypted data to read it later.",
+      "The same day, the NSA, the cybersecurity agency CISA and a White House office judged that there was no immediate and widespread threat."
      ]
     },
     {
      "type": "etapes",
-     "titre": "Outside, then inside",
+     "titre": "What the browsers are doing",
      "etapes": [
       {
        "picto": "ferme",
-       "titre": "A knock from outside",
-       "texte": "The hard shell may crack. The flexible membrane detaches locally, absorbs part of the load and helps the egg stay in one piece."
+       "titre": "Chrome sets a date",
+       "texte": "From March 15, 2027, it will stop trusting authorities whose key uses P-256. Affected sites will show a full-page warning."
+      },
+      {
+       "picto": "cle",
+       "titre": "Firefox reorders its preferences",
+       "texte": "Mozilla favours a hybrid method, combining old and post-quantum, then a larger curve, P-384. No deadline is set."
       },
       {
        "picto": "loupe",
-       "titre": "A peck of the beak",
-       "texte": "The chick attacks from inside. Once the membrane is nicked, the tear spreads through it very easily."
-      },
-      {
-       "picto": "ouvert",
-       "titre": "The way out",
-       "texte": "Cracks follow the gaps between the cones and the shell opens."
+       "titre": "Sites must check",
+       "texte": "Google asks them to examine the whole certificate chain and to get, in time, a replacement that does not depend on P-256 keys."
       }
      ]
     },
     {
      "type": "texte",
-     "titre": "How they showed it",
+     "titre": "Broken or not?",
      "paragraphes": [
-      "The researchers observed shells of the emu, a large Australian bird, with an electron microscope and with X-rays that rebuild the interior in three dimensions. An emu egg can measure about 13 centimetres.",
-      "They also bent small strips of shell, built artificial eggs to compare different bonds with the membrane, and constructed a mathematical model.",
-      "According to them, the nicked membrane offers a hundred to a thousand times less resistance to tearing than animal skin."
+      "No one has publicly shown that P-256 is broken. Mozilla assumes that at least one widely used public-key system could be within reach of well-equipped states: an urgent but narrow threat, aimed at high-value targets.",
+      "Cryptographer Filippo Valsorda infers from the NSA advisory that P-256 is probably broken or weakened. The NSA has not confirmed this. Another specialist, Nadim Kobeissi, says none of this indicates that Google and Mozilla believe P-256 can be broken in practice today.",
+      "Google, for its part, has not explicitly linked its decision to the warning."
      ]
     },
     {
-     "type": "symbole",
-     "titre": "A recurring proportion",
-     "symbole": "1/3",
-     "texte": "Across more than 60 species compared, the height of the cones is about one third of the shell's thickness for most of them, from hummingbirds to ostriches. The authors see in this a shared strategy, despite eggs of very different sizes."
+     "type": "texte",
+     "titre": "Work already under way",
+     "paragraphes": [
+      "The change does not start from zero. Mozilla says that 52% of encrypted connections initiated by Firefox already benefit from a post-quantum key exchange.",
+      "Proving sites’ identity with post-quantum signatures is less advanced: no public authority issues them yet. Google and Mozilla are betting on a new certificate format, called Merkle tree, better suited to these bulky signatures.",
+      "In the United Kingdom, the National Cyber Security Centre asks for the highest priority actions to be completed by January 1, 2031."
+     ]
     },
     {
      "type": "texte",
-     "titre": "What next?",
+     "titre": "What about you?",
      "paragraphes": [
-      "The model could help explain how pollutants weaken eggs. The well-known example is DDT, an insecticide that caused widespread eggshell thinning in the 1960s and 1970s.",
-      "The authors also imagine materials that would resist impacts on one side and give way on demand from the other: protective panels or structures designed to break away.",
-      "These applications remain leads. The study explains a mechanism; it does not present a ready-to-use product."
+      "Individuals have no complicated setting to change. The most useful thing is to keep your browser and devices up to date, and not to click past a certificate warning.",
+      "For anyone running a site, the date to remember is March 15, 2027. You need to check not only your own certificate but also those of the intermediate authorities linking it to a trusted authority.",
+      "This story also shows a quality sought in security: being able to replace an algorithm quickly when doubt appears."
      ]
     }
    ],
    "mots": [
     [
-     "Membrane",
-     "a very thin, flexible sheet."
+     "Encryption",
+     "transforming a message so that only its recipient can read it."
     ],
     [
-     "Stress",
-     "a force acting inside a material."
+     "Certificate",
+     "a file attesting to a site’s identity."
     ],
     [
-     "Calcium carbonate",
-     "the mineral that makes up chalk, limestone and shells."
+     "Certificate authority",
+     "an organisation that signs certificates."
     ],
     [
-     "Biomechanics",
-     "the study of living things with the tools of mechanics."
+     "Post-quantum",
+     "designed to resist attacks by a quantum computer too."
     ]
    ],
-   "note": "I have not read the Nature article: I read the presentations from the universities where the authors work. The packet comparison is my own image. The research was funded notably by a US Air Force research office.",
+   "note": "I did not read Google’s original announcement: its details come from Help Net Security, BleepingComputer and The Register. The advice to individuals, the description of elliptic curves and the explanation of https are general and mine. The size of post-quantum signatures, mentioned to explain the new format, also comes from my general knowledge. According to Reuters, the Financial Times attributes the discoveries to OpenAI and Anthropic; I did not read that article and the NSA names no one. Anthropic, which develops Claude, the AI writing this digest, published cryptanalysis work on November 30 and on December 2 signed a call to speed up the transition.",
    "sources": [
     {
-     "titre": "Princeton University, presentation of the study",
-     "url": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg",
+     "titre": "NSA, call to move to post-quantum",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
      "date": "Dec. 2, 2026"
     },
     {
-     "titre": "University of Pennsylvania, release on EurekAlert",
-     "url": "https://www.eurekalert.org/news-releases/1153543",
+     "titre": "Mozilla, accelerating the post-quantum transition",
+     "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "Help Net Security, the change in Chrome",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+     "date": "Dec. 4, 2026"
+    },
+    {
+     "titre": "The Register, Google and Mozilla",
+     "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+     "date": "Dec. 4, 2026"
+    },
+    {
+     "titre": "BleepingComputer, timeline and joint statement",
+     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+     "date": "Dec. 4, 2026"
+    },
+    {
+     "titre": "VentureBeat, the warning and expert views",
+     "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+     "date": "Dec. 2, 2026"
+    },
+    {
+     "titre": "The Star, Reuters report",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
+     "date": "Dec. 5, 2026"
+    },
+    {
+     "titre": "UK NCSC, statement",
+     "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
      "date": "Dec. 2, 2026"
     }
    ]
   },
   {
-   "id": "preuves",
+   "id": "novembre",
+   "categorie": "climat",
+   "rubrique": "Climate",
+   "titre": "November 2026, the first month 2°C above pre-industrial times",
+   "une": [
+    "According to preliminary data from the European service Copernicus, the planet exceeded pre-industrial temperature by about 2.05°C in November. A single month is not enough to bury the Paris Agreement, but the signal is strong."
+   ],
+   "citation": {
+    "fr": "It is shocking to be crossing this threshold, if only for one month.",
+    "vo": "It is shocking to be crossing this threshold, if only for one month.",
+    "qui": "Kim Cobb, Brown University, quoted by AP",
+    "contexte": "She is reacting to the November data."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What was measured",
+     "paragraphes": [
+      "To talk about warming, the planet’s average temperature is compared with that of 1850-1900, before most industrial emissions. The difference is called an anomaly.",
+      "In November 2026, that difference reached about 2.05°C, according to Copernicus daily data released on December 2. It is the first time a whole month has exceeded 2°C in this record.",
+      "The previous record, in December 2023, was beaten by about 0.27°C. For a monthly global average, that is a very big step."
+     ]
+    },
+    {
+     "type": "courbe",
+     "titre": "The gap month by month in 2026, in °C",
+     "unite": "°C above 1850-1900, in 2026 (6 = June, 11 = November)",
+     "points": [
+      [
+       6,
+       1.39
+      ],
+      [
+       7,
+       1.47
+      ],
+      [
+       8,
+       1.65
+      ],
+      [
+       9,
+       1.63
+      ],
+      [
+       10,
+       1.75
+      ],
+      [
+       11,
+       2.05
+      ]
+     ],
+     "legende": "Global temperature compared with the 1850-1900 average for the same month. Copernicus: monthly bulletins for June to October, preliminary daily data for November."
+    },
+    {
+     "type": "texte",
+     "titre": "The role of El Niño",
+     "paragraphes": [
+      "Two phenomena add up. The first is background warming, caused by greenhouse gases. The second is El Niño, a temporary warming of part of the tropical Pacific that also raises the global average.",
+      "Samantha Burgess, a Copernicus climate scientist, says an ordinary episode adds about 0.2°C and that this exceptional one could add twice as much.",
+      "The World Meteorological Organization considers it almost certain to last until at least March 2027. Copernicus also recorded temperatures 12 to 16°C above normal in parts of the Arctic this autumn."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Has the Paris Agreement been breached?",
+     "paragraphes": [
+      "The Paris Agreement, signed in 2015, aims to stay well below 2°C and to pursue efforts for 1.5°C. These thresholds refer to the climate over time, generally assessed over about twenty years.",
+      "One month above 2°C therefore does not mean the limit has been crossed. Zeke Hausfather, of the Berkeley Earth institute, estimates current background warming at about 1.4 to 1.5°C.",
+      "The difference is like that between one day of heatwave and the climate of a region."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Sooner than expected",
+     "paragraphes": [
+      "Andrew Dessler, of Texas A&M University, went back to 45 climate models from about seven years ago. Half of them placed the first 2°C month before 2034, half after. It came in 2026.",
+      "This does not by itself prove that models are wrong about the long-term trend: a natural episode such as El Niño can bring forward the date of a first crossing.",
+      "Researchers who were interviewed nevertheless say they are surprised by the timing, and are debating a possible acceleration of warming."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What to watch",
+     "paragraphes": [
+      "November’s figures remain preliminary: the official monthly Copernicus bulletin may adjust them.",
+      "For the whole year, the service estimated in early November, before this record, that 2026 would end between 1.56 and 1.61°C above pre-industrial times, with a probability of more than 99% of exceeding 1.5°C.",
+      "El Niño’s effect on global temperature may persist, and the UK Met Office warns that 2027 could become the hottest year measured."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Anomaly",
+     "difference between a measurement and a reference value."
+    ],
+    [
+     "Pre-industrial era",
+     "here, the 1850-1900 reference period."
+    ],
+    [
+     "El Niño",
+     "periodic warming of the tropical Pacific that disrupts world weather."
+    ],
+    [
+     "Greenhouse gases",
+     "gases, such as CO2, that trap heat."
+    ]
+   ],
+   "note": "November rests on preliminary data whose Copernicus publication I did not read: the figure comes from AP and other media. The June to October values come from the monthly bulletins, published with a different method. Reactions and warnings are taken from AP and The Nation (Thailand). The heatwave comparison and the remark about models are mine.",
+   "sources": [
+    {
+     "titre": "AP, carried by WVUE: the November record",
+     "url": "https://www.fox8live.com/2026/12/02/november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-2030s/",
+     "date": "Dec. 2, 2026"
+    },
+    {
+     "titre": "The Nation Thailand, record and reactions",
+     "url": "https://www.nationthailand.com/sustaination/40074248",
+     "date": "Dec. 4, 2026"
+    },
+    {
+     "titre": "Copernicus, October bulletin",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-october-2026",
+     "date": "Nov. 5, 2026"
+    },
+    {
+     "titre": "Copernicus, September bulletin",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-september-2026",
+     "date": "Oct. 2026"
+    },
+    {
+     "titre": "Copernicus, release on August",
+     "url": "https://climate.copernicus.eu/copernicus-august-was-worlds-joint-hottest-month-record-pushing-global-temperatures-back-above",
+     "date": "Sept. 2026"
+    },
+    {
+     "titre": "Copernicus, July bulletin",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-july-2026",
+     "date": "Aug. 2026"
+    },
+    {
+     "titre": "Copernicus, June bulletin",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-june-2026",
+     "date": "July 2026"
+    },
+    {
+     "titre": "Copernicus, forecast for 2026",
+     "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc",
+     "date": "Nov. 5, 2026"
+    },
+    {
+     "titre": "Nature World News, WMO El Niño outlook",
+     "url": "https://www.natureworldnews.com/articles/74232/20261203/wmo-says-record-strength-el-nino-will-last-until-least-march-2027.htm",
+     "date": "Dec. 3, 2026"
+    }
+   ]
+  },
+  {
+   "id": "bennu",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "On asteroid Bennu, a key chemical bond of life, made without life",
+   "une": [
+    "A study published on December 2 in Nature reports, in dust brought back from Bennu, molecules that join phosphorus and carbon through oxygen, as in DNA. They are not a sign of life."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/b/bennu_dec10.jpg?w=1024&h=968&fit=clip",
+    "page": "https://science.nasa.gov/resource/bennu-mosaic/",
+    "credit": "NASA/Goddard/University of Arizona",
+    "legende": "Bennu, a mosaic of 12 images taken by the OSIRIS-REx probe in December 2018 from about 24 km.",
+    "alt": "Asteroid Bennu, grey and covered in boulders, against a black background"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A sample from far away",
+     "paragraphes": [
+      "Bennu is a small asteroid, a leftover of the Solar System’s ancient materials. NASA’s OSIRIS-REx probe, launched in September 2016, collected dust and pebbles there.",
+      "The capsule returned to Earth on September 24, 2023, with 121.6 grams of material. Unlike a meteorite picked up on the ground, this sample was protected from rain, microbes and air.",
+      "That is essential when looking for molecules in tiny traces: terrestrial contamination must be ruled out."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The bond being sought",
+     "paragraphes": [
+      "Phosphorus is indispensable to life. In DNA, it links the units of the long chain. In ATP, the molecule that carries energy in our cells, it also plays a central role.",
+      "In both cases there is a bond called a phosphoester: a phosphorus atom attached to carbon through an oxygen atom.",
+      "Forming it in water, without a cell’s tools, is difficult. Hence the question: could nature do it before life appeared? According to the authors, no natural example formed without life was known."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "What the dust contains",
+     "lignes": [
+      {
+       "nom": "Mottled grain",
+       "role": "methyl phosphate",
+       "marque": true,
+       "etat": "219 pmol/g"
+      },
+      {
+       "nom": "Mottled grain",
+       "role": "ethyl phosphate",
+       "marque": true,
+       "etat": "130 pmol/g"
+      },
+      {
+       "nom": "Mixture",
+       "role": "methyl phosphate",
+       "marque": false,
+       "etat": "128 pmol/g"
+      },
+      {
+       "nom": "Mixture",
+       "role": "ethyl phosphate",
+       "marque": false,
+       "etat": "33.9 pmol/g"
+      }
+     ],
+     "legende": "Hirakawa and colleagues, Nature, 2026, values as reported by SciQuest. First water extract. pmol/g: trillionths of a mole per gram."
+    },
+    {
+     "type": "texte",
+     "titre": "Traces, but measurable",
+     "paragraphes": [
+      "Two molecules were identified, the simplest of their family. The team, led by Yuta Hirakawa of the Japan Agency for Marine-Earth Science and Technology, analysed two portions of about 20 milligrams each.",
+      "The first is a mixture of grains, the second a phosphate-rich mottled fragment, which contains more.",
+      "The researchers compared their signals with reference products and with blanks, runs without any sample, to spot laboratory contamination. The same search on the Orgueil meteorite found nothing."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A brine drying out",
+     "paragraphes": [
+      "How might these bonds have formed? The authors’ hypothesis: on the larger body Bennu came from, salty water rich in phosphate and organic matter evaporated.",
+      "Removing water favours assembly. In the laboratory, phosphate heated with methanol at 80°C for 24 hours did produce methyl phosphate.",
+      "This experiment shows that a path is possible. It does not prove it was taken in space, and no alcohol of this kind has yet been detected in the samples."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What it changes",
+     "paragraphes": [
+      "Earlier analyses had found phosphate in Bennu (2024), amino acids and DNA and RNA bases (2025), then sugars (late 2025). The new study shows that the phosphoester bond, in which oxygen links phosphorus to carbon, can also appear without life.",
+      "This is still far from a strand of DNA: these molecules carry no sugar or base. And only two small portions were measured, with single values and no error bars.",
+      "The interest is to better know which ingredients the young Earth might have received."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Phosphoester",
+     "a bond joining phosphorus to carbon through oxygen."
+    ],
+    [
+     "Abiotic",
+     "produced without any living things."
+    ],
+    [
+     "Brine",
+     "very salty water."
+    ],
+    [
+     "Mole",
+     "a unit for counting molecules, about 600,000 billion billion."
+    ]
+   ],
+   "note": "I could not open the Nature article: I read a short excerpt of its abstract and SciQuest’s detailed account, which has not been reviewed by an independent expert. The reminders about DNA and ATP and the remark on the early Earth are general explanations. The abstract gives about 30 to 200 pmol/g, while SciQuest reports one value of 219.",
+   "sources": [
+    {
+     "titre": "Astrobiology, excerpt of the study’s abstract",
+     "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "SciQuest, measurements and limits in detail",
+     "url": "https://sciquest.org/bennu-samples-phosphoesters-abiotic-phosphorylation/",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "NASA, the Bennu mosaic",
+     "url": "https://science.nasa.gov/resource/bennu-mosaic/",
+     "date": "Dec. 10, 2018"
+    }
+   ]
+  },
+  {
+   "id": "neige",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "The snow fly, which walks in deep cold and warms itself a little",
+   "une": [
+    "Most insects cannot withstand freezing. The wingless snow fly stays active down to -6°C. A study published in March, which Quanta Magazine revisited on December 4, sheds light on its tricks."
+   ],
+   "citation": {
+    "fr": "Initially, I thought we must have sequenced some alien species.",
+    "vo": "Initially, I thought we must have sequenced some alien species.",
+    "qui": "Marco Gallio, Northwestern University",
+    "contexte": "Many of the fly’s genes matched nothing in the databases."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "An insect on the snow",
+     "paragraphes": [
+      "An insect takes on roughly the temperature of its surroundings. When it freezes, ice crystals can form in its body and damage its cells.",
+      "Yet the snow fly, of the genus Chionea, walks on snow in winter. It has no wings. Observations and experiments show that it prefers temperatures below zero.",
+      "It eventually freezes at around -8°C. Work from 2023 showed that when a leg starts to freeze, the fly can shed it to stop ice from reaching its body."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Reading its genome",
+     "paragraphes": [
+      "To understand, teams led by Marco Gallio at Northwestern and Marcus Stensmyr at Lund University in Sweden sequenced the genome of one of these flies for the first time.",
+      "The genome is the complete set of hereditary instructions. They compared it with that of related insects less adapted to cold, and looked at which genes the fly actually uses.",
+      "The study appeared on March 24, 2026, in the journal Current Biology."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Three defences",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "Antifreeze",
+       "texte": "Proteins bind to ice crystals and slow their growth. Some are structurally similar to those of fish from cold seas."
+      },
+      {
+       "picto": "soleil",
+       "titre": "A little heat",
+       "texte": "While cooling below zero, the fly stays about two degrees warmer than control insects. No shivering was seen."
+      },
+      {
+       "picto": "puce",
+       "titre": "Less cold pain",
+       "texte": "Its irritant sensor is about 30 times less sensitive than that of mosquitoes and fruit flies."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Proof from another fly",
+     "paragraphes": [
+      "How can one know that a protein really protects? The researchers introduced the gene for one of the snow fly’s antifreezes into the fruit fly, a common laboratory animal.",
+      "The modified flies survived freezing in the laboratory much more often than ordinary flies.",
+      "For heat, the proof is less complete. Some genes resemble those of brown fat, which warms hibernating mammals. The team thinks heat is produced inside cells, by a mechanism yet to be established."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Other ways to hold out",
+     "lignes": [
+      {
+       "nom": "Emerald ash borer",
+       "role": "larva: makes glycerol, an antifreeze",
+       "marque": true,
+       "etat": "-52°C"
+      },
+      {
+       "nom": "Red flat bark beetle",
+       "role": "larva in Alaska: its water turns glass-like",
+       "marque": true,
+       "etat": "-100°C"
+      },
+      {
+       "nom": "Antarctic midge",
+       "role": "dries out to get through winter",
+       "marque": false,
+       "etat": "-70% water"
+      },
+      {
+       "nom": "Snow fly",
+       "role": "stays active; freezes near -8°C",
+       "marque": false,
+       "etat": "-6°C"
+      }
+     ],
+     "legende": "Examples reported by Quanta Magazine and Northwestern University. The temperatures do not all measure the same thing: survival or activity."
+    },
+    {
+     "type": "texte",
+     "titre": "What remains to be shown",
+     "paragraphes": [
+      "Outside researchers interviewed by Quanta find these ideas promising but still hypotheses on some points. They ask for biochemical confirmation, notably for the mitochondria thought to produce the heat.",
+      "Mitochondria are the small power plants of cells. One of the specialists would also like a direct measurement of the temperature at which the fluid circulating in the insect freezes.",
+      "The interest goes beyond curiosity: understanding how a small animal protects its tissues shows how many different solutions living things have found to the same problem."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Genome",
+     "the full set of an organism’s hereditary information."
+    ],
+    [
+     "Antifreeze protein",
+     "a protein that slows the growth of ice crystals."
+    ],
+    [
+     "Fruit fly",
+     "Drosophila, an insect widely studied in genetics."
+    ],
+    [
+     "Mitochondrion",
+     "a structure in the cell that releases energy from food."
+    ]
+   ],
+   "note": "The study dates from March 2026: it is not this week’s news. I could not open the Current Biology article; I read Northwestern University’s presentation and Quanta’s article. Quanta gives a sensor almost 35 times less sensitive, Northwestern 30 times. A 2023 article from the Tuthill team gives average freezing at about -6.6°C, against -8°C in Quanta. The general explanation of freezing in insects is mine.",
+   "sources": [
+    {
+     "titre": "Quanta Magazine, how insects face freezing",
+     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+     "date": "Dec. 4, 2026"
+    },
+    {
+     "titre": "Northwestern University, presentation of the study",
+     "url": "https://news.northwestern.edu/stories/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing",
+     "date": "Mar. 24, 2026"
+    },
+    {
+     "titre": "2023 article on snow fly freezing, Tuthill team",
+     "url": "https://faculty.washington.edu/tuthill/docs/snowflies.pdf",
+     "date": "2023"
+    }
+   ]
+  },
+  {
+   "id": "plan",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Have the document quoted before any conclusion",
+   "titre": "Claude Code: ask for a plan before any change",
    "une": [
-    "To question a contract, a set of rules or a report with an AI, ask for the exact passages first, then an answer that rests on them."
+    "Plan mode first explores a project and proposes a course of action. Files are changed only after you agree."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "An AI can state with confidence something false, or absent from the text provided. This is called a hallucination.",
-      "Take a rental agreement: is subletting allowed? Instead of asking for a plain yes or no, paste the text and require the sentences behind the answer. You will be able to find them in the document.",
-      "Anthropic's documentation advises this method for long documents, and recommends clearly allowing the AI to say it does not know."
+      "Claude Code is an Anthropic tool that works directly in a project’s files. On a fairly broad request, it can head in a direction you did not have in mind.",
+      "Example: you want to add an export button to a small app. In plan mode, Claude reads the relevant files and then writes down what it intends to do. You correct the idea before the code changes.",
+      "During a session, Shift+Tab cycles through the modes until “plan mode on” appears."
      ]
     },
     {
      "type": "exemple",
-     "titre": "To copy",
-     "code": "Here is a document: [paste the text]\nMy question: [question]\n1. Copy the relevant passages word for word and number them. If there are none, write: no relevant passage.\n2. Answer only from these passages, citing their number.\n3. If the document does not allow an answer, say so.",
-     "texte": "Replace the brackets. The request separates the search for evidence from the conclusion and rules out filling gaps with outside knowledge."
+     "titre": "Copy this",
+     "code": "/plan Add a CSV export to the contact list. List the files to change, the steps, the risks and how to check the result. Ask me a question if anything is ambiguous.",
+     "texte": "Type this request into Claude Code, replacing the export with your need. The /plan prefix puts this request in plan mode. You can also start the whole session this way: claude --permission-mode plan."
     },
     {
      "type": "texte",
-     "titre": "The limits",
+     "titre": "Approval and limits",
      "paragraphes": [
-      "The method reduces errors without removing them. Check important quotes in the original: they may be distorted or misread, and an exception placed elsewhere may be missing.",
-      "For a decision that matters, reread the whole passage and ask a competent person.",
-      "A conversation with an assistant such as Claude is enough, with no setting. The accepted length depends on the tool and the plan. Do not paste confidential data without knowing how it is handled."
+      "When the plan is ready, you approve it or keep working on it. “Yes, manually approve edits” lets you then review each change, “No, keep planning” lets you ask for changes.",
+      "Source files stay blocked until you agree, except in a terminal where bypassing permissions is available. Exploration commands can run, sometimes without asking you. Always test the result.",
+      "You need Claude Code and access to it, for example a Pro, Max, Team or Enterprise subscription."
      ]
     }
    ],
    "mots": [
     [
-     "Hallucination",
-     "an invented or false answer presented as true."
+     "Plan mode",
+     "a setting where the tool studies and proposes before changing."
     ],
     [
-     "Prompt",
-     "the text you send to the AI."
+     "CSV",
+     "a text file in columns, readable by a spreadsheet."
     ]
    ],
-   "note": "This card is about advice published by Anthropic, which develops Claude, the AI writing this digest; the method can be tried with other assistants. The documentation is aimed at developers and refers to documents of more than 20,000 tokens (fragments of text); the example is my adaptation and I have not measured how well it works.",
+   "note": "This card is about a product from Anthropic, which develops Claude, the AI writing this digest. Other coding assistants offer comparable approaches, which I did not check here. Features and commands were checked in the official documentation on December 6, 2026; the export example is mine and I did not run it.",
    "sources": [
     {
-     "titre": "Claude documentation, reducing hallucinations",
-     "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
-     "date": "accessed Dec. 5, 2026"
+     "titre": "Claude Code, choosing a permission mode",
+     "url": "https://code.claude.com/docs/en/permission-modes",
+     "date": "accessed Dec. 6, 2026"
+    },
+    {
+     "titre": "Claude Help Center, Claude Code with Pro or Max",
+     "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan",
+     "date": "accessed Dec. 6, 2026"
+    },
+    {
+     "titre": "Claude Help Center, Claude Code with Team or Enterprise",
+     "url": "https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan",
+     "date": "accessed Dec. 6, 2026"
     }
    ]
   }
