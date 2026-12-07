@@ -1,770 +1,690 @@
 {
- "date": "2026-12-06",
- "titre": "Sunday, December 6",
- "chapo": "A maths result announced by an AI, browsers moving away from an encryption curve, a record November, asteroid Bennu and the snow fly.",
+ "date": "2026-12-08",
+ "titre": "Tuesday 8 December",
+ "chapo": "Puzzles AI can now solve, battery plants brought to a halt, Roman’s first images and two Nobel Prizes.",
  "articles": [
   {
-   "id": "poincare",
+   "id": "arc",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "OpenAI says its AI has settled a major geometry problem",
+   "titre": "A test built to resist AI has just been beaten",
    "une": [
-    "Six manuscripts released overnight from December 4 to 5 (European time) state that a famous conjecture about four-dimensional shapes is false. No one has confirmed it yet."
+    "On 4 December the ARC Prize competition awarded its grand prize on the ARC-AGI-2 puzzles. A second test, made of small games with no stated rules, still holds on to its own."
+   ],
+   "citation": {
+    "fr": "No single version of ARC is a definitive test of AGI.",
+    "vo": "No single version of ARC is a definitive test of AGI.",
+    "qui": "Mike Knoop, ARC Prize",
+    "contexte": "He is commenting on the 2026 competition results."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Guess the rule",
+     "paragraphes": [
+      "How can you measure whether a machine reasons rather than recites? In 2019 the researcher François Chollet proposed a test called ARC-AGI. AGI means “general” artificial intelligence, able to learn very varied tasks as a person can.",
+      "Each problem shows a few pairs of small coloured grids: a starting grid, then the transformed one. You have to guess the hidden rule and apply it to a new grid.",
+      "The problems need no language or specialist culture, only notions such as counting or recognising an object or a symmetry. Each one is different, so answers cannot be learned by heart."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Where things started",
+     "paragraphes": [
+      "The second version, ARC-AGI-2, came out in March 2025. It was meant to be easy for people and hard for machines.",
+      "At launch, according to the organisers, a human panel solved 60% of problems on average, and every problem had been solved by at least two people. The best AI systems tested were stuck at a few percent.",
+      "The grand prize was for the first team to reach 85% in the competition, run on the Kaggle platform. The constraint matters: limited computing power and no internet access. Spending without limit is not enough, nor is calling a large remote model."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Leading ARC-AGI-2",
+     "lignes": [
+      {
+       "nom": "91.25%",
+       "role": "Yi-Chia Chen, Fields Model",
+       "marque": true,
+       "etat": "1st"
+      },
+      {
+       "nom": "90.00%",
+       "role": "Tufa Labs",
+       "marque": true,
+       "etat": "2nd"
+      },
+      {
+       "nom": "87.22%",
+       "role": "I have an overfitting problem",
+       "marque": true,
+       "etat": "3rd"
+      },
+      {
+       "nom": "85.56%",
+       "role": "okiek",
+       "marque": true,
+       "etat": "4th"
+      },
+      {
+       "nom": "83.19 to 83.61%",
+       "role": "four other teams",
+       "etat": "5th to 8th"
+      }
+     ],
+     "legende": "Secret problems, 2026 competition, ARC Prize, 4 December. Highlighted: above 85%."
+    },
+    {
+     "type": "texte",
+     "titre": "Writing code to think",
+     "paragraphes": [
+      "Yi-Chia Chen’s team wins the $275,000 grand prize. The four teams above 85% also share a $150,000 bonus.",
+      "Its method: two agents, meaning AI programs that chain actions together, write and test solutions, and a third compares the answers. The idea is to turn the guessed rule into a small program, then check that it reproduces the examples. A mistake then shows up at once.",
+      "According to ARC Prize, models have become much better at writing and checking code. All the winning solutions are published as open source."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The test that still holds",
+     "paragraphes": [
+      "ARC-AGI-3 goes further: interactive games with no instructions and no stated goal. The AI has to try actions, watch what changes and plan. The score measures its efficiency compared with humans.",
+      "Tufa Labs comes first with 72.56%, ahead of Chen’s team at 71.16%. The $700,000 grand prize has not been awarded. In total, ARC Prize counts 4,923 teams entered on this test and 3,543 on ARC-AGI-2.",
+      "The software around the model matters too. According to ARC Prize, OpenAI’s GPT-6.2 Astra goes from 56% to 100% on ARC-AGI-3 with an add-on that keeps its reasoning from one move to the next, outside the competition. A fourth version of the test is planned for early 2027."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "AGI",
+     "artificial general intelligence, a notion with no agreed definition."
+    ],
+    [
+     "Benchmark",
+     "a set of identical trials used to compare systems."
+    ],
+    [
+     "Agent",
+     "an AI program that chains actions to reach a goal."
+    ],
+    [
+     "Open source",
+     "published code that anyone can read and reuse."
+    ]
+   ],
+   "note": "The competition figures come from ARC Prize, which runs the test, and I have not checked them otherwise. The 2025 launch scores concern other sets of problems and other conditions: they cannot be compared directly with those in the table. The explanation of why writing a program helps is mine. This digest is written by Claude, developed by Anthropic, a competitor of OpenAI, and Anthropic’s models are also evaluated on these tests.",
+   "sources": [
+    {
+     "titre": "ARC Prize, 2026 results and analysis",
+     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+     "date": "4 Dec 2026"
+    },
+    {
+     "titre": "ARC Prize, the ARC-AGI-2 launch",
+     "url": "https://arcprize.org/arc-agi-2",
+     "date": "24 Mar 2025"
+    },
+    {
+     "titre": "Chollet and colleagues, introducing ARC-AGI-2",
+     "url": "https://arxiv.org/html/2505.11831v1",
+     "date": "May 2025"
+    }
+   ]
+  },
+  {
+   "id": "usines",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "A cyberattack halts LG’s battery plants",
+   "une": [
+    "LG Energy Solution, a major South Korean battery maker, shut down its systems worldwide after an attack detected on 6 December. Production is restarting site by site."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A question about shapes",
+     "titre": "Fifteen plants, one shutdown",
      "paragraphes": [
-      "Topology studies shapes that can be stretched or twisted without being torn. In 1904, the Frenchman Henri Poincaré asked a question about how to recognise a sphere.",
-      "Take the surface of a ball: any loop of string laid on it can be tightened down to a point. On a rubber ring, a loop passing around the hole cannot.",
-      "The conjecture asks, in essence, whether this kind of test is enough to recognise a sphere. A conjecture is a statement thought to be possibly true but not proven."
+      "LG Energy Solution makes batteries, notably for electric cars. Its customers include Tesla, Hyundai and General Motors. A battery is a central part of an electric vehicle: a stalled supplier can, if the outage lasts, disrupt its customers.",
+      "In the early hours of 6 December, Korean time, the company detected an attack from outside. It cut its networks and suspended production at its sites in South Korea, North America, China, Poland and Indonesia.",
+      "The shutdown was deliberate: the aim is to stop the attack from spreading. The company alerted the authorities and says its teams are on call 24 hours a day."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why stop the machines",
+     "paragraphes": [
+      "A modern factory depends on its computers. Software says what to produce, sets the machines, tracks each batch and checks quality. When the network is suspect, carrying on runs two risks: spreading the infection, and manufacturing without being able to check what you are doing.",
+      "The Korean press suspects ransomware. This kind of malicious software encrypts files, which makes them unreadable, and the attackers then demand money. They often copy data too and threaten to publish it.",
+      "As of 7 December no ransomware group had claimed the attack, according to BleepingComputer. The exact nature of the intrusion is still to be confirmed. An investigation can take weeks."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The restart at 3 pm on 7 December",
+     "lignes": [
+      {
+       "nom": "United States",
+       "role": "7 sites, from Michigan to Arizona",
+       "marque": true,
+       "etat": "restarted"
+      },
+      {
+       "nom": "Elsewhere",
+       "role": "Ohio, Canada, Poland, Indonesia",
+       "etat": "waiting"
+      },
+      {
+       "nom": "China, Korea",
+       "role": "3 Chinese sites and 1 Korean",
+       "etat": "waiting"
+      }
+     ],
+     "legende": "List from Korean broadcaster SBS. By 10 pm, 10 of 15 sites were running (BleepingComputer), including Poland and two in Nanjing (Seoul Economic Daily)."
+    },
+    {
+     "type": "texte",
+     "titre": "What is not known",
+     "paragraphes": [
+      "We do not know who attacked, how the intruders got in or what they reached. The company considers a data leak unlikely, and its investigation continues. It had not yet put a figure on the cost of the stoppage.",
+      "In its stock market filing, it says the affected business accounts for nearly a third of its revenue. According to BleepingComputer, that 32.4% figure covers only the Korean plants.",
+      "Another point to clear up: LG CNS, the group’s IT provider, reported a suspected intrusion into online services used by LG companies. No link between the two cases had been established."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "What a company needs to do",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "Isolate",
+       "texte": "Quickly separate affected machines. Partitioning offices and workshops in advance limits the spread."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Check",
+       "texte": "Look for what the attacker left, site by site, hence a staged restart."
+      },
+      {
+       "picto": "pile",
+       "titre": "Restore",
+       "texte": "Start again from offline backups tested before the crisis."
+      }
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cyberattack",
+     "an attempt to break into or sabotage a computer system."
+    ],
+    [
+     "Ransomware",
+     "software that locks files and demands payment."
+    ],
+    [
+     "Joint venture",
+     "a company owned jointly by two firms."
+    ],
+    [
+     "Offline backup",
+     "a copy of data disconnected from the network."
+    ]
+   ],
+   "note": "The situation was still changing at the time of writing and more sites may have restarted. I have not read LG’s statements: the facts come from news media, some machine-translated from Korean. The ransomware lead comes from the Korean press; I have not read any official confirmation. The explanation of factories and ransomware, and the three actions on the last page, are general knowledge: we do not know what LG had in place.",
+   "sources": [
+    {
+     "titre": "BleepingComputer, the attack and the restart",
+     "url": "https://bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "SBS, sites restarted and waiting",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881461",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Al Jazeera, what we know",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Euronews with AFP, the stock market filing",
+     "url": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, the ransomware lead",
+     "url": "https://en.sedaily.com/economy/2026/12/07/lg-energy-solution-halts-all-15-plants-after-cyberattack",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, sites restarted by 10 pm",
+     "url": "https://en.sedaily.com/economy/2026/12/08/hack-halts-15-plants-can-lg-energy-solution-keep-winning",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "MoneyToday, suspected ransomware",
+     "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631",
+     "date": "7 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "romanimages",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Roman delivers its first images, vast and detailed",
+   "une": [
+    "On 7 December NASA unveiled the first views from its Roman telescope. Its strength: capturing very large patches of sky in one go with Hubble-like sharpness."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
+    "page": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "credit": "NASA, STScI, Caltech/IPAC",
+    "legende": "The Orion Nebula seen by Roman: eight fields stitched together. Image processed from the telescope’s data.",
+    "alt": "Clouds of gas and dust dotted with stars in the Orion Nebula"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A wide angle in space",
+     "paragraphes": [
+      "The Nancy Grace Roman Space Telescope lifted off on 30 August on a Falcon Heavy rocket. Its observing post is a region about 1.5 million kilometres from Earth, on the side away from the Sun.",
+      "Its mirror is 2.4 metres across, like Hubble’s. The difference lies in its main camera of about 300 megapixels, which mostly observes infrared, a light our eyes cannot see.",
+      "Each shot covers an area of sky 100 times larger than Hubble’s, with comparable sharpness. It is the difference between examining one neighbourhood with a magnifying glass and photographing a whole city without losing the details."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Five of the targets shown",
+     "lignes": [
+      {
+       "nom": "Orion",
+       "role": "star nursery, about 1,500 light-years",
+       "etat": "11 h"
+      },
+      {
+       "nom": "Carina",
+       "role": "star nursery, about 7,500 light-years",
+       "etat": "1.3 Gpx"
+      },
+      {
+       "nom": "Galactic centre",
+       "role": "about 300 million stars of the Milky Way",
+       "etat": "10 Gpx"
+      },
+      {
+       "nom": "Large Magellanic Cloud",
+       "role": "neighbouring galaxy, about 163,000 light-years",
+       "etat": "24 h"
+      },
+      {
+       "nom": "Abell 3128",
+       "role": "galaxy cluster, over 800 million light-years",
+       "etat": "8 h"
+      }
+     ],
+     "legende": "NASA data as reported by NASA Science, Astronomy and Space.com. Right: observing time (h) or image size (Gpx, billions of pixels)."
+    },
+    {
+     "type": "texte",
+     "titre": "Seeing through dust",
+     "paragraphes": [
+      "The Orion and Carina nebulae are clouds of gas and dust where stars are born. Dust blocks much of the visible light but lets infrared through more easily. This reveals young stars still buried inside.",
+      "On Orion, NASA shows jets of matter launched by forming stars. They become visible when they slam into the surrounding gas.",
+      "The Orion image covers about 1,800 square light-years. According to NASA, earlier telescopes would have needed up to a few weeks to reach comparable sharpness and depth. Printed at magazine quality, it would make a square about 4.5 metres on each side."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Hiding a star",
+     "paragraphes": [
+      "Roman also carries a coronagraph, an instrument that masks a star’s light to look for faint things around it. The difficulty is like spotting a firefly next to a lighthouse.",
+      "In this first trial it made the star Beta Carinae almost vanish. Deformable mirrors, adjusted by tiny pistons, correct the stray light. No new planet was announced: this was a demonstration.",
+      "Eventually the instrument should be able to photograph planets about a billion times fainter than their star. The technique will help prepare a future observatory meant to study worlds similar to Earth."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What comes next",
+     "paragraphes": [
+      "Regular science observations are due to start in early January 2027, for a main mission of about five years.",
+      "Roman will return often to the same areas. By comparing images, astronomers will spot supernovae, which are exploding stars, or the brief boost of light from a planet passing in front of a distant star.",
+      "Mapping billions of galaxies should also shed light on dark matter and dark energy. NASA speaks of more than 100,000 exoplanets to discover."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Infrared",
+     "light with a longer wavelength than red, invisible to the eye."
+    ],
+    [
+     "Light-year",
+     "the distance light travels in a year, about 9,500 billion kilometres."
+    ],
+    [
+     "Coronagraph",
+     "a device that masks a star so its surroundings can be seen."
+    ],
+    [
+     "Exoplanet",
+     "a planet outside the solar system."
+    ]
+   ],
+   "note": "NASA’s main page gathering the images could not be opened: I read the NASA page on Orion and the reports by Astronomy, Space.com and the Planetary Society. Distances vary between sources (1,300 to 1,500 light-years for Orion, 7,500 to 7,600 for Carina), and the Planetary Society counts 20 fields for the galactic centre against 28 elsewhere. The city and firefly comparisons, the explanation of dust, the principle of a planet boosting light and the mention of dark matter and dark energy are my additions, from general knowledge.",
+   "sources": [
+    {
+     "titre": "NASA Science, the Orion Nebula image",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Astronomy, the seven first images",
+     "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "The Planetary Society, the images and the mission",
+     "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Space.com, the unveiling of the images",
+     "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+     "date": "7 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "optogenetique",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Switching on a neuron with light: a Nobel that began with an alga",
+   "une": [
+    "Karl Deisseroth, Peter Hegemann and Georg Nagel receive the 2026 Nobel Prize in medicine on 10 December. Their work makes it possible to control chosen nerve cells with light."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The problem",
+     "paragraphes": [
+      "The human brain weighs about 1.3 kilos and holds around 90 billion neurons, the nerve cells. Each forms thousands of connections. How do you find out which one causes what?",
+      "An electrode sending current excites everything around it, and a drug spreads widely. What was needed was a way to reach one type of cell at a precise moment.",
+      "Francis Crick, one of the discoverers of the structure of DNA, had imagined that light could play this role. The hard part was making a neuron sensitive to light, which it normally is not. The solution came from an organism with neither brain nor neurons."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "An alga that seeks the sun",
+     "paragraphes": [
+      "Chlamydomonas is a single-celled green alga about 0.015 millimetres across. It swims towards light thanks to a small sensitive spot, a sort of rudimentary eye.",
+      "Peter Hegemann measured an electrical signal appearing about half a millisecond after light arrived. It was so fast that in the early 1990s he proposed that a single protein both captures light and opens a passage for ions, electrically charged atoms. The idea met with scepticism.",
+      "Around 2000 his team spotted candidate genes. Georg Nagel put them into frog eggs and showed that these proteins are indeed light-controlled channels: channelrhodopsins."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "How optogenetics works",
+     "etapes": [
+      {
+       "picto": "cellule",
+       "titre": "Give the gene",
+       "texte": "Chosen neurons are given the channelrhodopsin gene, the recipe that lets them make the protein themselves."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Shine light",
+       "texte": "Blue light opens the channel. Ions flow in and the neuron fires an electrical signal."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Observe",
+       "texte": "Only equipped cells respond. The researcher then sees which behaviour or sensation depends on them."
+      }
      ]
     },
     {
      "type": "reperes",
-     "titre": "A century of partial answers",
+     "titre": "From frog eggs to memory",
      "dates": [
       [
-       "1904",
-       "Poincaré asks his question"
+       "2003",
+       "Hegemann and Nagel make kidney cells sensitive to light"
       ],
       [
-       "1961",
-       "Smale settles dimensions 5 and higher"
+       "2005",
+       "Deisseroth’s lab at Stanford triggers cultured rat neurons with blue light"
       ],
       [
-       "1982",
-       "Freedman settles the “flexible” version in dimension 4"
+       "2006",
+       "The method gets its name: optogenetics"
       ],
       [
-       "2002-2003",
-       "Perelman proves the case of dimension 3"
+       "2007",
+       "In mice, light makes whiskers move or wakes a sleeping animal"
       ],
       [
-       "2010",
-       "The Clay Institute awards him its prize, which he declines"
-      ],
-      [
-       "Dec. 2026",
-       "OpenAI states that the “smooth” version in dimension 4 is false"
+       "2012",
+       "With Susumu Tonegawa, a fear memory is reactivated"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "Flexible or smooth",
+     "titre": "What it changes, and the limits",
      "paragraphes": [
-      "One precise version of the problem remained. Two shapes can be equivalent if you allow deformations that create folds or corners, but not if the deformation must stay perfectly smooth.",
-      "The “smooth” conjecture in dimension 4 said this never happens for the sphere: any shape equivalent to it in the flexible sense would also be equivalent in the smooth sense.",
-      "OpenAI says otherwise. There would be so-called exotic spheres: identical to the ordinary sphere in the flexible sense, different in the smooth sense. Such spheres have been known in dimension 7 since 1956, thanks to John Milnor."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What was published",
-     "paragraphes": [
-      "An internal OpenAI model, not available to the public, reportedly produced the results. The six manuscripts total 465 pages, 177 of them for the main one, and are signed only with the company’s name.",
-      "They follow two different mathematical routes. One comes from knot theory and had been suggested by researchers as early as 2009 as a possible way to spot these false twins of the sphere.",
-      "They join a public repository where OpenAI files its results: 736 manuscripts to date. The company presents it as raw research data and warns that results not formalised may contain errors."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What has been checked?",
-     "paragraphes": [
-      "Part of the work is translated into Lean, a language that lets a computer check every step of a proof. But this translation covers only the main statement, the existence of an exotic sphere.",
-      "It also follows a different argument from the manuscripts, so it does not validate their steps. And the change request that added it states that Lean was not run on that occasion.",
-      "As of December 5, the sources consulted reported no published opinion from a specialist of these shapes."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why wait",
-     "paragraphes": [
-      "A proof is not accepted because it is long or announced with confidence. Other mathematicians have to read it, understand the ideas and look for the flaw.",
-      "A precedent calls for caution: in October, OpenAI withdrew three manuscripts from its repository because of a sign error and revised fourteen.",
-      "If the result holds, a famous open problem will have fallen, and we will know that dimension 4 hides stranger shapes than hoped. For now, it should be called an announcement."
+      "According to the Nobel committee, the tool is used to study the circuits of pain, thirst or reward, and diseases such as depression or Parkinson’s.",
+      "Use in patients is only just beginning. In one trial, a blind person with a retinal disease regained some vision.",
+      "A gene must be put into the right cells, which then need light: feasible in the eye, far trickier deep inside a brain."
      ]
     }
    ],
    "mots": [
     [
-     "Topology",
-     "the study of properties of shapes that survive deformation."
+     "Neuron",
+     "a cell that carries signals in the nervous system."
     ],
     [
-     "Conjecture",
-     "a mathematical statement neither proven nor disproven."
+     "Ion channel",
+     "a protein that opens a passage for charged atoms through a cell membrane."
     ],
     [
-     "Exotic sphere",
-     "a shape equivalent to the sphere in the flexible sense but not the smooth one."
+     "Gene",
+     "a stretch of DNA that serves as the recipe for a protein."
     ],
     [
-     "Lean",
-     "a computer language used to check proofs."
+     "Optogenetics",
+     "controlling cells with light after adding a gene to them."
     ]
    ],
-   "note": "I read neither the manuscripts nor OpenAI’s repository, and the articles in Nature and Scientific American could not be opened. The details come from secondary specialist sites, which did not check the mathematics. The ball and ring images and the explanation of “flexible” and “smooth” are simplified and mine. OpenAI is a competitor of Anthropic, developer of Claude, which writes this digest.",
+   "note": "I read the Nobel committee’s popular science document and its programme; the press release page could not be opened. The Nobel lecture in medicine was scheduled for 7 December and the ceremony is on the 10th: I have not checked how the lecture went. The practical limits and the comparison with electrodes and drugs are partly general explanations of mine.",
    "sources": [
     {
-     "titre": "OfficeChai, the announcement and its background",
-     "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
-     "date": "Dec. 5, 2026"
+     "titre": "Nobel committee, the medicine prize explained (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-medicineprize2026.pdf",
+     "date": "Oct 2026"
     },
     {
-     "titre": "i10X, what the Lean check covers",
-     "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean",
-     "date": "Dec. 5, 2026"
-    },
-    {
-     "titre": "Pasquale Pillitteri, details of the six manuscripts",
-     "url": "https://pasqualepillitteri.it/en/news/39335/openai-4d-poincare-conjecture-disproof-claim",
-     "date": "Dec. 2026, accessed Dec. 6"
-    },
-    {
-     "titre": "Clay Institute, the Poincaré conjecture prize",
-     "url": "https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf",
-     "date": "Mar. 18, 2010"
+     "titre": "Nobel Foundation, Nobel Week programme",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "accessed 8 Dec 2026"
     }
    ]
   },
   {
-   "id": "p256",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Chrome and Firefox move away from a pillar of web encryption",
+   "id": "chiralite",
+   "categorie": "concept",
+   "rubrique": "The concept",
+   "titre": "Chirality, or why a molecule can be right-handed",
    "une": [
-    "A day after a warning from the US intelligence agency, Google and Mozilla announced on December 3 that they are distancing themselves from P-256, a very widespread building block of online security."
+    "Some molecules exist in two versions, mirror images of each other. The 2026 Nobel Prize in chemistry, whose lectures take place today, 8 December, rewards a way of making one of the two win."
    ],
-   "citation": {
-    "fr": "The nature of the discoveries has not been disclosed to Mozilla.",
-    "vo": "The nature of the discoveries has not been disclosed to Mozilla.",
-    "qui": "Dennis Jackson and John Schanck, Mozilla engineers",
-    "contexte": "They are acting as a precaution, without knowing the flaw in question."
-   },
    "pages": [
     {
      "type": "texte",
-     "titre": "The padlock and its certificates",
+     "titre": "Your two hands",
      "paragraphes": [
-      "When an address starts with https, the link to the site is encrypted and the site must prove who it is. To do so it presents a certificate, a kind of digital identity card.",
-      "That certificate is signed by a certificate authority, an organisation the browser trusts. Signatures rest on mathematical problems considered impossible to solve in practice.",
-      "P-256 is one of these recipes. It belongs to the elliptic curve family, valued for its short, fast keys."
+      "Your left hand is the reflection of your right. Yet one cannot be superimposed on the other, and a right glove fits the left poorly. An object like this is called chiral, from a Greek word meaning hand.",
+      "Many molecules are chiral. Their two forms, called enantiomers, contain the same atoms linked in the same way, but arranged as mirror images.",
+      "Life has picked a side. Proteins use only one of the two forms of amino acids, and the sugars in DNA also come in just one. Our body, made of “one-handed” molecules, can therefore react differently to the two versions of a product."
      ]
     },
     {
      "type": "texte",
-     "titre": "The December 2 warning",
+     "titre": "Why it matters",
      "paragraphes": [
-      "The NSA, the US agency in charge among other things of securing sensitive communications, asked those responsible for national security systems to speed up their move to post-quantum cryptography, designed to also resist future quantum computers.",
-      "It cites discoveries reported by frontier AI companies, without naming the companies or the algorithms. It adds that adversaries are already collecting encrypted data to read it later.",
-      "The same day, the NSA, the cybersecurity agency CISA and a White House office judged that there was no immediate and widespread threat."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "What the browsers are doing",
-     "etapes": [
-      {
-       "picto": "ferme",
-       "titre": "Chrome sets a date",
-       "texte": "From March 15, 2027, it will stop trusting authorities whose key uses P-256. Affected sites will show a full-page warning."
-      },
-      {
-       "picto": "cle",
-       "titre": "Firefox reorders its preferences",
-       "texte": "Mozilla favours a hybrid method, combining old and post-quantum, then a larger curve, P-384. No deadline is set."
-      },
-      {
-       "picto": "loupe",
-       "titre": "Sites must check",
-       "texte": "Google asks them to examine the whole certificate chain and to get, in time, a replacement that does not depend on P-256 keys."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Broken or not?",
-     "paragraphes": [
-      "No one has publicly shown that P-256 is broken. Mozilla assumes that at least one widely used public-key system could be within reach of well-equipped states: an urgent but narrow threat, aimed at high-value targets.",
-      "Cryptographer Filippo Valsorda infers from the NSA advisory that P-256 is probably broken or weakened. The NSA has not confirmed this. Another specialist, Nadim Kobeissi, says none of this indicates that Google and Mozilla believe P-256 can be broken in practice today.",
-      "Google, for its part, has not explicitly linked its decision to the warning."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Work already under way",
-     "paragraphes": [
-      "The change does not start from zero. Mozilla says that 52% of encrypted connections initiated by Firefox already benefit from a post-quantum key exchange.",
-      "Proving sites’ identity with post-quantum signatures is less advanced: no public authority issues them yet. Google and Mozilla are betting on a new certificate format, called Merkle tree, better suited to these bulky signatures.",
-      "In the United Kingdom, the National Cyber Security Centre asks for the highest priority actions to be completed by January 1, 2031."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What about you?",
-     "paragraphes": [
-      "Individuals have no complicated setting to change. The most useful thing is to keep your browser and devices up to date, and not to click past a certificate warning.",
-      "For anyone running a site, the date to remember is March 15, 2027. You need to check not only your own certificate but also those of the intermediate authorities linking it to a trusted authority.",
-      "This story also shows a quality sought in security: being able to replace an algorithm quickly when doubt appears."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Encryption",
-     "transforming a message so that only its recipient can read it."
-    ],
-    [
-     "Certificate",
-     "a file attesting to a site’s identity."
-    ],
-    [
-     "Certificate authority",
-     "an organisation that signs certificates."
-    ],
-    [
-     "Post-quantum",
-     "designed to resist attacks by a quantum computer too."
-    ]
-   ],
-   "note": "I did not read Google’s original announcement: its details come from Help Net Security, BleepingComputer and The Register. The advice to individuals, the description of elliptic curves and the explanation of https are general and mine. The size of post-quantum signatures, mentioned to explain the new format, also comes from my general knowledge. According to Reuters, the Financial Times attributes the discoveries to OpenAI and Anthropic; I did not read that article and the NSA names no one. Anthropic, which develops Claude, the AI writing this digest, published cryptanalysis work on November 30 and on December 2 signed a call to speed up the transition.",
-   "sources": [
-    {
-     "titre": "NSA, call to move to post-quantum",
-     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "date": "Dec. 2, 2026"
-    },
-    {
-     "titre": "Mozilla, accelerating the post-quantum transition",
-     "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
-     "date": "Dec. 3, 2026"
-    },
-    {
-     "titre": "Help Net Security, the change in Chrome",
-     "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
-     "date": "Dec. 4, 2026"
-    },
-    {
-     "titre": "The Register, Google and Mozilla",
-     "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-     "date": "Dec. 4, 2026"
-    },
-    {
-     "titre": "BleepingComputer, timeline and joint statement",
-     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-     "date": "Dec. 4, 2026"
-    },
-    {
-     "titre": "VentureBeat, the warning and expert views",
-     "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
-     "date": "Dec. 2, 2026"
-    },
-    {
-     "titre": "The Star, Reuters report",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
-     "date": "Dec. 5, 2026"
-    },
-    {
-     "titre": "UK NCSC, statement",
-     "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-     "date": "Dec. 2, 2026"
-    }
-   ]
-  },
-  {
-   "id": "novembre",
-   "categorie": "climat",
-   "rubrique": "Climate",
-   "titre": "November 2026, the first month 2°C above pre-industrial times",
-   "une": [
-    "According to preliminary data from the European service Copernicus, the planet exceeded pre-industrial temperature by about 2.05°C in November. A single month is not enough to bury the Paris Agreement, but the signal is strong."
-   ],
-   "citation": {
-    "fr": "It is shocking to be crossing this threshold, if only for one month.",
-    "vo": "It is shocking to be crossing this threshold, if only for one month.",
-    "qui": "Kim Cobb, Brown University, quoted by AP",
-    "contexte": "She is reacting to the November data."
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "What was measured",
-     "paragraphes": [
-      "To talk about warming, the planet’s average temperature is compared with that of 1850-1900, before most industrial emissions. The difference is called an anomaly.",
-      "In November 2026, that difference reached about 2.05°C, according to Copernicus daily data released on December 2. It is the first time a whole month has exceeded 2°C in this record.",
-      "The previous record, in December 2023, was beaten by about 0.27°C. For a monthly global average, that is a very big step."
-     ]
-    },
-    {
-     "type": "courbe",
-     "titre": "The gap month by month in 2026, in °C",
-     "unite": "°C above 1850-1900, in 2026 (6 = June, 11 = November)",
-     "points": [
-      [
-       6,
-       1.39
-      ],
-      [
-       7,
-       1.47
-      ],
-      [
-       8,
-       1.65
-      ],
-      [
-       9,
-       1.63
-      ],
-      [
-       10,
-       1.75
-      ],
-      [
-       11,
-       2.05
-      ]
-     ],
-     "legende": "Global temperature compared with the 1850-1900 average for the same month. Copernicus: monthly bulletins for June to October, preliminary daily data for November."
-    },
-    {
-     "type": "texte",
-     "titre": "The role of El Niño",
-     "paragraphes": [
-      "Two phenomena add up. The first is background warming, caused by greenhouse gases. The second is El Niño, a temporary warming of part of the tropical Pacific that also raises the global average.",
-      "Samantha Burgess, a Copernicus climate scientist, says an ordinary episode adds about 0.2°C and that this exceptional one could add twice as much.",
-      "The World Meteorological Organization considers it almost certain to last until at least March 2027. Copernicus also recorded temperatures 12 to 16°C above normal in parts of the Arctic this autumn."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Has the Paris Agreement been breached?",
-     "paragraphes": [
-      "The Paris Agreement, signed in 2015, aims to stay well below 2°C and to pursue efforts for 1.5°C. These thresholds refer to the climate over time, generally assessed over about twenty years.",
-      "One month above 2°C therefore does not mean the limit has been crossed. Zeke Hausfather, of the Berkeley Earth institute, estimates current background warming at about 1.4 to 1.5°C.",
-      "The difference is like that between one day of heatwave and the climate of a region."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Sooner than expected",
-     "paragraphes": [
-      "Andrew Dessler, of Texas A&M University, went back to 45 climate models from about seven years ago. Half of them placed the first 2°C month before 2034, half after. It came in 2026.",
-      "This does not by itself prove that models are wrong about the long-term trend: a natural episode such as El Niño can bring forward the date of a first crossing.",
-      "Researchers who were interviewed nevertheless say they are surprised by the timing, and are debating a possible acceleration of warming."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What to watch",
-     "paragraphes": [
-      "November’s figures remain preliminary: the official monthly Copernicus bulletin may adjust them.",
-      "For the whole year, the service estimated in early November, before this record, that 2026 would end between 1.56 and 1.61°C above pre-industrial times, with a probability of more than 99% of exceeding 1.5°C.",
-      "El Niño’s effect on global temperature may persist, and the UK Met Office warns that 2027 could become the hottest year measured."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Anomaly",
-     "difference between a measurement and a reference value."
-    ],
-    [
-     "Pre-industrial era",
-     "here, the 1850-1900 reference period."
-    ],
-    [
-     "El Niño",
-     "periodic warming of the tropical Pacific that disrupts world weather."
-    ],
-    [
-     "Greenhouse gases",
-     "gases, such as CO2, that trap heat."
-    ]
-   ],
-   "note": "November rests on preliminary data whose Copernicus publication I did not read: the figure comes from AP and other media. The June to October values come from the monthly bulletins, published with a different method. Reactions and warnings are taken from AP and The Nation (Thailand). The heatwave comparison and the remark about models are mine.",
-   "sources": [
-    {
-     "titre": "AP, carried by WVUE: the November record",
-     "url": "https://www.fox8live.com/2026/12/02/november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-2030s/",
-     "date": "Dec. 2, 2026"
-    },
-    {
-     "titre": "The Nation Thailand, record and reactions",
-     "url": "https://www.nationthailand.com/sustaination/40074248",
-     "date": "Dec. 4, 2026"
-    },
-    {
-     "titre": "Copernicus, October bulletin",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-october-2026",
-     "date": "Nov. 5, 2026"
-    },
-    {
-     "titre": "Copernicus, September bulletin",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-september-2026",
-     "date": "Oct. 2026"
-    },
-    {
-     "titre": "Copernicus, release on August",
-     "url": "https://climate.copernicus.eu/copernicus-august-was-worlds-joint-hottest-month-record-pushing-global-temperatures-back-above",
-     "date": "Sept. 2026"
-    },
-    {
-     "titre": "Copernicus, July bulletin",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-july-2026",
-     "date": "Aug. 2026"
-    },
-    {
-     "titre": "Copernicus, June bulletin",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-june-2026",
-     "date": "July 2026"
-    },
-    {
-     "titre": "Copernicus, forecast for 2026",
-     "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc",
-     "date": "Nov. 5, 2026"
-    },
-    {
-     "titre": "Nature World News, WMO El Niño outlook",
-     "url": "https://www.natureworldnews.com/articles/74232/20261203/wmo-says-record-strength-el-nino-will-last-until-least-march-2027.htm",
-     "date": "Dec. 3, 2026"
-    }
-   ]
-  },
-  {
-   "id": "bennu",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "On asteroid Bennu, a key chemical bond of life, made without life",
-   "une": [
-    "A study published on December 2 in Nature reports, in dust brought back from Bennu, molecules that join phosphorus and carbon through oxygen, as in DNA. They are not a sign of life."
-   ],
-   "photo": {
-    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/b/bennu_dec10.jpg?w=1024&h=968&fit=clip",
-    "page": "https://science.nasa.gov/resource/bennu-mosaic/",
-    "credit": "NASA/Goddard/University of Arizona",
-    "legende": "Bennu, a mosaic of 12 images taken by the OSIRIS-REx probe in December 2018 from about 24 km.",
-    "alt": "Asteroid Bennu, grey and covered in boulders, against a black background"
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A sample from far away",
-     "paragraphes": [
-      "Bennu is a small asteroid, a leftover of the Solar System’s ancient materials. NASA’s OSIRIS-REx probe, launched in September 2016, collected dust and pebbles there.",
-      "The capsule returned to Earth on September 24, 2023, with 121.6 grams of material. Unlike a meteorite picked up on the ground, this sample was protected from rain, microbes and air.",
-      "That is essential when looking for molecules in tiny traces: terrestrial contamination must be ruled out."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The bond being sought",
-     "paragraphes": [
-      "Phosphorus is indispensable to life. In DNA, it links the units of the long chain. In ATP, the molecule that carries energy in our cells, it also plays a central role.",
-      "In both cases there is a bond called a phosphoester: a phosphorus atom attached to carbon through an oxygen atom.",
-      "Forming it in water, without a cell’s tools, is difficult. Hence the question: could nature do it before life appeared? According to the authors, no natural example formed without life was known."
+      "A drug can have a useful form and a form that causes side effects. The gravest example is thalidomide: in the early 1960s this sedative caused birth defects in thousands of children, and researchers traced the harm to the mirror form of the substance.",
+      "The question goes beyond pharmacy: scents, flavours, farm chemicals and some materials also depend on the right form.",
+      "Yet an ordinary reaction that makes a chiral molecule produces as much of one as of the other. To tilt the balance, chemists add a chiral catalyst, a helper that speeds up the reaction without being used up and that favours one form."
      ]
     },
     {
      "type": "tableau",
-     "titre": "What the dust contains",
+     "titre": "Kagan’s surprise, in one example",
      "lignes": [
       {
-       "nom": "Mottled grain",
-       "role": "methyl phosphate",
+       "nom": "56%",
+       "role": "right + right pairs: they make the right form",
+       "etat": "active"
+      },
+      {
+       "nom": "6%",
+       "role": "left + left pairs: they make the left form",
+       "etat": "active"
+      },
+      {
+       "nom": "38%",
+       "role": "mixed pairs: they barely act",
+       "etat": "sidelined"
+      },
+      {
+       "nom": "90 / 10",
+       "role": "product obtained, right against left",
        "marque": true,
-       "etat": "219 pmol/g"
-      },
-      {
-       "nom": "Mottled grain",
-       "role": "ethyl phosphate",
-       "marque": true,
-       "etat": "130 pmol/g"
-      },
-      {
-       "nom": "Mixture",
-       "role": "methyl phosphate",
-       "marque": false,
-       "etat": "128 pmol/g"
-      },
-      {
-       "nom": "Mixture",
-       "role": "ethyl phosphate",
-       "marque": false,
-       "etat": "33.9 pmol/g"
+       "etat": "result"
       }
      ],
-     "legende": "Hirakawa and colleagues, Nature, 2026, values as reported by SciQuest. First water extract. pmol/g: trillionths of a mole per gram."
+     "legende": "The Nobel committee’s example: a catalyst made of 75% right and 25% left molecules, joined in pairs around a metal. Rounded values."
     },
     {
      "type": "texte",
-     "titre": "Traces, but measurable",
+     "titre": "Purer than the starting point",
      "paragraphes": [
-      "Two molecules were identified, the simplest of their family. The team, led by Yuta Hirakawa of the Japan Agency for Marine-Earth Science and Technology, analysed two portions of about 20 milligrams each.",
-      "The first is a mixture of grains, the second a phosphate-rich mottled fragment, which contains more.",
-      "The researchers compared their signals with reference products and with blanks, runs without any sample, to spot laboratory contamination. The same search on the Orgueil meteorite found nothing."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A brine drying out",
-     "paragraphes": [
-      "How might these bonds have formed? The authors’ hypothesis: on the larger body Bennu came from, salty water rich in phosphate and organic matter evaporated.",
-      "Removing water favours assembly. In the laboratory, phosphate heated with methanol at 80°C for 24 hours did produce methyl phosphate.",
-      "This experiment shows that a path is possible. It does not prove it was taken in space, and no alcohol of this kind has yet been detected in the samples."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What it changes",
-     "paragraphes": [
-      "Earlier analyses had found phosphate in Bennu (2024), amino acids and DNA and RNA bases (2025), then sugars (late 2025). The new study shows that the phosphoester bond, in which oxygen links phosphorus to carbon, can also appear without life.",
-      "This is still far from a strand of DNA: these molecules carry no sugar or base. And only two small portions were measured, with single values and no error bars.",
-      "The interest is to better know which ingredients the young Earth might have received."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Phosphoester",
-     "a bond joining phosphorus to carbon through oxygen."
-    ],
-    [
-     "Abiotic",
-     "produced without any living things."
-    ],
-    [
-     "Brine",
-     "very salty water."
-    ],
-    [
-     "Mole",
-     "a unit for counting molecules, about 600,000 billion billion."
-    ]
-   ],
-   "note": "I could not open the Nature article: I read a short excerpt of its abstract and SciQuest’s detailed account, which has not been reviewed by an independent expert. The reminders about DNA and ATP and the remark on the early Earth are general explanations. The abstract gives about 30 to 200 pmol/g, while SciQuest reports one value of 219.",
-   "sources": [
-    {
-     "titre": "Astrobiology, excerpt of the study’s abstract",
-     "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/",
-     "date": "Dec. 3, 2026"
-    },
-    {
-     "titre": "SciQuest, measurements and limits in detail",
-     "url": "https://sciquest.org/bennu-samples-phosphoesters-abiotic-phosphorylation/",
-     "date": "Dec. 3, 2026"
-    },
-    {
-     "titre": "NASA, the Bennu mosaic",
-     "url": "https://science.nasa.gov/resource/bennu-mosaic/",
-     "date": "Dec. 10, 2018"
-    }
-   ]
-  },
-  {
-   "id": "neige",
-   "categorie": "biologie",
-   "rubrique": "Biology",
-   "titre": "The snow fly, which walks in deep cold and warms itself a little",
-   "une": [
-    "Most insects cannot withstand freezing. The wingless snow fly stays active down to -6°C. A study published in March, which Quanta Magazine revisited on December 4, sheds light on its tricks."
-   ],
-   "citation": {
-    "fr": "Initially, I thought we must have sequenced some alien species.",
-    "vo": "Initially, I thought we must have sequenced some alien species.",
-    "qui": "Marco Gallio, Northwestern University",
-    "contexte": "Many of the fly’s genes matched nothing in the databases."
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "An insect on the snow",
-     "paragraphes": [
-      "An insect takes on roughly the temperature of its surroundings. When it freezes, ice crystals can form in its body and damage its cells.",
-      "Yet the snow fly, of the genus Chionea, walks on snow in winter. It has no wings. Observations and experiments show that it prefers temperatures below zero.",
-      "It eventually freezes at around -8°C. Work from 2023 showed that when a leg starts to freeze, the fly can shed it to stop ice from reaching its body."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Reading its genome",
-     "paragraphes": [
-      "To understand, teams led by Marco Gallio at Northwestern and Marcus Stensmyr at Lund University in Sweden sequenced the genome of one of these flies for the first time.",
-      "The genome is the complete set of hereditary instructions. They compared it with that of related insects less adapted to cold, and looked at which genes the fly actually uses.",
-      "The study appeared on March 24, 2026, in the journal Current Biology."
+      "It was assumed that the result followed the catalyst in a straight line: a 75 to 25 mixture would at best pass on that same imbalance.",
+      "The French chemist Henri Kagan, born in 1930 and professor emeritus at Paris-Sud university, showed in 1986 that this is not so. The left molecules, in the minority, mostly end up in mixed pairs, which are almost inactive. They are benched, so to speak.",
+      "That leaves the pure pairs, among which the right ones largely dominate. The product comes out at about 90 to 10, more lopsided than the catalyst. These “non-linear effects” now help chemists obtain purer products."
      ]
     },
     {
      "type": "etapes",
-     "titre": "Three defences",
+     "titre": "The reaction that copies itself",
      "etapes": [
       {
        "picto": "goutte",
-       "titre": "Antifreeze",
-       "texte": "Proteins bind to ice crystals and slow their growth. Some are structurally similar to those of fish from cold seas."
+       "titre": "The idea",
+       "texte": "The Japanese chemist Kenso Soai looks for a reaction whose product acts as a catalyst for its own making. This is autocatalysis: the more of a form there is, the more it multiplies."
       },
       {
-       "picto": "soleil",
-       "titre": "A little heat",
-       "texte": "While cooling below zero, the fly stays about two degrees warmer than control insects. No shivering was seen."
+       "picto": "loupe",
+       "titre": "In 1995",
+       "texte": "Starting from a slight 2% excess of one form, he reaches 87%. The excess measures one form’s lead over the other."
       },
       {
-       "picto": "puce",
-       "titre": "Less cold pain",
-       "texte": "Its irritant sensor is about 30 times less sensitive than that of mosquitoes and fruit flies."
+       "picto": "fusee",
+       "titre": "In 2003",
+       "texte": "From a tiny excess of 0.00005%, he reaches 57%, then 99%, then over 99.5% by running the reaction again each time."
       }
      ]
     },
     {
      "type": "texte",
-     "titre": "Proof from another fly",
+     "titre": "A clue about origins?",
      "paragraphes": [
-      "How can one know that a protein really protects? The researchers introduced the gene for one of the snow fly’s antifreezes into the fruit fly, a common laboratory animal.",
-      "The modified flies survived freezing in the laboratory much more often than ordinary flies.",
-      "For heat, the proof is less complete. Some genes resemble those of brown fat, which warms hibernating mammals. The team thinks heat is produced inside cells, by a mechanism yet to be established."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Other ways to hold out",
-     "lignes": [
-      {
-       "nom": "Emerald ash borer",
-       "role": "larva: makes glycerol, an antifreeze",
-       "marque": true,
-       "etat": "-52°C"
-      },
-      {
-       "nom": "Red flat bark beetle",
-       "role": "larva in Alaska: its water turns glass-like",
-       "marque": true,
-       "etat": "-100°C"
-      },
-      {
-       "nom": "Antarctic midge",
-       "role": "dries out to get through winter",
-       "marque": false,
-       "etat": "-70% water"
-      },
-      {
-       "nom": "Snow fly",
-       "role": "stays active; freezes near -8°C",
-       "marque": false,
-       "etat": "-6°C"
-      }
-     ],
-     "legende": "Examples reported by Quanta Magazine and Northwestern University. The temperatures do not all measure the same thing: survival or activity."
-    },
-    {
-     "type": "texte",
-     "titre": "What remains to be shown",
-     "paragraphes": [
-      "Outside researchers interviewed by Quanta find these ideas promising but still hypotheses on some points. They ask for biochemical confirmation, notably for the mitochondria thought to produce the heat.",
-      "Mitochondria are the small power plants of cells. One of the specialists would also like a direct measurement of the temperature at which the fluid circulating in the insect freezes.",
-      "The interest goes beyond curiosity: understanding how a small animal protects its tissues shows how many different solutions living things have found to the same problem."
+      "How did the chemistry of the young Earth, which must have produced both forms, lead to one-handed life? In 1953 the physicist Charles Frank described the conditions for such a runaway effect. Soai’s reaction shows it is possible in the laboratory.",
+      "It does not solve the riddle: it is an artificial reaction, different from the chemistry of life. Researchers are now trying to apply its principle to amino acids and sugars."
      ]
     }
    ],
    "mots": [
     [
-     "Genome",
-     "the full set of an organism’s hereditary information."
+     "Chiral",
+     "not superimposable on its mirror image."
     ],
     [
-     "Antifreeze protein",
-     "a protein that slows the growth of ice crystals."
+     "Enantiomers",
+     "the two mirror forms of a molecule."
     ],
     [
-     "Fruit fly",
-     "Drosophila, an insect widely studied in genetics."
+     "Catalyst",
+     "a substance that speeds up a reaction without being used up."
     ],
     [
-     "Mitochondrion",
-     "a structure in the cell that releases energy from food."
+     "Autocatalysis",
+     "a reaction whose product speeds up its own formation."
     ]
    ],
-   "note": "The study dates from March 2026: it is not this week’s news. I could not open the Current Biology article; I read Northwestern University’s presentation and Quanta’s article. Quanta gives a sensor almost 35 times less sensitive, Northwestern 30 times. A 2023 article from the Tuthill team gives average freezing at about -6.6°C, against -8°C in Quanta. The general explanation of freezing in insects is mine.",
+   "note": "I read the Nobel committee’s popular science document and its programme, not Kagan’s and Soai’s original papers. The Greek origin of the word, the glove image and the idea of the early Earth producing both forms are general explanations. The thalidomide story is more complex than this summary: the two forms can turn into each other in the body, a point drawn from my general knowledge.",
    "sources": [
     {
-     "titre": "Quanta Magazine, how insects face freezing",
-     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-     "date": "Dec. 4, 2026"
+     "titre": "Nobel committee, the chemistry prize explained (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-chemistryprize2026.pdf",
+     "date": "Oct 2026"
     },
     {
-     "titre": "Northwestern University, presentation of the study",
-     "url": "https://news.northwestern.edu/stories/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing",
-     "date": "Mar. 24, 2026"
-    },
-    {
-     "titre": "2023 article on snow fly freezing, Tuthill team",
-     "url": "https://faculty.washington.edu/tuthill/docs/snowflies.pdf",
-     "date": "2023"
+     "titre": "Nobel Foundation, Nobel Week programme",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "accessed 8 Dec 2026"
     }
    ]
   },
   {
-   "id": "plan",
+   "id": "exemples",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude Code: ask for a plan before any change",
+   "titre": "Show examples instead of describing",
    "une": [
-    "Plan mode first explores a project and proposes a course of action. Files are changed only after you agree."
+    "When an instruction like “keep it short and clear” gives uneven results, show the AI two or three model answers. It will pick up their form."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "Claude Code is an Anthropic tool that works directly in a project’s files. On a fairly broad request, it can head in a direction you did not have in mind.",
-      "Example: you want to add an export button to a small app. In plan mode, Claude reads the relevant files and then writes down what it intends to do. You correct the idea before the code changes.",
-      "During a session, Shift+Tab cycles through the modes until “plan mode on” appears."
+      "You need to write twenty photo captions, summarise customer reviews or sort messages, always the same way. Describing the format with adjectives leaves the assistant a lot of freedom.",
+      "A few examples fix the length, tone, structure and what to leave out. Specialists call this “few-shot” prompting. Google’s documentation for its Gemini model recommends including examples, and says that when they are clear enough you can sometimes drop the explanations.",
+      "The same principle works with other chat assistants."
      ]
     },
     {
      "type": "exemple",
-     "titre": "Copy this",
-     "code": "/plan Add a CSV export to the contact list. List the files to change, the steps, the risks and how to check the result. Ask me a question if anything is ambiguous.",
-     "texte": "Type this request into Claude Code, replacing the export with your need. The /plan prefix puts this request in plan mode. You can also start the whole session this way: claude --permission-mode plan."
+     "titre": "To copy",
+     "code": "Sort each message as in the examples.\nMessage: Parcel not received.\nTopic: delivery | Urgency: high\nMessage: Is there a blue one?\nTopic: product | Urgency: low\nMessage: Charged twice.\nTopic: payment | Urgency: high\nMessage: [your message]",
+     "texte": "Replace the brackets. The examples show topics, urgency and layout."
     },
     {
      "type": "texte",
-     "titre": "Approval and limits",
+     "titre": "The limits",
      "paragraphes": [
-      "When the plan is ready, you approve it or keep working on it. “Yes, manually approve edits” lets you then review each change, “No, keep planning” lets you ask for changes.",
-      "Source files stay blocked until you agree, except in a terminal where bypassing permissions is available. Exploration commands can run, sometimes without asking you. Always test the result.",
-      "You need Claude Code and access to it, for example a Pro, Max, Team or Enterprise subscription."
+      "Vary the examples: if they are all about delivery, the assistant may file everything there. According to Google, too many examples can also make it copy them too closely.",
+      "Keep the same layout throughout. A regular format does not guarantee a correct answer: check a sample.",
+      "A free assistant will do. Do not paste customer data into it unless it is meant to handle it."
      ]
     }
    ],
    "mots": [
     [
-     "Plan mode",
-     "a setting where the tool studies and proposes before changing."
+     "Few-shot",
+     "a request that comes with a few examples of the expected result."
     ],
     [
-     "CSV",
-     "a text file in columns, readable by a spreadsheet."
+     "Zero-shot",
+     "a request with no example."
     ]
    ],
-   "note": "This card is about a product from Anthropic, which develops Claude, the AI writing this digest. Other coding assistants offer comparable approaches, which I did not check here. Features and commands were checked in the official documentation on December 6, 2026; the export example is mine and I did not run it.",
+   "note": "The documentation cited is aimed at developers who use Gemini; applying it to other assistants is my judgement. Accessed on 8 December 2026, it shows an update dated 13 October. The sorting example is mine and I have not tested it across several tools.",
    "sources": [
     {
-     "titre": "Claude Code, choosing a permission mode",
-     "url": "https://code.claude.com/docs/en/permission-modes",
-     "date": "accessed Dec. 6, 2026"
-    },
-    {
-     "titre": "Claude Help Center, Claude Code with Pro or Max",
-     "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan",
-     "date": "accessed Dec. 6, 2026"
-    },
-    {
-     "titre": "Claude Help Center, Claude Code with Team or Enterprise",
-     "url": "https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan",
-     "date": "accessed Dec. 6, 2026"
+     "titre": "Google, prompt design strategies for Gemini",
+     "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+     "date": "updated 13 Oct 2026"
     }
    ]
   }

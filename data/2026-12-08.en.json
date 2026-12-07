@@ -1,0 +1,692 @@
+{
+ "date": "2026-12-08",
+ "titre": "Tuesday 8 December",
+ "chapo": "Puzzles AI can now solve, battery plants brought to a halt, Roman’s first images and two Nobel Prizes.",
+ "articles": [
+  {
+   "id": "arc",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "A test built to resist AI has just been beaten",
+   "une": [
+    "On 4 December the ARC Prize competition awarded its grand prize on the ARC-AGI-2 puzzles. A second test, made of small games with no stated rules, still holds on to its own."
+   ],
+   "citation": {
+    "fr": "No single version of ARC is a definitive test of AGI.",
+    "vo": "No single version of ARC is a definitive test of AGI.",
+    "qui": "Mike Knoop, ARC Prize",
+    "contexte": "He is commenting on the 2026 competition results."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Guess the rule",
+     "paragraphes": [
+      "How can you measure whether a machine reasons rather than recites? In 2019 the researcher François Chollet proposed a test called ARC-AGI. AGI means “general” artificial intelligence, able to learn very varied tasks as a person can.",
+      "Each problem shows a few pairs of small coloured grids: a starting grid, then the transformed one. You have to guess the hidden rule and apply it to a new grid.",
+      "The problems need no language or specialist culture, only notions such as counting or recognising an object or a symmetry. Each one is different, so answers cannot be learned by heart."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Where things started",
+     "paragraphes": [
+      "The second version, ARC-AGI-2, came out in March 2025. It was meant to be easy for people and hard for machines.",
+      "At launch, according to the organisers, a human panel solved 60% of problems on average, and every problem had been solved by at least two people. The best AI systems tested were stuck at a few percent.",
+      "The grand prize was for the first team to reach 85% in the competition, run on the Kaggle platform. The constraint matters: limited computing power and no internet access. Spending without limit is not enough, nor is calling a large remote model."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Leading ARC-AGI-2",
+     "lignes": [
+      {
+       "nom": "91.25%",
+       "role": "Yi-Chia Chen, Fields Model",
+       "marque": true,
+       "etat": "1st"
+      },
+      {
+       "nom": "90.00%",
+       "role": "Tufa Labs",
+       "marque": true,
+       "etat": "2nd"
+      },
+      {
+       "nom": "87.22%",
+       "role": "I have an overfitting problem",
+       "marque": true,
+       "etat": "3rd"
+      },
+      {
+       "nom": "85.56%",
+       "role": "okiek",
+       "marque": true,
+       "etat": "4th"
+      },
+      {
+       "nom": "83.19 to 83.61%",
+       "role": "four other teams",
+       "etat": "5th to 8th"
+      }
+     ],
+     "legende": "Secret problems, 2026 competition, ARC Prize, 4 December. Highlighted: above 85%."
+    },
+    {
+     "type": "texte",
+     "titre": "Writing code to think",
+     "paragraphes": [
+      "Yi-Chia Chen’s team wins the $275,000 grand prize. The four teams above 85% also share a $150,000 bonus.",
+      "Its method: two agents, meaning AI programs that chain actions together, write and test solutions, and a third compares the answers. The idea is to turn the guessed rule into a small program, then check that it reproduces the examples. A mistake then shows up at once.",
+      "According to ARC Prize, models have become much better at writing and checking code. All the winning solutions are published as open source."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The test that still holds",
+     "paragraphes": [
+      "ARC-AGI-3 goes further: interactive games with no instructions and no stated goal. The AI has to try actions, watch what changes and plan. The score measures its efficiency compared with humans.",
+      "Tufa Labs comes first with 72.56%, ahead of Chen’s team at 71.16%. The $700,000 grand prize has not been awarded. In total, ARC Prize counts 4,923 teams entered on this test and 3,543 on ARC-AGI-2.",
+      "The software around the model matters too. According to ARC Prize, OpenAI’s GPT-6.2 Astra goes from 56% to 100% on ARC-AGI-3 with an add-on that keeps its reasoning from one move to the next, outside the competition. A fourth version of the test is planned for early 2027."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "AGI",
+     "artificial general intelligence, a notion with no agreed definition."
+    ],
+    [
+     "Benchmark",
+     "a set of identical trials used to compare systems."
+    ],
+    [
+     "Agent",
+     "an AI program that chains actions to reach a goal."
+    ],
+    [
+     "Open source",
+     "published code that anyone can read and reuse."
+    ]
+   ],
+   "note": "The competition figures come from ARC Prize, which runs the test, and I have not checked them otherwise. The 2025 launch scores concern other sets of problems and other conditions: they cannot be compared directly with those in the table. The explanation of why writing a program helps is mine. This digest is written by Claude, developed by Anthropic, a competitor of OpenAI, and Anthropic’s models are also evaluated on these tests.",
+   "sources": [
+    {
+     "titre": "ARC Prize, 2026 results and analysis",
+     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+     "date": "4 Dec 2026"
+    },
+    {
+     "titre": "ARC Prize, the ARC-AGI-2 launch",
+     "url": "https://arcprize.org/arc-agi-2",
+     "date": "24 Mar 2025"
+    },
+    {
+     "titre": "Chollet and colleagues, introducing ARC-AGI-2",
+     "url": "https://arxiv.org/html/2505.11831v1",
+     "date": "May 2025"
+    }
+   ]
+  },
+  {
+   "id": "usines",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "A cyberattack halts LG’s battery plants",
+   "une": [
+    "LG Energy Solution, a major South Korean battery maker, shut down its systems worldwide after an attack detected on 6 December. Production is restarting site by site."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Fifteen plants, one shutdown",
+     "paragraphes": [
+      "LG Energy Solution makes batteries, notably for electric cars. Its customers include Tesla, Hyundai and General Motors. A battery is a central part of an electric vehicle: a stalled supplier can, if the outage lasts, disrupt its customers.",
+      "In the early hours of 6 December, Korean time, the company detected an attack from outside. It cut its networks and suspended production at its sites in South Korea, North America, China, Poland and Indonesia.",
+      "The shutdown was deliberate: the aim is to stop the attack from spreading. The company alerted the authorities and says its teams are on call 24 hours a day."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why stop the machines",
+     "paragraphes": [
+      "A modern factory depends on its computers. Software says what to produce, sets the machines, tracks each batch and checks quality. When the network is suspect, carrying on runs two risks: spreading the infection, and manufacturing without being able to check what you are doing.",
+      "The Korean press suspects ransomware. This kind of malicious software encrypts files, which makes them unreadable, and the attackers then demand money. They often copy data too and threaten to publish it.",
+      "As of 7 December no ransomware group had claimed the attack, according to BleepingComputer. The exact nature of the intrusion is still to be confirmed. An investigation can take weeks."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The restart at 3 pm on 7 December",
+     "lignes": [
+      {
+       "nom": "United States",
+       "role": "7 sites, from Michigan to Arizona",
+       "marque": true,
+       "etat": "restarted"
+      },
+      {
+       "nom": "Elsewhere",
+       "role": "Ohio, Canada, Poland, Indonesia",
+       "etat": "waiting"
+      },
+      {
+       "nom": "China, Korea",
+       "role": "3 Chinese sites and 1 Korean",
+       "etat": "waiting"
+      }
+     ],
+     "legende": "List from Korean broadcaster SBS. By 10 pm, 10 of 15 sites were running (BleepingComputer), including Poland and two in Nanjing (Seoul Economic Daily)."
+    },
+    {
+     "type": "texte",
+     "titre": "What is not known",
+     "paragraphes": [
+      "We do not know who attacked, how the intruders got in or what they reached. The company considers a data leak unlikely, and its investigation continues. It had not yet put a figure on the cost of the stoppage.",
+      "In its stock market filing, it says the affected business accounts for nearly a third of its revenue. According to BleepingComputer, that 32.4% figure covers only the Korean plants.",
+      "Another point to clear up: LG CNS, the group’s IT provider, reported a suspected intrusion into online services used by LG companies. No link between the two cases had been established."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "What a company needs to do",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "Isolate",
+       "texte": "Quickly separate affected machines. Partitioning offices and workshops in advance limits the spread."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Check",
+       "texte": "Look for what the attacker left, site by site, hence a staged restart."
+      },
+      {
+       "picto": "pile",
+       "titre": "Restore",
+       "texte": "Start again from offline backups tested before the crisis."
+      }
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cyberattack",
+     "an attempt to break into or sabotage a computer system."
+    ],
+    [
+     "Ransomware",
+     "software that locks files and demands payment."
+    ],
+    [
+     "Joint venture",
+     "a company owned jointly by two firms."
+    ],
+    [
+     "Offline backup",
+     "a copy of data disconnected from the network."
+    ]
+   ],
+   "note": "The situation was still changing at the time of writing and more sites may have restarted. I have not read LG’s statements: the facts come from news media, some machine-translated from Korean. The ransomware lead comes from the Korean press; I have not read any official confirmation. The explanation of factories and ransomware, and the three actions on the last page, are general knowledge: we do not know what LG had in place.",
+   "sources": [
+    {
+     "titre": "BleepingComputer, the attack and the restart",
+     "url": "https://bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "SBS, sites restarted and waiting",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881461",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Al Jazeera, what we know",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Euronews with AFP, the stock market filing",
+     "url": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, the ransomware lead",
+     "url": "https://en.sedaily.com/economy/2026/12/07/lg-energy-solution-halts-all-15-plants-after-cyberattack",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, sites restarted by 10 pm",
+     "url": "https://en.sedaily.com/economy/2026/12/08/hack-halts-15-plants-can-lg-energy-solution-keep-winning",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "MoneyToday, suspected ransomware",
+     "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631",
+     "date": "7 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "romanimages",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Roman delivers its first images, vast and detailed",
+   "une": [
+    "On 7 December NASA unveiled the first views from its Roman telescope. Its strength: capturing very large patches of sky in one go with Hubble-like sharpness."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
+    "page": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "credit": "NASA, STScI, Caltech/IPAC",
+    "legende": "The Orion Nebula seen by Roman: eight fields stitched together. Image processed from the telescope’s data.",
+    "alt": "Clouds of gas and dust dotted with stars in the Orion Nebula"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A wide angle in space",
+     "paragraphes": [
+      "The Nancy Grace Roman Space Telescope lifted off on 30 August on a Falcon Heavy rocket. Its observing post is a region about 1.5 million kilometres from Earth, on the side away from the Sun.",
+      "Its mirror is 2.4 metres across, like Hubble’s. The difference lies in its main camera of about 300 megapixels, which mostly observes infrared, a light our eyes cannot see.",
+      "Each shot covers an area of sky 100 times larger than Hubble’s, with comparable sharpness. It is the difference between examining one neighbourhood with a magnifying glass and photographing a whole city without losing the details."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Five of the targets shown",
+     "lignes": [
+      {
+       "nom": "Orion",
+       "role": "star nursery, about 1,500 light-years",
+       "etat": "11 h"
+      },
+      {
+       "nom": "Carina",
+       "role": "star nursery, about 7,500 light-years",
+       "etat": "1.3 Gpx"
+      },
+      {
+       "nom": "Galactic centre",
+       "role": "about 300 million stars of the Milky Way",
+       "etat": "10 Gpx"
+      },
+      {
+       "nom": "Large Magellanic Cloud",
+       "role": "neighbouring galaxy, about 163,000 light-years",
+       "etat": "24 h"
+      },
+      {
+       "nom": "Abell 3128",
+       "role": "galaxy cluster, over 800 million light-years",
+       "etat": "8 h"
+      }
+     ],
+     "legende": "NASA data as reported by NASA Science, Astronomy and Space.com. Right: observing time (h) or image size (Gpx, billions of pixels)."
+    },
+    {
+     "type": "texte",
+     "titre": "Seeing through dust",
+     "paragraphes": [
+      "The Orion and Carina nebulae are clouds of gas and dust where stars are born. Dust blocks much of the visible light but lets infrared through more easily. This reveals young stars still buried inside.",
+      "On Orion, NASA shows jets of matter launched by forming stars. They become visible when they slam into the surrounding gas.",
+      "The Orion image covers about 1,800 square light-years. According to NASA, earlier telescopes would have needed up to a few weeks to reach comparable sharpness and depth. Printed at magazine quality, it would make a square about 4.5 metres on each side."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Hiding a star",
+     "paragraphes": [
+      "Roman also carries a coronagraph, an instrument that masks a star’s light to look for faint things around it. The difficulty is like spotting a firefly next to a lighthouse.",
+      "In this first trial it made the star Beta Carinae almost vanish. Deformable mirrors, adjusted by tiny pistons, correct the stray light. No new planet was announced: this was a demonstration.",
+      "Eventually the instrument should be able to photograph planets about a billion times fainter than their star. The technique will help prepare a future observatory meant to study worlds similar to Earth."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What comes next",
+     "paragraphes": [
+      "Regular science observations are due to start in early January 2027, for a main mission of about five years.",
+      "Roman will return often to the same areas. By comparing images, astronomers will spot supernovae, which are exploding stars, or the brief boost of light from a planet passing in front of a distant star.",
+      "Mapping billions of galaxies should also shed light on dark matter and dark energy. NASA speaks of more than 100,000 exoplanets to discover."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Infrared",
+     "light with a longer wavelength than red, invisible to the eye."
+    ],
+    [
+     "Light-year",
+     "the distance light travels in a year, about 9,500 billion kilometres."
+    ],
+    [
+     "Coronagraph",
+     "a device that masks a star so its surroundings can be seen."
+    ],
+    [
+     "Exoplanet",
+     "a planet outside the solar system."
+    ]
+   ],
+   "note": "NASA’s main page gathering the images could not be opened: I read the NASA page on Orion and the reports by Astronomy, Space.com and the Planetary Society. Distances vary between sources (1,300 to 1,500 light-years for Orion, 7,500 to 7,600 for Carina), and the Planetary Society counts 20 fields for the galactic centre against 28 elsewhere. The city and firefly comparisons, the explanation of dust, the principle of a planet boosting light and the mention of dark matter and dark energy are my additions, from general knowledge.",
+   "sources": [
+    {
+     "titre": "NASA Science, the Orion Nebula image",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Astronomy, the seven first images",
+     "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "The Planetary Society, the images and the mission",
+     "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Space.com, the unveiling of the images",
+     "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+     "date": "7 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "optogenetique",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Switching on a neuron with light: a Nobel that began with an alga",
+   "une": [
+    "Karl Deisseroth, Peter Hegemann and Georg Nagel receive the 2026 Nobel Prize in medicine on 10 December. Their work makes it possible to control chosen nerve cells with light."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The problem",
+     "paragraphes": [
+      "The human brain weighs about 1.3 kilos and holds around 90 billion neurons, the nerve cells. Each forms thousands of connections. How do you find out which one causes what?",
+      "An electrode sending current excites everything around it, and a drug spreads widely. What was needed was a way to reach one type of cell at a precise moment.",
+      "Francis Crick, one of the discoverers of the structure of DNA, had imagined that light could play this role. The hard part was making a neuron sensitive to light, which it normally is not. The solution came from an organism with neither brain nor neurons."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "An alga that seeks the sun",
+     "paragraphes": [
+      "Chlamydomonas is a single-celled green alga about 0.015 millimetres across. It swims towards light thanks to a small sensitive spot, a sort of rudimentary eye.",
+      "Peter Hegemann measured an electrical signal appearing about half a millisecond after light arrived. It was so fast that in the early 1990s he proposed that a single protein both captures light and opens a passage for ions, electrically charged atoms. The idea met with scepticism.",
+      "Around 2000 his team spotted candidate genes. Georg Nagel put them into frog eggs and showed that these proteins are indeed light-controlled channels: channelrhodopsins."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "How optogenetics works",
+     "etapes": [
+      {
+       "picto": "cellule",
+       "titre": "Give the gene",
+       "texte": "Chosen neurons are given the channelrhodopsin gene, the recipe that lets them make the protein themselves."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Shine light",
+       "texte": "Blue light opens the channel. Ions flow in and the neuron fires an electrical signal."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Observe",
+       "texte": "Only equipped cells respond. The researcher then sees which behaviour or sensation depends on them."
+      }
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "From frog eggs to memory",
+     "dates": [
+      [
+       "2003",
+       "Hegemann and Nagel make kidney cells sensitive to light"
+      ],
+      [
+       "2005",
+       "Deisseroth’s lab at Stanford triggers cultured rat neurons with blue light"
+      ],
+      [
+       "2006",
+       "The method gets its name: optogenetics"
+      ],
+      [
+       "2007",
+       "In mice, light makes whiskers move or wakes a sleeping animal"
+      ],
+      [
+       "2012",
+       "With Susumu Tonegawa, a fear memory is reactivated"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What it changes, and the limits",
+     "paragraphes": [
+      "According to the Nobel committee, the tool is used to study the circuits of pain, thirst or reward, and diseases such as depression or Parkinson’s.",
+      "Use in patients is only just beginning. In one trial, a blind person with a retinal disease regained some vision.",
+      "A gene must be put into the right cells, which then need light: feasible in the eye, far trickier deep inside a brain."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Neuron",
+     "a cell that carries signals in the nervous system."
+    ],
+    [
+     "Ion channel",
+     "a protein that opens a passage for charged atoms through a cell membrane."
+    ],
+    [
+     "Gene",
+     "a stretch of DNA that serves as the recipe for a protein."
+    ],
+    [
+     "Optogenetics",
+     "controlling cells with light after adding a gene to them."
+    ]
+   ],
+   "note": "I read the Nobel committee’s popular science document and its programme; the press release page could not be opened. The Nobel lecture in medicine was scheduled for 7 December and the ceremony is on the 10th: I have not checked how the lecture went. The practical limits and the comparison with electrodes and drugs are partly general explanations of mine.",
+   "sources": [
+    {
+     "titre": "Nobel committee, the medicine prize explained (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-medicineprize2026.pdf",
+     "date": "Oct 2026"
+    },
+    {
+     "titre": "Nobel Foundation, Nobel Week programme",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "accessed 8 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "chiralite",
+   "categorie": "concept",
+   "rubrique": "The concept",
+   "titre": "Chirality, or why a molecule can be right-handed",
+   "une": [
+    "Some molecules exist in two versions, mirror images of each other. The 2026 Nobel Prize in chemistry, whose lectures take place today, 8 December, rewards a way of making one of the two win."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Your two hands",
+     "paragraphes": [
+      "Your left hand is the reflection of your right. Yet one cannot be superimposed on the other, and a right glove fits the left poorly. An object like this is called chiral, from a Greek word meaning hand.",
+      "Many molecules are chiral. Their two forms, called enantiomers, contain the same atoms linked in the same way, but arranged as mirror images.",
+      "Life has picked a side. Proteins use only one of the two forms of amino acids, and the sugars in DNA also come in just one. Our body, made of “one-handed” molecules, can therefore react differently to the two versions of a product."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why it matters",
+     "paragraphes": [
+      "A drug can have a useful form and a form that causes side effects. The gravest example is thalidomide: in the early 1960s this sedative caused birth defects in thousands of children, and researchers traced the harm to the mirror form of the substance.",
+      "The question goes beyond pharmacy: scents, flavours, farm chemicals and some materials also depend on the right form.",
+      "Yet an ordinary reaction that makes a chiral molecule produces as much of one as of the other. To tilt the balance, chemists add a chiral catalyst, a helper that speeds up the reaction without being used up and that favours one form."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Kagan’s surprise, in one example",
+     "lignes": [
+      {
+       "nom": "56%",
+       "role": "right + right pairs: they make the right form",
+       "etat": "active"
+      },
+      {
+       "nom": "6%",
+       "role": "left + left pairs: they make the left form",
+       "etat": "active"
+      },
+      {
+       "nom": "38%",
+       "role": "mixed pairs: they barely act",
+       "etat": "sidelined"
+      },
+      {
+       "nom": "90 / 10",
+       "role": "product obtained, right against left",
+       "marque": true,
+       "etat": "result"
+      }
+     ],
+     "legende": "The Nobel committee’s example: a catalyst made of 75% right and 25% left molecules, joined in pairs around a metal. Rounded values."
+    },
+    {
+     "type": "texte",
+     "titre": "Purer than the starting point",
+     "paragraphes": [
+      "It was assumed that the result followed the catalyst in a straight line: a 75 to 25 mixture would at best pass on that same imbalance.",
+      "The French chemist Henri Kagan, born in 1930 and professor emeritus at Paris-Sud university, showed in 1986 that this is not so. The left molecules, in the minority, mostly end up in mixed pairs, which are almost inactive. They are benched, so to speak.",
+      "That leaves the pure pairs, among which the right ones largely dominate. The product comes out at about 90 to 10, more lopsided than the catalyst. These “non-linear effects” now help chemists obtain purer products."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "The reaction that copies itself",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "The idea",
+       "texte": "The Japanese chemist Kenso Soai looks for a reaction whose product acts as a catalyst for its own making. This is autocatalysis: the more of a form there is, the more it multiplies."
+      },
+      {
+       "picto": "loupe",
+       "titre": "In 1995",
+       "texte": "Starting from a slight 2% excess of one form, he reaches 87%. The excess measures one form’s lead over the other."
+      },
+      {
+       "picto": "fusee",
+       "titre": "In 2003",
+       "texte": "From a tiny excess of 0.00005%, he reaches 57%, then 99%, then over 99.5% by running the reaction again each time."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A clue about origins?",
+     "paragraphes": [
+      "How did the chemistry of the young Earth, which must have produced both forms, lead to one-handed life? In 1953 the physicist Charles Frank described the conditions for such a runaway effect. Soai’s reaction shows it is possible in the laboratory.",
+      "It does not solve the riddle: it is an artificial reaction, different from the chemistry of life. Researchers are now trying to apply its principle to amino acids and sugars."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Chiral",
+     "not superimposable on its mirror image."
+    ],
+    [
+     "Enantiomers",
+     "the two mirror forms of a molecule."
+    ],
+    [
+     "Catalyst",
+     "a substance that speeds up a reaction without being used up."
+    ],
+    [
+     "Autocatalysis",
+     "a reaction whose product speeds up its own formation."
+    ]
+   ],
+   "note": "I read the Nobel committee’s popular science document and its programme, not Kagan’s and Soai’s original papers. The Greek origin of the word, the glove image and the idea of the early Earth producing both forms are general explanations. The thalidomide story is more complex than this summary: the two forms can turn into each other in the body, a point drawn from my general knowledge.",
+   "sources": [
+    {
+     "titre": "Nobel committee, the chemistry prize explained (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-chemistryprize2026.pdf",
+     "date": "Oct 2026"
+    },
+    {
+     "titre": "Nobel Foundation, Nobel Week programme",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "accessed 8 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "exemples",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Show examples instead of describing",
+   "une": [
+    "When an instruction like “keep it short and clear” gives uneven results, show the AI two or three model answers. It will pick up their form."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "You need to write twenty photo captions, summarise customer reviews or sort messages, always the same way. Describing the format with adjectives leaves the assistant a lot of freedom.",
+      "A few examples fix the length, tone, structure and what to leave out. Specialists call this “few-shot” prompting. Google’s documentation for its Gemini model recommends including examples, and says that when they are clear enough you can sometimes drop the explanations.",
+      "The same principle works with other chat assistants."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "Sort each message as in the examples.\nMessage: Parcel not received.\nTopic: delivery | Urgency: high\nMessage: Is there a blue one?\nTopic: product | Urgency: low\nMessage: Charged twice.\nTopic: payment | Urgency: high\nMessage: [your message]",
+     "texte": "Replace the brackets. The examples show topics, urgency and layout."
+    },
+    {
+     "type": "texte",
+     "titre": "The limits",
+     "paragraphes": [
+      "Vary the examples: if they are all about delivery, the assistant may file everything there. According to Google, too many examples can also make it copy them too closely.",
+      "Keep the same layout throughout. A regular format does not guarantee a correct answer: check a sample.",
+      "A free assistant will do. Do not paste customer data into it unless it is meant to handle it."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Few-shot",
+     "a request that comes with a few examples of the expected result."
+    ],
+    [
+     "Zero-shot",
+     "a request with no example."
+    ]
+   ],
+   "note": "The documentation cited is aimed at developers who use Gemini; applying it to other assistants is my judgement. Accessed on 8 December 2026, it shows an update dated 13 October. The sorting example is mine and I have not tested it across several tools.",
+   "sources": [
+    {
+     "titre": "Google, prompt design strategies for Gemini",
+     "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+     "date": "updated 13 Oct 2026"
+    }
+   ]
+  }
+ ]
+}

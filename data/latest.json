@@ -1,770 +1,690 @@
 {
- "date": "2026-12-06",
- "titre": "Dimanche 6 décembre",
- "chapo": "Un résultat de maths annoncé par une IA, une courbe de chiffrement délaissée, un mois de novembre record, Bennu et la mouche des neiges.",
+ "date": "2026-12-08",
+ "titre": "Mardi 8 décembre",
+ "chapo": "Des puzzles que les IA réussissent enfin, des usines de batteries à l’arrêt, les premières images de Roman et deux prix Nobel.",
  "articles": [
   {
-   "id": "poincare",
+   "id": "arc",
    "categorie": "ia",
    "rubrique": "Intelligence artificielle",
-   "titre": "OpenAI dit que son IA a tranché un grand problème de géométrie",
+   "titre": "Un test conçu pour résister aux IA vient d’être franchi",
    "une": [
-    "Six manuscrits publiés dans la nuit du 4 au 5 décembre (heure d’Europe) affirment qu’une célèbre conjecture sur les formes à quatre dimensions est fausse. Personne ne l’a encore confirmé."
+    "Le 4 décembre, le concours ARC Prize a remis son grand prix sur les puzzles ARC-AGI-2. Un second test, fait de petits jeux sans règles annoncées, garde encore le sien."
+   ],
+   "citation": {
+    "fr": "Aucune version d’ARC n’est à elle seule un test définitif de l’AGI.",
+    "vo": "No single version of ARC is a definitive test of AGI.",
+    "qui": "Mike Knoop, ARC Prize",
+    "contexte": "Il commente les résultats du concours 2026."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Deviner la règle",
+     "paragraphes": [
+      "Comment mesurer si une machine sait raisonner, et pas seulement réciter ? Le chercheur François Chollet a proposé en 2019 un test appelé ARC-AGI. AGI désigne une intelligence artificielle « générale », capable d’apprendre des tâches très variées comme un humain.",
+      "Chaque problème montre quelques paires de petites grilles colorées : une grille de départ, puis la grille transformée. Il faut deviner la règle cachée et l’appliquer à une nouvelle grille.",
+      "Les problèmes n’exigent ni langue ni culture spécialisée, seulement des notions comme compter, reconnaître un objet ou une symétrie. Chacun est différent, pour qu’on ne puisse pas apprendre les réponses par cœur."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "D’où l’on partait",
+     "paragraphes": [
+      "La deuxième version, ARC-AGI-2, est sortie en mars 2025. Elle devait être facile pour des personnes et difficile pour les machines.",
+      "Au lancement, selon les organisateurs, un panel humain réussissait en moyenne 60 % des problèmes, et chaque problème avait été résolu par au moins deux personnes. Les meilleurs systèmes d’IA testés restaient à quelques pour cent.",
+      "Le grand prix récompensait la première équipe qui atteindrait 85 % dans le concours, organisé sur la plateforme Kaggle. La contrainte compte : une puissance de calcul limitée et aucun accès à internet. Il ne suffit donc pas de dépenser sans compter, ni d’appeler un gros modèle à distance."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "En tête sur ARC-AGI-2",
+     "lignes": [
+      {
+       "nom": "91,25 %",
+       "role": "Yi-Chia Chen, Fields Model",
+       "marque": true,
+       "etat": "1er"
+      },
+      {
+       "nom": "90,00 %",
+       "role": "Tufa Labs",
+       "marque": true,
+       "etat": "2e"
+      },
+      {
+       "nom": "87,22 %",
+       "role": "I have an overfitting problem",
+       "marque": true,
+       "etat": "3e"
+      },
+      {
+       "nom": "85,56 %",
+       "role": "okiek",
+       "marque": true,
+       "etat": "4e"
+      },
+      {
+       "nom": "83,19 à 83,61 %",
+       "role": "quatre autres équipes",
+       "etat": "5e à 8e"
+      }
+     ],
+     "legende": "Problèmes gardés secrets, concours 2026, ARC Prize, 4 décembre. En évidence : plus de 85 %."
+    },
+    {
+     "type": "texte",
+     "titre": "Écrire du code pour réfléchir",
+     "paragraphes": [
+      "L’équipe de Yi-Chia Chen remporte le grand prix de 275 000 dollars. Les quatre équipes au-dessus de 85 % se partagent aussi un bonus de 150 000 dollars.",
+      "Sa méthode : deux agents, c’est-à-dire des programmes d’IA qui enchaînent des actions, écrivent et testent des solutions, et un troisième compare les réponses. L’idée est de traduire la règle supposée en un petit programme, puis de vérifier qu’il reproduit bien les exemples. Une erreur se voit alors tout de suite.",
+      "Selon ARC Prize, les modèles ont beaucoup progressé pour écrire et vérifier du code. Les solutions gagnantes sont toutes publiées en source ouverte."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le test qui résiste encore",
+     "paragraphes": [
+      "ARC-AGI-3 va plus loin : ce sont des jeux interactifs sans mode d’emploi ni but annoncé. L’IA doit essayer des actions, observer ce qui change et planifier. Le score mesure son efficacité par rapport à des humains.",
+      "Tufa Labs arrive en tête avec 72,56 %, devant l’équipe de Chen à 71,16 %. Le grand prix de 700 000 dollars n’est pas attribué. Au total, ARC Prize compte 4 923 équipes inscrites sur ce test et 3 543 sur ARC-AGI-2.",
+      "Le logiciel autour du modèle compte aussi. Selon ARC Prize, GPT-6.2 Astra, d’OpenAI, passe de 56 % à 100 % sur ARC-AGI-3 avec un module qui conserve son raisonnement d’un coup à l’autre, hors concours. Une quatrième version du test est visée pour début 2027."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "AGI",
+     "intelligence artificielle générale, une notion sans définition unanime."
+    ],
+    [
+     "Banc d’essai",
+     "série d’épreuves identiques pour comparer des systèmes."
+    ],
+    [
+     "Agent",
+     "programme d’IA qui enchaîne des actions pour atteindre un but."
+    ],
+    [
+     "Source ouverte",
+     "code publié que chacun peut lire et réutiliser."
+    ]
+   ],
+   "note": "Les chiffres du concours viennent d’ARC Prize, organisateur du test, et je ne les ai pas vérifiés autrement. Les scores de lancement de 2025 portent sur d’autres séries de problèmes et d’autres conditions : ils ne se comparent pas directement à ceux du tableau. L’explication de l’intérêt d’écrire un programme est de moi. La veille est rédigée par Claude, développé par Anthropic, concurrent d’OpenAI, et les modèles d’Anthropic sont eux aussi évalués sur ces tests.",
+   "sources": [
+    {
+     "titre": "ARC Prize, résultats et analyse 2026 (en anglais)",
+     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "ARC Prize, lancement d’ARC-AGI-2 (en anglais)",
+     "url": "https://arcprize.org/arc-agi-2",
+     "date": "24 mars 2025"
+    },
+    {
+     "titre": "Chollet et collègues, présentation d’ARC-AGI-2 (en anglais)",
+     "url": "https://arxiv.org/html/2505.11831v1",
+     "date": "mai 2025"
+    }
+   ]
+  },
+  {
+   "id": "usines",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Une cyberattaque arrête les usines de batteries de LG",
+   "une": [
+    "LG Energy Solution, grand fabricant sud-coréen de batteries, a coupé ses systèmes dans le monde après une attaque détectée le 6 décembre. La production reprend site par site."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Une question de formes",
+     "titre": "Quinze usines, une même coupure",
      "paragraphes": [
-      "La topologie étudie les formes que l’on peut étirer ou tordre sans les déchirer. En 1904, le Français Henri Poincaré a posé une question sur la façon de reconnaître une sphère.",
-      "Prenez la surface d’un ballon : toute boucle de ficelle posée dessus peut se resserrer jusqu’à un point. Sur une bouée, une boucle passée autour du trou ne le peut pas.",
-      "La conjecture demande, en substance, si ce genre de test suffit à reconnaître une sphère. Une conjecture est une affirmation que l’on croit peut-être vraie, sans l’avoir démontrée."
+      "LG Energy Solution fabrique des batteries, notamment pour les voitures électriques. Parmi ses clients figurent Tesla, Hyundai et General Motors. Une batterie est un composant central d’un véhicule électrique : un fournisseur à l’arrêt peut, si la panne dure, gêner ses clients.",
+      "Au petit matin du 6 décembre, heure de Corée, l’entreprise détecte une attaque venue de l’extérieur. Elle coupe ses réseaux et suspend la production de ses sites, en Corée du Sud, en Amérique du Nord, en Chine, en Pologne et en Indonésie.",
+      "La coupure est volontaire : l’objectif est d’empêcher l’attaque de se propager. L’entreprise a prévenu les autorités et dit mobiliser ses équipes 24 heures sur 24."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi arrêter les machines",
+     "paragraphes": [
+      "Une usine moderne dépend de son informatique. Des logiciels disent quoi produire, règlent les machines, suivent chaque lot et contrôlent la qualité. Quand le réseau est suspect, continuer fait courir deux risques : étendre l’infection et fabriquer sans pouvoir vérifier ce que l’on fait.",
+      "La presse coréenne soupçonne un rançongiciel. Ce type de logiciel malveillant chiffre les fichiers, c’est-à-dire les rend illisibles, puis les attaquants réclament de l’argent. Souvent, ils copient aussi des données et menacent de les publier.",
+      "Au 7 décembre, aucun groupe de rançongiciel n’avait revendiqué l’attaque, selon BleepingComputer. La nature exacte de l’intrusion reste donc à confirmer. Une enquête peut prendre des semaines."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "La reprise au 7 décembre à 15 h",
+     "lignes": [
+      {
+       "nom": "États-Unis",
+       "role": "7 sites, du Michigan à l’Arizona",
+       "marque": true,
+       "etat": "relancés"
+      },
+      {
+       "nom": "Ailleurs",
+       "role": "Ohio, Canada, Pologne, Indonésie",
+       "etat": "en attente"
+      },
+      {
+       "nom": "Chine, Corée",
+       "role": "3 sites chinois et 1 coréen",
+       "etat": "en attente"
+      }
+     ],
+     "legende": "Liste de la chaîne coréenne SBS. À 22 h, 10 sites sur 15 tournaient (BleepingComputer), dont la Pologne et deux à Nankin (Seoul Economic Daily)."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que l’on ignore",
+     "paragraphes": [
+      "On ne sait pas qui a attaqué, par où les intrus sont entrés ni ce qu’ils ont atteint. L’entreprise juge une fuite de données peu probable, et son enquête continue. Elle n’avait pas encore chiffré le coût de l’arrêt.",
+      "Dans sa déclaration boursière, elle indique que l’activité touchée représente près d’un tiers de son chiffre d’affaires. Selon BleepingComputer, ce pourcentage de 32,4 % ne couvre que les usines coréennes.",
+      "Autre point à éclaircir : LG CNS, le prestataire informatique du groupe, a signalé une intrusion présumée dans des services en ligne utilisés par des sociétés de LG. Le lien entre les deux affaires n’était pas établi."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Ce qu’une entreprise doit faire",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "Isoler",
+       "texte": "Séparer vite les machines touchées. Cloisonner à l’avance bureaux et ateliers limite la propagation."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Vérifier",
+       "texte": "Chercher ce que l’attaquant a laissé, site par site, d’où une reprise par étapes."
+      },
+      {
+       "picto": "pile",
+       "titre": "Restaurer",
+       "texte": "Repartir de sauvegardes hors ligne, testées avant la crise."
+      }
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cyberattaque",
+     "tentative d’intrusion ou de sabotage contre un système informatique."
+    ],
+    [
+     "Rançongiciel",
+     "logiciel qui bloque des fichiers contre une demande de paiement."
+    ],
+    [
+     "Coentreprise",
+     "société détenue en commun par deux entreprises."
+    ],
+    [
+     "Sauvegarde hors ligne",
+     "copie des données débranchée du réseau."
+    ]
+   ],
+   "note": "La situation évoluait au moment de la rédaction et d’autres sites ont pu redémarrer. Je n’ai pas lu les communiqués de LG : les faits viennent de médias, parfois traduits automatiquement du coréen. La piste du rançongiciel vient de la presse coréenne ; je n’ai pas lu de confirmation officielle. L’explication sur les usines et les rançongiciels, ainsi que les trois gestes de la dernière page, sont des connaissances générales : on ne sait pas ce que LG avait mis en place.",
+   "sources": [
+    {
+     "titre": "BleepingComputer, l’attaque et la reprise (en anglais)",
+     "url": "https://bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "SBS, les sites relancés et en attente (en anglais)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881461",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Al Jazeera, ce que l’on sait (en anglais)",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Euronews avec l’AFP, déclaration boursière (en anglais)",
+     "url": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, la piste du rançongiciel (en anglais)",
+     "url": "https://en.sedaily.com/economy/2026/12/07/lg-energy-solution-halts-all-15-plants-after-cyberattack",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, les sites relancés à 22 h (en anglais)",
+     "url": "https://en.sedaily.com/economy/2026/12/08/hack-halts-15-plants-can-lg-energy-solution-keep-winning",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "MoneyToday, un rançongiciel soupçonné (en anglais)",
+     "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631",
+     "date": "7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "romanimages",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Roman livre ses premières images, immenses et détaillées",
+   "une": [
+    "La NASA a dévoilé le 7 décembre les premières vues de son télescope Roman. Sa force : photographier d’un coup de très grandes portions du ciel avec la finesse de Hubble."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
+    "page": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "credit": "NASA, STScI, Caltech/IPAC",
+    "legende": "La nébuleuse d’Orion vue par Roman : huit champs assemblés. Image traitée à partir des données du télescope.",
+    "alt": "Nuages de gaz et de poussière parsemés d’étoiles dans la nébuleuse d’Orion"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un grand angle dans l’espace",
+     "paragraphes": [
+      "Le télescope Nancy Grace Roman a décollé le 30 août sur une fusée Falcon Heavy. Son poste d’observation se trouve dans une région située à environ 1,5 million de kilomètres de la Terre, du côté opposé au Soleil.",
+      "Son miroir mesure 2,4 mètres, comme celui de Hubble. La différence tient à sa caméra principale, d’environ 300 mégapixels, qui observe surtout l’infrarouge, une lumière invisible à nos yeux.",
+      "Chaque prise de vue couvre une surface de ciel 100 fois plus grande qu’avec Hubble, pour une netteté comparable. C’est la différence entre examiner un quartier à la loupe et photographier toute une ville sans perdre les détails."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Cinq des cibles montrées",
+     "lignes": [
+      {
+       "nom": "Orion",
+       "role": "pépinière d’étoiles, environ 1 500 années-lumière",
+       "etat": "11 h"
+      },
+      {
+       "nom": "Carène",
+       "role": "pépinière d’étoiles, environ 7 500 années-lumière",
+       "etat": "1,3 Gpx"
+      },
+      {
+       "nom": "Centre galactique",
+       "role": "environ 300 millions d’étoiles de la Voie lactée",
+       "etat": "10 Gpx"
+      },
+      {
+       "nom": "Grand Nuage de Magellan",
+       "role": "galaxie voisine, environ 163 000 années-lumière",
+       "etat": "24 h"
+      },
+      {
+       "nom": "Abell 3128",
+       "role": "amas de galaxies, plus de 800 millions d’années-lumière",
+       "etat": "8 h"
+      }
+     ],
+     "legende": "Données NASA reprises par NASA Science, Astronomy et Space.com. À droite : temps d’observation (h) ou taille de l’image (Gpx, milliards de pixels)."
+    },
+    {
+     "type": "texte",
+     "titre": "Voir à travers la poussière",
+     "paragraphes": [
+      "Les nébuleuses d’Orion et de la Carène sont des nuages de gaz et de poussière où naissent des étoiles. La poussière bloque une grande partie de la lumière visible, mais laisse mieux passer l’infrarouge. On distingue ainsi de jeunes étoiles encore enfouies.",
+      "Sur Orion, la NASA montre des jets de matière lancés par des étoiles en formation. Ils deviennent visibles quand ils percutent le gaz environnant.",
+      "L’image d’Orion couvre environ 1 800 années-lumière carrées. Selon la NASA, des télescopes précédents auraient mis jusqu’à quelques semaines pour atteindre une finesse et une profondeur comparables. Imprimée à la qualité d’un magazine, elle formerait un carré d’environ 4,5 mètres de côté."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Cacher une étoile",
+     "paragraphes": [
+      "Roman emporte aussi un coronographe, un instrument qui masque la lumière d’une étoile pour chercher ce qui brille faiblement autour. La difficulté est comparable à celle de voir une luciole près d’un phare.",
+      "Pour ce premier essai, il a presque fait disparaître l’étoile Bêta de la Carène. Des miroirs déformables, réglés par de minuscules pistons, corrigent la lumière parasite. Aucune planète nouvelle n’a été annoncée : il s’agissait d’une démonstration.",
+      "À terme, l’instrument doit pouvoir photographier des planètes environ un milliard de fois moins lumineuses que leur étoile. Cette technique servira à préparer un futur observatoire destiné à étudier des mondes semblables à la Terre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La suite",
+     "paragraphes": [
+      "Les observations scientifiques régulières doivent commencer début janvier 2027, pour une mission principale d’environ cinq ans.",
+      "Roman reviendra souvent sur les mêmes zones. En comparant les images, les astronomes repéreront des supernovae, des explosions d’étoiles, ou le bref surcroît de lumière dû à une planète passant devant une étoile lointaine.",
+      "La cartographie de milliards de galaxies doit aussi éclairer la matière noire et l’énergie noire. La NASA évoque plus de 100 000 exoplanètes à découvrir."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Infrarouge",
+     "lumière de longueur d’onde plus grande que le rouge, invisible à l’œil."
+    ],
+    [
+     "Année-lumière",
+     "distance parcourue par la lumière en un an, environ 9 500 milliards de kilomètres."
+    ],
+    [
+     "Coronographe",
+     "dispositif qui masque une étoile pour voir son entourage."
+    ],
+    [
+     "Exoplanète",
+     "planète située hors du système solaire."
+    ]
+   ],
+   "note": "La page générale de la NASA réunissant les images n’a pas pu être ouverte : j’ai lu la page NASA sur Orion et les comptes rendus d’Astronomy, Space.com et la Planetary Society. Les distances varient selon les sources (1 300 à 1 500 années-lumière pour Orion, 7 500 à 7 600 pour la Carène), et la Planetary Society compte 20 champs pour le centre galactique contre 28 ailleurs. Les comparaisons avec la ville et la luciole, l’explication de la poussière, le principe de l’amplification de lumière par une planète et la mention de la matière et de l’énergie noires sont des ajouts de ma part, tirés de connaissances générales.",
+   "sources": [
+    {
+     "titre": "NASA Science, l’image de la nébuleuse d’Orion (en anglais)",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Astronomy, les sept premières images (en anglais)",
+     "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "The Planetary Society, les images et la mission (en anglais)",
+     "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Space.com, la présentation des images (en anglais)",
+     "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+     "date": "7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "optogenetique",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Allumer un neurone avec de la lumière : un Nobel venu d’une algue",
+   "une": [
+    "Karl Deisseroth, Peter Hegemann et Georg Nagel reçoivent le 10 décembre le Nobel de médecine 2026. Leurs travaux permettent de commander des cellules nerveuses choisies avec de la lumière."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le problème",
+     "paragraphes": [
+      "Le cerveau humain pèse environ 1,3 kilo et compte autour de 90 milliards de neurones, les cellules nerveuses. Chacun forme des milliers de connexions. Comment savoir lequel provoque quoi ?",
+      "Une électrode qui envoie du courant excite tout son voisinage, un médicament se diffuse largement. Il fallait un moyen de toucher un seul type de cellules, à un instant précis.",
+      "Francis Crick, l’un des découvreurs de la structure de l’ADN, avait imaginé que la lumière pourrait jouer ce rôle. Le difficile était de rendre un neurone sensible à la lumière, ce qu’il n’est normalement pas. La solution est venue d’un organisme sans cerveau ni neurones."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une algue qui cherche le soleil",
+     "paragraphes": [
+      "Chlamydomonas est une algue verte d’une seule cellule, d’environ 0,015 millimètre. Elle nage vers la lumière grâce à une petite tache sensible, une sorte d’œil rudimentaire.",
+      "Peter Hegemann a mesuré qu’un signal électrique apparaissait environ une demi-milliseconde après l’arrivée de la lumière. C’était si rapide qu’il a proposé, au début des années 1990, qu’une seule protéine capte la lumière et ouvre elle-même un passage aux ions, des atomes chargés électriquement. L’idée a été accueillie avec scepticisme.",
+      "Vers 2000, son équipe repère des gènes candidats. Georg Nagel les place dans des œufs de grenouille et montre que ces protéines sont bien des canaux commandés par la lumière : les channelrhodopsines."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Comment fonctionne l’optogénétique",
+     "etapes": [
+      {
+       "picto": "cellule",
+       "titre": "Donner le gène",
+       "texte": "On apporte à des neurones choisis le gène de la channelrhodopsine, la recette qui leur permet de fabriquer eux-mêmes la protéine."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Éclairer",
+       "texte": "Une lumière bleue ouvre le canal. Des ions entrent, et le neurone émet un signal électrique."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Observer",
+       "texte": "Seules les cellules équipées réagissent. Le chercheur voit alors quel comportement ou quelle sensation dépend d’elles."
+      }
      ]
     },
     {
      "type": "reperes",
-     "titre": "Un siècle de réponses partielles",
+     "titre": "De la grenouille à la mémoire",
      "dates": [
       [
-       "1904",
-       "Poincaré pose sa question"
+       "2003",
+       "Hegemann et Nagel rendent des cellules de rein sensibles à la lumière"
       ],
       [
-       "1961",
-       "Smale règle le cas des dimensions 5 et plus"
+       "2005",
+       "Le laboratoire de Deisseroth, à Stanford, déclenche des neurones de rat en culture avec de la lumière bleue"
       ],
       [
-       "1982",
-       "Freedman règle la version « souple » en dimension 4"
+       "2006",
+       "La méthode reçoit son nom : optogénétique"
       ],
       [
-       "2002-2003",
-       "Perelman démontre le cas de la dimension 3"
+       "2007",
+       "Chez la souris, la lumière fait bouger les moustaches ou réveille l’animal endormi"
       ],
       [
-       "2010",
-       "L’institut Clay lui attribue son prix, qu’il refuse"
-      ],
-      [
-       "Déc. 2026",
-       "OpenAI affirme que la version « lisse » en dimension 4 est fausse"
+       "2012",
+       "Avec Susumu Tonegawa, un souvenir de peur est réactivé"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "Souple ou lisse",
+     "titre": "Ce que cela change, et les limites",
      "paragraphes": [
-      "Il restait une version précise du problème. Deux formes peuvent être équivalentes si l’on accepte de les déformer en créant des plis ou des angles, mais pas si la déformation doit rester parfaitement lisse.",
-      "La conjecture « lisse » en dimension 4 disait que cela n’arrive pas pour la sphère : toute forme équivalente à elle au sens souple le serait aussi au sens lisse.",
-      "OpenAI affirme le contraire. Il existerait des sphères dites exotiques : identiques à la sphère ordinaire au sens souple, différentes au sens lisse. De telles sphères sont connues en dimension 7 depuis 1956, grâce à John Milnor."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qui a été publié",
-     "paragraphes": [
-      "Un modèle interne d’OpenAI, non accessible au public, aurait produit les résultats. Les six manuscrits totalisent 465 pages, dont 177 pour le principal, et sont signés du seul nom de l’entreprise.",
-      "Ils suivent deux voies mathématiques différentes. L’une vient de la théorie des nœuds et avait été suggérée dès 2009 par des chercheurs comme une façon possible de repérer ces fausses jumelles de la sphère.",
-      "Ils rejoignent un dépôt public où OpenAI range ses résultats : 736 manuscrits à ce jour. L’entreprise le présente comme des données de recherche brutes et prévient que les résultats non formalisés peuvent contenir des erreurs."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Qu’a-t-on vérifié ?",
-     "paragraphes": [
-      "Une partie du travail est traduite en Lean, un langage qui permet à un ordinateur de contrôler chaque étape d’une démonstration. Mais cette traduction ne porte que sur l’affirmation principale, l’existence d’une sphère exotique.",
-      "Elle suit en outre un autre raisonnement que les manuscrits : elle ne valide donc pas leurs étapes. Et la proposition de modification qui l’a ajoutée précise que Lean n’a pas été lancé à cette occasion.",
-      "Le 5 décembre, les sources consultées ne relevaient aucun avis publié par un spécialiste de ces formes."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Pourquoi attendre",
-     "paragraphes": [
-      "Une preuve n’est pas acceptée parce qu’elle est longue ou annoncée avec assurance. D’autres mathématiciens doivent la lire, comprendre les idées et chercher la faille.",
-      "Le précédent invite à la prudence : en octobre, OpenAI avait retiré trois manuscrits de son dépôt à cause d’une erreur de signe et en avait révisé quatorze.",
-      "Si le résultat tient, un problème ouvert célèbre serait tombé, et l’on saurait que la dimension 4 cache des formes plus étranges qu’espéré. Pour l’instant, il faut parler d’une annonce."
+      "Selon le comité Nobel, l’outil sert à étudier les circuits de la douleur, de la soif ou de la récompense, et des maladies comme la dépression ou Parkinson.",
+      "L’usage chez les patients débute à peine. Dans un essai, une personne aveugle atteinte d’une maladie de la rétine a retrouvé une partie de sa vision.",
+      "Il faut introduire un gène dans les bonnes cellules puis les éclairer : faisable dans l’œil, bien plus délicat au fond d’un cerveau."
      ]
     }
    ],
    "mots": [
     [
-     "Topologie",
-     "étude des propriétés des formes qui résistent aux déformations."
+     "Neurone",
+     "cellule qui transmet des signaux dans le système nerveux."
     ],
     [
-     "Conjecture",
-     "énoncé mathématique ni démontré ni réfuté."
+     "Canal ionique",
+     "protéine qui ouvre un passage aux atomes chargés dans la membrane d’une cellule."
     ],
     [
-     "Sphère exotique",
-     "forme équivalente à la sphère au sens souple, mais pas au sens lisse."
+     "Gène",
+     "portion d’ADN qui sert de recette à une protéine."
     ],
     [
-     "Lean",
-     "langage informatique qui sert à vérifier des démonstrations."
+     "Optogénétique",
+     "commande de cellules par la lumière, après leur avoir ajouté un gène."
     ]
    ],
-   "note": "Je n’ai lu ni les manuscrits ni le dépôt d’OpenAI, et les articles de Nature et de Scientific American n’ont pas pu être ouverts. Les détails viennent de sites spécialisés secondaires, qui n’ont pas vérifié les mathématiques. Les images du ballon et de la bouée et l’explication de « souple » et « lisse » sont simplifiées et de moi. OpenAI est un concurrent d’Anthropic, développeur de Claude qui rédige cette veille.",
+   "note": "J’ai lu le document grand public du comité Nobel et son programme ; la page du communiqué n’a pas pu être ouverte. La conférence Nobel de médecine était programmée le 7 décembre et la cérémonie l’est le 10 : je n’ai pas vérifié le déroulement de la conférence. Les limites pratiques et la comparaison avec les électrodes et les médicaments sont en partie des explications générales de ma part.",
    "sources": [
     {
-     "titre": "OfficeChai, l’annonce et son contexte (en anglais)",
-     "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
-     "date": "5 déc. 2026"
-    },
-    {
-     "titre": "i10X, ce que couvre la vérification Lean (en anglais)",
-     "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean",
-     "date": "5 déc. 2026"
-    },
-    {
-     "titre": "Pasquale Pillitteri, le détail des six manuscrits (en anglais)",
-     "url": "https://pasqualepillitteri.it/en/news/39335/openai-4d-poincare-conjecture-disproof-claim",
-     "date": "déc. 2026, consulté le 6 déc."
-    },
-    {
-     "titre": "Institut Clay, le prix de la conjecture de Poincaré (en anglais)",
-     "url": "https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf",
-     "date": "18 mars 2010"
-    }
-   ]
-  },
-  {
-   "id": "p256",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Chrome et Firefox s’éloignent d’un pilier du chiffrement du web",
-   "une": [
-    "Au lendemain d’une alerte de l’agence de renseignement américaine, Google et Mozilla ont annoncé le 3 décembre qu’ils prennent leurs distances avec P-256, une brique très répandue de la sécurité en ligne."
-   ],
-   "citation": {
-    "fr": "La nature des découvertes n’a pas été communiquée à Mozilla.",
-    "vo": "The nature of the discoveries has not been disclosed to Mozilla.",
-    "qui": "Dennis Jackson et John Schanck, ingénieurs de Mozilla",
-    "contexte": "Ils agissent par précaution, sans connaître la faille évoquée."
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Le cadenas et ses certificats",
-     "paragraphes": [
-      "Quand une adresse commence par https, la liaison avec le site est chiffrée et le site doit prouver son identité. Il présente pour cela un certificat, une sorte de carte d’identité numérique.",
-      "Ce certificat est signé par une autorité de certification, un organisme auquel le navigateur fait confiance. Les signatures reposent sur des problèmes mathématiques réputés impossibles à résoudre en pratique.",
-      "P-256 est l’une de ces recettes. Elle appartient à la famille des courbes elliptiques, appréciée pour ses clés courtes et rapides."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "L’alerte du 2 décembre",
-     "paragraphes": [
-      "La NSA, agence américaine chargée entre autres de la sécurité des communications sensibles, a demandé aux responsables des systèmes de sécurité nationale d’accélérer leur passage au chiffrement post-quantique, conçu pour résister aussi aux futurs ordinateurs quantiques.",
-      "Elle invoque des découvertes signalées par des entreprises d’IA de pointe, sans nommer ni les entreprises ni les algorithmes. Elle ajoute que des adversaires collectent déjà des données chiffrées pour les lire plus tard.",
-      "Le même jour, la NSA, l’agence de cybersécurité CISA et un bureau de la Maison-Blanche ont jugé qu’il n’y avait pas de menace immédiate et généralisée."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "Ce que font les navigateurs",
-     "etapes": [
-      {
-       "picto": "ferme",
-       "titre": "Chrome fixe une date",
-       "texte": "À partir du 15 mars 2027, il ne fera plus confiance aux autorités dont la clé utilise P-256. Les sites concernés afficheront un avertissement en pleine page."
-      },
-      {
-       "picto": "cle",
-       "titre": "Firefox réordonne ses préférences",
-       "texte": "Mozilla privilégie une méthode hybride, qui combine ancien et post-quantique, puis une courbe plus grande, P-384. Aucune échéance n’est fixée."
-      },
-      {
-       "picto": "loupe",
-       "titre": "Les sites doivent vérifier",
-       "texte": "Google leur demande d’examiner toute la chaîne de certificats et d’obtenir à temps un remplacement qui ne dépend pas de clés P-256."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Cassé ou non ?",
-     "paragraphes": [
-      "Personne n’a montré publiquement que P-256 était cassé. Mozilla suppose qu’au moins un système à clé publique très utilisé pourrait être à portée d’États bien équipés : une menace urgente mais étroite, visant des cibles de grande valeur.",
-      "Le cryptographe Filippo Valsorda déduit de l’avis de la NSA que P-256 est probablement cassé ou affaibli. La NSA ne l’a pas confirmé. Un autre spécialiste, Nadim Kobeissi, estime que rien dans ces décisions n’indique que Google et Mozilla croient P-256 cassable en pratique aujourd’hui.",
-      "Google, de son côté, n’a pas relié explicitement sa décision à l’alerte."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Un chantier déjà ouvert",
-     "paragraphes": [
-      "Le changement ne part pas de zéro. Mozilla indique que 52 % des connexions chiffrées lancées par Firefox bénéficient déjà d’un échange de clés post-quantique.",
-      "Prouver l’identité des sites avec des signatures post-quantiques est moins avancé : aucune autorité publique n’en délivre encore. Google et Mozilla misent sur un nouveau format de certificats, dit à arbre de Merkle, plus adapté à ces signatures volumineuses.",
-      "Au Royaume-Uni, le centre national de cybersécurité demande de terminer les actions les plus prioritaires avant le 1er janvier 2031."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Et pour vous ?",
-     "paragraphes": [
-      "Un particulier n’a pas de réglage compliqué à changer. Le plus utile est de garder son navigateur et ses appareils à jour, et de ne pas passer outre un avertissement de certificat.",
-      "Pour qui gère un site, la date à retenir est le 15 mars 2027. Il faut vérifier non seulement son propre certificat, mais aussi ceux des autorités intermédiaires qui le relient à une autorité de confiance.",
-      "Cette histoire montre aussi une qualité recherchée en sécurité : pouvoir remplacer vite un algorithme quand un doute apparaît."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Chiffrement",
-     "transformation d’un message pour que seul son destinataire puisse le lire."
-    ],
-    [
-     "Certificat",
-     "fichier qui atteste l’identité d’un site."
-    ],
-    [
-     "Autorité de certification",
-     "organisme qui signe les certificats."
-    ],
-    [
-     "Post-quantique",
-     "conçu pour résister aussi aux attaques d’un ordinateur quantique."
-    ]
-   ],
-   "note": "Je n’ai pas lu l’annonce originale de Google : ses détails viennent de Help Net Security, BleepingComputer et The Register. Les conseils aux particuliers, la description des courbes elliptiques et l’explication de https sont généraux et de moi. La taille des signatures post-quantiques, citée pour expliquer le nouveau format, relève aussi de mes connaissances générales. Selon Reuters, le Financial Times attribue les découvertes à OpenAI et Anthropic ; je n’ai pas lu cet article et la NSA ne nomme personne. Anthropic, qui développe Claude, l’IA qui rédige cette veille, a publié le 30 novembre des travaux de cryptanalyse et signé le 2 décembre un appel à accélérer la transition.",
-   "sources": [
-    {
-     "titre": "NSA, appel à passer au post-quantique (en anglais)",
-     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "date": "2 déc. 2026"
-    },
-    {
-     "titre": "Mozilla, accélérer la transition post-quantique (en anglais)",
-     "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
-     "date": "3 déc. 2026"
-    },
-    {
-     "titre": "Help Net Security, le changement dans Chrome (en anglais)",
-     "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
-     "date": "4 déc. 2026"
-    },
-    {
-     "titre": "The Register, Google et Mozilla (en anglais)",
-     "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-     "date": "4 déc. 2026"
-    },
-    {
-     "titre": "BleepingComputer, calendrier et déclaration commune (en anglais)",
-     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-     "date": "4 déc. 2026"
-    },
-    {
-     "titre": "VentureBeat, l’alerte et les avis d’experts (en anglais)",
-     "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
-     "date": "2 déc. 2026"
-    },
-    {
-     "titre": "The Star, dépêche Reuters (en anglais)",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
-     "date": "5 déc. 2026"
-    },
-    {
-     "titre": "NCSC britannique, déclaration (en anglais)",
-     "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-     "date": "2 déc. 2026"
-    }
-   ]
-  },
-  {
-   "id": "novembre",
-   "categorie": "climat",
-   "rubrique": "Climat",
-   "titre": "Novembre 2026, premier mois à 2 °C au-dessus de l’ère préindustrielle",
-   "une": [
-    "Selon des données préliminaires du service européen Copernicus, la planète a dépassé en novembre d’environ 2,05 °C la température d’avant l’industrialisation. Un seul mois ne suffit pas à enterrer l’accord de Paris, mais le signal est fort."
-   ],
-   "citation": {
-    "fr": "Il est choquant de franchir ce seuil, même pour un seul mois.",
-    "vo": "It is shocking to be crossing this threshold, if only for one month.",
-    "qui": "Kim Cobb, université Brown, citée par AP",
-    "contexte": "Elle réagit aux données de novembre."
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Ce qui a été mesuré",
-     "paragraphes": [
-      "Pour parler de réchauffement, on compare la température moyenne de la planète à celle de la période 1850-1900, avant l’essentiel des émissions industrielles. L’écart s’appelle une anomalie.",
-      "En novembre 2026, cet écart a atteint environ 2,05 °C, d’après les données quotidiennes de Copernicus publiées le 2 décembre. C’est la première fois qu’un mois entier dépasse 2 °C dans cette série.",
-      "Le précédent record, en décembre 2023, est battu d’environ 0,27 °C. Pour une moyenne mondiale mensuelle, c’est une marche très haute."
-     ]
-    },
-    {
-     "type": "courbe",
-     "titre": "L’écart mois par mois en 2026, en °C",
-     "unite": "°C au-dessus de 1850-1900, en 2026 (6 = juin, 11 = novembre)",
-     "points": [
-      [
-       6,
-       1.39
-      ],
-      [
-       7,
-       1.47
-      ],
-      [
-       8,
-       1.65
-      ],
-      [
-       9,
-       1.63
-      ],
-      [
-       10,
-       1.75
-      ],
-      [
-       11,
-       2.05
-      ]
-     ],
-     "legende": "Température mondiale comparée à la moyenne 1850-1900 du même mois. Copernicus : bulletins mensuels de juin à octobre, données quotidiennes préliminaires pour novembre."
-    },
-    {
-     "type": "texte",
-     "titre": "Le rôle d’El Niño",
-     "paragraphes": [
-      "Deux phénomènes s’additionnent. Le premier est le réchauffement de fond, causé par les gaz à effet de serre. Le second est El Niño, un réchauffement temporaire d’une partie du Pacifique tropical qui élève aussi la moyenne mondiale.",
-      "Samantha Burgess, climatologue de Copernicus, indique qu’un épisode ordinaire ajoute environ 0,2 °C et que celui-ci, exceptionnel, pourrait en ajouter le double.",
-      "L’Organisation météorologique mondiale juge presque certain qu’il dure au moins jusqu’en mars 2027. Copernicus a aussi relevé cet automne, dans des zones de l’Arctique, 12 à 16 °C de plus que la normale."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "L’accord de Paris est-il dépassé ?",
-     "paragraphes": [
-      "L’accord de Paris, signé en 2015, vise à rester nettement sous 2 °C et à poursuivre l’effort pour 1,5 °C. Ces seuils concernent le climat sur la durée, généralement évalué sur une vingtaine d’années.",
-      "Un mois à plus de 2 °C ne signifie donc pas que la limite est franchie. Zeke Hausfather, de l’institut Berkeley Earth, estime le réchauffement de fond actuel à environ 1,4 à 1,5 °C.",
-      "La différence ressemble à celle entre une journée de canicule et le climat d’une région."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Plus tôt que prévu",
-     "paragraphes": [
-      "Andrew Dessler, de l’université Texas A&M, a repris 45 modèles climatiques datant d’environ sept ans. La moitié d’entre eux plaçaient le premier mois à 2 °C avant 2034, l’autre après. Il est arrivé en 2026.",
-      "Cela ne prouve pas à lui seul que les modèles se trompent sur la tendance de long terme : un épisode naturel comme El Niño peut avancer la date d’un premier dépassement.",
-      "Des chercheurs interrogés se disent toutefois surpris par le moment, et débattent d’une possible accélération du réchauffement."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qu’il faut suivre",
-     "paragraphes": [
-      "Les chiffres de novembre restent préliminaires : le bulletin mensuel officiel de Copernicus peut les ajuster.",
-      "Pour l’année entière, le service estimait début novembre, avant ce record, que 2026 finirait entre 1,56 et 1,61 °C au-dessus de l’ère préindustrielle, avec une probabilité de plus de 99 % de dépasser 1,5 °C.",
-      "L’effet d’El Niño sur la température mondiale peut se prolonger, et le service météorologique britannique prévient que 2027 pourrait devenir l’année la plus chaude mesurée."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Anomalie",
-     "écart entre une mesure et une valeur de référence."
-    ],
-    [
-     "Ère préindustrielle",
-     "ici, la période de référence 1850-1900."
-    ],
-    [
-     "El Niño",
-     "réchauffement périodique du Pacifique tropical qui perturbe la météo mondiale."
-    ],
-    [
-     "Gaz à effet de serre",
-     "gaz, comme le CO2, qui retiennent la chaleur."
-    ]
-   ],
-   "note": "Novembre repose sur des données préliminaires, dont je n’ai pas lu la publication par Copernicus : le chiffre vient d’AP et d’autres médias. Les valeurs de juin à octobre viennent des bulletins mensuels, à la méthode de publication différente. Les réactions et les avertissements sont repris d’AP et de The Nation (Thaïlande). La comparaison avec la canicule et la remarque sur les modèles sont de moi.",
-   "sources": [
-    {
-     "titre": "AP, reprise par WVUE : le record de novembre (en anglais)",
-     "url": "https://www.fox8live.com/2026/12/02/november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-2030s/",
-     "date": "2 déc. 2026"
-    },
-    {
-     "titre": "The Nation Thailand, record et réactions (en anglais)",
-     "url": "https://www.nationthailand.com/sustaination/40074248",
-     "date": "4 déc. 2026"
-    },
-    {
-     "titre": "Copernicus, bulletin d’octobre (en anglais)",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-october-2026",
-     "date": "5 nov. 2026"
-    },
-    {
-     "titre": "Copernicus, bulletin de septembre (en anglais)",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-september-2026",
+     "titre": "Comité Nobel, le prix de médecine expliqué (en anglais, PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-medicineprize2026.pdf",
      "date": "oct. 2026"
     },
     {
-     "titre": "Copernicus, communiqué sur août (en anglais)",
-     "url": "https://climate.copernicus.eu/copernicus-august-was-worlds-joint-hottest-month-record-pushing-global-temperatures-back-above",
-     "date": "sept. 2026"
-    },
-    {
-     "titre": "Copernicus, bulletin de juillet (en anglais)",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-july-2026",
-     "date": "août 2026"
-    },
-    {
-     "titre": "Copernicus, bulletin de juin (en anglais)",
-     "url": "https://climate.copernicus.eu/surface-air-temperature-june-2026",
-     "date": "juil. 2026"
-    },
-    {
-     "titre": "Copernicus, prévision pour 2026 (en anglais)",
-     "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc",
-     "date": "5 nov. 2026"
-    },
-    {
-     "titre": "Nature World News, prévision de l’OMM sur El Niño (en anglais)",
-     "url": "https://www.natureworldnews.com/articles/74232/20261203/wmo-says-record-strength-el-nino-will-last-until-least-march-2027.htm",
-     "date": "3 déc. 2026"
+     "titre": "Fondation Nobel, programme de la semaine Nobel (en anglais)",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "consulté le 8 déc. 2026"
     }
    ]
   },
   {
-   "id": "bennu",
-   "categorie": "espace",
-   "rubrique": "Espace",
-   "titre": "Sur l’astéroïde Bennu, une liaison chimique clé du vivant, née sans vie",
+   "id": "chiralite",
+   "categorie": "concept",
+   "rubrique": "Le concept",
+   "titre": "La chiralité, ou pourquoi une molécule a une main droite",
    "une": [
-    "Une étude parue le 2 décembre dans Nature signale, dans la poussière rapportée de Bennu, des molécules qui unissent phosphore et carbone par l’intermédiaire de l’oxygène, comme dans l’ADN. Elles ne sont pas un signe de vie."
+    "Certaines molécules existent en deux versions, images l’une de l’autre dans un miroir. Le Nobel de chimie 2026, dont les conférences ont lieu ce 8 décembre, récompense une façon de faire gagner l’une des deux."
    ],
-   "photo": {
-    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/b/bennu_dec10.jpg?w=1024&h=968&fit=clip",
-    "page": "https://science.nasa.gov/resource/bennu-mosaic/",
-    "credit": "NASA/Goddard/University of Arizona",
-    "legende": "Bennu, mosaïque de 12 images prises par la sonde OSIRIS-REx en décembre 2018 à environ 24 km.",
-    "alt": "Astéroïde Bennu, gris et couvert de rochers, sur fond noir"
-   },
    "pages": [
     {
      "type": "texte",
-     "titre": "Un échantillon venu de loin",
+     "titre": "Vos deux mains",
      "paragraphes": [
-      "Bennu est un petit astéroïde, un reste des matériaux anciens du Système solaire. La sonde OSIRIS-REx de la NASA, partie en septembre 2016, y a prélevé de la poussière et des cailloux.",
-      "La capsule est revenue sur Terre le 24 septembre 2023 avec 121,6 grammes de matière. Contrairement à une météorite ramassée au sol, cet échantillon a été protégé de la pluie, des microbes et de l’air.",
-      "C’est essentiel quand on cherche des molécules en traces infimes : il faut pouvoir écarter une contamination terrestre."
+      "Votre main gauche est le reflet de la droite. Pourtant, on ne peut pas les superposer, et un gant droit va mal à gauche. Un objet de ce genre est dit chiral, d’un mot grec qui veut dire main.",
+      "Beaucoup de molécules sont chirales. Leurs deux formes, appelées énantiomères, contiennent les mêmes atomes reliés de la même façon, mais arrangés en miroir.",
+      "Le vivant a choisi son camp. Les protéines n’utilisent qu’une des deux formes des acides aminés, et les sucres de l’ADN n’en ont qu’une aussi. Notre corps, fait de molécules « d’une seule main », peut donc réagir différemment aux deux versions d’un produit."
      ]
     },
     {
      "type": "texte",
-     "titre": "La liaison recherchée",
+     "titre": "Pourquoi c’est important",
      "paragraphes": [
-      "Le phosphore est indispensable au vivant. Dans l’ADN, il relie les maillons de la longue chaîne. Dans l’ATP, la molécule qui transporte l’énergie dans nos cellules, il joue aussi un rôle central.",
-      "Dans les deux cas, on trouve une liaison appelée phosphoester : un atome de phosphore accroché à du carbone par un atome d’oxygène.",
-      "La former dans l’eau, sans les outils d’une cellule, est difficile. D’où la question : la nature savait-elle le faire avant l’apparition de la vie ? Selon les auteurs, aucun exemple naturel formé sans vie n’était connu."
+      "Un médicament peut avoir une forme utile et une forme qui provoque des effets indésirables. L’exemple le plus grave est la thalidomide : au début des années 1960, ce sédatif a causé des malformations chez des milliers d’enfants, et les chercheurs ont relié le mal à la forme miroir de la substance.",
+      "La question dépasse la pharmacie : parfums, arômes, produits agricoles et certains matériaux dépendent aussi de la bonne forme.",
+      "Or une réaction ordinaire qui fabrique une molécule chirale produit autant de l’une que de l’autre. Pour pencher d’un côté, les chimistes ajoutent un catalyseur chiral, un auxiliaire qui accélère la réaction sans être consommé et qui favorise une forme."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Ce que contient la poussière",
+     "titre": "La surprise de Kagan, en un exemple",
      "lignes": [
       {
-       "nom": "Grain tacheté",
-       "role": "phosphate de méthyle",
+       "nom": "56 %",
+       "role": "paires droite + droite : elles produisent la forme droite",
+       "etat": "actives"
+      },
+      {
+       "nom": "6 %",
+       "role": "paires gauche + gauche : elles produisent la forme gauche",
+       "etat": "actives"
+      },
+      {
+       "nom": "38 %",
+       "role": "paires mixtes : elles agissent à peine",
+       "etat": "en retrait"
+      },
+      {
+       "nom": "90 / 10",
+       "role": "produit obtenu, droite contre gauche",
        "marque": true,
-       "etat": "219 pmol/g"
-      },
-      {
-       "nom": "Grain tacheté",
-       "role": "phosphate d’éthyle",
-       "marque": true,
-       "etat": "130 pmol/g"
-      },
-      {
-       "nom": "Mélange",
-       "role": "phosphate de méthyle",
-       "marque": false,
-       "etat": "128 pmol/g"
-      },
-      {
-       "nom": "Mélange",
-       "role": "phosphate d’éthyle",
-       "marque": false,
-       "etat": "33,9 pmol/g"
+       "etat": "résultat"
       }
      ],
-     "legende": "Hirakawa et collègues, Nature, 2026, valeurs relevées par SciQuest. Premier extrait à l’eau. pmol/g : millièmes de milliardième de mole par gramme."
+     "legende": "Exemple du comité Nobel : un catalyseur fait de 75 % de molécules droites et 25 % de gauches, réunies par paires autour d’un métal. Valeurs arrondies."
     },
     {
      "type": "texte",
-     "titre": "Des traces, mais mesurables",
+     "titre": "Plus pur que le départ",
      "paragraphes": [
-      "Deux molécules ont été identifiées, les plus simples de leur famille. L’équipe, menée par Yuta Hirakawa, de l’agence japonaise des sciences marines et terrestres, a analysé deux portions d’environ 20 milligrammes chacune.",
-      "La première est un mélange de grains, la seconde un fragment tacheté riche en phosphate, qui en contient davantage.",
-      "Les chercheurs ont comparé leurs signaux à des produits de référence et à des essais à blanc, c’est-à-dire sans échantillon, pour repérer une pollution du laboratoire. La même recherche sur la météorite d’Orgueil n’a rien trouvé."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Une saumure qui sèche",
-     "paragraphes": [
-      "Comment ces liaisons seraient-elles nées ? L’hypothèse des auteurs : sur le corps plus grand dont Bennu provient, des eaux salées chargées en phosphate et en matière organique se seraient évaporées.",
-      "En retirant l’eau, on favorise l’assemblage. En laboratoire, du phosphate chauffé avec du méthanol à 80 °C pendant 24 heures a bien donné du phosphate de méthyle.",
-      "Cette expérience montre qu’un chemin est possible. Elle ne prouve pas qu’il a été suivi dans l’espace, et aucun alcool de ce type n’a encore été détecté dans les échantillons."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce que cela change",
-     "paragraphes": [
-      "Des analyses précédentes avaient trouvé dans Bennu du phosphate en 2024, des acides aminés et des bases de l’ADN et de l’ARN en 2025, puis des sucres fin 2025. La nouvelle étude montre que la liaison phosphoester, où un oxygène relie le phosphore au carbone, peut aussi apparaître sans vie.",
-      "On reste loin d’un brin d’ADN : ces molécules n’ont ni sucre ni base attachés. Et seules deux petites portions ont été mesurées, avec des valeurs uniques, sans marge d’erreur.",
-      "L’intérêt est de mieux savoir quels ingrédients la jeune Terre aurait pu recevoir."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Phosphoester",
-     "liaison unissant un phosphore à un carbone par un oxygène."
-    ],
-    [
-     "Abiotique",
-     "produit sans intervention d’êtres vivants."
-    ],
-    [
-     "Saumure",
-     "eau très chargée en sels."
-    ],
-    [
-     "Mole",
-     "unité de comptage des molécules, environ 600 000 milliards de milliards."
-    ]
-   ],
-   "note": "Je n’ai pas pu ouvrir l’article de Nature : j’ai lu un court extrait de son résumé et le compte rendu détaillé de SciQuest, qui n’a pas été relu par un expert indépendant. Les rappels sur l’ADN et l’ATP et la remarque sur la Terre primitive sont des explications générales. Le résumé annonce environ 30 à 200 pmol/g, alors que SciQuest relève une valeur de 219.",
-   "sources": [
-    {
-     "titre": "Astrobiology, extrait du résumé de l’étude (en anglais)",
-     "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/",
-     "date": "3 déc. 2026"
-    },
-    {
-     "titre": "SciQuest, détail des mesures et des limites (en anglais)",
-     "url": "https://sciquest.org/bennu-samples-phosphoesters-abiotic-phosphorylation/",
-     "date": "3 déc. 2026"
-    },
-    {
-     "titre": "NASA, la mosaïque de Bennu (en anglais)",
-     "url": "https://science.nasa.gov/resource/bennu-mosaic/",
-     "date": "10 déc. 2018"
-    }
-   ]
-  },
-  {
-   "id": "neige",
-   "categorie": "biologie",
-   "rubrique": "Biologie",
-   "titre": "La mouche des neiges, qui marche par grand froid et se réchauffe un peu",
-   "une": [
-    "La plupart des insectes ne résistent pas au gel. La mouche des neiges, sans ailes, reste active jusqu’à -6 °C. Une étude parue en mars, sur laquelle Quanta Magazine revient le 4 décembre, éclaire ses ruses."
-   ],
-   "citation": {
-    "fr": "Au début, j’ai cru que nous avions séquencé une espèce extraterrestre.",
-    "vo": "Initially, I thought we must have sequenced some alien species.",
-    "qui": "Marco Gallio, université Northwestern",
-    "contexte": "Beaucoup de gènes de la mouche ne ressemblaient à rien dans les bases de données."
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Un insecte sur la neige",
-     "paragraphes": [
-      "Un insecte prend à peu près la température de son environnement. Quand il gèle, des cristaux de glace peuvent se former dans son corps et abîmer ses cellules.",
-      "La mouche des neiges, du genre Chionea, se promène pourtant en hiver sur la neige. Elle n’a pas d’ailes. Des observations et des expériences montrent qu’elle préfère les températures négatives.",
-      "Elle finit par geler vers -8 °C. Des travaux de 2023 ont montré que, lorsqu’une patte commence à geler, elle peut s’en séparer pour empêcher la glace de gagner le corps."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Lire son génome",
-     "paragraphes": [
-      "Pour comprendre, des équipes menées par Marco Gallio, à Northwestern, et Marcus Stensmyr, à l’université de Lund en Suède, ont séquencé pour la première fois le génome d’une de ces mouches.",
-      "Le génome est l’ensemble des instructions héréditaires. Ils l’ont comparé à celui d’insectes proches mais moins adaptés au froid, et ont regardé quels gènes la mouche utilise réellement.",
-      "L’étude est parue le 24 mars 2026 dans la revue Current Biology."
+      "On supposait que le résultat suivait le catalyseur en ligne droite : un mélange à 75 contre 25 devait au mieux transmettre ce même déséquilibre.",
+      "Le Français Henri Kagan, né en 1930 et professeur émérite à l’université Paris-Sud, a montré en 1986 que non. Les molécules gauches, minoritaires, finissent surtout en paires mixtes, presque inactives. Elles sont en quelque sorte mises sur la touche.",
+      "Il reste alors les paires pures, parmi lesquelles les droites dominent largement. Le produit sort à environ 90 contre 10, plus déséquilibré que le catalyseur. Ces « effets non linéaires » aident aujourd’hui les chimistes à obtenir des produits plus purs."
      ]
     },
     {
      "type": "etapes",
-     "titre": "Trois parades",
+     "titre": "La réaction qui se copie",
      "etapes": [
       {
        "picto": "goutte",
-       "titre": "Des antigels",
-       "texte": "Des protéines se fixent aux cristaux de glace et freinent leur croissance. Certaines ressemblent, par leur structure, à celles de poissons des mers froides."
+       "titre": "L’idée",
+       "texte": "Le Japonais Kenso Soai cherche une réaction dont le produit sert de catalyseur à sa propre fabrication. C’est l’autocatalyse : plus une forme est présente, plus elle se multiplie."
       },
       {
-       "picto": "soleil",
-       "titre": "Un peu de chaleur",
-       "texte": "En refroidissant sous zéro, la mouche reste environ deux degrés au-dessus d’insectes témoins. On n’a pas vu de frissons."
+       "picto": "loupe",
+       "titre": "En 1995",
+       "texte": "Partant d’un léger excédent de 2 % d’une forme, il arrive à 87 %. L’excédent mesure l’avance d’une forme sur l’autre."
       },
       {
-       "picto": "puce",
-       "titre": "Moins de douleur du froid",
-       "texte": "Un capteur d’irritation y est environ 30 fois moins sensible que chez les moustiques et les mouches du vinaigre."
+       "picto": "fusee",
+       "titre": "En 2003",
+       "texte": "D’un excédent infime de 0,00005 %, il atteint 57 %, puis 99 %, puis plus de 99,5 % en relançant la réaction à chaque fois."
       }
      ]
     },
     {
      "type": "texte",
-     "titre": "La preuve par une autre mouche",
+     "titre": "Un indice sur les origines ?",
      "paragraphes": [
-      "Comment savoir si une protéine protège vraiment ? Les chercheurs ont introduit le gène d’un des antigels de la mouche des neiges dans la mouche du vinaigre, un animal de laboratoire courant.",
-      "Les mouches ainsi modifiées ont survécu bien plus souvent au gel, en laboratoire, que les mouches ordinaires.",
-      "Pour la chaleur, la preuve est moins complète. Des gènes rappellent ceux de la graisse brune, qui réchauffe les mammifères hibernants. L’équipe pense à une production de chaleur dans les cellules, dont le mécanisme reste à établir."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "D’autres façons de tenir",
-     "lignes": [
-      {
-       "nom": "Agrile du frêne",
-       "role": "larve : fabrique du glycérol, un antigel",
-       "marque": true,
-       "etat": "-52 °C"
-      },
-      {
-       "nom": "Cucujide roux",
-       "role": "larve en Alaska : son eau devient comme du verre",
-       "marque": true,
-       "etat": "-100 °C"
-      },
-      {
-       "nom": "Moucheron antarctique",
-       "role": "se déshydrate pour passer l’hiver",
-       "marque": false,
-       "etat": "-70 % d’eau"
-      },
-      {
-       "nom": "Mouche des neiges",
-       "role": "reste active ; gèle vers -8 °C",
-       "marque": false,
-       "etat": "-6 °C"
-      }
-     ],
-     "legende": "Exemples rapportés par Quanta Magazine et l’université Northwestern. Les températures ne mesurent pas toutes la même chose : survie ou activité."
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qui reste à montrer",
-     "paragraphes": [
-      "Des chercheurs extérieurs, interrogés par Quanta, jugent ces idées prometteuses mais encore à l’état d’hypothèses sur certains points. Ils demandent des confirmations biochimiques, notamment pour les mitochondries qui produiraient la chaleur.",
-      "Les mitochondries sont les petites usines à énergie des cellules. L’une des spécialistes souhaite aussi que l’on mesure directement à quelle température gèle le liquide qui circule dans l’insecte.",
-      "L’intérêt dépasse la curiosité : comprendre comment un petit animal protège ses tissus montre combien le vivant a trouvé de solutions différentes au même problème."
+      "Comment la chimie de la jeune Terre, qui devait produire les deux formes, a-t-elle abouti à un vivant d’une seule main ? En 1953, le physicien Charles Frank avait décrit les conditions d’un tel emballement. La réaction de Soai montre qu’il est possible en laboratoire.",
+      "Elle ne résout pas l’énigme : c’est une réaction artificielle, différente de la chimie du vivant. Des chercheurs tentent maintenant d’appliquer son principe aux acides aminés et aux sucres."
      ]
     }
    ],
    "mots": [
     [
-     "Génome",
-     "ensemble des informations héréditaires d’un organisme."
+     "Chiral",
+     "qui n’est pas superposable à son image dans un miroir."
     ],
     [
-     "Protéine antigel",
-     "protéine qui freine la croissance des cristaux de glace."
+     "Énantiomères",
+     "les deux formes miroir d’une molécule."
     ],
     [
-     "Mouche du vinaigre",
-     "la drosophile, insecte très étudié en génétique."
+     "Catalyseur",
+     "substance qui accélère une réaction sans être consommée."
     ],
     [
-     "Mitochondrie",
-     "structure de la cellule qui libère l’énergie des aliments."
+     "Autocatalyse",
+     "réaction dont le produit accélère sa propre formation."
     ]
    ],
-   "note": "L’étude date de mars 2026 : ce n’est pas une nouveauté de la semaine. Je n’ai pas pu ouvrir l’article de Current Biology ; j’ai lu la présentation de l’université Northwestern et l’article de Quanta. Quanta donne un capteur près de 35 fois moins sensible, Northwestern 30 fois. Un article de 2023 de l’équipe Tuthill donne un gel moyen vers -6,6 °C, contre -8 °C chez Quanta. L’explication générale sur le gel chez les insectes est de moi.",
+   "note": "J’ai lu le document grand public du comité Nobel et son programme, pas les articles originaux de Kagan et Soai. L’origine grecque du mot, l’image du gant et l’idée de la Terre primitive produisant les deux formes sont des explications générales. L’histoire de la thalidomide est plus complexe que ce résumé : les deux formes peuvent se transformer l’une en l’autre dans l’organisme, un point tiré de mes connaissances générales.",
    "sources": [
     {
-     "titre": "Quanta Magazine, les insectes face au gel (en anglais)",
-     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-     "date": "4 déc. 2026"
+     "titre": "Comité Nobel, le prix de chimie expliqué (en anglais, PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-chemistryprize2026.pdf",
+     "date": "oct. 2026"
     },
     {
-     "titre": "Université Northwestern, présentation de l’étude (en anglais)",
-     "url": "https://news.northwestern.edu/stories/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing",
-     "date": "24 mars 2026"
-    },
-    {
-     "titre": "Article de 2023 sur le gel des mouches des neiges, équipe Tuthill (en anglais)",
-     "url": "https://faculty.washington.edu/tuthill/docs/snowflies.pdf",
-     "date": "2023"
+     "titre": "Fondation Nobel, programme de la semaine Nobel (en anglais)",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "consulté le 8 déc. 2026"
     }
    ]
   },
   {
-   "id": "plan",
+   "id": "exemples",
    "categorie": "pratique",
    "rubrique": "À essayer",
-   "titre": "Claude Code : demander un plan avant toute modification",
+   "titre": "Montrer des exemples plutôt que décrire",
    "une": [
-    "Le mode plan fait d’abord explorer un projet et proposer une marche à suivre. Les fichiers ne sont modifiés qu’après votre accord."
+    "Quand une consigne du type « fais court et clair » donne des résultats inégaux, montrez à l’IA deux ou trois réponses modèles. Elle en reprend la forme."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "À quoi ça sert",
      "paragraphes": [
-      "Claude Code est un outil d’Anthropic qui travaille directement dans les fichiers d’un projet. Sur une demande un peu large, il peut partir dans une direction que vous n’aviez pas en tête.",
-      "Exemple : vous voulez ajouter un bouton d’export à une petite application. En mode plan, Claude lit les fichiers concernés puis écrit ce qu’il compte faire. Vous corrigez l’idée avant que le code change.",
-      "Pendant une session, la touche Maj+Tab fait défiler les modes jusqu’à « plan mode on »."
+      "Vous devez rédiger vingt titres de photos, résumer des avis de clients ou classer des messages, toujours de la même manière. Décrire le format avec des adjectifs laisse beaucoup de liberté à l’assistant.",
+      "Quelques exemples fixent la longueur, le ton, la structure et ce qu’il faut laisser de côté. Les spécialistes parlent de demande « few-shot », à quelques exemples. La documentation de Google pour son modèle Gemini recommande d’en inclure, et précise qu’avec des exemples assez clairs on peut parfois se passer d’explications.",
+      "Le même principe fonctionne avec d’autres assistants conversationnels."
      ]
     },
     {
      "type": "exemple",
      "titre": "À recopier",
-     "code": "/plan Ajoute un export CSV à la liste des contacts. Indique les fichiers à modifier, les étapes, les risques et comment vérifier le résultat. Pose-moi une question si un point est ambigu.",
-     "texte": "Tapez cette demande dans Claude Code, en remplaçant l’export par votre besoin. Le préfixe /plan met cette demande en mode plan. On peut aussi démarrer ainsi toute la session : claude --permission-mode plan."
+     "code": "Classe chaque message comme dans les exemples.\nMessage : Colis non reçu.\nSujet : livraison | Urgence : haute\nMessage : Existe-t-il en bleu ?\nSujet : produit | Urgence : basse\nMessage : Débité deux fois.\nSujet : paiement | Urgence : haute\nMessage : [votre message]",
+     "texte": "Remplacez les crochets. Les exemples montrent les sujets, l’urgence et la mise en forme."
     },
     {
      "type": "texte",
-     "titre": "Approuver, et les limites",
+     "titre": "Les limites",
      "paragraphes": [
-      "Quand le plan est prêt, vous l’approuvez ou continuez à le travailler. « Yes, manually approve edits » permet de relire ensuite chaque modification, « No, keep planning » de demander des changements.",
-      "Les fichiers sources restent bloqués jusqu’à l’accord, sauf dans un terminal où le contournement des autorisations est activable. Des commandes d’exploration peuvent s’exécuter, parfois sans vous demander. Testez toujours le résultat.",
-      "Il faut Claude Code et un accès, par exemple un abonnement Pro, Max, Team ou Enterprise."
+      "Variez les exemples : s’ils parlent tous de livraison, l’assistant risque de tout ranger là. Selon Google, trop d’exemples peuvent aussi le pousser à les imiter de trop près.",
+      "Gardez la même présentation partout. Un format régulier ne garantit pas une réponse juste : vérifiez un échantillon.",
+      "Un assistant gratuit suffit. N’y collez pas de données de clients s’il n’est pas prévu pour elles."
      ]
     }
    ],
    "mots": [
     [
-     "Mode plan",
-     "réglage où l’outil étudie et propose avant de modifier."
+     "Few-shot",
+     "demande accompagnée de quelques exemples du résultat attendu."
     ],
     [
-     "CSV",
-     "fichier texte en colonnes, lisible par un tableur."
+     "Zero-shot",
+     "demande sans exemple."
     ]
    ],
-   "note": "Fiche sur un produit d’Anthropic, qui développe Claude, l’IA qui rédige cette veille. D’autres assistants de programmation proposent des approches comparables, que je n’ai pas vérifiées ici. Fonctions et commandes vérifiées dans la documentation officielle le 6 décembre 2026 ; l’exemple d’export est de moi et je ne l’ai pas exécuté.",
+   "note": "La documentation citée s’adresse aux développeurs qui utilisent Gemini ; son application à d’autres assistants est mon appréciation. Consultée le 8 décembre 2026, elle affiche une mise à jour du 13 octobre. L’exemple de classement est de moi et je ne l’ai pas testé sur plusieurs outils.",
    "sources": [
     {
-     "titre": "Claude Code, choisir un mode d’autorisation (en anglais)",
-     "url": "https://code.claude.com/docs/en/permission-modes",
-     "date": "consulté le 6 déc. 2026"
-    },
-    {
-     "titre": "Centre d’aide Claude, Claude Code avec Pro ou Max (en anglais)",
-     "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan",
-     "date": "consulté le 6 déc. 2026"
-    },
-    {
-     "titre": "Centre d’aide Claude, Claude Code avec Team ou Enterprise (en anglais)",
-     "url": "https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan",
-     "date": "consulté le 6 déc. 2026"
+     "titre": "Google, stratégies de rédaction des demandes pour Gemini (en anglais)",
+     "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+     "date": "mis à jour le 13 oct. 2026"
     }
    ]
   }

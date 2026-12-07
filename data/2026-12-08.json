@@ -1,0 +1,692 @@
+{
+ "date": "2026-12-08",
+ "titre": "Mardi 8 décembre",
+ "chapo": "Des puzzles que les IA réussissent enfin, des usines de batteries à l’arrêt, les premières images de Roman et deux prix Nobel.",
+ "articles": [
+  {
+   "id": "arc",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Un test conçu pour résister aux IA vient d’être franchi",
+   "une": [
+    "Le 4 décembre, le concours ARC Prize a remis son grand prix sur les puzzles ARC-AGI-2. Un second test, fait de petits jeux sans règles annoncées, garde encore le sien."
+   ],
+   "citation": {
+    "fr": "Aucune version d’ARC n’est à elle seule un test définitif de l’AGI.",
+    "vo": "No single version of ARC is a definitive test of AGI.",
+    "qui": "Mike Knoop, ARC Prize",
+    "contexte": "Il commente les résultats du concours 2026."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Deviner la règle",
+     "paragraphes": [
+      "Comment mesurer si une machine sait raisonner, et pas seulement réciter ? Le chercheur François Chollet a proposé en 2019 un test appelé ARC-AGI. AGI désigne une intelligence artificielle « générale », capable d’apprendre des tâches très variées comme un humain.",
+      "Chaque problème montre quelques paires de petites grilles colorées : une grille de départ, puis la grille transformée. Il faut deviner la règle cachée et l’appliquer à une nouvelle grille.",
+      "Les problèmes n’exigent ni langue ni culture spécialisée, seulement des notions comme compter, reconnaître un objet ou une symétrie. Chacun est différent, pour qu’on ne puisse pas apprendre les réponses par cœur."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "D’où l’on partait",
+     "paragraphes": [
+      "La deuxième version, ARC-AGI-2, est sortie en mars 2025. Elle devait être facile pour des personnes et difficile pour les machines.",
+      "Au lancement, selon les organisateurs, un panel humain réussissait en moyenne 60 % des problèmes, et chaque problème avait été résolu par au moins deux personnes. Les meilleurs systèmes d’IA testés restaient à quelques pour cent.",
+      "Le grand prix récompensait la première équipe qui atteindrait 85 % dans le concours, organisé sur la plateforme Kaggle. La contrainte compte : une puissance de calcul limitée et aucun accès à internet. Il ne suffit donc pas de dépenser sans compter, ni d’appeler un gros modèle à distance."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "En tête sur ARC-AGI-2",
+     "lignes": [
+      {
+       "nom": "91,25 %",
+       "role": "Yi-Chia Chen, Fields Model",
+       "marque": true,
+       "etat": "1er"
+      },
+      {
+       "nom": "90,00 %",
+       "role": "Tufa Labs",
+       "marque": true,
+       "etat": "2e"
+      },
+      {
+       "nom": "87,22 %",
+       "role": "I have an overfitting problem",
+       "marque": true,
+       "etat": "3e"
+      },
+      {
+       "nom": "85,56 %",
+       "role": "okiek",
+       "marque": true,
+       "etat": "4e"
+      },
+      {
+       "nom": "83,19 à 83,61 %",
+       "role": "quatre autres équipes",
+       "etat": "5e à 8e"
+      }
+     ],
+     "legende": "Problèmes gardés secrets, concours 2026, ARC Prize, 4 décembre. En évidence : plus de 85 %."
+    },
+    {
+     "type": "texte",
+     "titre": "Écrire du code pour réfléchir",
+     "paragraphes": [
+      "L’équipe de Yi-Chia Chen remporte le grand prix de 275 000 dollars. Les quatre équipes au-dessus de 85 % se partagent aussi un bonus de 150 000 dollars.",
+      "Sa méthode : deux agents, c’est-à-dire des programmes d’IA qui enchaînent des actions, écrivent et testent des solutions, et un troisième compare les réponses. L’idée est de traduire la règle supposée en un petit programme, puis de vérifier qu’il reproduit bien les exemples. Une erreur se voit alors tout de suite.",
+      "Selon ARC Prize, les modèles ont beaucoup progressé pour écrire et vérifier du code. Les solutions gagnantes sont toutes publiées en source ouverte."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le test qui résiste encore",
+     "paragraphes": [
+      "ARC-AGI-3 va plus loin : ce sont des jeux interactifs sans mode d’emploi ni but annoncé. L’IA doit essayer des actions, observer ce qui change et planifier. Le score mesure son efficacité par rapport à des humains.",
+      "Tufa Labs arrive en tête avec 72,56 %, devant l’équipe de Chen à 71,16 %. Le grand prix de 700 000 dollars n’est pas attribué. Au total, ARC Prize compte 4 923 équipes inscrites sur ce test et 3 543 sur ARC-AGI-2.",
+      "Le logiciel autour du modèle compte aussi. Selon ARC Prize, GPT-6.2 Astra, d’OpenAI, passe de 56 % à 100 % sur ARC-AGI-3 avec un module qui conserve son raisonnement d’un coup à l’autre, hors concours. Une quatrième version du test est visée pour début 2027."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "AGI",
+     "intelligence artificielle générale, une notion sans définition unanime."
+    ],
+    [
+     "Banc d’essai",
+     "série d’épreuves identiques pour comparer des systèmes."
+    ],
+    [
+     "Agent",
+     "programme d’IA qui enchaîne des actions pour atteindre un but."
+    ],
+    [
+     "Source ouverte",
+     "code publié que chacun peut lire et réutiliser."
+    ]
+   ],
+   "note": "Les chiffres du concours viennent d’ARC Prize, organisateur du test, et je ne les ai pas vérifiés autrement. Les scores de lancement de 2025 portent sur d’autres séries de problèmes et d’autres conditions : ils ne se comparent pas directement à ceux du tableau. L’explication de l’intérêt d’écrire un programme est de moi. La veille est rédigée par Claude, développé par Anthropic, concurrent d’OpenAI, et les modèles d’Anthropic sont eux aussi évalués sur ces tests.",
+   "sources": [
+    {
+     "titre": "ARC Prize, résultats et analyse 2026 (en anglais)",
+     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "ARC Prize, lancement d’ARC-AGI-2 (en anglais)",
+     "url": "https://arcprize.org/arc-agi-2",
+     "date": "24 mars 2025"
+    },
+    {
+     "titre": "Chollet et collègues, présentation d’ARC-AGI-2 (en anglais)",
+     "url": "https://arxiv.org/html/2505.11831v1",
+     "date": "mai 2025"
+    }
+   ]
+  },
+  {
+   "id": "usines",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Une cyberattaque arrête les usines de batteries de LG",
+   "une": [
+    "LG Energy Solution, grand fabricant sud-coréen de batteries, a coupé ses systèmes dans le monde après une attaque détectée le 6 décembre. La production reprend site par site."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Quinze usines, une même coupure",
+     "paragraphes": [
+      "LG Energy Solution fabrique des batteries, notamment pour les voitures électriques. Parmi ses clients figurent Tesla, Hyundai et General Motors. Une batterie est un composant central d’un véhicule électrique : un fournisseur à l’arrêt peut, si la panne dure, gêner ses clients.",
+      "Au petit matin du 6 décembre, heure de Corée, l’entreprise détecte une attaque venue de l’extérieur. Elle coupe ses réseaux et suspend la production de ses sites, en Corée du Sud, en Amérique du Nord, en Chine, en Pologne et en Indonésie.",
+      "La coupure est volontaire : l’objectif est d’empêcher l’attaque de se propager. L’entreprise a prévenu les autorités et dit mobiliser ses équipes 24 heures sur 24."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi arrêter les machines",
+     "paragraphes": [
+      "Une usine moderne dépend de son informatique. Des logiciels disent quoi produire, règlent les machines, suivent chaque lot et contrôlent la qualité. Quand le réseau est suspect, continuer fait courir deux risques : étendre l’infection et fabriquer sans pouvoir vérifier ce que l’on fait.",
+      "La presse coréenne soupçonne un rançongiciel. Ce type de logiciel malveillant chiffre les fichiers, c’est-à-dire les rend illisibles, puis les attaquants réclament de l’argent. Souvent, ils copient aussi des données et menacent de les publier.",
+      "Au 7 décembre, aucun groupe de rançongiciel n’avait revendiqué l’attaque, selon BleepingComputer. La nature exacte de l’intrusion reste donc à confirmer. Une enquête peut prendre des semaines."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "La reprise au 7 décembre à 15 h",
+     "lignes": [
+      {
+       "nom": "États-Unis",
+       "role": "7 sites, du Michigan à l’Arizona",
+       "marque": true,
+       "etat": "relancés"
+      },
+      {
+       "nom": "Ailleurs",
+       "role": "Ohio, Canada, Pologne, Indonésie",
+       "etat": "en attente"
+      },
+      {
+       "nom": "Chine, Corée",
+       "role": "3 sites chinois et 1 coréen",
+       "etat": "en attente"
+      }
+     ],
+     "legende": "Liste de la chaîne coréenne SBS. À 22 h, 10 sites sur 15 tournaient (BleepingComputer), dont la Pologne et deux à Nankin (Seoul Economic Daily)."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que l’on ignore",
+     "paragraphes": [
+      "On ne sait pas qui a attaqué, par où les intrus sont entrés ni ce qu’ils ont atteint. L’entreprise juge une fuite de données peu probable, et son enquête continue. Elle n’avait pas encore chiffré le coût de l’arrêt.",
+      "Dans sa déclaration boursière, elle indique que l’activité touchée représente près d’un tiers de son chiffre d’affaires. Selon BleepingComputer, ce pourcentage de 32,4 % ne couvre que les usines coréennes.",
+      "Autre point à éclaircir : LG CNS, le prestataire informatique du groupe, a signalé une intrusion présumée dans des services en ligne utilisés par des sociétés de LG. Le lien entre les deux affaires n’était pas établi."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Ce qu’une entreprise doit faire",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "Isoler",
+       "texte": "Séparer vite les machines touchées. Cloisonner à l’avance bureaux et ateliers limite la propagation."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Vérifier",
+       "texte": "Chercher ce que l’attaquant a laissé, site par site, d’où une reprise par étapes."
+      },
+      {
+       "picto": "pile",
+       "titre": "Restaurer",
+       "texte": "Repartir de sauvegardes hors ligne, testées avant la crise."
+      }
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cyberattaque",
+     "tentative d’intrusion ou de sabotage contre un système informatique."
+    ],
+    [
+     "Rançongiciel",
+     "logiciel qui bloque des fichiers contre une demande de paiement."
+    ],
+    [
+     "Coentreprise",
+     "société détenue en commun par deux entreprises."
+    ],
+    [
+     "Sauvegarde hors ligne",
+     "copie des données débranchée du réseau."
+    ]
+   ],
+   "note": "La situation évoluait au moment de la rédaction et d’autres sites ont pu redémarrer. Je n’ai pas lu les communiqués de LG : les faits viennent de médias, parfois traduits automatiquement du coréen. La piste du rançongiciel vient de la presse coréenne ; je n’ai pas lu de confirmation officielle. L’explication sur les usines et les rançongiciels, ainsi que les trois gestes de la dernière page, sont des connaissances générales : on ne sait pas ce que LG avait mis en place.",
+   "sources": [
+    {
+     "titre": "BleepingComputer, l’attaque et la reprise (en anglais)",
+     "url": "https://bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "SBS, les sites relancés et en attente (en anglais)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881461",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Al Jazeera, ce que l’on sait (en anglais)",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Euronews avec l’AFP, déclaration boursière (en anglais)",
+     "url": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, la piste du rançongiciel (en anglais)",
+     "url": "https://en.sedaily.com/economy/2026/12/07/lg-energy-solution-halts-all-15-plants-after-cyberattack",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, les sites relancés à 22 h (en anglais)",
+     "url": "https://en.sedaily.com/economy/2026/12/08/hack-halts-15-plants-can-lg-energy-solution-keep-winning",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "MoneyToday, un rançongiciel soupçonné (en anglais)",
+     "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631",
+     "date": "7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "romanimages",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Roman livre ses premières images, immenses et détaillées",
+   "une": [
+    "La NASA a dévoilé le 7 décembre les premières vues de son télescope Roman. Sa force : photographier d’un coup de très grandes portions du ciel avec la finesse de Hubble."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
+    "page": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "credit": "NASA, STScI, Caltech/IPAC",
+    "legende": "La nébuleuse d’Orion vue par Roman : huit champs assemblés. Image traitée à partir des données du télescope.",
+    "alt": "Nuages de gaz et de poussière parsemés d’étoiles dans la nébuleuse d’Orion"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un grand angle dans l’espace",
+     "paragraphes": [
+      "Le télescope Nancy Grace Roman a décollé le 30 août sur une fusée Falcon Heavy. Son poste d’observation se trouve dans une région située à environ 1,5 million de kilomètres de la Terre, du côté opposé au Soleil.",
+      "Son miroir mesure 2,4 mètres, comme celui de Hubble. La différence tient à sa caméra principale, d’environ 300 mégapixels, qui observe surtout l’infrarouge, une lumière invisible à nos yeux.",
+      "Chaque prise de vue couvre une surface de ciel 100 fois plus grande qu’avec Hubble, pour une netteté comparable. C’est la différence entre examiner un quartier à la loupe et photographier toute une ville sans perdre les détails."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Cinq des cibles montrées",
+     "lignes": [
+      {
+       "nom": "Orion",
+       "role": "pépinière d’étoiles, environ 1 500 années-lumière",
+       "etat": "11 h"
+      },
+      {
+       "nom": "Carène",
+       "role": "pépinière d’étoiles, environ 7 500 années-lumière",
+       "etat": "1,3 Gpx"
+      },
+      {
+       "nom": "Centre galactique",
+       "role": "environ 300 millions d’étoiles de la Voie lactée",
+       "etat": "10 Gpx"
+      },
+      {
+       "nom": "Grand Nuage de Magellan",
+       "role": "galaxie voisine, environ 163 000 années-lumière",
+       "etat": "24 h"
+      },
+      {
+       "nom": "Abell 3128",
+       "role": "amas de galaxies, plus de 800 millions d’années-lumière",
+       "etat": "8 h"
+      }
+     ],
+     "legende": "Données NASA reprises par NASA Science, Astronomy et Space.com. À droite : temps d’observation (h) ou taille de l’image (Gpx, milliards de pixels)."
+    },
+    {
+     "type": "texte",
+     "titre": "Voir à travers la poussière",
+     "paragraphes": [
+      "Les nébuleuses d’Orion et de la Carène sont des nuages de gaz et de poussière où naissent des étoiles. La poussière bloque une grande partie de la lumière visible, mais laisse mieux passer l’infrarouge. On distingue ainsi de jeunes étoiles encore enfouies.",
+      "Sur Orion, la NASA montre des jets de matière lancés par des étoiles en formation. Ils deviennent visibles quand ils percutent le gaz environnant.",
+      "L’image d’Orion couvre environ 1 800 années-lumière carrées. Selon la NASA, des télescopes précédents auraient mis jusqu’à quelques semaines pour atteindre une finesse et une profondeur comparables. Imprimée à la qualité d’un magazine, elle formerait un carré d’environ 4,5 mètres de côté."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Cacher une étoile",
+     "paragraphes": [
+      "Roman emporte aussi un coronographe, un instrument qui masque la lumière d’une étoile pour chercher ce qui brille faiblement autour. La difficulté est comparable à celle de voir une luciole près d’un phare.",
+      "Pour ce premier essai, il a presque fait disparaître l’étoile Bêta de la Carène. Des miroirs déformables, réglés par de minuscules pistons, corrigent la lumière parasite. Aucune planète nouvelle n’a été annoncée : il s’agissait d’une démonstration.",
+      "À terme, l’instrument doit pouvoir photographier des planètes environ un milliard de fois moins lumineuses que leur étoile. Cette technique servira à préparer un futur observatoire destiné à étudier des mondes semblables à la Terre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La suite",
+     "paragraphes": [
+      "Les observations scientifiques régulières doivent commencer début janvier 2027, pour une mission principale d’environ cinq ans.",
+      "Roman reviendra souvent sur les mêmes zones. En comparant les images, les astronomes repéreront des supernovae, des explosions d’étoiles, ou le bref surcroît de lumière dû à une planète passant devant une étoile lointaine.",
+      "La cartographie de milliards de galaxies doit aussi éclairer la matière noire et l’énergie noire. La NASA évoque plus de 100 000 exoplanètes à découvrir."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Infrarouge",
+     "lumière de longueur d’onde plus grande que le rouge, invisible à l’œil."
+    ],
+    [
+     "Année-lumière",
+     "distance parcourue par la lumière en un an, environ 9 500 milliards de kilomètres."
+    ],
+    [
+     "Coronographe",
+     "dispositif qui masque une étoile pour voir son entourage."
+    ],
+    [
+     "Exoplanète",
+     "planète située hors du système solaire."
+    ]
+   ],
+   "note": "La page générale de la NASA réunissant les images n’a pas pu être ouverte : j’ai lu la page NASA sur Orion et les comptes rendus d’Astronomy, Space.com et la Planetary Society. Les distances varient selon les sources (1 300 à 1 500 années-lumière pour Orion, 7 500 à 7 600 pour la Carène), et la Planetary Society compte 20 champs pour le centre galactique contre 28 ailleurs. Les comparaisons avec la ville et la luciole, l’explication de la poussière, le principe de l’amplification de lumière par une planète et la mention de la matière et de l’énergie noires sont des ajouts de ma part, tirés de connaissances générales.",
+   "sources": [
+    {
+     "titre": "NASA Science, l’image de la nébuleuse d’Orion (en anglais)",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Astronomy, les sept premières images (en anglais)",
+     "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "The Planetary Society, les images et la mission (en anglais)",
+     "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Space.com, la présentation des images (en anglais)",
+     "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+     "date": "7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "optogenetique",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Allumer un neurone avec de la lumière : un Nobel venu d’une algue",
+   "une": [
+    "Karl Deisseroth, Peter Hegemann et Georg Nagel reçoivent le 10 décembre le Nobel de médecine 2026. Leurs travaux permettent de commander des cellules nerveuses choisies avec de la lumière."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le problème",
+     "paragraphes": [
+      "Le cerveau humain pèse environ 1,3 kilo et compte autour de 90 milliards de neurones, les cellules nerveuses. Chacun forme des milliers de connexions. Comment savoir lequel provoque quoi ?",
+      "Une électrode qui envoie du courant excite tout son voisinage, un médicament se diffuse largement. Il fallait un moyen de toucher un seul type de cellules, à un instant précis.",
+      "Francis Crick, l’un des découvreurs de la structure de l’ADN, avait imaginé que la lumière pourrait jouer ce rôle. Le difficile était de rendre un neurone sensible à la lumière, ce qu’il n’est normalement pas. La solution est venue d’un organisme sans cerveau ni neurones."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une algue qui cherche le soleil",
+     "paragraphes": [
+      "Chlamydomonas est une algue verte d’une seule cellule, d’environ 0,015 millimètre. Elle nage vers la lumière grâce à une petite tache sensible, une sorte d’œil rudimentaire.",
+      "Peter Hegemann a mesuré qu’un signal électrique apparaissait environ une demi-milliseconde après l’arrivée de la lumière. C’était si rapide qu’il a proposé, au début des années 1990, qu’une seule protéine capte la lumière et ouvre elle-même un passage aux ions, des atomes chargés électriquement. L’idée a été accueillie avec scepticisme.",
+      "Vers 2000, son équipe repère des gènes candidats. Georg Nagel les place dans des œufs de grenouille et montre que ces protéines sont bien des canaux commandés par la lumière : les channelrhodopsines."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Comment fonctionne l’optogénétique",
+     "etapes": [
+      {
+       "picto": "cellule",
+       "titre": "Donner le gène",
+       "texte": "On apporte à des neurones choisis le gène de la channelrhodopsine, la recette qui leur permet de fabriquer eux-mêmes la protéine."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Éclairer",
+       "texte": "Une lumière bleue ouvre le canal. Des ions entrent, et le neurone émet un signal électrique."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Observer",
+       "texte": "Seules les cellules équipées réagissent. Le chercheur voit alors quel comportement ou quelle sensation dépend d’elles."
+      }
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "De la grenouille à la mémoire",
+     "dates": [
+      [
+       "2003",
+       "Hegemann et Nagel rendent des cellules de rein sensibles à la lumière"
+      ],
+      [
+       "2005",
+       "Le laboratoire de Deisseroth, à Stanford, déclenche des neurones de rat en culture avec de la lumière bleue"
+      ],
+      [
+       "2006",
+       "La méthode reçoit son nom : optogénétique"
+      ],
+      [
+       "2007",
+       "Chez la souris, la lumière fait bouger les moustaches ou réveille l’animal endormi"
+      ],
+      [
+       "2012",
+       "Avec Susumu Tonegawa, un souvenir de peur est réactivé"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que cela change, et les limites",
+     "paragraphes": [
+      "Selon le comité Nobel, l’outil sert à étudier les circuits de la douleur, de la soif ou de la récompense, et des maladies comme la dépression ou Parkinson.",
+      "L’usage chez les patients débute à peine. Dans un essai, une personne aveugle atteinte d’une maladie de la rétine a retrouvé une partie de sa vision.",
+      "Il faut introduire un gène dans les bonnes cellules puis les éclairer : faisable dans l’œil, bien plus délicat au fond d’un cerveau."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Neurone",
+     "cellule qui transmet des signaux dans le système nerveux."
+    ],
+    [
+     "Canal ionique",
+     "protéine qui ouvre un passage aux atomes chargés dans la membrane d’une cellule."
+    ],
+    [
+     "Gène",
+     "portion d’ADN qui sert de recette à une protéine."
+    ],
+    [
+     "Optogénétique",
+     "commande de cellules par la lumière, après leur avoir ajouté un gène."
+    ]
+   ],
+   "note": "J’ai lu le document grand public du comité Nobel et son programme ; la page du communiqué n’a pas pu être ouverte. La conférence Nobel de médecine était programmée le 7 décembre et la cérémonie l’est le 10 : je n’ai pas vérifié le déroulement de la conférence. Les limites pratiques et la comparaison avec les électrodes et les médicaments sont en partie des explications générales de ma part.",
+   "sources": [
+    {
+     "titre": "Comité Nobel, le prix de médecine expliqué (en anglais, PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-medicineprize2026.pdf",
+     "date": "oct. 2026"
+    },
+    {
+     "titre": "Fondation Nobel, programme de la semaine Nobel (en anglais)",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "consulté le 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "chiralite",
+   "categorie": "concept",
+   "rubrique": "Le concept",
+   "titre": "La chiralité, ou pourquoi une molécule a une main droite",
+   "une": [
+    "Certaines molécules existent en deux versions, images l’une de l’autre dans un miroir. Le Nobel de chimie 2026, dont les conférences ont lieu ce 8 décembre, récompense une façon de faire gagner l’une des deux."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Vos deux mains",
+     "paragraphes": [
+      "Votre main gauche est le reflet de la droite. Pourtant, on ne peut pas les superposer, et un gant droit va mal à gauche. Un objet de ce genre est dit chiral, d’un mot grec qui veut dire main.",
+      "Beaucoup de molécules sont chirales. Leurs deux formes, appelées énantiomères, contiennent les mêmes atomes reliés de la même façon, mais arrangés en miroir.",
+      "Le vivant a choisi son camp. Les protéines n’utilisent qu’une des deux formes des acides aminés, et les sucres de l’ADN n’en ont qu’une aussi. Notre corps, fait de molécules « d’une seule main », peut donc réagir différemment aux deux versions d’un produit."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi c’est important",
+     "paragraphes": [
+      "Un médicament peut avoir une forme utile et une forme qui provoque des effets indésirables. L’exemple le plus grave est la thalidomide : au début des années 1960, ce sédatif a causé des malformations chez des milliers d’enfants, et les chercheurs ont relié le mal à la forme miroir de la substance.",
+      "La question dépasse la pharmacie : parfums, arômes, produits agricoles et certains matériaux dépendent aussi de la bonne forme.",
+      "Or une réaction ordinaire qui fabrique une molécule chirale produit autant de l’une que de l’autre. Pour pencher d’un côté, les chimistes ajoutent un catalyseur chiral, un auxiliaire qui accélère la réaction sans être consommé et qui favorise une forme."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "La surprise de Kagan, en un exemple",
+     "lignes": [
+      {
+       "nom": "56 %",
+       "role": "paires droite + droite : elles produisent la forme droite",
+       "etat": "actives"
+      },
+      {
+       "nom": "6 %",
+       "role": "paires gauche + gauche : elles produisent la forme gauche",
+       "etat": "actives"
+      },
+      {
+       "nom": "38 %",
+       "role": "paires mixtes : elles agissent à peine",
+       "etat": "en retrait"
+      },
+      {
+       "nom": "90 / 10",
+       "role": "produit obtenu, droite contre gauche",
+       "marque": true,
+       "etat": "résultat"
+      }
+     ],
+     "legende": "Exemple du comité Nobel : un catalyseur fait de 75 % de molécules droites et 25 % de gauches, réunies par paires autour d’un métal. Valeurs arrondies."
+    },
+    {
+     "type": "texte",
+     "titre": "Plus pur que le départ",
+     "paragraphes": [
+      "On supposait que le résultat suivait le catalyseur en ligne droite : un mélange à 75 contre 25 devait au mieux transmettre ce même déséquilibre.",
+      "Le Français Henri Kagan, né en 1930 et professeur émérite à l’université Paris-Sud, a montré en 1986 que non. Les molécules gauches, minoritaires, finissent surtout en paires mixtes, presque inactives. Elles sont en quelque sorte mises sur la touche.",
+      "Il reste alors les paires pures, parmi lesquelles les droites dominent largement. Le produit sort à environ 90 contre 10, plus déséquilibré que le catalyseur. Ces « effets non linéaires » aident aujourd’hui les chimistes à obtenir des produits plus purs."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "La réaction qui se copie",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "L’idée",
+       "texte": "Le Japonais Kenso Soai cherche une réaction dont le produit sert de catalyseur à sa propre fabrication. C’est l’autocatalyse : plus une forme est présente, plus elle se multiplie."
+      },
+      {
+       "picto": "loupe",
+       "titre": "En 1995",
+       "texte": "Partant d’un léger excédent de 2 % d’une forme, il arrive à 87 %. L’excédent mesure l’avance d’une forme sur l’autre."
+      },
+      {
+       "picto": "fusee",
+       "titre": "En 2003",
+       "texte": "D’un excédent infime de 0,00005 %, il atteint 57 %, puis 99 %, puis plus de 99,5 % en relançant la réaction à chaque fois."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un indice sur les origines ?",
+     "paragraphes": [
+      "Comment la chimie de la jeune Terre, qui devait produire les deux formes, a-t-elle abouti à un vivant d’une seule main ? En 1953, le physicien Charles Frank avait décrit les conditions d’un tel emballement. La réaction de Soai montre qu’il est possible en laboratoire.",
+      "Elle ne résout pas l’énigme : c’est une réaction artificielle, différente de la chimie du vivant. Des chercheurs tentent maintenant d’appliquer son principe aux acides aminés et aux sucres."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Chiral",
+     "qui n’est pas superposable à son image dans un miroir."
+    ],
+    [
+     "Énantiomères",
+     "les deux formes miroir d’une molécule."
+    ],
+    [
+     "Catalyseur",
+     "substance qui accélère une réaction sans être consommée."
+    ],
+    [
+     "Autocatalyse",
+     "réaction dont le produit accélère sa propre formation."
+    ]
+   ],
+   "note": "J’ai lu le document grand public du comité Nobel et son programme, pas les articles originaux de Kagan et Soai. L’origine grecque du mot, l’image du gant et l’idée de la Terre primitive produisant les deux formes sont des explications générales. L’histoire de la thalidomide est plus complexe que ce résumé : les deux formes peuvent se transformer l’une en l’autre dans l’organisme, un point tiré de mes connaissances générales.",
+   "sources": [
+    {
+     "titre": "Comité Nobel, le prix de chimie expliqué (en anglais, PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-chemistryprize2026.pdf",
+     "date": "oct. 2026"
+    },
+    {
+     "titre": "Fondation Nobel, programme de la semaine Nobel (en anglais)",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "consulté le 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "exemples",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Montrer des exemples plutôt que décrire",
+   "une": [
+    "Quand une consigne du type « fais court et clair » donne des résultats inégaux, montrez à l’IA deux ou trois réponses modèles. Elle en reprend la forme."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Vous devez rédiger vingt titres de photos, résumer des avis de clients ou classer des messages, toujours de la même manière. Décrire le format avec des adjectifs laisse beaucoup de liberté à l’assistant.",
+      "Quelques exemples fixent la longueur, le ton, la structure et ce qu’il faut laisser de côté. Les spécialistes parlent de demande « few-shot », à quelques exemples. La documentation de Google pour son modèle Gemini recommande d’en inclure, et précise qu’avec des exemples assez clairs on peut parfois se passer d’explications.",
+      "Le même principe fonctionne avec d’autres assistants conversationnels."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "Classe chaque message comme dans les exemples.\nMessage : Colis non reçu.\nSujet : livraison | Urgence : haute\nMessage : Existe-t-il en bleu ?\nSujet : produit | Urgence : basse\nMessage : Débité deux fois.\nSujet : paiement | Urgence : haute\nMessage : [votre message]",
+     "texte": "Remplacez les crochets. Les exemples montrent les sujets, l’urgence et la mise en forme."
+    },
+    {
+     "type": "texte",
+     "titre": "Les limites",
+     "paragraphes": [
+      "Variez les exemples : s’ils parlent tous de livraison, l’assistant risque de tout ranger là. Selon Google, trop d’exemples peuvent aussi le pousser à les imiter de trop près.",
+      "Gardez la même présentation partout. Un format régulier ne garantit pas une réponse juste : vérifiez un échantillon.",
+      "Un assistant gratuit suffit. N’y collez pas de données de clients s’il n’est pas prévu pour elles."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Few-shot",
+     "demande accompagnée de quelques exemples du résultat attendu."
+    ],
+    [
+     "Zero-shot",
+     "demande sans exemple."
+    ]
+   ],
+   "note": "La documentation citée s’adresse aux développeurs qui utilisent Gemini ; son application à d’autres assistants est mon appréciation. Consultée le 8 décembre 2026, elle affiche une mise à jour du 13 octobre. L’exemple de classement est de moi et je ne l’ai pas testé sur plusieurs outils.",
+   "sources": [
+    {
+     "titre": "Google, stratégies de rédaction des demandes pour Gemini (en anglais)",
+     "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+     "date": "mis à jour le 13 oct. 2026"
+    }
+   ]
+  }
+ ]
+}
