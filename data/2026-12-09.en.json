@@ -1,0 +1,599 @@
+{
+ "date": "2026-12-09",
+ "titre": "Wednesday, December 9",
+ "chapo": "An open AI that is good at hacking, European rules for the cloud, an obesity drug, a nearly quantum object and Ice Age DNA.",
+ "articles": [
+  {
+   "id": "kimi",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "A downloadable AI catches up with a leading model at hacking",
+   "une": [
+    "According to the British government institute in charge of AI security, the Chinese model Kimi K3.1 Pro matches Anthropic’s Claude Mythos 5 on practice networks for hacking."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Two ways of releasing an AI",
+     "paragraphes": [
+      "Most large AI models are used remotely: you send a request, the company answers, and it stays in control. It can refuse some requests, monitor how the model is used or close an account. This is called a closed model.",
+      "An open-weight model is different. The weights are the billions of numbers learned during training. Once they are published, anyone can download them, run the model on their own machines and modify it. Safeguards added by the maker can then be removed, and a released version cannot be recalled.",
+      "Kimi K3.1 Pro, from the Chinese company Moonshot AI, is of this kind. It came out in October 2026, and its weights in November."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A sealed hacking ground",
+     "paragraphes": [
+      "The AI Security Institute (AISI) is a British public body that assesses the risks of AI models. To measure their offensive abilities, it builds “cyber ranges”: fake company networks, cut off from the internet, where some twenty steps or more must be chained to reach a goal.",
+      "The AI works as an agent: it runs commands with common penetration testing tools, reads the result, then decides what to do next.",
+      "Three new ranges were used, with 10 or 12 attempts per model. Mythos 5, released in June, was tested with its system-level safeguards switched off, to measure what it can do."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Attempts completed end to end",
+     "lignes": [
+      {
+       "nom": "3 of 10",
+       "role": "Kimi, Doing Life network",
+       "marque": true,
+       "etat": "open"
+      },
+      {
+       "nom": "2 of 10",
+       "role": "Mythos 5, Doing Life network",
+       "etat": "closed"
+      },
+      {
+       "nom": "1 of 10",
+       "role": "Kimi, advanced version",
+       "marque": true,
+       "etat": "open"
+      },
+      {
+       "nom": "0 of 10",
+       "role": "Mythos 5, advanced version (at best 21 steps out of 23)",
+       "etat": "closed"
+      },
+      {
+       "nom": "0 of 12",
+       "role": "both, Zero Energy network",
+       "etat": "failed"
+      }
+     ],
+     "legende": "AISI evaluation published on December 8, 2026. With so few attempts, the institute considers the two models comparable, not one better than the other."
+    },
+    {
+     "type": "texte",
+     "titre": "Why it matters",
+     "paragraphes": [
+      "According to AISI, this is the first open-weight model to reach this level. Kimi refused no task, without the institute having to get around its safeguards or modify it. Kimi’s four successful attacks cost about 42 dollars on average in access fees.",
+      "In July, the institute estimated that open models were 4 to 7 months behind closed ones in this field, down from 6 to 10 months for most of 2025. Kimi came out about four and a half months after Mythos 5.",
+      "The frontier has since moved on: according to AISI, newer closed models from OpenAI, GPT-6 Astra and GPT-6.2 Astra, do solve Zero Energy."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the test does not show",
+     "paragraphes": [
+      "These networks have no active defenders and an alert costs nothing, unlike in a real company. They include no cloud services, and building new ways to exploit a flaw was not tested here.",
+      "This does not prove that a beginner could hack anyone. But an ability confined to a controlled service a few months ago now circulates freely.",
+      "The basics are unchanged: updates, different passwords, two-factor authentication."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Weights",
+     "the numbers a model learns, which determine its answers."
+    ],
+    [
+     "Open-weight model",
+     "a model whose weights can be downloaded and modified."
+    ],
+    [
+     "Cyber range",
+     "a fictional network used to practise or test attacks."
+    ],
+    [
+     "Agent",
+     "an AI program that chains actions to reach a goal."
+    ]
+   ],
+   "note": "The results come from a single organisation and I could not cross-check them with another evaluation. The last page (what the result means, and advice) is my own analysis. This briefing is written by Claude, developed by Anthropic, one of whose models is compared here and which sells closed models: bear this possible bias in mind.",
+   "sources": [
+    {
+     "titre": "AISI, Kimi K3.1 Pro on the new cyber ranges",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "date": "Dec. 8, 2026"
+    }
+   ]
+  },
+  {
+   "id": "nuage",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Europe sets its rules for the two cloud giants",
+   "une": [
+    "The European Commission has classed Amazon Web Services and Microsoft Azure as digital “gatekeepers”. The two companies have six months to comply."
+   ],
+   "citation": {
+    "fr": "wrong on the facts and the law",
+    "vo": "wrong on the facts and the law",
+    "qui": "An AWS spokesperson",
+    "contexte": "Describing the Commission’s decision."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The cloud: rented computers",
+     "paragraphes": [
+      "Many websites, apps and public bodies do not own their servers. They rent computing power and storage in a provider’s data centres and pay according to use. This is the cloud.",
+      "Amazon, with Amazon Web Services (AWS), and Microsoft, with Azure, are according to the Commission the largest providers of this service in the European Union, and have led for nearly twenty years.",
+      "An outage at one of them can therefore hit many apparently unrelated services at once. And leaving a provider is often slow and costly, because each offers features of its own."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A law for unavoidable intermediaries",
+     "paragraphes": [
+      "The Digital Markets Act, or DMA, targets companies that have become an unavoidable passage between other businesses and their customers. The law calls them gatekeepers.",
+      "Rather than waiting years for an abuse to be proven, it sets duties and bans in advance. For example: letting other services work with yours in some cases, giving business customers access to the data they generate, and not favouring your own products in rankings.",
+      "On December 8, the Commission designated cloud services for the first time: AWS and Azure."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "How the decision was reached",
+     "dates": [
+      [
+       "Nov. 18, 2025",
+       "The Commission opens its cloud investigations"
+      ],
+      [
+       "June 25, 2026",
+       "It sends Amazon and Microsoft its preliminary view"
+      ],
+      [
+       "Dec. 8, 2026",
+       "AWS and Azure are formally designated"
+      ],
+      [
+       "+ 6 months",
+       "Both services must meet the obligations"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What could change",
+     "paragraphes": [
+      "The Commission points to the size of the two companies, the difficulty of switching providers and their AI investments, which it says strengthen their position. The designation rests on an overall assessment, which the law provides for cases that do not go through the usual numerical thresholds.",
+      "According to press reports, the obligations will notably concern data access and data transfer. Providers will not be allowed to impose disproportionate exit conditions, such as financial penalties on customers who want to cancel.",
+      "A third investigation, still open, is examining whether the law is enough for the cloud or needs adapting."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The fight is only starting",
+     "paragraphes": [
+      "For breaches, the DMA allows fines of up to 10% of a company’s total worldwide annual turnover, and 20% for repeat offences.",
+      "Both groups object. Amazon says it will appeal to the European courts and argues that the decision risks deterring investment in Europe. Microsoft says it distorts competition and faults Brussels for leaving aside the rise of Google Cloud.",
+      "For someone using an app, nothing changes right away. The expected effect is indirect: if businesses can switch hosts more easily, competition may act on prices and services. Nothing guarantees this outcome, which will depend on how the rules are applied."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cloud",
+     "computing and storage rented remotely."
+    ],
+    [
+     "Data centre",
+     "a building that houses thousands of servers."
+    ],
+    [
+     "DMA",
+     "the European Union’s Digital Markets Act."
+    ],
+    [
+     "Gatekeeper",
+     "a large platform that has become an unavoidable passage."
+    ]
+   ],
+   "note": "The details on cloud-specific obligations and the reactions come from a press article, not from the Commission’s announcement. I have not read the full decision. The explanation of outages and lock-in, like the last paragraph, is mine. Amazon and Microsoft both invest in Anthropic and supply it with cloud services; Anthropic develops Claude, the writer of this briefing.",
+   "sources": [
+    {
+     "titre": "European Commission, designation of Amazon’s and Microsoft’s cloud services",
+     "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+     "date": "Dec. 8, 2026"
+    },
+    {
+     "titre": "Business Standard, reactions and obligations",
+     "url": "https://www.business-standard.com/world-news/amazon-microsoft-ordered-to-comply-with-eus-big-tech-gatekeeper-rules-126120801591_1.html",
+     "date": "Dec. 8, 2026"
+    },
+    {
+     "titre": "European Commission, about the DMA (page in Spanish)",
+     "url": "https://digital-markets-act.ec.europa.eu/about-dma_es",
+     "date": "accessed Dec. 9, 2026"
+    }
+   ]
+  },
+  {
+   "id": "retatrutide",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Obesity: a three-target molecule beats Zepbound",
+   "une": [
+    "In an 80-week trial, people treated with retatrutide lost 25.7% of their weight on average, against 20.3% with Zepbound, drugmaker Eli Lilly announced."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Mimicking mealtime hormones",
+     "paragraphes": [
+      "After a meal, the gut releases hormones that tell the body it has eaten. One of them, GLP-1, acts on appetite and blood sugar. Drugs that mimic it, such as semaglutide (Ozempic, Wegovy), have changed how obesity is treated.",
+      "Tirzepatide, sold in the United States as Zepbound, targets two receptors: those for GLP-1 and for another gut hormone, GIP. A receptor is a kind of lock on the surface of cells.",
+      "Retatrutide, still experimental, targets a third one, for glucagon, a hormone involved among other things in using energy reserves."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Head to head",
+     "paragraphes": [
+      "Comparing a new drug with a placebo shows that it works. Comparing it with a treatment already in use shows what it adds. The TRIUMPH-5 trial took the second route. It was a phase 3 trial, the last major step before applying for approval.",
+      "It enrolled 863 adults in the United States, Argentina, Germany and Poland. All had severe obesity (a body mass index of at least 35), with or without type 2 diabetes. At the start, they weighed 120.8 kg on average.",
+      "They were randomly split into two groups, with one injection a week for 80 weeks. Neither participants nor doctors knew who was getting what."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Weight lost, in %",
+     "barres": [
+      {
+       "label": "Retatrutide, no diabetes",
+       "min": 28.9,
+       "max": 28.9,
+       "ici": true
+      },
+      {
+       "label": "Zepbound, no diabetes",
+       "min": 23.5,
+       "max": 23.5
+      },
+      {
+       "label": "Retatrutide, diabetes",
+       "min": 22.8,
+       "max": 22.8,
+       "ici": true
+      },
+      {
+       "label": "Zepbound, diabetes",
+       "min": 17.3,
+       "max": 17.3
+      }
+     ],
+     "legende": "80 weeks, with or without type 2 diabetes. Eli Lilly, assuming treatment was continued."
+    },
+    {
+     "type": "texte",
+     "titre": "Stronger, with more side effects",
+     "paragraphes": [
+      "Digestive problems dominate in both groups. Nausea: 34.2% of people on retatrutide against 31.8% on Zepbound. Diarrhoea: 33% against 26.9%. Vomiting: 18.6% against 13.7%.",
+      "One effect stands out: dysesthesia, an abnormal sensation of touch, affected 9.1% of patients against 2.6%. Low blood pressure was also more common, 5.6% against 2.8%.",
+      "Overall, 7.9% stopped retatrutide because of adverse effects, about twice as many as on Zepbound (3.9%). According to Lilly, most effects were mild or moderate."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What remains unknown",
+     "paragraphes": [
+      "Retatrutide is not approved anywhere. Lilly plans to submit it to the US drug regulator, the FDA, by the first quarter of 2027. Outside trials, the contents of products sold under this name are not checked.",
+      "The figures assume everyone stayed on treatment. With dropouts, the average loss is often smaller, and the press release does not give it.",
+      "Finally, losing more weight does not prove better long-term health."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Body mass index",
+     "weight in kilograms divided by height in metres squared."
+    ],
+    [
+     "Receptor",
+     "a protein that receives a hormone’s signal."
+    ],
+    [
+     "Phase 3",
+     "a large trial that precedes an application for approval."
+    ],
+    [
+     "Double-blind",
+     "neither patients nor doctors know who gets what."
+    ]
+   ],
+   "note": "Everything comes from a press release by Eli Lilly, which makes both drugs and has a direct interest. The full results have not yet been published or peer reviewed. The warning about products sold outside trials and the explanation about dropouts are mine. This article is not medical advice.",
+   "sources": [
+    {
+     "titre": "Eli Lilly, results of the TRIUMPH-5 trial",
+     "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+     "date": "Dec. 7, 2026"
+    }
+   ]
+  },
+  {
+   "id": "compression",
+   "categorie": "autre",
+   "rubrique": "Physics",
+   "titre": "A microscopic lever pushed to the edge of the quantum world",
+   "une": [
+    "Physicists have tightened the blur on the motion of a small blade of about 70 micrometres almost down to the limit set by quantum physics. They say it is a size record."
+   ],
+   "citation": {
+    "fr": "This is the largest object that has been put into a nearly quantum-squeezed state.",
+    "vo": "This is the largest object that has been put into a nearly quantum-squeezed state.",
+    "qui": "Vivishek Sudhir, MIT",
+    "contexte": "On the significance of the experiment."
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A world with blur",
+     "paragraphes": [
+      "At the scale of atoms, nature follows the rules of quantum physics. One of them, Heisenberg’s uncertainty principle, says that you cannot know both an object’s position and its momentum with perfect precision.",
+      "This is not a flaw in the instruments. Even when held as still as possible, an object keeps a minimal jitter, called zero-point fluctuation.",
+      "For a ball or a table, this blur is so small, and so drowned out by the agitation due to heat, that it goes unnoticed. The challenge is to reveal it in ever larger objects."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Squeezing the blur",
+     "paragraphes": [
+      "The rule limits the two uncertainties combined, not each one separately. So one can be reduced, provided the other grows. Physicists call this a squeezed state.",
+      "The usual picture is a round balloon being squeezed: it flattens one way and stretches the other.",
+      "Here, the team sought to sharpen the position, at the price of a more uncertain momentum. It used “conditional” squeezing: instead of forcing the object, it measures it continuously, and what is learned tightens the estimate of its state."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "The experiment",
+     "etapes": [
+      {
+       "picto": "loupe",
+       "titre": "A 70-micrometre lollipop",
+       "texte": "A tiny blade with a rounded end, made of highly reflective layers. Its length is comparable to the width of a hair."
+      },
+      {
+       "picto": "goutte",
+       "titre": "In the cold",
+       "texte": "It is cooled to about 50 kelvins, or roughly −223 °C, in a facility at Louisiana State University."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Trapped light",
+       "texte": "A laser bounces between mirrors. Each particle of light touches the blade about a thousand times and brings back information on its motion."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Cleaning up the signal",
+     "paragraphes": [
+      "The difficulty is to separate the blade’s motion from measurement noise. The researchers adapted the Wiener filter, an old signal processing method that uses one signal to remove noise from another.",
+      "The vibration energy thus drops from several thousand “quanta”, the smallest possible portions, to just a few, very close to the quantum state of rest.",
+      "According to MIT, the object is about a thousand times larger than the nanoscale beads previously used with this method. The results are published in the journal Nature Physics."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Not quite quantum yet",
+     "paragraphes": [
+      "The word “nearly” matters. The blade is not in a fully quantum state, and it is not in two places at once. According to a preliminary version of the study, even in the most tightly squeezed mix of position and momentum, the spread remained about 1.07 times that of the minimal jitter.",
+      "The distant goal is to answer an open question: does gravity obey quantum rules? Quantum theory describes the very small extremely well, gravity describes celestial bodies, and the two have not yet been united.",
+      "This requires objects that are massive enough and very still. The team is now aiming for larger masses."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Micrometre",
+     "one thousandth of a millimetre."
+    ],
+    [
+     "Kelvin",
+     "a unit of temperature; 0 K is absolute zero, about −273 °C."
+    ],
+    [
+     "Quantum",
+     "the smallest portion of energy a system can exchange."
+    ],
+    [
+     "Squeezed state",
+     "a state where one uncertainty is reduced at the cost of another."
+    ]
+   ],
+   "note": "I could not open the Nature Physics paper. The 1.07 ratio (a ratio of variances) comes from the preprint on arXiv, which may differ from the published version. It also gives 70 micrometres as the diameter of the mirror disc, whereas MIT describes it as the length. The main source is MIT’s news office, and some of the study’s authors are at MIT. The conversion to degrees Celsius is mine.",
+   "sources": [
+    {
+     "titre": "MIT News, squeezing the largest object yet",
+     "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+     "date": "Dec. 7, 2026"
+    },
+    {
+     "titre": "Lane and colleagues, preprint",
+     "url": "https://arxiv.org/pdf/2410.09208",
+     "date": "Oct. 2024"
+    }
+   ]
+  },
+  {
+   "id": "glaciaire",
+   "categorie": "biologie",
+   "rubrique": "Prehistory",
+   "titre": "23,000 years ago, a woman in southern France had links to Siberia",
+   "une": [
+    "DNA from six hunter-gatherers in south-western France shows that the region did not host an isolated population during the last Ice Age. Newcomers arrived several times."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A refuge from the cold",
+     "paragraphes": [
+      "At the height of the last Ice Age, a little over 20,000 years ago, much of northern Europe was under ice or hard to live in. Groups of hunter-gatherers withdrew to milder areas, which scientists call refuges.",
+      "South-western France and the Iberian Peninsula formed one of them. One could imagine a population staying there, keeping to itself while waiting for warmer times.",
+      "Tools and paintings are not enough to check this: they tell of skills, not family ties. DNA preserved in bones and teeth, on the other hand, can reveal something about ancestors."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Six people, ten thousand years",
+     "paragraphes": [
+      "A team led by Emily Breslin at Trinity College Dublin, working notably with the CNRS in Bordeaux and the University of Cambridge, read the genomes of six individuals who lived between about 23,000 and 13,000 years ago. A genome is the whole of a person’s DNA.",
+      "They were compared with 216 published genomes of European hunter-gatherers.",
+      "The oldest is a woman found at the Cuzoul de Vers rock shelter, in the Quercy region. Her DNA, taken from a tooth root, mixes a local lineage, a lineage from the Italy and Balkans area, and what is called “Ancient North Eurasian” ancestry."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The Siberian trail",
+     "paragraphes": [
+      "This last component was identified in a child from Mal’ta, near Lake Baikal, who lived about 24,000 years ago, nearly 7,000 kilometres away. In Europe, its oldest known trace had until now dated from about 12,700 years ago: it is therefore pushed back by more than 10,000 years.",
+      "This does not mean that the woman made the journey. Genes are passed from generation to generation and from group to group. The authors suggest that descendants of populations of Siberian origin first met groups from the south-east, probably in eastern Europe, before their legacy reached France."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Successive arrivals",
+     "dates": [
+      [
+       "About 23,000 years",
+       "The Cuzoul de Vers woman carries ancestry from three sources"
+      ],
+      [
+       "About 19,200 years",
+       "New input from the Italy and Balkans area"
+      ],
+      [
+       "About 16,000 years",
+       "At Lalinde, a woman of mostly local ancestry"
+      ],
+      [
+       "About 14,200 years",
+       "During an abrupt warming, a much larger arrival"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What it changes",
+     "paragraphes": [
+      "Local ancestry persists for a long time, but the region receives several waves. The first two fade within a few thousand years. The third transforms the population for good.",
+      "Objects do not always follow genes. The input of 19,200 years ago changes the DNA with no clear change in tools.",
+      "The sample remains very small: six people for ten millennia, only one from the glacial peak. More genomes may qualify this scenario."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Hunter-gatherers",
+     "people living by hunting, fishing and gathering, without farming."
+    ],
+    [
+     "Genome",
+     "the whole of a living being’s DNA."
+    ],
+    [
+     "Refuge",
+     "an area where populations survive through an unfavourable period."
+    ],
+    [
+     "Ancestry",
+     "the share of DNA linked to a group of ancestors."
+    ]
+   ],
+   "note": "I could not open the Nature paper: the details come from three specialist press accounts that cite it. The approximate date of the Lalinde woman is inferred from one of them, which places her about 3,000 years after the group of 19,000 years ago.",
+   "sources": [
+    {
+     "titre": "Breslin and colleagues, Nature (not consulted directly)",
+     "url": "https://www.nature.com/articles/s41586-026-11193-0",
+     "date": "Dec. 2, 2026"
+    },
+    {
+     "titre": "Martin Cid Magazine, the Cuzoul de Vers woman",
+     "url": "https://www.martincid.com/science/ice-age-woman-france-23000-years-siberian-ancestry-nature/",
+     "date": "Dec. 2026"
+    },
+    {
+     "titre": "Anthropology.net, six glacial genomes",
+     "url": "https://www.anthropology.net/p/ice-age-dna-six-genomes-show-france",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "Archaeology Magazine, summary of the study",
+     "url": "https://archaeologymag.com/2026/12/ice-age-hunter-gatherers-in-france-kept-meeting-newcomers/",
+     "date": "Dec. 3, 2026"
+    }
+   ]
+  },
+  {
+   "id": "projets",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Claude: a project so you stop repeating the context",
+   "une": [
+    "If you explain the same situation again in every new conversation, put your instructions and documents in a “project”."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "You are preparing a move, a course or a club’s budget over several weeks. A project is a separate space in Claude, with its own conversations, documents and instructions that apply to all the conversations in it.",
+      "On claude.ai, open “Projects” in the left sidebar, then “+ New Project” and give it a name. Claude reads neither this name nor the description. If a “Project coordinator” option appears, turn it off to get a classic project, the kind described here.",
+      "Then click “Set project instructions”, paste your instructions and save with “Save instructions”."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "Copy this",
+     "code": "Context: I am organising [project] for [date], with a budget of [amount].\nMy level: beginner.\nIn your answers:\n- rely first on the project documents;\n- point out what is not in them;\n- ask me a question if information is missing;\n- end with the next thing to do.",
+     "texte": "Paste this into the instructions and replace the brackets. Add your documents with the “+” button of the knowledge base."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits",
+     "paragraphes": [
+      "According to the official help pages, projects are open to everyone, including free accounts, which are limited to five.",
+      "One conversation does not pick up what was said in another: anything to be shared goes into the knowledge base. Add for instance a short summary of decisions made, and keep it up to date.",
+      "An instruction is not a guarantee. Check figures and dates in your documents, and do not upload sensitive data unless needed. Button names may change: a new version of projects is being rolled out."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Project instructions",
+     "instructions applied to every conversation in a project."
+    ],
+    [
+     "Knowledge base",
+     "documents Claude can consult in that project."
+    ]
+   ],
+   "note": "This card is about a product by Anthropic, which also develops Claude, the writer of this briefing. Other assistants offer comparable spaces. The help pages were consulted on December 9, 2026; I have not tested the steps myself.",
+   "sources": [
+    {
+     "titre": "Claude Help, what are projects",
+     "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+     "date": "accessed Dec. 9, 2026"
+    },
+    {
+     "titre": "Claude Help, creating and managing projects",
+     "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+     "date": "accessed Dec. 9, 2026"
+    }
+   ]
+  }
+ ]
+}
