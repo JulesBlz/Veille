@@ -20,7 +20,9 @@ for k in ('date','titre','chapo','articles'):
 fiches=[a for a in d.get('articles',[]) if a.get('categorie')=='pratique']
 if len(d.get('articles',[]))-len(fiches)!=5: err.append('une édition compte 5 articles, hors fiche À essayer')
 if d.get('date','')>'2026-12-04' and (len(fiches)!=1 or d['articles'][-1] is not fiches[0]): err.append('une fiche À essayer (categorie pratique), en dernier')
-HOTES=('https://commons.wikimedia.org/','https://upload.wikimedia.org/','https://assets.science.nasa.gov/','https://science.nasa.gov/','https://images-assets.nasa.gov/')
+HOTES=('https://commons.wikimedia.org/','https://upload.wikimedia.org/','https://science.nasa.gov/','https://images.nasa.gov/','https://images-assets.nasa.gov/','https://www.esa.int/','https://www.nih.gov/','https://www.noaa.gov/','https://www.usgs.gov/','https://www.si.edu/','https://www.europeana.eu/','https://unsplash.com/','https://www.pexels.com/','https://pixabay.com/')
+import os
+RACINE=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if not anglais and d.get('date','')>'2026-12-04':
     r=[a.get('rubrique') for a in d.get('articles',[])]
     for k in ('Intelligence artificielle','Tech'):
@@ -54,7 +56,13 @@ for a in d.get('articles',[]):
         if p.get('type')=='symbole' and len(str(p.get('symbole','')))>12: err.append(f'{i} : symbole trop long (12 signes)')
     if f:
         if any(not f.get(k) for k in ('url','page','credit','legende','alt')): err.append(f'{i} : photo incomplète')
-        elif not all(f[k].startswith(HOTES) for k in ('url','page')): err.append(f'{i} : photo hors Wikimedia Commons ou NASA')
+        else:
+            fic=os.path.join(RACINE,f['url'])
+            if not f['url'].startswith('img/') or not f['url'].endswith('.webp') or not os.path.isfile(fic): err.append(f"{i} : photo absente du dépôt (attendu img/….webp, produit par outils/image.py)")
+            elif os.path.getsize(fic)>200000: err.append(f'{i} : image trop lourde (200 Ko max)')
+            if not f['page'].startswith(HOTES): err.append(f'{i} : page source hors des sites autorisés')
+            if f.get('genre') not in ('photo','illustration'): err.append(f'{i} : photo.genre doit valoir photo ou illustration')
+            elif f['genre']=='illustration' and not f['legende'].lower().startswith('illustration'): err.append(f'{i} : une illustration doit commencer sa légende par « Illustration »')
     c=a.get('citation')
     if c:
         if any(not c.get(k) for k in ('fr','vo','qui','contexte')): err.append(f'{i} : citation incomplète')
