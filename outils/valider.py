@@ -8,7 +8,7 @@ if not anglais:
     if not os.path.exists(chemin): err.append('version anglaise manquante : '+chemin)
     else:
         e=json.load(open(chemin,encoding='utf-8'))
-        forme=lambda x:(x.get('date'),[(a.get('id'),a.get('categorie'),[p.get('type') for p in a.get('pages',[])],bool(a.get('citation')),(a.get('photo') or {}).get('url'),[s.get('url') for s in a.get('sources',[])]) for a in x.get('articles',[])])
+        forme=lambda x:(x.get('date'),[(a.get('id'),a.get('categorie'),[p.get('type') for p in a.get('pages',[])],bool(a.get('citation')),(a.get('photo') or {}).get('url'),[s.get('url') for s in a.get('sources',[])],[(l.get('date'),l.get('id')) for l in a.get('liens',[])]) for a in x.get('articles',[])])
         if forme(d)!=forme(e): err.append('la version anglaise ne correspond pas à la française')
         if '—' in json.dumps(e,ensure_ascii=False): err.append('tiret long dans la version anglaise')
     index=json.load(open(os.path.join(dossier,'index.json'),encoding='utf-8'))
@@ -64,6 +64,8 @@ for a in d.get('articles',[]):
             if not f['page'].startswith(HOTES): err.append(f'{i} : page source hors des sites autorisés')
             if f.get('genre') not in ('photo','illustration'): err.append(f'{i} : photo.genre doit valoir photo ou illustration')
             elif f['genre']=='illustration' and not f['legende'].lower().startswith('illustration'): err.append(f'{i} : une illustration doit commencer sa légende par « Illustration »')
+    for l in a.get('liens',[]):
+        if any(not l.get(k) for k in ('date','id','titre')) or not any(r.startswith(f"{l['date']} | ") and f" | {l['id']} | " in r for r in registre) or l['date']>=d.get('date',''): err.append(f"{i} : lien vers un article antérieur introuvable dans sujets.txt ({l.get('date')} {l.get('id')})")
     c=a.get('citation')
     if c:
         if any(not c.get(k) for k in ('fr','vo','qui','contexte')): err.append(f'{i} : citation incomplète')

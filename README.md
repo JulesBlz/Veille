@@ -32,6 +32,9 @@ Points de départ utiles : sources primaires (revues, agences, annonces officiel
 ## Médias
 Aucun minimum : un article peut n'être que du texte. Un média n'est ajouté que s'il porte une information précise et riche en données, qu'une phrase dirait moins bien. Préférer une courbe d'au moins 5 points (davantage si la source les donne), un tableau chiffré à plusieurs lignes ou des barres comparant plusieurs valeurs. Toujours indiquer l'unité, la période, et dans `legende` qui a produit les chiffres. Chaque valeur vient d'une source lue ; ne jamais estimer ni compléter une série, ne comparer qu'une même grandeur mesurée de la même façon. Éviter les pages de pictogrammes et les grands chiffres isolés : seulement s'ils expliquent un mécanisme ou donnent un ordre de grandeur que le reste ne montre pas.
 
+## Fil rouge
+Quand un article reprend un sujet déjà traité (cherche dans `data/sujets.txt`), il porte un champ `liens` : liste de `{"date":"AAAA-MM-JJ","id":"…","titre":"…"}` désignant les articles antérieurs (titre dans la langue du fichier). Ils apparaissent dans « Sources et notes », section « Plus tôt sur ce sujet ». Seulement si le lien est réel et utile ; la date et l'id doivent exister dans `sujets.txt`. Pas de lien, pas de champ.
+
 ## Photos
 On cherche une image pour chaque article (hors fiche « À essayer »), placée au-dessus du titre sur la couverture. Jamais obligatoire : le sujet prime, et un article sans image est acceptable. Ne jamais changer de sujet à cause d'une image.
 

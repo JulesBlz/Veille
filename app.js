@@ -3,9 +3,9 @@ const langue=lire('localStorage','langue')==='en'?'en':'fr',en=langue==='en';
 document.documentElement.lang=langue;
 const demande=new URLSearchParams(location.search).get('ed'),edition=/^\d{4}-\d{2}-\d{2}$/.test(demande)?demande:null;
 const T=en?{menu:'Menu',editions:'Editions',langue:'Language',fermer:'Close',sources:'Sources and notes',aime:'Like',naime:'Dislike',a:' to ',mot:': ',page:'Page ',articles:'Articles',retard:'No new edition has arrived. The latest one is from ',copier:'Copy',copie:'Copied',nocopie:'Select the text to copy it',avant:'Previous page',apres:'Next page',mots:'Words',note:'Worth knowing',
- suite:'Earlier editions will appear here as new ones are published.',panne:'This edition is unavailable. Check your connection, then reopen the app.',liste:'The list of editions is unavailable offline.'}
+ suite:'Earlier editions will appear here as new ones are published.',panne:'This edition is unavailable. Check your connection, then reopen the app.',liste:'The list of editions is unavailable offline.',garder:'Save',favoris:'Saved',aucunfav:'Tap the bookmark under an article to keep it here.',chercher:'Search all editions',aucun:'No result.',lies:'Earlier articles on this topic'}
 :{menu:'Menu',editions:'Éditions',langue:'Langue',fermer:'Fermer',sources:'Sources et notes',aime:'J’aime',naime:'Je n’aime pas',a:' à ',mot:' : ',page:'Page ',articles:'Articles',retard:'La nouvelle édition n’est pas arrivée. La dernière date du ',copier:'Copier',copie:'Copié',nocopie:'Sélectionne le texte pour le copier',avant:'Page précédente',apres:'Page suivante',mots:'Les mots',note:'À savoir',
- suite:'Les éditions précédentes s’ajouteront ici au fil des publications.',panne:'Édition indisponible. Vérifie ta connexion puis rouvre l’application.',liste:'La liste des éditions est indisponible hors ligne.'};
+ suite:'Les éditions précédentes s’ajouteront ici au fil des publications.',panne:'Édition indisponible. Vérifie ta connexion puis rouvre l’application.',liste:'La liste des éditions est indisponible hors ligne.',garder:'Garder',favoris:'Gardés',aucunfav:'Touche le signet sous un article pour le garder ici.',chercher:'Chercher dans toutes les éditions',aucun:'Aucun résultat.',lies:'Plus tôt sur ce sujet'};
 const jour=(iso,o)=>new Intl.DateTimeFormat(en?'en-GB':'fr-FR',{...o,timeZone:'UTC'}).format(new Date(iso+'T00:00:00Z'));
 const $=(t,c,...k)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...k);return e};
 const nombre=n=>n.toLocaleString(langue);
@@ -25,10 +25,26 @@ const menu=$('dialog'),liste=$('nav'),clore=croix();menu.id='menu';menu.setAttri
 const choix=[['fr','Français'],['en','English']].map(([code,nom])=>{const b=$('button','',$('i'),nom);b.lang=code;b.setAttribute('aria-pressed',code===langue);
  b.onclick=()=>{if(code===langue)return replier();noter('localStorage','langue',code);
   const a=[...document.querySelectorAll('.art[id]')].filter(x=>x.getBoundingClientRect().top<innerHeight*.4).pop();if(a)noter('sessionStorage','reprise',a.id);location.reload()};return b});
-menu.append($('div','tete',$('span','nom','veille',$('i')),clore),$('h2','',T.editions),liste,$('h2','',T.langue),$('div','langues',...choix));
+// favoris et recherche : tout reste sur l'appareil
+const favoris=()=>{try{return JSON.parse(lire('localStorage','favoris')||'[]')}catch(e){return[]}};
+const voir=(date,id)=>{noter('sessionStorage','reprise',id);location.href='?ed='+date};
+const ligneArt=(date,id,titre,sous)=>{const l=$('a','entree',$('b','',titre),$('span','s',sous));l.href='?ed='+date;l.onclick=e=>{e.preventDefault();voir(date,id)};return l};
+const zoneFav=$('div'),zoneRech=$('div'),champ=$('input');
+champ.type='search';champ.placeholder=T.chercher;champ.setAttribute('aria-label',T.chercher);champ.autocomplete='off';
+const rafraichirFav=()=>{const f=favoris();zoneFav.replaceChildren(...(f.length?f.map(x=>ligneArt(x.date,x.id,x.titre,jour(x.date,{day:'numeric',month:'long',year:'numeric'}))):[$('p','s',T.aucunfav)]))};
+const plat=(o,r=[])=>{if(typeof o==='string')r.push(o);else if(Array.isArray(o))o.forEach(x=>plat(x,r));else if(o&&typeof o==='object')for(const k in o)if(k!=='sources'&&k!=='photo'&&k!=='url')plat(o[k],r);return r};
+const nu=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let corpus=null;
+const charger=()=>corpus||(corpus=fetch('data/index.json').then(r=>r.json()).then(l=>Promise.all(l.map(e=>fetch('data/'+e.date+(en?'.en':'')+'.json').then(r=>r.ok?r.json():null).catch(()=>null)))).then(eds=>eds.filter(Boolean).flatMap(d=>d.articles.map(a=>({date:d.date,id:a.id,titre:a.titre,rubrique:a.rubrique,texte:nu(plat([a.titre,a.une,a.pages,a.mots,a.note,a.citation]).join(' '))})))).catch(()=>{corpus=null;return[]}));
+let attente;
+champ.oninput=()=>{clearTimeout(attente);attente=setTimeout(async()=>{const mots=nu(champ.value).split(/\s+/).filter(m=>m.length>1);if(!mots.length)return zoneRech.replaceChildren();
+ const tout=await charger(),r=tout.filter(a=>mots.every(m=>a.texte.includes(m))).sort((x,y)=>y.date.localeCompare(x.date)).slice(0,20);
+ zoneRech.replaceChildren(...(r.length?r.map(a=>ligneArt(a.date,a.id,a.titre,jour(a.date,{day:'numeric',month:'long'})+' · '+a.rubrique)):[$('p','s',T.aucun)]))},180)};
+rafraichirFav();
+menu.append($('div','tete',$('span','nom','veille',$('i')),clore),champ,zoneRech,$('h2','',T.favoris),zoneFav,$('h2','',T.editions),liste,$('h2','',T.langue),$('div','langues',...choix));
 document.body.append(menu);
 const replier=fermable(menu,clore);
-bouton.onclick=()=>{menu.showModal();menu.focus()};
+bouton.onclick=()=>{rafraichirFav();menu.showModal();menu.focus()};
 fetch('data/index.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>{
  l.sort((x,y)=>y.date.localeCompare(x.date));
  const mois=new Map();
@@ -68,7 +84,7 @@ const AP={ouvert:anse('M18 28V9h20v9')+rc(10,25,36,25)+rc(25,34,6,6,R),ferme:ans
  fusee:'<path d="M28 3c9 8 11 19 9 34H19C17 22 19 11 28 3z" fill="currentColor"/><path d="M19 27L9 43h10zM37 27l10 16H37z" fill="currentColor"/>'+rc(24,41,8,11,R)+rc(25,18,6,6,'#fff'),
  atome:rc(21,21,14,14,R)+rc(24,3,8,8)+rc(5,40,8,8)+rc(43,40,8,8),
  cellule:'<circle cx="28" cy="28" r="21" fill="none" stroke="currentColor" stroke-width="6"/>'+rc(23,23,11,11,R),
- cle:rc(4,18,20,20)+rc(10,24,8,8,'#fff')+rc(24,25,28,6)+rc(38,31,5,9,R)+rc(47,31,5,7,R),pouce:rc(6,25,9,25)+'<path d="M19 25h5l8-19h7v15h13l-5 29H19z" fill="currentColor"/>'};
+ cle:rc(4,18,20,20)+rc(10,24,8,8,'#fff')+rc(24,25,28,6)+rc(38,31,5,9,R)+rc(47,31,5,7,R),signet:'<path d="M14 5h28v47L28 39 14 52z" fill="currentColor"/>',pouce:rc(6,25,9,25)+'<path d="M19 25h5l8-19h7v15h13l-5 29H19z" fill="currentColor"/>'};
 const picto=(nom,taille,delai)=>{const s=$('span','picto');if(delai!==undefined)s.style.setProperty('--d',delai+'s');s.innerHTML='<svg width="'+taille+'" height="'+taille+'" viewBox="0 0 56 56" aria-hidden="true">'+AP[nom]+'</svg>';return s};
 const ligne=l=>$('div','ligne',$('div','',$('b','',l.nom),lab(l.role)),$('span','s etat'+(l.marque?' oui':''),$('i'),l.etat));
 const etape=(e,i)=>$('div','etape',AP[e.picto]?picto(e.picto,52,.25+i*.35):$('span'),$('div','',$('b','',typo(e.titre)),lab(e.texte)));
@@ -110,10 +126,13 @@ const partie=(titre,...k)=>$('section','',$('h2','',titre),...k);
 const ouvrir=a=>{corps.replaceChildren(
   ...((a.mots||[]).length?[partie(T.mots,...a.mots.map(([m,d])=>$('div','entree',$('b','',typo(m)),lab(d))))]:[]),
   ...(a.note?[partie(T.note,$('div','entree',lab(a.note)))]:[]),
+  ...((a.liens||[]).length?[partie(T.lies,...a.liens.map(l=>ligneArt(l.date,l.id,l.titre,jour(l.date,{day:'numeric',month:'long',year:'numeric'}))))]:[]),
   partie('Sources',...a.sources.map(x=>{const l=$('a','entree',$('span','',x.titre),$('span','s',x.date));l.href=x.url;l.target='_blank';l.rel='noopener';return l})));
  feuille.showModal();feuille.focus();feuille.scrollTop=0};
 N.articles.forEach(a=>{
  const avis=[T.aime,T.naime].map((l,k)=>{const b=$('button','',pouce(k));b.setAttribute('aria-label',l);b.setAttribute('aria-pressed','false');const cle='avis:'+N.date+':'+a.id;const ref=N.date+':'+a.id,categorie=a.categorie||a.rubrique;if(lire('localStorage',cle)===String(k)){b.setAttribute('aria-pressed','true');noterAvis(ref,categorie,k)}b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';avis.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',on);try{on?localStorage.setItem(cle,k):localStorage.removeItem(cle)}catch(e){}noterAvis(ref,categorie,on?k:null)};return b});
+ const sig=$('button','',picto('signet',26));sig.setAttribute('aria-label',T.garder);{const garde=()=>favoris().some(x=>x.date===N.date&&x.id===a.id);sig.setAttribute('aria-pressed',garde());
+  sig.onclick=()=>{const avant=garde(),f=favoris().filter(x=>!(x.date===N.date&&x.id===a.id));if(!avant)f.unshift({date:N.date,id:a.id,titre:a.titre});noter('localStorage','favoris',JSON.stringify(f));sig.setAttribute('aria-pressed',!avant)}}
  const couv=page('une',lab(a.rubrique),$('h2','',typo(a.titre)),...a.une.map(t=>P(t)));
  if(a.photo){const f=a.photo,img=$('img'),lien=$('a','',f.credit);img.src=f.url;img.alt=f.alt;img.referrerPolicy='no-referrer';lien.href=f.page;lien.target='_blank';lien.rel='noopener';
   const cadre=$('figure','',img,$('figcaption','s',typo(f.legende)+' ',lien));img.onerror=()=>cadre.remove();couv.prepend(cadre)} // hors ligne ou image disparue : la page reste lisible
@@ -123,8 +142,8 @@ N.articles.forEach(a=>{
  let fin=null;
  if(c){// en anglais la citation est déjà dans sa langue d'origine
   const dit=[P(en?'“'+c.vo+'”':'« '+c.fr+' »','phrase')];if(!en){const vo=P(c.vo,'s');vo.lang='en';dit.push(vo)}
-  fin=page('ret',$('div','point'),$('blockquote','',...dit),P(c.qui,'s qui'),P(en?c.contexte:c.contexte+' Traduit de l’anglais.','s ctx'),$('div','actions',...avis),btn)}
- else milieu.at(-1).append($('div','actions',...avis),btn);
+  fin=page('ret',$('div','point'),$('blockquote','',...dit),P(c.qui,'s qui'),P(en?c.contexte:c.contexte+' Traduit de l’anglais.','s ctx'),$('div','actions',...avis,sig),btn)}
+ else milieu.at(-1).append($('div','actions',...avis,sig),btn);
  const ps=[couv,...milieu,...(fin?[fin]:[])];
  ps.forEach(p=>[...p.children].forEach((c,i)=>c.style.setProperty('--i',i)));
  const suite=grand?ps.slice(1):ps;
