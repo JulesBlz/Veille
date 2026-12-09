@@ -54,7 +54,9 @@ for a in d.get('articles',[]):
         if p.get('type')=='etapes' and any(e.get('picto') not in PICTOS for e in p.get('etapes',[])): err.append(f'{i} : picto inconnu')
         if p.get('type')=='courbe' and (len(p.get('points',[]))<5 or not all(len(q)==2 and all(isinstance(v,(int,float)) for v in q) for q in p.get('points',[]))): err.append(f'{i} : courbe à 5 points numériques au minimum')
         if p.get('type')=='symbole' and len(str(p.get('symbole','')))>12: err.append(f'{i} : symbole trop long (12 signes)')
-    if f:
+    if f and d.get('date','')<'2026-12-10':
+        if not str(f.get('url','')).startswith(HOTES): err.append(f'{i} : photo hors sites autorisés')
+    elif f:
         if any(not f.get(k) for k in ('url','page','credit','legende','alt')): err.append(f'{i} : photo incomplète')
         else:
             fic=os.path.join(RACINE,f['url'])
