@@ -29,3 +29,9 @@
 2026-12-08 | biologie | optogenetique | Allumer un neurone avec de la lumière : un Nobel venu d’une algue
 2026-12-08 | concept | chiralite | La chiralité, ou pourquoi une molécule a une main droite
 2026-12-08 | pratique | exemples | Montrer des exemples plutôt que décrire
+2026-12-09 | ia | vernier | Une IA qui dessine la météo à l’échelle du quartier
+2026-12-09 | tech | papillon | Un drone qui suit une odeur grâce à des antennes de papillon
+2026-12-09 | espace | iode | Le xénon se raréfie : des moteurs de satellites passent à l’iode
+2026-12-09 | climat | arctique | Arctique : une toundra record de verdure, une mer devenue corrosive
+2026-12-09 | autre | levier | Un levier de 70 micromètres presque ramené à l’état quantique
+2026-12-09 | pratique | claudemd | Claude Code : un fichier CLAUDE.md pour ne plus se répéter

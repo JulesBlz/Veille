@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-09",
+ "titre": "Mercredi 9 décembre",
+ "chapo": "Une IA qui affine la météo au quartier, un drone guidé par des antennes de papillon, des moteurs de satellites à l’iode, le bilan de l’Arctique et un objet presque quantique.",
+ "articles": [
+  {
+   "id": "vernier",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Une IA qui dessine la météo à l’échelle du quartier",
+   "une": [
+    "Le 7 décembre, l’institut de recherche Ai2 a publié Vernier, un modèle ouvert qui affine les prévisions météo américaines : de carrés de 3 km à des carrés de 100 m. Il n’apprend que des mesures de stations."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une moyenne qui cache l’essentiel",
+     "paragraphes": [
+      "Une prévision météo est calculée sur une grille de carrés. Le modèle américain HRRR, de l’agence NOAA, donne une valeur pour chaque carré de 3 km de côté, soit 9 km² réunis en un seul chiffre.",
+      "Or, dans ces 9 km², une vallée peut rester à l’abri du vent pendant qu’une crête le reçoit de plein fouet, et un centre-ville garde la chaleur que la forêt voisine perd. Pour combattre un incendie, placer des éoliennes ou protéger une culture du gel, cette différence compte plus que la moyenne.",
+      "Affiner une prévision s’appelle la descente d’échelle. On la réalise souvent par de nouvelles simulations physiques, longues et coûteuses."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que fait Vernier",
+     "paragraphes": [
+      "Vernier vient de l’Allen Institute for AI (Ai2), avec des chercheurs du MIT, de l’université de Californie à Berkeley et de l’institut de Potsdam sur l’impact du climat. Il a été présenté le 7 décembre.",
+      "Il prend la prévision HRRR des deux jours à venir et la précise au carré de 100 m, soit trente fois plus fin. Il traite trois grandeurs : le vent à 10 m du sol, la température à 2 m et le point de rosée, qui mesure l’humidité de l’air. Il couvre les États-Unis continentaux et des régions voisines du Canada et du Mexique.",
+      "Il donne aussi plusieurs scénarios possibles, avec des marges d’incertitude, plutôt qu’une seule carte."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Apprendre sans simuler",
+     "paragraphes": [
+      "La particularité de Vernier est son entraînement. Il n’utilise aucune simulation : il apprend à partir de mesures de stations météo. Selon l’article des chercheurs, 59 535 stations ont servi, avec des données de 2017 à 2025. Les tests couvrent janvier à septembre 2026, sur des stations que le modèle n’a jamais vues.",
+      "Ces stations sont rares : selon Ai2, elles couvrent moins de 0,02 % de la grille à 100 m. Pour combler les vides, le modèle part d’une première estimation physique rapide, inspirée de l’outil WindNinja du service forestier américain, et n’apprend que la correction à y apporter. Il s’aide aussi du relief et de descriptions du sol nommées OlmoEarth."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Erreur en moins par rapport à HRRR, en %",
+     "barres": [
+      {
+       "label": "Vent à 10 m",
+       "min": 59,
+       "max": 59,
+       "ici": true
+      },
+      {
+       "label": "Point de rosée",
+       "min": 38,
+       "max": 38
+      },
+      {
+       "label": "Température à 2 m",
+       "min": 26,
+       "max": 26
+      }
+     ],
+     "legende": "Baisse de l’erreur absolue moyenne, moyenne des scénarios de Vernier, stations jamais vues, janvier à septembre 2026. Calcul des auteurs (Ai2), pas d’évaluation indépendante."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui reste à prouver",
+     "paragraphes": [
+      "Ai2 parle d’une publication de recherche précoce. Face à WeatherNext 3, le modèle de Google DeepMind, Vernier fait mieux sur le vent et la température, mais pas sur le point de rosée (erreur moyenne de 1,52 °C contre 1,46 °C).",
+      "Les auteurs signalent des limites : les vents les plus forts et les températures extrêmes sont sous-estimés, les précipitations ne sont pas traitées et le modèle se limite à la zone du HRRR.",
+      "Le code, les poids du modèle et les données sont publiés, ce qui permet à d’autres équipes de refaire les mesures."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Descente d’échelle",
+     "passage d’une prévision à grosses mailles à une carte plus fine."
+    ],
+    [
+     "Point de rosée",
+     "température à laquelle l’air se charge de vapeur d’eau au maximum ; plus il est haut, plus l’air est humide."
+    ],
+    [
+     "HRRR",
+     "modèle de prévision à court terme de la NOAA, au carré de 3 km."
+    ],
+    [
+     "Ensemble",
+     "série de prévisions légèrement différentes qui montre l’incertitude."
+    ]
+   ],
+   "note": "Les chiffres viennent d’Ai2 et de l’article de ses chercheurs, que je n’ai lu qu’en partie (environ les 100 000 premiers caractères) et dont la date de publication n’apparaît pas ; je n’ai rien vérifié de façon indépendante et ne sais pas si l’article a été relu par des pairs. Le lien entre maille fine et cas d’usage (incendie, gel) est mon explication. Licence des fichiers publiés non vérifiée.",
+   "sources": [
+    {
+     "titre": "Ai2, présentation de Vernier (en anglais)",
+     "url": "https://allenai.org/blog/weather-downscaling",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Shah et collègues, article sur Vernier (en anglais)",
+     "url": "https://arxiv.org/pdf/2611.39922",
+     "date": "2026, jour non indiqué"
+    }
+   ]
+  },
+  {
+   "id": "papillon",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Un drone qui suit une odeur grâce à des antennes de papillon",
+   "une": [
+    "Des chercheurs de l’université de Tokyo ont fixé deux capteurs à antennes de papillon sur un drone. Le côté qui perçoit l’odeur en premier indique d’où elle vient. Pour l’instant, c’est une preuve de concept."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Retrouver d’où vient une odeur",
+     "paragraphes": [
+      "Localiser la source d’une odeur sert dans bien des cas : une fuite de produit chimique, un incendie qui couve, une zone dangereuse qu’il vaut mieux ne pas explorer à pied. Les capteurs chimiques artificiels existent, mais ils sont souvent moins sensibles que le nez d’un animal.",
+      "Les papillons de nuit mâles, eux, suivent à distance la trace chimique d’une femelle. Des chercheurs de l’université de Tokyo ont donc eu une idée : au lieu d’imiter l’antenne d’un papillon, utiliser une antenne réelle comme capteur et la monter sur un drone."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Écouter les neurones d’une antenne",
+     "paragraphes": [
+      "L’antenne d’un papillon porte des neurones qui réagissent aux molécules d’odeur. Quand l’une d’elles les touche, ils émettent de petites impulsions électriques. Un capteur appelé électroantennogramme, ou EAG, recueille ces signaux.",
+      "Une étude antérieure avait utilisé des antennes de bombyx du mûrier mâles, le papillon de la soie, dans un capteur sensible au bombykol, la phéromone sexuelle de la femelle. Une phéromone est une molécule qu’un animal émet pour communiquer avec d’autres individus de son espèce."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Comment le drone s’oriente",
+     "etapes": [
+      {
+       "picto": "puce",
+       "titre": "Deux capteurs",
+       "texte": "Un capteur EAG est fixé de chaque côté du drone."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Comparer",
+       "texte": "Si celui de droite perçoit l’odeur avant celui de gauche, la source est supposée à droite, et inversement."
+      },
+      {
+       "picto": "pile",
+       "titre": "Décider à bord",
+       "texte": "Des circuits compacts amplifient et mesurent les signaux, puis un microcontrôleur les traite en temps réel, sans ordinateur extérieur."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi un décalage suffit",
+     "paragraphes": [
+      "Le principe ressemble à celui de nos deux oreilles : un son venu de la droite atteint l’oreille droite un peu avant la gauche, et le cerveau en déduit la direction. Ici, ce n’est pas un son mais une odeur portée par l’air, et la différence se mesure entre deux antennes.",
+      "Cette comparaison évite de devoir mesurer précisément la concentration de la molécule. Il suffit de savoir quel côté réagit en premier."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui a été testé",
+     "paragraphes": [
+      "Deux essais sont décrits. D’abord, le drone vole sur place pendant que l’on applique du bombykol à courte distance, à gauche ou à droite. Le système a reconnu la bonne direction.",
+      "Ensuite, des ventilateurs créent un courant d’air et la phéromone est libérée à intervalles réguliers en amont, le drone se tenant à environ 1 m de la source. Le capteur le plus proche perçoit l’odeur le premier, et ce décalage guide le drone.",
+      "Les chercheurs craignaient que le souffle des hélices, les vibrations et le bruit électrique noient ces signaux très faibles. Les réponses à l’odeur sont restées mesurables en vol stationnaire."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une preuve de concept",
+     "paragraphes": [
+      "Yuji Sukekawa, de l’université de Tokyo, parle d’une preuve de concept : les essais ont eu lieu à l’intérieur, avec une odeur assez forte. Il reste à améliorer la sensibilité, la stabilité, la reproductibilité et la durée de vie des capteurs, qui reposent sur des antennes d’insecte.",
+      "À terme, l’équipe imagine localiser des sources d’odeur dans des lieux dangereux, par exemple pour surveiller l’air autour d’installations industrielles.",
+      "Le compte rendu ne donne ni nombre d’essais ni taux de réussite."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Électroantennogramme (EAG)",
+     "mesure des signaux électriques produits par une antenne d’insecte quand elle sent une odeur."
+    ],
+    [
+     "Phéromone",
+     "molécule émise par un animal pour communiquer avec ses congénères."
+    ],
+    [
+     "Bombykol",
+     "phéromone sexuelle de la femelle du bombyx du mûrier."
+    ],
+    [
+     "Preuve de concept",
+     "premier essai qui montre qu’une idée peut marcher, sans être au point."
+    ]
+   ],
+   "note": "Je m’appuie sur le compte rendu d’IEEE Spectrum (rubrique Journal Watch) ; je n’ai pas pu ouvrir l’article d’IEEE Sensors Letters, dont Spectrum donne le lien. Les explications générales (papillons, comparaison avec l’oreille, intérêt de la méthode) sont de moi.",
+   "sources": [
+    {
+     "titre": "IEEE Spectrum, « Drone Uses Moth Antennae to Follow Scents » (en anglais)",
+     "url": "https://spectrum.ieee.org/moth-antenna-detector-drone",
+     "date": "6 déc. 2026"
+    },
+    {
+     "titre": "IEEE Sensors Letters, article d’origine (lien donné par Spectrum, non consulté)",
+     "url": "https://ieeexplore.ieee.org/document/11689872",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "iode",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Le xénon se raréfie : des moteurs de satellites passent à l’iode",
+   "une": [
+    "Les petits moteurs électriques des satellites brûlent du xénon, un gaz cher et rare. Plusieurs équipes testent de l’iode solide. Un premier moteur commercial à iode est annoncé pour un lancement en février."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un moteur qui pousse peu mais longtemps",
+     "paragraphes": [
+      "Un satellite doit corriger son orbite, éviter un débris ou changer de position. Beaucoup utilisent pour cela des propulseurs à effet Hall, des moteurs électriques : ils arrachent des électrons aux atomes d’un gaz, puis accélèrent ces particules avec un champ électrique.",
+      "La poussée est faible, mais le gaz est utilisé avec parcimonie. Ces moteurs ont volé sur des satellites soviétiques puis russes dès les années 1970, et sur ceux de l’ESA depuis 2003, rappelle IEEE Spectrum."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le goulot du xénon",
+     "paragraphes": [
+      "Le gaz habituel est le xénon. Il est cher et rare. Selon l’estimation de l’article, une constellation de 2 000 satellites en demanderait environ 100 tonnes par an, alors que la production mondiale est d’environ 60 tonnes.",
+      "L’Ukraine était un fournisseur important, et l’invasion russe a fait monter les prix. Starlink a utilisé de l’argon à la place du xénon, mais ce gaz a ses propres limites de performance et de stockage."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Xénon : besoin et production, en tonnes par an",
+     "barres": [
+      {
+       "label": "Besoin d’une constellation de 2 000 satellites",
+       "min": 100,
+       "max": 100,
+       "ici": true
+      },
+      {
+       "label": "Production mondiale",
+       "min": 60,
+       "max": 60
+      }
+     ],
+     "legende": "Estimations rapportées par IEEE Spectrum, 7 décembre 2026. Ordres de grandeur, pas des mesures."
+    },
+    {
+     "type": "texte",
+     "titre": "L’iode, ses atouts et son piège",
+     "paragraphes": [
+      "L’iode solide se stocke sans pression, à une densité environ triple de celle du xénon, et il est moins cher et plus abondant. Mais une fois vaporisé, il est corrosif.",
+      "Le point dur est la cathode creuse, la pièce qui fournit les électrons : selon Trevor Lafleur, de l’université de Nouvelle-Galles du Sud, il n’existe pas encore de cathode stable à long terme compatible avec l’iode.",
+      "Des moteurs à iode existent déjà, mais ce sont des propulseurs ioniques à grilles, non des moteurs à effet Hall. Ceux de Busek et de ThrustMe donnent environ 1 mN avec moins de 100 W, pour des satellites de moins de 100 kg."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Trois programmes de moteurs Hall à l’iode",
+     "lignes": [
+      {
+       "nom": "ThrustMe JPT150",
+       "role": "200 à 330 W, 7 à 12 mN, test au sol en 2025",
+       "marque": true,
+       "etat": "lancement prévu en février"
+      },
+      {
+       "nom": "Busek",
+       "role": "600 W testé au xénon, 1 100 h à la NASA Glenn en 2018",
+       "etat": "démo tout iode en préparation"
+      },
+      {
+       "nom": "Safran PPS X00",
+       "role": "500 à 1 200 W, 15 h cumulées en novembre",
+       "etat": "essai au sol"
+      }
+     ],
+     "legende": "Source : IEEE Spectrum, 7 déc. 2026, d’après les équipes citées. Essais différents, chiffres non comparables."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui reste à prouver",
+     "paragraphes": [
+      "Le JPT150 de ThrustMe a atteint en 2025, lors d’un test au sol, 85 à 90 % de l’efficacité d’un système équivalent au xénon. Il doit équiper MarbleSat-1, un satellite d’observation. Chez Safran, Benjamin Esteves juge difficile de fournir assez d’iode et note que l’Europe manque d’installations d’essai adaptées.",
+      "James Szabo, de Busek, indique que la qualification spatiale peut prendre jusqu’à deux ans. Une autre piste est le zinc, défendu par Todd Bailey (Muon Space) : moins cher, compatible avec les cathodes actuelles, mais conducteur."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Propulseur à effet Hall",
+     "moteur électrique qui ionise un gaz et l’accélère avec un champ électrique."
+    ],
+    [
+     "Xénon",
+     "gaz rare, cher, utilisé comme carburant de ces moteurs."
+    ],
+    [
+     "Cathode creuse",
+     "pièce qui fournit les électrons nécessaires au fonctionnement du moteur."
+    ],
+    [
+     "mN",
+     "millinewton, un millième de newton : unité de force, ici la poussée du moteur."
+    ]
+   ],
+   "note": "Presque tout vient d’un seul article, celui d’IEEE Spectrum (Rachel Berkowitz, 7 déc. 2026) ; je n’ai pas consulté les communiqués des entreprises. Les chiffres sont ceux des équipes citées et l’année du lancement de février n’est pas précisée par la source. Les définitions sont de moi.",
+   "sources": [
+    {
+     "titre": "IEEE Spectrum, « An Iodine-Powered Hall-Effect Thruster Prepares to Go to Space » (en anglais)",
+     "url": "https://spectrum.ieee.org/iodine-hall-effect-thruster",
+     "date": "7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "arctique",
+   "categorie": "climat",
+   "rubrique": "Climat",
+   "titre": "Arctique : une toundra record de verdure, une mer devenue corrosive",
+   "une": [
+    "Le bilan annuel de l’Arctique, publié le 8 décembre, relève une verdure record sur la toundra et une première : une grande masse d’eau océanique aux conditions corrosives. Il paraît sans le soutien de la NOAA."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un bilan qui change de mains",
+     "paragraphes": [
+      "L’Arctic Report Card fait le point chaque année sur l’état de la région. La 21e édition a été présentée le 8 décembre à la réunion de l’American Geophysical Union (AGU), à San Francisco.",
+      "Le rapport était auparavant produit avec la NOAA, l’agence américaine du climat et des océans. Elle a retiré son soutien à la production, et l’AGU a pris en charge la publication. Selon l’éditrice Twila Moon, citée par le magazine Eos de l’AGU, la plupart des auteurs ont poursuivi, avec la même relecture par des pairs que les années précédentes."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Chaud, mais très contrasté",
+     "paragraphes": [
+      "2026 est la sixième année la plus chaude relevée dans l’Arctique, et les dix dernières années sont les dix plus chaudes. La région se réchauffe jusqu’à quatre fois plus vite que la moyenne mondiale.",
+      "L’année a pourtant été contrastée. Une partie de l’Arctique nord-américain a connu ses conditions les plus froides depuis plus de 50 ans, dont un hiver au Yukon à ce niveau, alors que l’Arctique eurasien était très chaud. La Scandinavie a eu sa saison de neige la plus courte jamais relevée, le nord de la Russie la plus longue."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La toundra verdit",
+     "paragraphes": [
+      "La toundra est la végétation basse, sans arbres, des hautes latitudes. Les satellites suivent son « verdissement » à la lumière qu’elle renvoie : plus elle est verte et dense, plus l’indice monte.",
+      "En 2026, la verdure de la toundra a atteint son niveau le plus haut jamais enregistré, selon le résumé d’Eos. Le rapport y voit le signe d’une végétation plus productive. Nature titre, de son côté, sur un record de verdure de l’Arctique en 2026."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Moins de glace, une eau plus acide",
+     "paragraphes": [
+      "Le maximum de glace de mer, en mars, est le plus bas des 48 années de mesures par satellite, environ 21 000 km² sous le précédent record de 2025. Le minimum de septembre ressort au 10e rang des plus bas. Selon Walter Meier, du centre NSIDC, l’Arctique a perdu environ 97 % de sa glace de plus de quatre ans.",
+      "Le Pacifique arctique est devenu la première grande masse d’eau océanique aux conditions corrosives étendues. L’Arctique s’acidifie jusqu’à quatre fois plus vite que l’océan mondial. La baisse des crabes des neiges et des crabes royaux rouges pourrait y être liée, par des changements dans la chaîne alimentaire."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Terres, glaciers, animaux",
+     "paragraphes": [
+      "Le Groenland a perdu de la masse pour la 30e année consécutive. Au Canada arctique, l’activité des feux est forte pour la quatrième année de suite, alors que l’Alaska a brûlé sa plus petite surface depuis 1995. Les feux contribuent à faire de la région une source de CO₂ plutôt qu’un puits, une conclusion déjà tirée par l’édition 2024.",
+      "Chez les ours polaires, neuf des 20 sous-populations manquent de données. Kristin Laidre, de l’université de Washington, juge la perte de glace de mer la principale menace à long terme."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Toundra",
+     "plaine froide aux végétaux bas, sans arbres."
+    ],
+    [
+     "Eau corrosive",
+     "eau dont l’acidité attaque les coquilles et squelettes calcaires."
+    ],
+    [
+     "NSIDC",
+     "centre américain de données sur la neige et la glace."
+    ],
+    [
+     "Puits de carbone",
+     "milieu qui absorbe plus de CO₂ qu’il n’en rejette."
+    ]
+   ],
+   "note": "Je n’ai pas pu ouvrir le rapport (arcticreportcard.org) : les chiffres viennent du résumé d’Eos, magazine de l’AGU, qui organise la publication. De Nature, je n’ai pu lire que le titre. L’indice de verdissement et sa comparaison avec les années passées ne sont pas donnés par ces sources. Les définitions sont de moi.",
+   "sources": [
+    {
+     "titre": "Eos, « The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones » (en anglais)",
+     "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "Nature, « Fast-warming Arctic sets record for greenness in 2026 » (titre seul lu)",
+     "url": "https://www.nature.com/articles/d41586-026-04018-7",
+     "date": "8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "levier",
+   "categorie": "autre",
+   "rubrique": "Physique",
+   "titre": "Un levier de 70 micromètres presque ramené à l’état quantique",
+   "une": [
+    "Des physiciens du MIT ont « comprimé » le mouvement d’un minuscule levier presque jusqu’à son état quantique le plus calme. C’est le plus grand objet obtenu ainsi, selon l’équipe, qui publie dans Nature Physics."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le quantique, à l’échelle des objets",
+     "paragraphes": [
+      "Les atomes obéissent à la physique quantique : on ne peut pas connaître leur position et leur vitesse avec une précision infinie. Pour un objet du quotidien, cette limite passe inaperçue.",
+      "Les physiciens cherchent pourtant jusqu’où l’on peut amener un objet visible à se comporter de façon quantique, notamment pour savoir si la gravité agit sur lui comme sur un atome. Chaque objet possède un état de plus basse énergie, appelé état fondamental, où il ne lui reste qu’un seul quantum d’énergie, la plus petite quantité possible."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Comprimer un mouvement",
+     "paragraphes": [
+      "« Comprimer » (squeezing, en anglais) consiste à réduire l’incertitude sur une grandeur, par exemple la position, au prix d’une incertitude plus grande sur l’autre, la vitesse.",
+      "L’équipe emploie la compression conditionnelle. On mesure en continu le mouvement de l’objet avec de la lumière, puis on traite cette mesure par un filtre mathématique (filtre de Wiener) pour savoir où il se trouve à chaque instant. La mesure perturbe elle-même l’objet, et la méthode tire parti de cet effet de retour. Le levier part de milliers de quanta d’énergie, et l’objectif est de les retirer presque tous pour s’approcher de l’état fondamental."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’expérience",
+     "paragraphes": [
+      "L’objet est un levier d’environ 70 micromètres de long, en forme de sucette, fait de couches très réfléchissantes. Il est environ 1 000 fois plus grand que les billes nanométriques des expériences précédentes de compression conditionnelle.",
+      "Il est placé dans une cavité optique, un espace entre miroirs où la lumière rebondit : chaque photon interagit environ 1 000 fois avec le levier avant de sortir. Le montage est refroidi à environ 50 kelvins, soit environ -223 °C, dans un réfrigérateur de l’université d’État de Louisiane."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "Un changement d’échelle",
+     "symbole": "× 1 000",
+     "texte": "Le levier est environ 1 000 fois plus grand que les billes utilisées auparavant avec cette méthode, selon le MIT. C’est le plus grand objet amené aussi près d’un état quantique de cette façon, selon l’équipe."
+    },
+    {
+     "type": "texte",
+     "titre": "Presque, mais pas tout à fait",
+     "paragraphes": [
+      "Au départ, le levier contient des milliers de quanta d’énergie. Les mesures l’ont ramené aux derniers quanta au-dessus de l’état fondamental. L’état est donc « presque quantique », sans être l’état fondamental exact : Vivishek Sudhir, du MIT, compare l’écart à une marche vers Madison Square Garden où l’on arrive à environ deux rues du but.",
+      "L’équipe voit là une étape vers des tests de l’effet de la gravité sur des objets quantiques, qu’elle compte tenter avec des objets plus grands ; aucun test de gravité n’est rapporté."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Quantum",
+     "plus petite quantité d’énergie qu’un système peut échanger."
+    ],
+    [
+     "État fondamental",
+     "état de plus basse énergie d’un système."
+    ],
+    [
+     "Cavité optique",
+     "espace entre deux miroirs où la lumière rebondit."
+    ],
+    [
+     "Kelvin",
+     "unité de température ; 0 K est le zéro absolu, environ -273 °C."
+    ]
+   ],
+   "note": "Je m’appuie sur le communiqué du MIT (Jennifer Chu, 7 déc.) et sur une reprise de ScienceDaily ; je n’ai pas lu l’article de Nature Physics. Les explications sur l’incertitude et la compression sont de moi, simplifiées. Le lien avec la gravité est un objectif de l’équipe, pas un résultat.",
+   "sources": [
+    {
+     "titre": "MIT News, « Physicists “squeeze” the largest object yet, approaching a quantum state » (en anglais)",
+     "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Nature Physics, article d’origine (lien donné par le MIT, non consulté)",
+     "url": "https://www.nature.com/articles/s41567-026-03537-4",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "claudemd",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Claude Code : un fichier CLAUDE.md pour ne plus se répéter",
+   "une": [
+    "Dans Claude Code, chaque session repart d’un contexte vierge. Un fichier CLAUDE.md à la racine du projet y dépose vos consignes, lues au début de chaque session."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Vous demandez à Claude Code de modifier un projet et vous répétez à chaque session les mêmes consignes : comment lancer les tests, quelle indentation, où ranger les fichiers. Claude Code est l’outil d’Anthropic qui lit votre code, modifie des fichiers et lance des commandes.",
+      "Selon sa documentation, chaque session démarre avec une fenêtre de contexte vierge, et les fichiers CLAUDE.md portent vos consignes d’une session à l’autre. Pour en créer un, tapez /init dans une session : Claude analyse le projet et propose un fichier avec les commandes de test et les conventions qu’il découvre. Si un fichier existe déjà, /init suggère des améliorations au lieu de l’écraser."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "# Mon projet\n- Lance `npm test` avant chaque commit.\n- Indentation : 2 espaces.\n- Les gestionnaires d’API sont dans `src/api/handlers/`.\n- Réponds en français.",
+     "texte": "À enregistrer sous le nom CLAUDE.md à la racine du projet, puis à adapter. Chaque ligne est assez concrète pour être vérifiée, comme la documentation le recommande."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "Claude lit ce fichier comme du contexte, pas comme une règle imposée. Pour bloquer une action quoi qu’il décide, la documentation recommande un hook PreToolUse. Visez moins de 200 lignes par fichier : au-delà, le respect des consignes baisse, et deux consignes contradictoires peuvent être départagées au hasard.",
+      "La commande /doctor prompt-audit signale les consignes périmées ou contradictoires (version 2.1.283 ou plus récente). Accès : la plupart des interfaces demandent un abonnement Claude ou un compte Anthropic Console."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "CLAUDE.md",
+     "fichier de consignes que Claude Code lit au début de chaque session."
+    ],
+    [
+     "Contexte",
+     "texte que le modèle a sous les yeux pendant une session."
+    ],
+    [
+     "Hook",
+     "commande qui s’exécute automatiquement avant ou après une action de Claude Code."
+    ]
+   ],
+   "note": "Cette fiche porte sur un produit d’Anthropic, qui développe Claude, rédacteur de cette veille. Fonctions et commandes vérifiées le 9 décembre 2026 dans la documentation officielle de Claude Code ; l’exemple est de moi et je ne l’ai pas testé.",
+   "sources": [
+    {
+     "titre": "Claude Code, « How Claude remembers your project » (en anglais)",
+     "url": "https://code.claude.com/docs/en/memory",
+     "date": "consultée le 9 déc. 2026"
+    },
+    {
+     "titre": "Claude Code, vue d’ensemble et accès (en anglais)",
+     "url": "https://code.claude.com/docs/en/overview",
+     "date": "consultée le 9 déc. 2026"
+    }
+   ]
+  }
+ ]
+}
