@@ -1,0 +1,594 @@
+{
+ "date": "2026-12-10",
+ "titre": "Thursday 10 December",
+ "chapo": "ChatGPT will be able to pause an account, Microsoft fixes more than 1,300 flaws, malaria holds on, and two Nobel prizes are awarded: particles tracked in the ice, and interest rates.",
+ "articles": [
+  {
+   "id": "alertes",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "ChatGPT will be able to close a conversation and pause an account",
+   "une": [
+    "On 9 December, OpenAI announced new reactions from ChatGPT when a person seems fixed on violence: a warning, the end of the conversation, or even a 24-hour pause on the account."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Beyond a simple refusal",
+     "paragraphes": [
+      "ChatGPT is the chat assistant made by the company OpenAI. Like other assistants of this kind, it already refuses some requests, such as help in hurting someone. But a refusal leaves the conversation open: the person can rephrase, insist, start again.",
+      "OpenAI is adding graduated responses, developed with Moonshot, an organisation specialising in online safety and violence prevention. They target a persistent and worrying interest in violence against others, rather than a single sentence. According to the company, talking about violence alone does not trigger these measures: people can still ask about the news or about how to avoid violence."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Three levels of reaction",
+     "etapes": [
+      {
+       "picto": "loupe",
+       "titre": "Warn",
+       "texte": "An automatic message appears in the conversation, on top of the refusal."
+      },
+      {
+       "picto": "ferme",
+       "titre": "Close",
+       "texte": "The conversation is ended with an explanation and can no longer be opened. The message suggests contacting a helpline, a professional or someone close."
+      },
+      {
+       "picto": "cle",
+       "titre": "Pause",
+       "texte": "If concerning use continues, the account is paused for 24 hours. The most serious violations can lead to permanent deactivation."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Teenagers and police",
+     "paragraphes": [
+      "When a teenager’s account is linked to a parent’s, that parent may receive a notification if a conversation is closed or the account paused over serious concerns about violence. The closing message then advises the young person to talk to a trusted adult.",
+      "These measures come on top of others: training the model to refuse, checks on accounts, and reporting to law enforcement threats judged imminent. In practice, this is a reminder that a conversation with an assistant is not a private notebook: automatic warnings can appear in it, and company experts can review some accounts."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A legal background",
+     "paragraphes": [
+      "In February 2026, a shooting at a school in Tumbler Ridge, Canada, and at the shooter’s home killed eight people, not counting the shooter. According to US public radio NPR, OpenAI had deactivated the shooter’s ChatGPT account in June 2025. According to the lawsuits, it had been flagged for activity and planning related to gun violence. A second account was then opened.",
+      "Families are suing the company. They say an internal team recommended alerting the police and was overruled. OpenAI disputes this account of the decision. Its chief executive, Sam Altman, apologised to the community for not alerting the authorities."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the figures say",
+     "paragraphes": [
+      "OpenAI gives two results. Looking back, about 60% of the accounts that ended up being reviewed by its experts would already have received a warning, a closed conversation or a pause. And during the rollout, accounts under the new protections sent 43% fewer messages signalling a risk to others than accounts without them.",
+      "The method behind these figures is not detailed. The announcement does not say how many people are interrupted wrongly. OpenAI acknowledges that no technique can predict for certain who will act, and promises a first report on the subject in early 2027."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "In violence prevention, reaching people earlier increases the chances of changing their course.",
+    "vo": "In violence prevention, reaching people earlier increases the chances of changing their course.",
+    "qui": "Vidhya Ramalingam, Moonshot",
+    "contexte": "quoted in OpenAI’s announcement"
+   },
+   "mots": [
+    [
+     "Chat assistant",
+     "an AI program that you talk to through messages."
+    ],
+    [
+     "Rollout",
+     "the gradual release of a new feature to users."
+    ]
+   ],
+   "note": "The measures and figures come from OpenAI, an interested party that is being sued; there is no independent evaluation. The Tumbler Ridge background comes from NPR (2 Sept. 2026), and as far as I know the plaintiffs’ claims have not been ruled on. The remark about privacy is mine. This digest is written by Claude, developed by Anthropic, a competitor of OpenAI.",
+   "sources": [
+    {
+     "titre": "OpenAI, announcement with Moonshot",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+     "date": "9 Dec. 2026"
+    },
+    {
+     "titre": "NPR, new lawsuits after the Tumbler Ridge shooting",
+     "url": "https://npr.org/2026/09/02/nx-s1-5953021/openai-tumbler-ridge-mass-shooting",
+     "date": "2 Sept. 2026"
+    }
+   ]
+  },
+  {
+   "id": "correctifs",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "More than 1,300 flaws fixed in one go at Microsoft",
+   "une": [
+    "Microsoft’s December update, released on the 8th, closes more than 1,300 security holes. The company credits these unusual volumes to progress in AI, which helps find the defects."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The Tuesday appointment",
+     "paragraphes": [
+      "Software contains mistakes. Some let an attacker get in, read data or take control of a machine: these are security flaws. Each recorded flaw gets a number, called a CVE, so that everyone can talk about the same defect.",
+      "Microsoft releases its fixes once a month, on the second Tuesday, an event nicknamed “Patch Tuesday”. December’s, the last of 2026, contains at least 1,326 of them according to specialist journalist Brian Krebs, including 105 rated critical. It is the second largest in the company’s history. In January there were barely more than 100, according to Computer Weekly."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "AI is hunting for defects",
+     "paragraphes": [
+      "Finding a flaw mostly took time from specialists who read and tested code. AI models can now assist them and go through far more code. Microsoft explains the run of large updates in recent months by this progress, and the record was set in October, with about 1,400 flaws.",
+      "One example this month: a serious flaw named NemesIIS, which affects web servers, was found by the company Searchlight Cyber with help from OpenAI models. The same tools can serve attackers, who try to exploit a flaw before the patch is installed."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Three urgent cases for companies",
+     "lignes": [
+      {
+       "nom": "Exchange (email)",
+       "role": "a booby-trapped email opened in the web version can give access to the mailbox",
+       "marque": true,
+       "etat": "under attack, stopgap only"
+      },
+      {
+       "nom": "Azure API Management",
+       "role": "access credentials were stolen",
+       "etat": "fixed, keys to change"
+      },
+      {
+       "nom": "NemesIIS (web servers)",
+       "role": "remote code execution without a password",
+       "etat": "fixed, to install"
+      }
+     ],
+     "legende": "Sources: Krebs on Security, Computer Weekly and SOCRadar, 8 and 9 December 2026."
+    },
+    {
+     "type": "texte",
+     "titre": "The price of speed",
+     "paragraphes": [
+      "Fixing fast has a cost. An update can itself break something, and companies have less time to test it. Microsoft’s chief executive, Satya Nadella, has warned that these more numerous patches create instability.",
+      "The number of flaws does not tell the whole story. An analysis by the site i10X counts 23 flaws already exploited on the day of their fix across all of 2026, against 24 in 2025, while the total has soared. Dustin Childs, of the Zero Day Initiative, a programme that pays for the discovery of flaws, believes the thing to measure now is how fast people are protected rather than how many defects there are."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What about you?",
+     "paragraphes": [
+      "The three urgent cases in the table mainly concern IT departments. The online version of Exchange, run by Microsoft, is not affected by the email flaw. The older 2016 and 2019 versions installed in companies will not get a fix.",
+      "On a personal Windows computer, the useful step remains simple: open Settings, then Windows Update, install the updates and restart. Krebs advises backing up your data first. The same habit applies to your phone and browser, whose makers also release fixes regularly."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "Raw volume is a vanity metric.",
+    "vo": "Raw volume is a vanity metric.",
+    "qui": "Dustin Childs, Zero Day Initiative",
+    "contexte": "quoted by Computer Weekly"
+   },
+   "mots": [
+    [
+     "Flaw",
+     "a software defect that an attacker can exploit."
+    ],
+    [
+     "CVE",
+     "a public number that identifies a flaw."
+    ],
+    [
+     "Patch",
+     "an update that repairs a defect."
+    ],
+    [
+     "Remote code execution",
+     "running your own program on someone else’s machine, over the network."
+    ]
+   ],
+   "note": "The count varies with what is included: 1,326 to 1,329 this month according to Krebs and SOCRadar, more with third-party components. The sentences on how flaw hunting works, the risk from attackers and the advice on Windows, phones and browsers are my explanations. Nadella’s remarks are reported by GeekWire.",
+   "liens": [
+    {
+     "date": "2026-12-05",
+     "id": "agents",
+     "titre": "When AI agents run cyberattacks"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Krebs on Security, December update",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+     "date": "8 Dec. 2026"
+    },
+    {
+     "titre": "Computer Weekly, “No holiday cheer for cyber teams”",
+     "url": "https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday",
+     "date": "8 Dec. 2026"
+    },
+    {
+     "titre": "SOCRadar, details of the December flaws",
+     "url": "https://socradar.io/blog/december-2026-patch-tuesday/",
+     "date": "Dec. 2026"
+    },
+    {
+     "titre": "GeekWire, the effects of the flood of flaws",
+     "url": "https://www.geekwire.com/2026/how-the-surge-in-ai-discovered-bugs-is-straining-microsoft-security-and-threatening-tech-stability/",
+     "date": "20 Nov. 2026"
+    },
+    {
+     "titre": "i10X, analysis of the year’s figures",
+     "url": "https://i10x.ai/news/analysis-patch-tuesday-december-2026-ai-cve-flood-zero-days",
+     "date": "Dec. 2026"
+    }
+   ]
+  },
+  {
+   "id": "paludisme",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Malaria: millions of lives saved, but progress is stalling",
+   "une": [
+    "The World Health Organization’s annual report, published on 9 December, estimates that malaria killed 634,000 people in 2025. The targets set for that year were missed."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A very old disease",
+     "paragraphes": [
+      "Malaria is caused by a microscopic parasite, Plasmodium. It passes from one person to another through the bite of certain mosquitoes, the Anopheles. It causes fever and can kill quickly, especially young children. The disease can be prevented and treated: insecticide-treated bed nets, preventive medicines, rapid tests, treatments and, recently, vaccines.",
+      "Each year the World Health Organization (WHO) takes stock. According to it, the effort since 2000 has prevented about 2.5 billion cases and 15 million deaths. The number of countries where the disease circulates has fallen from 108 to 80."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The 2025 toll",
+     "paragraphes": [
+      "WHO estimates there were 287 million cases and 634,000 deaths in 2025. Of those deaths, 464,000 were children under five, nearly three in four.",
+      "In 2016, countries adopted a global strategy with numerical milestones. Those for 2025 have been missed worldwide. There are 64.2 cases per 1,000 people at risk, more than four times the level aimed for.",
+      "There is good news too: 13 countries have eliminated the disease since 2015, and vaccines are now being rolled out in 25 countries."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Countries that reached the 2025 milestone, out of 93",
+     "barres": [
+      {
+       "label": "For fewer cases",
+       "min": 25,
+       "max": 25,
+       "ici": true
+      },
+      {
+       "label": "For fewer deaths",
+       "min": 36,
+       "max": 36
+      }
+     ],
+     "legende": "Number of countries, out of 93. Source: WHO, World malaria report 2026."
+    },
+    {
+     "type": "texte",
+     "titre": "When the tools wear out",
+     "paragraphes": [
+      "The parasite and the mosquito evolve. The main recommended treatment relies on artemisinin, a molecule that comes from a plant. Partial resistance to this molecule is confirmed or suspected in 10 African countries, up from 8 in the previous report.",
+      "On the mosquito side, resistance to insecticides is confirmed in at least one place in 49 countries. Another concern: Anopheles stephensi, a species from elsewhere, has been spotted in nine African countries since 2015. Most malaria mosquitoes in Africa live mainly in the countryside; this one also thrives in cities."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Money is short",
+     "paragraphes": [
+      "In 2025, the fight had 3.55 billion dollars available, only 38% of what WHO considers necessary. Added to this are conflicts, which cut access to care, and extreme weather, which disrupts health systems.",
+      "WHO asks affected countries to take more of a lead in their response, with national funding backed by international solidarity. It also recommends relying on case surveillance to send limited resources where they will help most, and continuing to fund research. The strategy’s next major deadline is 2030."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "This report shows that progress has slowed and is in some cases reversing.",
+    "vo": "This report shows that progress has slowed and is in some cases reversing.",
+    "qui": "Tedros Adhanom Ghebreyesus, WHO Director-General",
+    "contexte": "reported by UN News, 9 December"
+   },
+   "mots": [
+    [
+     "Anopheles",
+     "the group of mosquitoes that transmits malaria."
+    ],
+    [
+     "Resistance",
+     "the ability of a parasite or insect to survive a product that used to kill it."
+    ],
+    [
+     "Artemisinin",
+     "the molecule at the heart of today’s main treatments."
+    ],
+    [
+     "WHO",
+     "the United Nations agency in charge of health."
+    ]
+   ],
+   "note": "All figures are WHO estimates; I have not read the full 197-page report, only its news release, its presentation page and the UN News summary. The description of the disease is mine.",
+   "sources": [
+    {
+     "titre": "WHO, news release of 9 December",
+     "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+     "date": "9 Dec. 2026"
+    },
+    {
+     "titre": "WHO, World malaria report 2026, overview",
+     "url": "https://www.who.int/publications/i/item/9789240127111",
+     "date": "9 Dec. 2026"
+    },
+    {
+     "titre": "UN News, the fight since 2000",
+     "url": "https://news.un.org/en/story/2026/12/1168965",
+     "date": "9 Dec. 2026"
+    }
+   ]
+  },
+  {
+   "id": "neutrinos",
+   "categorie": "autre",
+   "rubrique": "Physics",
+   "titre": "Physics Nobel: a cubic kilometre of ice to look at the sky",
+   "une": [
+    "Francis Halzen receives the 2026 Nobel Prize in Physics in Stockholm this 10 December for IceCube, a detector buried under the South Pole that catches almost elusive particles from very far away."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Ghost particles",
+     "paragraphes": [
+      "A neutrino is a particle with no electric charge and almost no mass. It passes through matter almost without ever touching it. According to the Nobel committee, about 65 billion neutrinos from the Sun pass through the nail of your little finger every second.",
+      "This discretion has an advantage. Light can be stopped by cosmic dust, and charged particles are deflected by magnetic fields. Neutrinos travel almost in a straight line: the direction they arrive from can show where they come from, and therefore which violent objects in the Universe accelerate particles."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The idea: use the ice",
+     "paragraphes": [
+      "Catching such a rare particle takes a gigantic detector. When a neutrino does at last hit an atomic nucleus, it produces a charged particle that gives off a faint blue glow in a transparent medium.",
+      "Other projects aimed at using sea water. Francis Halzen, a physicist born in Belgium in 1944 and a professor at the University of Wisconsin, proposed Antarctic ice in the 1980s. Deep down it is very dark and very clear: light travels about 300 metres in it before being absorbed. The South Pole also offered a research station already in place."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "How IceCube sees",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "Drill",
+       "texte": "86 cables go down into the ice, only during the austral summer."
+      },
+      {
+       "picto": "puce",
+       "titre": "Capture",
+       "texte": "5,160 light sensors are placed between 1,450 and 2,450 metres deep."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Sort",
+       "texte": "The glow draws a track. The rare distant neutrinos must be picked out from more than a hundred million particles of atmospheric origin per day."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What has been found",
+     "paragraphes": [
+      "The first sensors were lowered in the early 1990s, with a smaller detector called AMANDA. IceCube reached its full size, one cubic kilometre, in 2011.",
+      "In 2013, the team announced the first evidence of high-energy neutrinos from deep space, confirmed a few years later. Since then, IceCube has detected some coming from our own galaxy, the Milky Way. Dozens also seem to come from an active galaxy called NGC 1068, with a very energetic core, but the committee considers the evidence still too weak to say so for certain."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A prize for a gamble",
+     "paragraphes": [
+      "Halzen is the only physics laureate this year, a first since 1992 according to the magazine Physics Today. Yet IceCube is a collective work: more than 400 scientists collaborate on it, and the laureate paid tribute to those who joined at the start, with no guarantee of success.",
+      "The planned next step is called IceCube-Gen2. This detector would cover about eight cubic kilometres of ice, to collect more neutrinos and trace them back to their sources more precisely. It is still only a project. What is at stake is another way of observing the Universe, alongside light."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "This was kind of an adventure where success was not guaranteed",
+    "vo": "This was kind of an adventure where success was not guaranteed",
+    "qui": "Francis Halzen",
+    "contexte": "quoted by Physics Today"
+   },
+   "mots": [
+    [
+     "Neutrino",
+     "a neutral, very light particle that barely interacts with matter."
+    ],
+    [
+     "Cosmic rays",
+     "high-energy particles coming from space."
+    ],
+    [
+     "Austral summer",
+     "summer in the southern hemisphere, roughly November to February in Antarctica."
+    ]
+   ],
+   "note": "The scientific facts come mainly from the Nobel committee’s popular text and from Physics Today. The sentence about the value of a different way of observing is my summary. I have not read IceCube’s publications.",
+   "sources": [
+    {
+     "titre": "Nobel committee, popular explanation (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-physicsprize2026-1.pdf",
+     "date": "Oct. 2026"
+    },
+    {
+     "titre": "Physics Today, profile of the laureate",
+     "url": "https://physicstoday.aip.org/news/francis-halzen-to-receive-2026-nobel-prize-in-physics-for-cosmic-neutrino-detection",
+     "date": "Oct. 2026"
+    }
+   ]
+  },
+  {
+   "id": "stabilisation",
+   "categorie": "economie",
+   "rubrique": "Economy",
+   "titre": "Economics Nobel: why central banks move their rates",
+   "une": [
+    "Robert Hall and Michael Woodford receive the 2026 economics prize for rebuilding, from the decisions of households and firms, the models that guide the fight against inflation and crises."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Smoothing the ups and downs",
+     "paragraphes": [
+      "An economy goes through jolts. In a recession, unemployment rises. When it overheats, prices surge: that is inflation. Stabilisation policy tries to cushion these swings, notably through the central bank. The bank sets an interest rate that influences the cost of credit: raising it slows spending, lowering it encourages it.",
+      "Until the 1970s, governments relied on relationships thought to be stable, for instance between inflation and unemployment. With the oil shocks, both rose together. The old landmarks were no longer enough, and it became necessary to understand how people react to policies."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Hall: we spend according to the future",
+     "paragraphes": [
+      "Robert Hall, of Stanford University, started from an idea: a household sets its spending by what it expects to earn in the future, not only by this month’s pay. Its consumption therefore already reflects what it expects. It should change only when unexpected news arrives.",
+      "In 1978, Hall tested this prediction: can changes in consumption be guessed in advance? The data largely confirmed that they cannot. Economists now had a way to build anticipation, meaning what people foresee, into their models."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Households as seen by Hall and Mishkin, %",
+     "barres": [
+      {
+       "label": "Behave as the theory predicts",
+       "min": 80,
+       "max": 80,
+       "ici": true
+      },
+      {
+       "label": "Live hand to mouth",
+       "min": 20,
+       "max": 20
+      }
+     ],
+     "legende": "Rough orders of magnitude, 1982 study of American families followed from 1969 to 1975, reported by the Nobel committee. Shares vary across countries and periods."
+    },
+    {
+     "type": "texte",
+     "titre": "Woodford: the banks’ method",
+     "paragraphes": [
+      "Michael Woodford, of Columbia University, brought these ideas together in a model, detailed in a 2003 book. Households look ahead, and firms do not change their prices every day, because it is costly. The model then shows how a decision on rates is passed on to activity and inflation.",
+      "It yields advice: when inflation rises, raise the rate by more than inflation has risen; and explain your intentions clearly. Announcing the future path of rates already acts today, if people believe it. This practice, called forward guidance, mattered after the 2008 crisis, when rates were close to zero."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Useful, with limits",
+     "paragraphes": [
+      "Central banks and finance ministries around the world use models of this family. According to the Nobel committee, recessions and bouts of inflation have not disappeared, but they tend to last less long than before.",
+      "There are criticisms. The basic model largely leaves out commercial banks and the risk of their failure, which was at the heart of the 2008 crisis. Distant announcements by central banks also have effects in it that are too strong to be believable, a problem still under discussion. The prize, created by Sweden’s central bank, comes with 12 million Swedish kronor."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "better equipped to deal with shocks in the economy",
+    "vo": "better equipped to deal with shocks in the economy",
+    "qui": "John Hassler, chair of the prize committee",
+    "contexte": "about the laureates’ contribution, reported by Reuters in October"
+   },
+   "mots": [
+    [
+     "Central bank",
+     "a public institution that manages the currency and sets the main interest rates."
+    ],
+    [
+     "Inflation",
+     "a general and lasting rise in prices."
+    ],
+    [
+     "Recession",
+     "a decline in economic activity."
+    ],
+    [
+     "Forward guidance",
+     "a central bank’s announcement of what it intends to do with its rates."
+    ]
+   ],
+   "note": "This economics prize, created in memory of Alfred Nobel, is not one of the five original prizes. Sources: the committee’s popular text and scientific background (the latter read in part), and a Reuters report carried by The Star. The criticism about commercial banks comes from a summary on the site The Daily Brief.",
+   "sources": [
+    {
+     "titre": "Prize committee, popular explanation (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-economicsciencesprize2026.pdf",
+     "date": "12 Oct. 2026"
+    },
+    {
+     "titre": "Prize committee, scientific background (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/advanced-economicsciencesprize2026.pdf",
+     "date": "12 Oct. 2026"
+    },
+    {
+     "titre": "The Star (Reuters), announcement of the laureates",
+     "url": "https://www.thestar.com.my/news/world/2026/10/12/americans-hall-and-woodford-win-2026-nobel-economics-prize",
+     "date": "12 Oct. 2026"
+    },
+    {
+     "titre": "The Daily Brief, contributions and criticisms",
+     "url": "https://thedailybrief.zerodha.com/p/breaking-down-the-nobel-prize-for",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "synthid",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Check whether an image comes from Google’s AI",
+   "une": [
+    "A doubtful image is going around? The Gemini app can look in it for the invisible mark Google places in content created with its AI tools."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "Someone sends you a spectacular photo and you hesitate to forward it. Google writes an invisible watermark, SynthID, into the images, videos and sounds produced by its AI tools. Gemini, its assistant, knows how to look for it.",
+      "On gemini.google.com, signed in to your account, click “Add files”, upload a single file, then ask your question. For a screenshot, crop tightly around the image and avoid collages of several thumbnails."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "Was this image created or edited by an AI? Tell me what the SynthID watermark and the Content Credentials indicate, and state what you cannot verify.",
+     "texte": "Send it with the image. Content Credentials are a record of origin, attached to some files, that traces how they were created and edited."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and access",
+     "paragraphes": [
+      "A detected watermark points to content created or edited, wholly or partly, by Google’s AI. No watermark proves nothing: the image may come from another tool. Google’s help states that, for SynthID, Gemini can currently only recognise content from Google. A small edit or a very simple image can also give an uncertain result.",
+      "You need a personal account or an eligible Workspace account. Files are limited to 100 MB, and the quota is about 10 image checks per 24 hours. If in doubt, also look for the original source."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Invisible watermark",
+     "a signal hidden in a file, undetectable to the eye, that software can read."
+    ],
+    [
+     "SynthID",
+     "Google’s watermarking technique."
+    ],
+    [
+     "Content Credentials",
+     "a standard that attaches information about its origin to a file."
+    ]
+   ],
+   "note": "Features and limits read on 10 December 2026 in the official Gemini help; the copy of the page consulted dated from mid-November, and quotas may have changed. Google announced in May that OpenAI and others were adopting SynthID, so the limit to Google content stated in the help may have changed. The independent review could not open that help page. I have not tested the procedure. This digest is written by Claude, by Anthropic, a competitor of Google.",
+   "sources": [
+    {
+     "titre": "Gemini Help, verifying AI-generated content",
+     "url": "https://support.google.com/gemini/answer/16722517?hl=en",
+     "date": "consulted 10 Dec. 2026"
+    },
+    {
+     "titre": "Google, understanding where content comes from",
+     "url": "https://blog.google/innovation-and-ai/products/identifying-ai-generated-media-online/",
+     "date": "19 May 2026"
+    }
+   ]
+  }
+ ]
+}

@@ -35,3 +35,9 @@
 2026-12-09 | climat | arctique | Arctique : une toundra record de verdure, une mer devenue corrosive
 2026-12-09 | autre | levier | Un levier de 70 micromètres presque ramené à l’état quantique
 2026-12-09 | pratique | claudemd | Claude Code : un fichier CLAUDE.md pour ne plus se répéter
+2026-12-10 | ia | alertes | ChatGPT pourra fermer une discussion et suspendre un compte
+2026-12-10 | tech | correctifs | Plus de 1 300 failles corrigées d’un coup chez Microsoft
+2026-12-10 | sante | paludisme | Paludisme : des millions de vies sauvées, mais le progrès cale
+2026-12-10 | autre | neutrinos | Nobel de physique : un kilomètre cube de glace pour voir le ciel
+2026-12-10 | economie | stabilisation | Nobel d’économie : pourquoi les banques centrales bougent leurs taux
+2026-12-10 | pratique | synthid | Vérifier si une image vient de l’IA de Google
