@@ -1,597 +1,690 @@
 {
- "date": "2026-12-09",
- "titre": "Mercredi 9 décembre",
- "chapo": "Une IA ouverte douée pour le piratage, le cloud sous règles européennes, un traitement de l’obésité, un objet presque quantique et de l’ADN glaciaire.",
+ "date": "2026-12-08",
+ "titre": "Mardi 8 décembre",
+ "chapo": "Des puzzles que les IA réussissent enfin, des usines de batteries à l’arrêt, les premières images de Roman et deux prix Nobel.",
  "articles": [
   {
-   "id": "kimi",
+   "id": "arc",
    "categorie": "ia",
    "rubrique": "Intelligence artificielle",
-   "titre": "Une IA téléchargeable rattrape un modèle de pointe en cyberattaque",
+   "titre": "Un test conçu pour résister aux IA vient d’être franchi",
    "une": [
-    "Selon l’institut public britannique chargé de la sécurité de l’IA, le modèle chinois Kimi K3.1 Pro égale Claude Mythos 5, d’Anthropic, sur des réseaux d’entraînement au piratage."
+    "Le 4 décembre, le concours ARC Prize a remis son grand prix sur les puzzles ARC-AGI-2. Un second test, fait de petits jeux sans règles annoncées, garde encore le sien."
    ],
+   "citation": {
+    "fr": "Aucune version d’ARC n’est à elle seule un test définitif de l’AGI.",
+    "vo": "No single version of ARC is a definitive test of AGI.",
+    "qui": "Mike Knoop, ARC Prize",
+    "contexte": "Il commente les résultats du concours 2026."
+   },
    "pages": [
     {
      "type": "texte",
-     "titre": "Deux façons de distribuer une IA",
+     "titre": "Deviner la règle",
      "paragraphes": [
-      "La plupart des grands modèles d’IA s’utilisent à distance : on envoie une demande, l’entreprise répond, et elle garde la main. Elle peut refuser certaines requêtes, surveiller les usages ou couper un compte. On parle de modèle fermé.",
-      "Un modèle à poids ouverts est différent. Les poids sont les milliards de nombres appris pendant l’entraînement. Une fois publiés, chacun peut les télécharger, faire tourner le modèle sur ses machines et le modifier. Les protections ajoutées par le créateur peuvent alors être retirées, et une version diffusée ne se rappelle pas.",
-      "Kimi K3.1 Pro, de l’entreprise chinoise Moonshot AI, est de ce type. Il est sorti en octobre 2026, et ses poids en novembre."
+      "Comment mesurer si une machine sait raisonner, et pas seulement réciter ? Le chercheur François Chollet a proposé en 2019 un test appelé ARC-AGI. AGI désigne une intelligence artificielle « générale », capable d’apprendre des tâches très variées comme un humain.",
+      "Chaque problème montre quelques paires de petites grilles colorées : une grille de départ, puis la grille transformée. Il faut deviner la règle cachée et l’appliquer à une nouvelle grille.",
+      "Les problèmes n’exigent ni langue ni culture spécialisée, seulement des notions comme compter, reconnaître un objet ou une symétrie. Chacun est différent, pour qu’on ne puisse pas apprendre les réponses par cœur."
      ]
     },
     {
      "type": "texte",
-     "titre": "Un terrain de piratage en vase clos",
+     "titre": "D’où l’on partait",
      "paragraphes": [
-      "L’AI Security Institute (AISI) est un organisme public britannique qui évalue les risques des modèles. Pour mesurer leurs capacités offensives, il construit des « cyber ranges » : de faux réseaux d’entreprise, isolés d’internet, où il faut enchaîner une vingtaine d’étapes ou plus pour atteindre un objectif.",
-      "L’IA agit comme un agent : elle lance des commandes avec des outils de test d’intrusion courants, lit le résultat, puis décide de la suite.",
-      "Trois terrains nouveaux ont servi, avec 10 ou 12 essais par modèle. Mythos 5, sorti en juin, a été testé avec ses protections au niveau du système désactivées, pour mesurer ce qu’il sait faire."
+      "La deuxième version, ARC-AGI-2, est sortie en mars 2025. Elle devait être facile pour des personnes et difficile pour les machines.",
+      "Au lancement, selon les organisateurs, un panel humain réussissait en moyenne 60 % des problèmes, et chaque problème avait été résolu par au moins deux personnes. Les meilleurs systèmes d’IA testés restaient à quelques pour cent.",
+      "Le grand prix récompensait la première équipe qui atteindrait 85 % dans le concours, organisé sur la plateforme Kaggle. La contrainte compte : une puissance de calcul limitée et aucun accès à internet. Il ne suffit donc pas de dépenser sans compter, ni d’appeler un gros modèle à distance."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Essais menés jusqu’au bout",
+     "titre": "En tête sur ARC-AGI-2",
      "lignes": [
       {
-       "nom": "3 sur 10",
-       "role": "Kimi, réseau Doing Life",
+       "nom": "91,25 %",
+       "role": "Yi-Chia Chen, Fields Model",
        "marque": true,
-       "etat": "ouvert"
+       "etat": "1er"
       },
       {
-       "nom": "2 sur 10",
-       "role": "Mythos 5, réseau Doing Life",
-       "etat": "fermé"
-      },
-      {
-       "nom": "1 sur 10",
-       "role": "Kimi, version avancée",
+       "nom": "90,00 %",
+       "role": "Tufa Labs",
        "marque": true,
-       "etat": "ouvert"
+       "etat": "2e"
       },
       {
-       "nom": "0 sur 10",
-       "role": "Mythos 5, version avancée (au mieux 21 étapes sur 23)",
-       "etat": "fermé"
+       "nom": "87,22 %",
+       "role": "I have an overfitting problem",
+       "marque": true,
+       "etat": "3e"
       },
       {
-       "nom": "0 sur 12",
-       "role": "les deux, réseau Zero Energy",
-       "etat": "échec"
+       "nom": "85,56 %",
+       "role": "okiek",
+       "marque": true,
+       "etat": "4e"
+      },
+      {
+       "nom": "83,19 à 83,61 %",
+       "role": "quatre autres équipes",
+       "etat": "5e à 8e"
       }
      ],
-     "legende": "Évaluation de l’AISI publiée le 8 décembre 2026. Avec si peu d’essais, l’institut juge les deux modèles comparables, pas l’un meilleur."
+     "legende": "Problèmes gardés secrets, concours 2026, ARC Prize, 4 décembre. En évidence : plus de 85 %."
     },
     {
      "type": "texte",
-     "titre": "Pourquoi cela compte",
+     "titre": "Écrire du code pour réfléchir",
      "paragraphes": [
-      "C’est selon l’AISI le premier modèle à poids ouverts à atteindre ce niveau. Kimi n’a refusé aucune tâche, sans que l’institut ait eu à contourner ses protections ni à le modifier. Les quatre réussites de Kimi ont coûté en moyenne environ 42 dollars de frais d’accès.",
-      "En juillet, l’institut estimait que les modèles ouverts avaient 4 à 7 mois de retard sur les modèles fermés dans ce domaine, contre 6 à 10 mois pendant l’essentiel de 2025. Kimi est sorti environ quatre mois et demi après Mythos 5.",
-      "La frontière a depuis avancé : d’après l’AISI, des modèles fermés plus récents d’OpenAI, GPT-6 Astra et GPT-6.2 Astra, réussissent Zero Energy."
+      "L’équipe de Yi-Chia Chen remporte le grand prix de 275 000 dollars. Les quatre équipes au-dessus de 85 % se partagent aussi un bonus de 150 000 dollars.",
+      "Sa méthode : deux agents, c’est-à-dire des programmes d’IA qui enchaînent des actions, écrivent et testent des solutions, et un troisième compare les réponses. L’idée est de traduire la règle supposée en un petit programme, puis de vérifier qu’il reproduit bien les exemples. Une erreur se voit alors tout de suite.",
+      "Selon ARC Prize, les modèles ont beaucoup progressé pour écrire et vérifier du code. Les solutions gagnantes sont toutes publiées en source ouverte."
      ]
     },
     {
      "type": "texte",
-     "titre": "Ce que le test ne dit pas",
+     "titre": "Le test qui résiste encore",
      "paragraphes": [
-      "Ces réseaux n’ont pas de défenseurs actifs et une alerte n’y coûte rien, contrairement à une vraie entreprise. Ils ne comportent pas de services cloud, et la création de nouveaux moyens d’exploiter une faille n’a pas été testée ici.",
-      "Cela ne prouve pas qu’un débutant pourrait pirater n’importe qui. Mais une capacité réservée il y a quelques mois à un service contrôlé circule désormais librement.",
-      "Les bons réflexes restent les mêmes : mises à jour, mots de passe différents, double authentification."
+      "ARC-AGI-3 va plus loin : ce sont des jeux interactifs sans mode d’emploi ni but annoncé. L’IA doit essayer des actions, observer ce qui change et planifier. Le score mesure son efficacité par rapport à des humains.",
+      "Tufa Labs arrive en tête avec 72,56 %, devant l’équipe de Chen à 71,16 %. Le grand prix de 700 000 dollars n’est pas attribué. Au total, ARC Prize compte 4 923 équipes inscrites sur ce test et 3 543 sur ARC-AGI-2.",
+      "Le logiciel autour du modèle compte aussi. Selon ARC Prize, GPT-6.2 Astra, d’OpenAI, passe de 56 % à 100 % sur ARC-AGI-3 avec un module qui conserve son raisonnement d’un coup à l’autre, hors concours. Une quatrième version du test est visée pour début 2027."
      ]
     }
    ],
    "mots": [
     [
-     "Poids",
-     "les nombres qu’un modèle apprend et qui déterminent ses réponses."
+     "AGI",
+     "intelligence artificielle générale, une notion sans définition unanime."
     ],
     [
-     "Modèle à poids ouverts",
-     "modèle dont les poids peuvent être téléchargés et modifiés."
-    ],
-    [
-     "Cyber range",
-     "réseau fictif servant à s’entraîner ou à tester des attaques."
+     "Banc d’essai",
+     "série d’épreuves identiques pour comparer des systèmes."
     ],
     [
      "Agent",
      "programme d’IA qui enchaîne des actions pour atteindre un but."
+    ],
+    [
+     "Source ouverte",
+     "code publié que chacun peut lire et réutiliser."
     ]
    ],
-   "note": "Les résultats viennent d’un seul organisme et je n’ai pas pu les recouper par une autre évaluation. La dernière page (portée du résultat et conseils) est mon analyse. La veille est rédigée par Claude, développé par Anthropic, dont un modèle est comparé ici et qui vend des modèles fermés : tenez compte de ce possible biais.",
+   "note": "Les chiffres du concours viennent d’ARC Prize, organisateur du test, et je ne les ai pas vérifiés autrement. Les scores de lancement de 2025 portent sur d’autres séries de problèmes et d’autres conditions : ils ne se comparent pas directement à ceux du tableau. L’explication de l’intérêt d’écrire un programme est de moi. La veille est rédigée par Claude, développé par Anthropic, concurrent d’OpenAI, et les modèles d’Anthropic sont eux aussi évalués sur ces tests.",
    "sources": [
     {
-     "titre": "AISI, Kimi K3.1 Pro sur les nouveaux cyber ranges (en anglais)",
-     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-     "date": "8 déc. 2026"
+     "titre": "ARC Prize, résultats et analyse 2026 (en anglais)",
+     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "ARC Prize, lancement d’ARC-AGI-2 (en anglais)",
+     "url": "https://arcprize.org/arc-agi-2",
+     "date": "24 mars 2025"
+    },
+    {
+     "titre": "Chollet et collègues, présentation d’ARC-AGI-2 (en anglais)",
+     "url": "https://arxiv.org/html/2505.11831v1",
+     "date": "mai 2025"
     }
    ]
   },
   {
-   "id": "nuage",
+   "id": "usines",
    "categorie": "tech",
    "rubrique": "Tech",
-   "titre": "L’Europe impose ses règles aux deux géants du cloud",
+   "titre": "Une cyberattaque arrête les usines de batteries de LG",
    "une": [
-    "La Commission européenne classe Amazon Web Services et Microsoft Azure parmi les « contrôleurs d’accès » du numérique. Les deux entreprises ont six mois pour se mettre en conformité."
-   ],
-   "citation": {
-    "fr": "Erronée sur les faits et sur le droit.",
-    "vo": "wrong on the facts and the law",
-    "qui": "Un porte-parole d’AWS",
-    "contexte": "Il qualifie la décision de la Commission."
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Le cloud, des ordinateurs loués",
-     "paragraphes": [
-      "Beaucoup de sites, d’applications et d’administrations ne possèdent pas leurs serveurs. Ils louent de la puissance de calcul et du stockage dans les centres de données d’un fournisseur, et paient selon l’usage. C’est le cloud, ou « informatique en nuage ».",
-      "Amazon, avec Amazon Web Services (AWS), et Microsoft, avec Azure, sont selon la Commission les plus gros fournisseurs de ce service dans l’Union européenne, en tête depuis près de vingt ans.",
-      "Une panne chez l’un d’eux peut donc toucher en même temps de nombreux services sans lien apparent entre eux. Et quitter son fournisseur est souvent long et coûteux, car chacun propose des fonctions qui lui sont propres."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Une loi pour les passages obligés",
-     "paragraphes": [
-      "Le règlement sur les marchés numériques, ou DMA, vise les entreprises devenues un passage obligé entre d’autres entreprises et leurs clients. La loi les appelle « contrôleurs d’accès » (gatekeepers en anglais).",
-      "Au lieu d’attendre des années qu’un abus soit prouvé, elle fixe à l’avance des obligations et des interdictions. Par exemple : permettre dans certains cas à d’autres services de fonctionner avec le sien, donner aux entreprises clientes accès aux données qu’elles produisent, ne pas favoriser ses propres produits dans les classements.",
-      "Le 8 décembre, la Commission a désigné pour la première fois des services de cloud : AWS et Azure."
-     ]
-    },
-    {
-     "type": "reperes",
-     "titre": "Le chemin de la décision",
-     "dates": [
-      [
-       "18 nov. 2025",
-       "La Commission ouvre ses enquêtes sur le cloud"
-      ],
-      [
-       "25 juin 2026",
-       "Elle annonce à Amazon et Microsoft sa position provisoire"
-      ],
-      [
-       "8 déc. 2026",
-       "Désignation officielle d’AWS et d’Azure"
-      ],
-      [
-       "+ 6 mois",
-       "Les deux services doivent respecter les obligations"
-      ]
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qui peut changer",
-     "paragraphes": [
-      "La Commission invoque la taille des deux entreprises, la difficulté de changer de fournisseur et leurs investissements dans l’IA, qui renforcent selon elle leur position. La désignation repose sur une appréciation d’ensemble, prévue par la loi pour les cas qui ne passent pas par les seuils chiffrés habituels.",
-      "Selon la presse, les obligations porteront notamment sur l’accès aux données et leur transfert. Les fournisseurs ne pourront pas imposer des conditions de départ disproportionnées, comme des pénalités financières aux clients qui veulent résilier.",
-      "Une troisième enquête, toujours en cours, examine si la loi suffit pour le cloud ou s’il faut l’adapter."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Une bataille qui commence",
-     "paragraphes": [
-      "En cas d’infraction, le DMA permet des amendes allant jusqu’à 10 % du chiffre d’affaires mondial annuel d’une entreprise, et 20 % en cas de récidive.",
-      "Les deux groupes contestent. Amazon annonce un recours devant la justice européenne et affirme que la décision risque de freiner les investissements en Europe. Microsoft estime qu’elle fausse la concurrence et reproche à Bruxelles d’avoir laissé de côté la montée de Google Cloud.",
-      "Pour l’utilisateur d’une application, rien ne change tout de suite. L’effet attendu est indirect : si les entreprises peuvent plus facilement changer d’hébergeur, la concurrence peut jouer sur les prix et les services. Rien ne garantit ce résultat, qui dépendra de l’application concrète des règles."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Cloud",
-     "location à distance de calcul et de stockage."
-    ],
-    [
-     "Centre de données",
-     "bâtiment qui abrite des milliers de serveurs."
-    ],
-    [
-     "DMA",
-     "règlement européen sur les marchés numériques."
-    ],
-    [
-     "Contrôleur d’accès",
-     "grande plateforme devenue un passage obligé."
-    ]
-   ],
-   "note": "Les détails sur les obligations propres au cloud et les réactions viennent d’un article de presse, pas du communiqué de la Commission. Je n’ai pas lu la décision complète. L’explication sur les pannes et la dépendance, comme le dernier paragraphe, est de moi. Amazon et Microsoft investissent tous deux dans Anthropic et lui fournissent des services de cloud ; Anthropic développe Claude, rédacteur de cette veille.",
-   "sources": [
-    {
-     "titre": "Commission européenne, désignation des services de cloud d’Amazon et Microsoft (en anglais)",
-     "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
-     "date": "8 déc. 2026"
-    },
-    {
-     "titre": "Business Standard, réactions et obligations (en anglais)",
-     "url": "https://www.business-standard.com/world-news/amazon-microsoft-ordered-to-comply-with-eus-big-tech-gatekeeper-rules-126120801591_1.html",
-     "date": "8 déc. 2026"
-    },
-    {
-     "titre": "Commission européenne, présentation du DMA (page en espagnol)",
-     "url": "https://digital-markets-act.ec.europa.eu/about-dma_es",
-     "date": "consultée le 9 déc. 2026"
-    }
-   ]
-  },
-  {
-   "id": "retatrutide",
-   "categorie": "sante",
-   "rubrique": "Santé",
-   "titre": "Obésité : une molécule à trois cibles fait mieux que Zepbound",
-   "une": [
-    "Dans un essai de 80 semaines, les personnes traitées par rétatrutide ont perdu en moyenne 25,7 % de leur poids, contre 20,3 % avec le Zepbound, annonce le laboratoire Eli Lilly."
+    "LG Energy Solution, grand fabricant sud-coréen de batteries, a coupé ses systèmes dans le monde après une attaque détectée le 6 décembre. La production reprend site par site."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Imiter les hormones du repas",
+     "titre": "Quinze usines, une même coupure",
      "paragraphes": [
-      "Après un repas, l’intestin libère des hormones qui signalent au corps qu’il a mangé. L’une d’elles, le GLP-1, agit sur l’appétit et sur le sucre dans le sang. Des médicaments qui l’imitent, comme le sémaglutide (Ozempic, Wegovy), ont changé la prise en charge de l’obésité.",
-      "Le tirzépatide, vendu aux États-Unis sous le nom de Zepbound, vise deux récepteurs : ceux du GLP-1 et d’une autre hormone intestinale, le GIP. Un récepteur est une sorte de serrure à la surface des cellules.",
-      "Le rétatrutide, encore expérimental, en vise un troisième, celui du glucagon, une hormone qui intervient notamment dans l’usage des réserves d’énergie."
+      "LG Energy Solution fabrique des batteries, notamment pour les voitures électriques. Parmi ses clients figurent Tesla, Hyundai et General Motors. Une batterie est un composant central d’un véhicule électrique : un fournisseur à l’arrêt peut, si la panne dure, gêner ses clients.",
+      "Au petit matin du 6 décembre, heure de Corée, l’entreprise détecte une attaque venue de l’extérieur. Elle coupe ses réseaux et suspend la production de ses sites, en Corée du Sud, en Amérique du Nord, en Chine, en Pologne et en Indonésie.",
+      "La coupure est volontaire : l’objectif est d’empêcher l’attaque de se propager. L’entreprise a prévenu les autorités et dit mobiliser ses équipes 24 heures sur 24."
      ]
     },
     {
      "type": "texte",
-     "titre": "Un face-à-face",
+     "titre": "Pourquoi arrêter les machines",
      "paragraphes": [
-      "Comparer un nouveau médicament à un placebo montre qu’il agit. Le comparer à un traitement déjà utilisé montre ce qu’il apporte de plus. C’est ce second choix qu’a fait l’essai TRIUMPH-5, de phase 3, la dernière grande étape avant une demande d’autorisation.",
-      "Il a réuni 863 adultes aux États-Unis, en Argentine, en Allemagne et en Pologne. Tous avaient une obésité marquée (indice de masse corporelle d’au moins 35), avec ou sans diabète de type 2. Au départ, ils pesaient en moyenne 120,8 kg.",
-      "Le tirage au sort les a répartis en deux groupes, avec une injection par semaine pendant 80 semaines. Ni les participants ni les médecins ne savaient qui recevait quoi."
+      "Une usine moderne dépend de son informatique. Des logiciels disent quoi produire, règlent les machines, suivent chaque lot et contrôlent la qualité. Quand le réseau est suspect, continuer fait courir deux risques : étendre l’infection et fabriquer sans pouvoir vérifier ce que l’on fait.",
+      "La presse coréenne soupçonne un rançongiciel. Ce type de logiciel malveillant chiffre les fichiers, c’est-à-dire les rend illisibles, puis les attaquants réclament de l’argent. Souvent, ils copient aussi des données et menacent de les publier.",
+      "Au 7 décembre, aucun groupe de rançongiciel n’avait revendiqué l’attaque, selon BleepingComputer. La nature exacte de l’intrusion reste donc à confirmer. Une enquête peut prendre des semaines."
      ]
     },
     {
-     "type": "barres",
-     "titre": "Poids perdu, en %",
-     "barres": [
+     "type": "tableau",
+     "titre": "La reprise au 7 décembre à 15 h",
+     "lignes": [
       {
-       "label": "Rétatrutide, sans diabète",
-       "min": 28.9,
-       "max": 28.9,
-       "ici": true
+       "nom": "États-Unis",
+       "role": "7 sites, du Michigan à l’Arizona",
+       "marque": true,
+       "etat": "relancés"
       },
       {
-       "label": "Zepbound, sans diabète",
-       "min": 23.5,
-       "max": 23.5
+       "nom": "Ailleurs",
+       "role": "Ohio, Canada, Pologne, Indonésie",
+       "etat": "en attente"
       },
       {
-       "label": "Rétatrutide, avec diabète",
-       "min": 22.8,
-       "max": 22.8,
-       "ici": true
-      },
-      {
-       "label": "Zepbound, avec diabète",
-       "min": 17.3,
-       "max": 17.3
+       "nom": "Chine, Corée",
+       "role": "3 sites chinois et 1 coréen",
+       "etat": "en attente"
       }
      ],
-     "legende": "80 semaines, diabète de type 2 ou non. Eli Lilly, calcul supposant le traitement poursuivi."
+     "legende": "Liste de la chaîne coréenne SBS. À 22 h, 10 sites sur 15 tournaient (BleepingComputer), dont la Pologne et deux à Nankin (Seoul Economic Daily)."
     },
     {
      "type": "texte",
-     "titre": "Plus fort, et plus d’effets gênants",
+     "titre": "Ce que l’on ignore",
      "paragraphes": [
-      "Les troubles digestifs dominent dans les deux groupes. Nausées : 34,2 % des personnes sous rétatrutide contre 31,8 % sous Zepbound. Diarrhée : 33 % contre 26,9 %. Vomissements : 18,6 % contre 13,7 %.",
-      "Un effet ressort nettement : la dysesthésie, une sensation anormale au toucher, a concerné 9,1 % des patients contre 2,6 %. La baisse de tension a aussi été plus fréquente, 5,6 % contre 2,8 %.",
-      "Au total, 7,9 % ont arrêté le rétatrutide à cause d’effets indésirables, soit environ deux fois plus que sous Zepbound (3,9 %). Selon Lilly, la plupart des effets étaient légers ou modérés."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qu’il reste à savoir",
-     "paragraphes": [
-      "Le rétatrutide n’est autorisé nulle part. Lilly prévoit de le soumettre à l’agence américaine du médicament, la FDA, d’ici le premier trimestre 2027. Hors des essais, le contenu des produits vendus sous ce nom n’est pas contrôlé.",
-      "Les chiffres supposent que chacun a poursuivi son traitement. Avec les abandons, la perte moyenne est souvent plus faible, et le communiqué ne la donne pas.",
-      "Enfin, perdre plus de poids ne prouve pas une meilleure santé à long terme."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Indice de masse corporelle",
-     "poids en kilos divisé par la taille en mètres au carré."
-    ],
-    [
-     "Récepteur",
-     "protéine qui reçoit le signal d’une hormone."
-    ],
-    [
-     "Phase 3",
-     "grand essai qui précède une demande d’autorisation."
-    ],
-    [
-     "Double aveugle",
-     "ni patients ni médecins ne savent qui reçoit quoi."
-    ]
-   ],
-   "note": "Tout vient d’un communiqué d’Eli Lilly, fabricant des deux médicaments et directement intéressé. Les résultats complets ne sont pas encore publiés ni relus par des pairs. La mise en garde sur les produits vendus hors essais et l’explication sur les abandons sont de moi. Cet article n’est pas un conseil médical.",
-   "sources": [
-    {
-     "titre": "Eli Lilly, résultats de l’essai TRIUMPH-5 (en anglais)",
-     "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
-     "date": "7 déc. 2026"
-    }
-   ]
-  },
-  {
-   "id": "compression",
-   "categorie": "autre",
-   "rubrique": "Physique",
-   "titre": "Un levier visible au microscope poussé aux portes du monde quantique",
-   "une": [
-    "Des physiciens ont resserré le flou sur le mouvement d’une petite lame d’environ 70 micromètres presque jusqu’à la limite fixée par la physique quantique. C’est, selon eux, un record de taille."
-   ],
-   "citation": {
-    "fr": "C’est le plus gros objet placé dans un état comprimé presque quantique.",
-    "vo": "This is the largest object that has been put into a nearly quantum-squeezed state.",
-    "qui": "Vivishek Sudhir, MIT",
-    "contexte": "Il situe la portée de l’expérience."
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Un monde qui a du flou",
-     "paragraphes": [
-      "À l’échelle des atomes, la nature suit les règles de la physique quantique. L’une d’elles, le principe d’incertitude de Heisenberg, dit qu’on ne peut pas connaître à la fois, avec une précision parfaite, la position d’un objet et son élan (sa quantité de mouvement).",
-      "Ce n’est pas un défaut des instruments. Même immobilisé autant que possible, un objet garde un tremblement minimal, appelé fluctuation de point zéro.",
-      "Pour une balle ou une table, ce flou est si petit, et tellement noyé sous l’agitation due à la chaleur, qu’il passe inaperçu. Tout l’enjeu est de le faire apparaître sur des objets de plus en plus gros."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Comprimer le flou",
-     "paragraphes": [
-      "La règle limite la combinaison des deux incertitudes, pas chacune séparément. On peut donc en réduire une, à condition que l’autre grandisse. Les physiciens parlent d’état comprimé.",
-      "L’image habituelle est celle d’un ballon rond qu’on serre : il s’aplatit dans un sens et s’allonge dans l’autre.",
-      "Ici, l’équipe a cherché à préciser la position, quitte à rendre l’élan plus incertain. Elle utilise une compression « conditionnelle » : au lieu de forcer l’objet, elle le mesure en continu, et ce que l’on apprend resserre l’estimation de son état."
+      "On ne sait pas qui a attaqué, par où les intrus sont entrés ni ce qu’ils ont atteint. L’entreprise juge une fuite de données peu probable, et son enquête continue. Elle n’avait pas encore chiffré le coût de l’arrêt.",
+      "Dans sa déclaration boursière, elle indique que l’activité touchée représente près d’un tiers de son chiffre d’affaires. Selon BleepingComputer, ce pourcentage de 32,4 % ne couvre que les usines coréennes.",
+      "Autre point à éclaircir : LG CNS, le prestataire informatique du groupe, a signalé une intrusion présumée dans des services en ligne utilisés par des sociétés de LG. Le lien entre les deux affaires n’était pas établi."
      ]
     },
     {
      "type": "etapes",
-     "titre": "L’expérience",
+     "titre": "Ce qu’une entreprise doit faire",
      "etapes": [
       {
+       "picto": "ferme",
+       "titre": "Isoler",
+       "texte": "Séparer vite les machines touchées. Cloisonner à l’avance bureaux et ateliers limite la propagation."
+      },
+      {
        "picto": "loupe",
-       "titre": "Une sucette de 70 micromètres",
-       "texte": "Une minuscule lame au bout arrondi, faite de couches très réfléchissantes. Sa longueur est comparable à l’épaisseur d’un cheveu."
+       "titre": "Vérifier",
+       "texte": "Chercher ce que l’attaquant a laissé, site par site, d’où une reprise par étapes."
       },
       {
-       "picto": "goutte",
-       "titre": "Au froid",
-       "texte": "Elle est refroidie à environ 50 kelvins, soit à peu près −223 °C, dans une installation de l’université d’État de Louisiane."
-      },
-      {
-       "picto": "soleil",
-       "titre": "Lumière piégée",
-       "texte": "Un laser rebondit entre des miroirs. Chaque grain de lumière touche la lame environ mille fois et rapporte une information sur son mouvement."
+       "picto": "pile",
+       "titre": "Restaurer",
+       "texte": "Repartir de sauvegardes hors ligne, testées avant la crise."
       }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Nettoyer le signal",
-     "paragraphes": [
-      "La difficulté est de séparer le mouvement de la lame du bruit de la mesure. Les chercheurs ont adapté le filtre de Wiener, une méthode ancienne de traitement du signal, qui se sert d’un signal pour retirer le bruit d’un autre.",
-      "L’énergie de vibration passe ainsi de plusieurs milliers de « quanta », les plus petites portions possibles, à quelques-uns seulement, tout près de l’état de repos quantique.",
-      "Selon le MIT, l’objet est environ mille fois plus gros que les billes nanométriques utilisées auparavant avec cette méthode. Les résultats sont publiés dans la revue Nature Physics."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Pas encore tout à fait quantique",
-     "paragraphes": [
-      "Le mot « presque » est important. La lame n’est pas dans un état pleinement quantique, et elle n’est pas à deux endroits à la fois. Selon une version préliminaire de l’étude, même dans la combinaison de position et d’élan la mieux resserrée, la dispersion restait environ 1,07 fois celle du tremblement minimal.",
-      "Le but lointain est de répondre à une question ouverte : la gravité obéit-elle aux règles quantiques ? La théorie quantique décrit très bien l’infiniment petit, la gravité les astres, et les deux n’ont pas encore été réunies.",
-      "Il faut pour cela des objets assez massifs et très calmes. L’équipe vise maintenant des masses plus grandes."
      ]
     }
    ],
    "mots": [
     [
-     "Micromètre",
-     "un millième de millimètre."
+     "Cyberattaque",
+     "tentative d’intrusion ou de sabotage contre un système informatique."
     ],
     [
-     "Kelvin",
-     "unité de température ; 0 K est le zéro absolu, environ −273 °C."
+     "Rançongiciel",
+     "logiciel qui bloque des fichiers contre une demande de paiement."
     ],
     [
-     "Quantum",
-     "plus petite portion d’énergie qu’un système peut échanger."
+     "Coentreprise",
+     "société détenue en commun par deux entreprises."
     ],
     [
-     "État comprimé",
-     "état où une incertitude est réduite au prix d’une autre."
+     "Sauvegarde hors ligne",
+     "copie des données débranchée du réseau."
     ]
    ],
-   "note": "Je n’ai pas pu ouvrir l’article de Nature Physics. Le rapport de 1,07 (un rapport de variances) vient de la prépublication sur arXiv, qui peut différer de la version publiée. Elle attribue d’ailleurs les 70 micromètres au diamètre du disque miroir, alors que le MIT parle de la longueur. La source principale est le service de presse du MIT, où travaillent des auteurs de l’étude. La conversion en degrés Celsius est de moi.",
+   "note": "La situation évoluait au moment de la rédaction et d’autres sites ont pu redémarrer. Je n’ai pas lu les communiqués de LG : les faits viennent de médias, parfois traduits automatiquement du coréen. La piste du rançongiciel vient de la presse coréenne ; je n’ai pas lu de confirmation officielle. L’explication sur les usines et les rançongiciels, ainsi que les trois gestes de la dernière page, sont des connaissances générales : on ne sait pas ce que LG avait mis en place.",
    "sources": [
     {
-     "titre": "MIT News, compression du plus gros objet à ce jour (en anglais)",
-     "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+     "titre": "BleepingComputer, l’attaque et la reprise (en anglais)",
+     "url": "https://bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production",
      "date": "7 déc. 2026"
     },
     {
-     "titre": "Lane et collègues, prépublication (en anglais)",
-     "url": "https://arxiv.org/pdf/2410.09208",
-     "date": "oct. 2024"
+     "titre": "SBS, les sites relancés et en attente (en anglais)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881461",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Al Jazeera, ce que l’on sait (en anglais)",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Euronews avec l’AFP, déclaration boursière (en anglais)",
+     "url": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, la piste du rançongiciel (en anglais)",
+     "url": "https://en.sedaily.com/economy/2026/12/07/lg-energy-solution-halts-all-15-plants-after-cyberattack",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Seoul Economic Daily, les sites relancés à 22 h (en anglais)",
+     "url": "https://en.sedaily.com/economy/2026/12/08/hack-halts-15-plants-can-lg-energy-solution-keep-winning",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "MoneyToday, un rançongiciel soupçonné (en anglais)",
+     "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631",
+     "date": "7 déc. 2026"
     }
    ]
   },
   {
-   "id": "glaciaire",
-   "categorie": "biologie",
-   "rubrique": "Préhistoire",
-   "titre": "Il y a 23 000 ans, une femme du Quercy avait des liens avec la Sibérie",
+   "id": "romanimages",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Roman livre ses premières images, immenses et détaillées",
    "une": [
-    "L’ADN de six chasseurs-cueilleurs du sud-ouest de la France montre que cette région n’a pas abrité une population isolée pendant la dernière glaciation. Des nouveaux venus y sont arrivés à plusieurs reprises."
+    "La NASA a dévoilé le 7 décembre les premières vues de son télescope Roman. Sa force : photographier d’un coup de très grandes portions du ciel avec la finesse de Hubble."
+   ],
+   "photo": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
+    "page": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "credit": "NASA, STScI, Caltech/IPAC",
+    "legende": "La nébuleuse d’Orion vue par Roman : huit champs assemblés. Image traitée à partir des données du télescope.",
+    "alt": "Nuages de gaz et de poussière parsemés d’étoiles dans la nébuleuse d’Orion"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un grand angle dans l’espace",
+     "paragraphes": [
+      "Le télescope Nancy Grace Roman a décollé le 30 août sur une fusée Falcon Heavy. Son poste d’observation se trouve dans une région située à environ 1,5 million de kilomètres de la Terre, du côté opposé au Soleil.",
+      "Son miroir mesure 2,4 mètres, comme celui de Hubble. La différence tient à sa caméra principale, d’environ 300 mégapixels, qui observe surtout l’infrarouge, une lumière invisible à nos yeux.",
+      "Chaque prise de vue couvre une surface de ciel 100 fois plus grande qu’avec Hubble, pour une netteté comparable. C’est la différence entre examiner un quartier à la loupe et photographier toute une ville sans perdre les détails."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Cinq des cibles montrées",
+     "lignes": [
+      {
+       "nom": "Orion",
+       "role": "pépinière d’étoiles, environ 1 500 années-lumière",
+       "etat": "11 h"
+      },
+      {
+       "nom": "Carène",
+       "role": "pépinière d’étoiles, environ 7 500 années-lumière",
+       "etat": "1,3 Gpx"
+      },
+      {
+       "nom": "Centre galactique",
+       "role": "environ 300 millions d’étoiles de la Voie lactée",
+       "etat": "10 Gpx"
+      },
+      {
+       "nom": "Grand Nuage de Magellan",
+       "role": "galaxie voisine, environ 163 000 années-lumière",
+       "etat": "24 h"
+      },
+      {
+       "nom": "Abell 3128",
+       "role": "amas de galaxies, plus de 800 millions d’années-lumière",
+       "etat": "8 h"
+      }
+     ],
+     "legende": "Données NASA reprises par NASA Science, Astronomy et Space.com. À droite : temps d’observation (h) ou taille de l’image (Gpx, milliards de pixels)."
+    },
+    {
+     "type": "texte",
+     "titre": "Voir à travers la poussière",
+     "paragraphes": [
+      "Les nébuleuses d’Orion et de la Carène sont des nuages de gaz et de poussière où naissent des étoiles. La poussière bloque une grande partie de la lumière visible, mais laisse mieux passer l’infrarouge. On distingue ainsi de jeunes étoiles encore enfouies.",
+      "Sur Orion, la NASA montre des jets de matière lancés par des étoiles en formation. Ils deviennent visibles quand ils percutent le gaz environnant.",
+      "L’image d’Orion couvre environ 1 800 années-lumière carrées. Selon la NASA, des télescopes précédents auraient mis jusqu’à quelques semaines pour atteindre une finesse et une profondeur comparables. Imprimée à la qualité d’un magazine, elle formerait un carré d’environ 4,5 mètres de côté."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Cacher une étoile",
+     "paragraphes": [
+      "Roman emporte aussi un coronographe, un instrument qui masque la lumière d’une étoile pour chercher ce qui brille faiblement autour. La difficulté est comparable à celle de voir une luciole près d’un phare.",
+      "Pour ce premier essai, il a presque fait disparaître l’étoile Bêta de la Carène. Des miroirs déformables, réglés par de minuscules pistons, corrigent la lumière parasite. Aucune planète nouvelle n’a été annoncée : il s’agissait d’une démonstration.",
+      "À terme, l’instrument doit pouvoir photographier des planètes environ un milliard de fois moins lumineuses que leur étoile. Cette technique servira à préparer un futur observatoire destiné à étudier des mondes semblables à la Terre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La suite",
+     "paragraphes": [
+      "Les observations scientifiques régulières doivent commencer début janvier 2027, pour une mission principale d’environ cinq ans.",
+      "Roman reviendra souvent sur les mêmes zones. En comparant les images, les astronomes repéreront des supernovae, des explosions d’étoiles, ou le bref surcroît de lumière dû à une planète passant devant une étoile lointaine.",
+      "La cartographie de milliards de galaxies doit aussi éclairer la matière noire et l’énergie noire. La NASA évoque plus de 100 000 exoplanètes à découvrir."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Infrarouge",
+     "lumière de longueur d’onde plus grande que le rouge, invisible à l’œil."
+    ],
+    [
+     "Année-lumière",
+     "distance parcourue par la lumière en un an, environ 9 500 milliards de kilomètres."
+    ],
+    [
+     "Coronographe",
+     "dispositif qui masque une étoile pour voir son entourage."
+    ],
+    [
+     "Exoplanète",
+     "planète située hors du système solaire."
+    ]
+   ],
+   "note": "La page générale de la NASA réunissant les images n’a pas pu être ouverte : j’ai lu la page NASA sur Orion et les comptes rendus d’Astronomy, Space.com et la Planetary Society. Les distances varient selon les sources (1 300 à 1 500 années-lumière pour Orion, 7 500 à 7 600 pour la Carène), et la Planetary Society compte 20 champs pour le centre galactique contre 28 ailleurs. Les comparaisons avec la ville et la luciole, l’explication de la poussière, le principe de l’amplification de lumière par une planète et la mention de la matière et de l’énergie noires sont des ajouts de ma part, tirés de connaissances générales.",
+   "sources": [
+    {
+     "titre": "NASA Science, l’image de la nébuleuse d’Orion (en anglais)",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Astronomy, les sept premières images (en anglais)",
+     "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "The Planetary Society, les images et la mission (en anglais)",
+     "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "Space.com, la présentation des images (en anglais)",
+     "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+     "date": "7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "optogenetique",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Allumer un neurone avec de la lumière : un Nobel venu d’une algue",
+   "une": [
+    "Karl Deisseroth, Peter Hegemann et Georg Nagel reçoivent le 10 décembre le Nobel de médecine 2026. Leurs travaux permettent de commander des cellules nerveuses choisies avec de la lumière."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Un refuge dans le froid",
+     "titre": "Le problème",
      "paragraphes": [
-      "Au plus fort de la dernière glaciation, il y a un peu plus de 20 000 ans, une grande partie du nord de l’Europe était sous la glace ou difficile à habiter. Les groupes de chasseurs-cueilleurs se sont repliés vers des zones plus clémentes, que les scientifiques appellent des refuges.",
-      "Le sud-ouest de la France et la péninsule Ibérique formaient l’un d’eux. On pouvait imaginer une population restée là, entre elle, en attendant le réchauffement.",
-      "Pour le vérifier, les outils et les peintures ne suffisent pas : ils racontent des savoir-faire, pas des liens de parenté. L’ADN conservé dans les os et les dents peut, lui, renseigner sur les ancêtres."
+      "Le cerveau humain pèse environ 1,3 kilo et compte autour de 90 milliards de neurones, les cellules nerveuses. Chacun forme des milliers de connexions. Comment savoir lequel provoque quoi ?",
+      "Une électrode qui envoie du courant excite tout son voisinage, un médicament se diffuse largement. Il fallait un moyen de toucher un seul type de cellules, à un instant précis.",
+      "Francis Crick, l’un des découvreurs de la structure de l’ADN, avait imaginé que la lumière pourrait jouer ce rôle. Le difficile était de rendre un neurone sensible à la lumière, ce qu’il n’est normalement pas. La solution est venue d’un organisme sans cerveau ni neurones."
      ]
     },
     {
      "type": "texte",
-     "titre": "Six personnes, dix mille ans",
+     "titre": "Une algue qui cherche le soleil",
      "paragraphes": [
-      "Une équipe menée par Emily Breslin, au Trinity College de Dublin, avec notamment le CNRS à Bordeaux et l’université de Cambridge, a lu le génome de six individus ayant vécu entre environ 23 000 et 13 000 ans avant aujourd’hui. Un génome est l’ensemble de l’ADN d’une personne.",
-      "Ils ont été comparés à 216 génomes déjà publiés de chasseurs-cueilleurs européens.",
-      "La plus ancienne est une femme retrouvée à l’abri du Cuzoul de Vers, dans le Quercy. Son ADN, extrait d’une racine de dent, mêle une lignée locale, une lignée venue de la zone Italie et Balkans, et une ascendance dite « nord-eurasienne ancienne »."
+      "Chlamydomonas est une algue verte d’une seule cellule, d’environ 0,015 millimètre. Elle nage vers la lumière grâce à une petite tache sensible, une sorte d’œil rudimentaire.",
+      "Peter Hegemann a mesuré qu’un signal électrique apparaissait environ une demi-milliseconde après l’arrivée de la lumière. C’était si rapide qu’il a proposé, au début des années 1990, qu’une seule protéine capte la lumière et ouvre elle-même un passage aux ions, des atomes chargés électriquement. L’idée a été accueillie avec scepticisme.",
+      "Vers 2000, son équipe repère des gènes candidats. Georg Nagel les place dans des œufs de grenouille et montre que ces protéines sont bien des canaux commandés par la lumière : les channelrhodopsines."
      ]
     },
     {
-     "type": "texte",
-     "titre": "La piste sibérienne",
-     "paragraphes": [
-      "Cette dernière composante avait été identifiée chez un enfant de Mal’ta, près du lac Baïkal, qui vivait il y a environ 24 000 ans, à près de 7 000 kilomètres de là. En Europe, sa plus ancienne trace connue datait jusqu’ici d’environ 12 700 ans : elle recule donc de plus de 10 000 ans.",
-      "Cela ne veut pas dire que cette femme a fait le voyage. Les gènes se transmettent de génération en génération et de groupe en groupe. Les auteurs proposent que des descendants de populations d’origine sibérienne aient d’abord rencontré des groupes du sud-est, probablement en Europe orientale, avant que leur héritage n’atteigne la France."
+     "type": "etapes",
+     "titre": "Comment fonctionne l’optogénétique",
+     "etapes": [
+      {
+       "picto": "cellule",
+       "titre": "Donner le gène",
+       "texte": "On apporte à des neurones choisis le gène de la channelrhodopsine, la recette qui leur permet de fabriquer eux-mêmes la protéine."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Éclairer",
+       "texte": "Une lumière bleue ouvre le canal. Des ions entrent, et le neurone émet un signal électrique."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Observer",
+       "texte": "Seules les cellules équipées réagissent. Le chercheur voit alors quel comportement ou quelle sensation dépend d’elles."
+      }
      ]
     },
     {
      "type": "reperes",
-     "titre": "Des arrivées successives",
+     "titre": "De la grenouille à la mémoire",
      "dates": [
       [
-       "Vers 23 000 ans",
-       "La femme du Cuzoul de Vers porte une ascendance mêlée à trois sources"
+       "2003",
+       "Hegemann et Nagel rendent des cellules de rein sensibles à la lumière"
       ],
       [
-       "Vers 19 200 ans",
-       "Nouveaux apports depuis la zone Italie et Balkans"
+       "2005",
+       "Le laboratoire de Deisseroth, à Stanford, déclenche des neurones de rat en culture avec de la lumière bleue"
       ],
       [
-       "Vers 16 000 ans",
-       "À Lalinde, une femme d’ascendance surtout locale"
+       "2006",
+       "La méthode reçoit son nom : optogénétique"
       ],
       [
-       "Vers 14 200 ans",
-       "Lors d’un réchauffement brusque, une arrivée bien plus massive"
+       "2007",
+       "Chez la souris, la lumière fait bouger les moustaches ou réveille l’animal endormi"
+      ],
+      [
+       "2012",
+       "Avec Susumu Tonegawa, un souvenir de peur est réactivé"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "Ce que cela change",
+     "titre": "Ce que cela change, et les limites",
      "paragraphes": [
-      "L’ascendance locale persiste longtemps, mais la région reçoit plusieurs vagues. Les deux premières s’estompent en quelques milliers d’années. La troisième transforme durablement la population.",
-      "Les objets ne suivent pas toujours les gènes. L’apport d’il y a 19 200 ans modifie l’ADN sans changement net dans les outils.",
-      "L’échantillon reste très petit : six personnes pour dix millénaires, une seule du maximum glaciaire. D’autres génomes pourront nuancer ce scénario."
+      "Selon le comité Nobel, l’outil sert à étudier les circuits de la douleur, de la soif ou de la récompense, et des maladies comme la dépression ou Parkinson.",
+      "L’usage chez les patients débute à peine. Dans un essai, une personne aveugle atteinte d’une maladie de la rétine a retrouvé une partie de sa vision.",
+      "Il faut introduire un gène dans les bonnes cellules puis les éclairer : faisable dans l’œil, bien plus délicat au fond d’un cerveau."
      ]
     }
    ],
    "mots": [
     [
-     "Chasseurs-cueilleurs",
-     "personnes vivant de chasse, de pêche et de cueillette, sans agriculture."
+     "Neurone",
+     "cellule qui transmet des signaux dans le système nerveux."
     ],
     [
-     "Génome",
-     "ensemble de l’ADN d’un être vivant."
+     "Canal ionique",
+     "protéine qui ouvre un passage aux atomes chargés dans la membrane d’une cellule."
     ],
     [
-     "Refuge",
-     "zone où des populations survivent pendant une période défavorable."
+     "Gène",
+     "portion d’ADN qui sert de recette à une protéine."
     ],
     [
-     "Ascendance",
-     "part de l’ADN rattachée à un groupe d’ancêtres."
+     "Optogénétique",
+     "commande de cellules par la lumière, après leur avoir ajouté un gène."
     ]
    ],
-   "note": "Je n’ai pas pu ouvrir l’article de Nature : les détails viennent de trois comptes rendus de presse spécialisée qui le citent. La date approximative de la femme de Lalinde est déduite d’un de ces comptes rendus, qui la place environ 3 000 ans après le groupe d’il y a 19 000 ans.",
+   "note": "J’ai lu le document grand public du comité Nobel et son programme ; la page du communiqué n’a pas pu être ouverte. La conférence Nobel de médecine était programmée le 7 décembre et la cérémonie l’est le 10 : je n’ai pas vérifié le déroulement de la conférence. Les limites pratiques et la comparaison avec les électrodes et les médicaments sont en partie des explications générales de ma part.",
    "sources": [
     {
-     "titre": "Breslin et collègues, Nature (en anglais, non consulté directement)",
-     "url": "https://www.nature.com/articles/s41586-026-11193-0",
-     "date": "2 déc. 2026"
+     "titre": "Comité Nobel, le prix de médecine expliqué (en anglais, PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-medicineprize2026.pdf",
+     "date": "oct. 2026"
     },
     {
-     "titre": "Martin Cid Magazine, la femme du Cuzoul de Vers (en anglais)",
-     "url": "https://www.martincid.com/science/ice-age-woman-france-23000-years-siberian-ancestry-nature/",
-     "date": "déc. 2026"
-    },
-    {
-     "titre": "Anthropology.net, six génomes glaciaires (en anglais)",
-     "url": "https://www.anthropology.net/p/ice-age-dna-six-genomes-show-france",
-     "date": "3 déc. 2026"
-    },
-    {
-     "titre": "Archaeology Magazine, résumé de l’étude (en anglais)",
-     "url": "https://archaeologymag.com/2026/12/ice-age-hunter-gatherers-in-france-kept-meeting-newcomers/",
-     "date": "3 déc. 2026"
+     "titre": "Fondation Nobel, programme de la semaine Nobel (en anglais)",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "consulté le 8 déc. 2026"
     }
    ]
   },
   {
-   "id": "projets",
+   "id": "chiralite",
+   "categorie": "concept",
+   "rubrique": "Le concept",
+   "titre": "La chiralité, ou pourquoi une molécule a une main droite",
+   "une": [
+    "Certaines molécules existent en deux versions, images l’une de l’autre dans un miroir. Le Nobel de chimie 2026, dont les conférences ont lieu ce 8 décembre, récompense une façon de faire gagner l’une des deux."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Vos deux mains",
+     "paragraphes": [
+      "Votre main gauche est le reflet de la droite. Pourtant, on ne peut pas les superposer, et un gant droit va mal à gauche. Un objet de ce genre est dit chiral, d’un mot grec qui veut dire main.",
+      "Beaucoup de molécules sont chirales. Leurs deux formes, appelées énantiomères, contiennent les mêmes atomes reliés de la même façon, mais arrangés en miroir.",
+      "Le vivant a choisi son camp. Les protéines n’utilisent qu’une des deux formes des acides aminés, et les sucres de l’ADN n’en ont qu’une aussi. Notre corps, fait de molécules « d’une seule main », peut donc réagir différemment aux deux versions d’un produit."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi c’est important",
+     "paragraphes": [
+      "Un médicament peut avoir une forme utile et une forme qui provoque des effets indésirables. L’exemple le plus grave est la thalidomide : au début des années 1960, ce sédatif a causé des malformations chez des milliers d’enfants, et les chercheurs ont relié le mal à la forme miroir de la substance.",
+      "La question dépasse la pharmacie : parfums, arômes, produits agricoles et certains matériaux dépendent aussi de la bonne forme.",
+      "Or une réaction ordinaire qui fabrique une molécule chirale produit autant de l’une que de l’autre. Pour pencher d’un côté, les chimistes ajoutent un catalyseur chiral, un auxiliaire qui accélère la réaction sans être consommé et qui favorise une forme."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "La surprise de Kagan, en un exemple",
+     "lignes": [
+      {
+       "nom": "56 %",
+       "role": "paires droite + droite : elles produisent la forme droite",
+       "etat": "actives"
+      },
+      {
+       "nom": "6 %",
+       "role": "paires gauche + gauche : elles produisent la forme gauche",
+       "etat": "actives"
+      },
+      {
+       "nom": "38 %",
+       "role": "paires mixtes : elles agissent à peine",
+       "etat": "en retrait"
+      },
+      {
+       "nom": "90 / 10",
+       "role": "produit obtenu, droite contre gauche",
+       "marque": true,
+       "etat": "résultat"
+      }
+     ],
+     "legende": "Exemple du comité Nobel : un catalyseur fait de 75 % de molécules droites et 25 % de gauches, réunies par paires autour d’un métal. Valeurs arrondies."
+    },
+    {
+     "type": "texte",
+     "titre": "Plus pur que le départ",
+     "paragraphes": [
+      "On supposait que le résultat suivait le catalyseur en ligne droite : un mélange à 75 contre 25 devait au mieux transmettre ce même déséquilibre.",
+      "Le Français Henri Kagan, né en 1930 et professeur émérite à l’université Paris-Sud, a montré en 1986 que non. Les molécules gauches, minoritaires, finissent surtout en paires mixtes, presque inactives. Elles sont en quelque sorte mises sur la touche.",
+      "Il reste alors les paires pures, parmi lesquelles les droites dominent largement. Le produit sort à environ 90 contre 10, plus déséquilibré que le catalyseur. Ces « effets non linéaires » aident aujourd’hui les chimistes à obtenir des produits plus purs."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "La réaction qui se copie",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "L’idée",
+       "texte": "Le Japonais Kenso Soai cherche une réaction dont le produit sert de catalyseur à sa propre fabrication. C’est l’autocatalyse : plus une forme est présente, plus elle se multiplie."
+      },
+      {
+       "picto": "loupe",
+       "titre": "En 1995",
+       "texte": "Partant d’un léger excédent de 2 % d’une forme, il arrive à 87 %. L’excédent mesure l’avance d’une forme sur l’autre."
+      },
+      {
+       "picto": "fusee",
+       "titre": "En 2003",
+       "texte": "D’un excédent infime de 0,00005 %, il atteint 57 %, puis 99 %, puis plus de 99,5 % en relançant la réaction à chaque fois."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un indice sur les origines ?",
+     "paragraphes": [
+      "Comment la chimie de la jeune Terre, qui devait produire les deux formes, a-t-elle abouti à un vivant d’une seule main ? En 1953, le physicien Charles Frank avait décrit les conditions d’un tel emballement. La réaction de Soai montre qu’il est possible en laboratoire.",
+      "Elle ne résout pas l’énigme : c’est une réaction artificielle, différente de la chimie du vivant. Des chercheurs tentent maintenant d’appliquer son principe aux acides aminés et aux sucres."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Chiral",
+     "qui n’est pas superposable à son image dans un miroir."
+    ],
+    [
+     "Énantiomères",
+     "les deux formes miroir d’une molécule."
+    ],
+    [
+     "Catalyseur",
+     "substance qui accélère une réaction sans être consommée."
+    ],
+    [
+     "Autocatalyse",
+     "réaction dont le produit accélère sa propre formation."
+    ]
+   ],
+   "note": "J’ai lu le document grand public du comité Nobel et son programme, pas les articles originaux de Kagan et Soai. L’origine grecque du mot, l’image du gant et l’idée de la Terre primitive produisant les deux formes sont des explications générales. L’histoire de la thalidomide est plus complexe que ce résumé : les deux formes peuvent se transformer l’une en l’autre dans l’organisme, un point tiré de mes connaissances générales.",
+   "sources": [
+    {
+     "titre": "Comité Nobel, le prix de chimie expliqué (en anglais, PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/popular-chemistryprize2026.pdf",
+     "date": "oct. 2026"
+    },
+    {
+     "titre": "Fondation Nobel, programme de la semaine Nobel (en anglais)",
+     "url": "https://www.nobelprize.org/press-programme-for-nobel-week-2026/",
+     "date": "consulté le 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "exemples",
    "categorie": "pratique",
    "rubrique": "À essayer",
-   "titre": "Claude : un projet pour ne plus répéter le contexte",
+   "titre": "Montrer des exemples plutôt que décrire",
    "une": [
-    "Si vous réexpliquez la même situation à chaque nouvelle conversation, rangez vos consignes et vos documents dans un « projet »."
+    "Quand une consigne du type « fais court et clair » donne des résultats inégaux, montrez à l’IA deux ou trois réponses modèles. Elle en reprend la forme."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "À quoi ça sert",
      "paragraphes": [
-      "Vous préparez un déménagement, un cours ou le budget d’une association, sur plusieurs semaines. Un projet est un espace à part dans Claude, avec ses conversations, ses documents et des consignes valables pour toutes les conversations qu’il contient.",
-      "Sur claude.ai, ouvrez « Projects » dans la barre de gauche, puis « + New Project » et donnez un nom. Claude ne lit ni ce nom ni la description. Si l’option « Project coordinator » apparaît, désactivez-la pour obtenir un projet classique, celui décrit ici.",
-      "Cliquez ensuite sur « Set project instructions », collez vos consignes et enregistrez avec « Save instructions »."
+      "Vous devez rédiger vingt titres de photos, résumer des avis de clients ou classer des messages, toujours de la même manière. Décrire le format avec des adjectifs laisse beaucoup de liberté à l’assistant.",
+      "Quelques exemples fixent la longueur, le ton, la structure et ce qu’il faut laisser de côté. Les spécialistes parlent de demande « few-shot », à quelques exemples. La documentation de Google pour son modèle Gemini recommande d’en inclure, et précise qu’avec des exemples assez clairs on peut parfois se passer d’explications.",
+      "Le même principe fonctionne avec d’autres assistants conversationnels."
      ]
     },
     {
      "type": "exemple",
      "titre": "À recopier",
-     "code": "Contexte : j’organise [projet] pour le [date], avec un budget de [montant].\nMon niveau : débutant.\nDans tes réponses :\n- appuie-toi d’abord sur les documents du projet ;\n- signale ce qui n’y figure pas ;\n- pose-moi une question si une information manque ;\n- termine par la prochaine action à faire.",
-     "texte": "Collez ce texte dans les consignes et remplacez les crochets. Ajoutez vos documents avec le bouton « + » de la base de connaissances."
+     "code": "Classe chaque message comme dans les exemples.\nMessage : Colis non reçu.\nSujet : livraison | Urgence : haute\nMessage : Existe-t-il en bleu ?\nSujet : produit | Urgence : basse\nMessage : Débité deux fois.\nSujet : paiement | Urgence : haute\nMessage : [votre message]",
+     "texte": "Remplacez les crochets. Les exemples montrent les sujets, l’urgence et la mise en forme."
     },
     {
      "type": "texte",
      "titre": "Les limites",
      "paragraphes": [
-      "Selon l’aide officielle, les projets sont ouverts à tous, comptes gratuits compris, dans la limite de cinq pour ces derniers.",
-      "Une conversation ne reprend pas ce qui s’est dit dans une autre : ce qui doit être partagé va dans la base de connaissances. Ajoutez-y par exemple un court résumé des décisions prises, et tenez-le à jour.",
-      "Une consigne n’est pas une garantie. Vérifiez les chiffres et les dates dans vos documents, et n’y déposez pas de données sensibles sans nécessité. Les noms des boutons peuvent changer : une nouvelle version des projets est en cours de déploiement."
+      "Variez les exemples : s’ils parlent tous de livraison, l’assistant risque de tout ranger là. Selon Google, trop d’exemples peuvent aussi le pousser à les imiter de trop près.",
+      "Gardez la même présentation partout. Un format régulier ne garantit pas une réponse juste : vérifiez un échantillon.",
+      "Un assistant gratuit suffit. N’y collez pas de données de clients s’il n’est pas prévu pour elles."
      ]
     }
    ],
    "mots": [
     [
-     "Consignes de projet",
-     "instructions appliquées à toutes les conversations d’un projet."
+     "Few-shot",
+     "demande accompagnée de quelques exemples du résultat attendu."
     ],
     [
-     "Base de connaissances",
-     "documents que Claude peut consulter dans ce projet."
+     "Zero-shot",
+     "demande sans exemple."
     ]
    ],
-   "note": "La fiche porte sur un produit d’Anthropic, qui développe aussi Claude, rédacteur de cette veille. D’autres assistants proposent des espaces comparables. Les pages d’aide ont été consultées le 9 décembre 2026 ; je n’ai pas testé la manipulation moi-même.",
+   "note": "La documentation citée s’adresse aux développeurs qui utilisent Gemini ; son application à d’autres assistants est mon appréciation. Consultée le 8 décembre 2026, elle affiche une mise à jour du 13 octobre. L’exemple de classement est de moi et je ne l’ai pas testé sur plusieurs outils.",
    "sources": [
     {
-     "titre": "Aide Claude, que sont les projets (en anglais)",
-     "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
-     "date": "consultée le 9 déc. 2026"
-    },
-    {
-     "titre": "Aide Claude, créer et gérer des projets (en anglais)",
-     "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
-     "date": "consultée le 9 déc. 2026"
+     "titre": "Google, stratégies de rédaction des demandes pour Gemini (en anglais)",
+     "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+     "date": "mis à jour le 13 oct. 2026"
     }
    ]
   }

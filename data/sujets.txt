@@ -29,9 +29,3 @@
 2026-12-08 | biologie | optogenetique | Allumer un neurone avec de la lumière : un Nobel venu d’une algue
 2026-12-08 | concept | chiralite | La chiralité, ou pourquoi une molécule a une main droite
 2026-12-08 | pratique | exemples | Montrer des exemples plutôt que décrire
-2026-12-09 | ia | kimi | Une IA téléchargeable rattrape un modèle de pointe en cyberattaque
-2026-12-09 | tech | nuage | L’Europe impose ses règles aux deux géants du cloud
-2026-12-09 | sante | retatrutide | Obésité : une molécule à trois cibles fait mieux que Zepbound
-2026-12-09 | autre | compression | Un levier visible au microscope poussé aux portes du monde quantique
-2026-12-09 | biologie | glaciaire | Il y a 23 000 ans, une femme du Quercy avait des liens avec la Sibérie
-2026-12-09 | pratique | projets | Claude : un projet pour ne plus répéter le contexte
