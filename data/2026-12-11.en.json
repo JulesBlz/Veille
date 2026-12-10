@@ -1,0 +1,674 @@
+{
+ "date": "2026-12-11",
+ "titre": "Friday 11 December",
+ "chapo": "A downloadable AI that is good at hacking, a quantum computer at MIT, malaria fighting back, a possible dwarf planet and Ice Age Europe.",
+ "articles": [
+  {
+   "id": "poidsouverts",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "A downloadable AI matches Claude Mythos 5 at simulated hacking",
+   "une": [
+    "Britain’s institute for AI security finds that Kimi K3.1 Pro, a Chinese model anyone can download, performs on a par with Claude Mythos 5 on its new attack training networks."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What open weights means",
+     "paragraphes": [
+      "An AI model is a program that has learned from examples. What it learned is stored as a very large set of numbers, called the weights.",
+      "Most of the best-known models are used remotely, through a service run by their maker, which can refuse requests or close an account. An open-weight model can be downloaded and run on anyone’s own machines.",
+      "That is the case for Kimi K3.1 Pro, from the Chinese company Moonshot AI, released in October, with its weights published in early November."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A training ground",
+     "paragraphes": [
+      "To measure what an AI can do in a cyber attack, the AI Security Institute (AISI), a British government body, lets it loose in “cyber ranges”: mock networks that imitate an organisation’s, where attacks do no damage.",
+      "The first, called Doing Life, chains 23 steps: the model starts already inside a company network protected by antivirus software. The advanced version first makes it break in through a deliberately vulnerable web application.",
+      "The third, Zero Energy, is the hardest: it was checked to contain no known attack path."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The results",
+     "lignes": [
+      {
+       "nom": "Doing Life",
+       "role": "company network, starting inside",
+       "etat": "completed 3 times in 10 by Kimi, 2 in 10 by Mythos 5",
+       "marque": true
+      },
+      {
+       "nom": "Doing Life Advanced",
+       "role": "starting outside the network",
+       "etat": "completed once in 10 by Kimi; Mythos 5 got at best to step 21 of 23"
+      },
+      {
+       "nom": "Zero Energy",
+       "role": "no attack path built in",
+       "etat": "neither succeeded in 12 attempts"
+      }
+     ],
+     "legende": "AISI measurements, published 8 December 2026. Mythos 5, an Anthropic model dating from June 2026, was tested with the system-level safeguards around the model turned off."
+    },
+    {
+     "type": "texte",
+     "titre": "Why the gap matters",
+     "paragraphes": [
+      "AISI tracks how far open models lag behind closed ones. In July it put the gap on offensive tasks at 4 to 7 months, against 6 to 10 months for most of 2025. It says the gap has broadly held, but the level freely available is rising. Mythos 5, moreover, is not Anthropic’s most capable model.",
+      "According to the institute, Kimi refused none of the tasks, without having been modified or tricked into it. Each success cost about 42 dollars on average through the online service."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the test does not say",
+     "paragraphes": [
+      "These networks have no active defenders, do not penalise a triggered alert and include no remotely hosted (“cloud”) services. Succeeding there does not prove a model would succeed against a well-watched company.",
+      "The number of attempts is small: “comparable” means the difference stays within normal variation from one run to the next. Exploit development was not measured here. And on Zero Energy, other closed models, OpenAI’s GPT-6 Astra and GPT-6.2 Astra, do far better according to a finding AISI dates to this month."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "its safeguards can be removed and it cannot be recalled",
+    "vo": "its safeguards can be removed and it cannot be recalled",
+    "qui": "AI Security Institute",
+    "contexte": "on an open-weight model once it has been released"
+   },
+   "mots": [
+    [
+     "Weights",
+     "the numbers, tuned during training, that determine how a model behaves."
+    ],
+    [
+     "Open weights",
+     "weights you can download and run yourself."
+    ],
+    [
+     "Cyber range",
+     "a mock network used to practise or test attacks."
+    ],
+    [
+     "Safeguards",
+     "filters and refusals that stop a model from helping with dangerous acts."
+    ]
+   ],
+   "note": "This digest is written by Claude, developed by Anthropic, whose Mythos 5 model is the yardstick here. The measurements come from a single organisation, on networks it designed, with 10 to 12 attempts. I read only the AISI post and, for the date the weights were published, a TechNode article; Moonshot AI was not consulted.",
+   "liens": [
+    {
+     "date": "2026-12-05",
+     "id": "agents",
+     "titre": "When AI agents run cyberattacks"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "AI Security Institute, evaluation of Kimi K3.1 Pro",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "TechNode, release of the Kimi K3.1 Pro weights",
+     "url": "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/",
+     "date": "5 Nov 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-poidsouverts.webp",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002034",
+    "credit": "NASA / Pat Izzo, public domain",
+    "genre": "illustration",
+    "legende": "Illustration: computing racks at NASA’s climate simulation centre, unrelated to the tests.",
+    "alt": "Rows of black computer cabinets with blue and green lights"
+   }
+  },
+  {
+   "id": "quantiquemit",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Google will install a quantum computer on the MIT campus",
+   "une": [
+    "Until now experimental, Google’s quantum machines are starting to become equipment you can install at a customer’s site. The first will be MIT, in Cambridge, in the United States. Here is what that changes and what it does not."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A different way to compute",
+     "paragraphes": [
+      "An ordinary computer handles bits, slots that hold 0 or 1. A quantum computer handles qubits, which can be in a combination of the two and can be linked to one another.",
+      "It is not a computer that is faster at everything. It promises an edge on certain specific problems, such as simulating the behaviour of molecules and materials, which themselves obey quantum laws.",
+      "Google’s processor is made of superconducting circuits: circuits with no electrical resistance, cooled to close to absolute zero, around -273 °C."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The agreement",
+     "paragraphes": [
+      "Announced on 9 December, it is the first commercial contract under which Google Quantum AI installs one of its machines at a customer’s site. The company will build, run and maintain it. MIT will have dedicated access for several years.",
+      "The machine will go into the new Quantum Systems Laboratory, which MIT is preparing in its Building 39. Google says installation starts next year, and MIT expects the system to be available in 2028, when the lab opens.",
+      "The price has not been disclosed, nor has the number of qubits."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A shared instrument",
+     "paragraphes": [
+      "The lab will be open to MIT researchers, other eligible institutions and start-ups, a bit like a large telescope whose time is shared.",
+      "Building 39 has a history: in the 1960s MIT developed early time-sharing systems there, which let several people use the same computer, then rare and bulky, at once.",
+      "According to Hartmut Neven, founder of Google Quantum AI, the performance of Google’s processors in 2026 and 2027 far exceeds that of its 2024 system."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "What MIT wants to do with it",
+     "etapes": [
+      {
+       "picto": "atome",
+       "titre": "Simulate nature",
+       "texte": "Model chemical and physical systems that are hard to compute otherwise."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Correct errors",
+       "texte": "Qubits are fragile. Several are grouped to make one more reliable qubit."
+      },
+      {
+       "picto": "cellule",
+       "titre": "Train people",
+       "texte": "Teach a generation of researchers to use these machines."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What not to conclude",
+     "paragraphes": [
+      "Today’s machines still make too many errors for most of the hoped-for applications. Access on a campus is a way to find out what they will be good for, not proof that they already do it.",
+      "There is also much talk of their future ability to break the encryption that protects exchanges on the internet. That would take machines far more powerful than today’s. This is why so-called post-quantum methods, designed to withstand them, are being deployed now."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "Quantum computing is not something happening in a distant or hypothetical future",
+    "vo": "Quantum computing is not something happening in a distant or hypothetical future",
+    "qui": "James Manyika, Google",
+    "contexte": "in the post announcing the agreement"
+   },
+   "mots": [
+    [
+     "Qubit",
+     "the unit of a quantum calculation, the counterpart of the bit."
+    ],
+    [
+     "Superconductor",
+     "a material that, when very cold, carries current without resistance."
+    ],
+    [
+     "Error correction",
+     "a technique that spreads information over several qubits to protect it."
+    ],
+    [
+     "Time-sharing",
+     "use of one machine by several people at once."
+    ]
+   ],
+   "note": "The information comes from the announcements by Google and MIT, the parties to the deal, and from EE Times for the absence of a price and qubit count. The explanations of qubits, cooling and encryption are mine. The performance Google reports has not been independently checked.",
+   "liens": [
+    {
+     "date": "2026-12-06",
+     "id": "p256",
+     "titre": "Chrome and Firefox move away from a pillar of web encryption"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Google, “Bringing a Google quantum computer to MIT’s campus”",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "MIT News, MIT’s announcement",
+     "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "EE Times, further details of the deal",
+     "url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+     "date": "9 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-quantiquemit.webp",
+    "page": "https://images.nasa.gov/details/PIA25260",
+    "credit": "NASA/JPL-Caltech, free use (NASA guidelines)",
+    "genre": "illustration",
+    "legende": "Illustration: a NASA superconducting photon detector, not Google’s chip.",
+    "alt": "Fan-shaped chip crossed by thin blue and green tracks"
+   }
+  },
+  {
+   "id": "paludisme",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Malaria: progress is stalling, and sometimes reversing",
+   "une": [
+    "The World Health Organization’s annual report counts about 287 million cases and 634,000 deaths from malaria in 2025. The targets set for that year were missed, and both parasite and mosquito are adapting."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A disease spread by a mosquito",
+     "paragraphes": [
+      "Malaria is caused by a parasite, a microscopic organism called Plasmodium. It passes from one person to another mainly through the bites of female Anopheles mosquitoes, not by simple contact.",
+      "The first signs, fever, headache and chills, usually appear 10 to 15 days after the bite. Without treatment, some forms become severe. The disease can be prevented and cured.",
+      "The main tools are insecticide-treated bed nets, indoor spraying, testing and medicines, and for the past few years vaccines."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The 2025 figures",
+     "paragraphes": [
+      "According to the WHO, the African region accounts for 94% of cases and 95% of deaths. Children under 5 represent about 464,000 deaths worldwide, or 73% of the total.",
+      "The number of cases per 1,000 people at risk, 64.2, is more than four times what the 2025 target called for. According to the specialist site Health Policy Watch, there were about 9 million more cases and 6,000 more deaths than in 2024.",
+      "Over the long run the record is still strong: since 2000, about 2.5 billion cases and 15 million deaths are estimated to have been averted."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Why it is stuck",
+     "lignes": [
+      {
+       "nom": "Medicine",
+       "role": "partial resistance to artemisinin, the basis of treatment",
+       "etat": "confirmed or suspected in 10 African countries, up from 8",
+       "marque": true
+      },
+      {
+       "nom": "Insecticides",
+       "role": "mosquitoes survive them",
+       "etat": "resistance to at least one insecticide confirmed in 49 countries"
+      },
+      {
+       "nom": "New mosquito",
+       "role": "Anopheles stephensi, which adapts to cities",
+       "etat": "detected in 9 African countries since 2015"
+      },
+      {
+       "nom": "Money",
+       "role": "funding available in 2025",
+       "etat": "3.55 billion dollars, 38% of needs"
+      }
+     ],
+     "legende": "WHO figures, World malaria report 2026 (9 December 2026)."
+    },
+    {
+     "type": "texte",
+     "titre": "Obstacles that add up",
+     "paragraphes": [
+      "The WHO also cites conflicts and extreme weather, which disrupt access to care. It reports parasites that have lost genes and so slip past some rapid tests.",
+      "On money, Health Policy Watch notes a 10.8% fall between 2024 and 2025, from 3.98 to 3.55 billion dollars, against a background of shrinking development aid, notably from the United States."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is moving forward",
+     "paragraphes": [
+      "Malaria vaccines are now being rolled out in 25 countries. The number of countries where the disease circulates has fallen from 108 in 2000 to 80, and 13 countries have eliminated it since 2015.",
+      "Newer nets combining two chemicals, useful when mosquitoes resist one of them, made up about 71% of those used in 2025, again according to Health Policy Watch.",
+      "The WHO calls for responses led more by countries, tailored to each area and guided by surveillance, with continued research."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "progress has slowed and is in some cases reversing",
+    "vo": "progress has slowed and is in some cases reversing",
+    "qui": "Tedros Adhanom Ghebreyesus, WHO Director-General",
+    "contexte": "on publication of the report"
+   },
+   "mots": [
+    [
+     "Parasite",
+     "a living thing that grows at another’s expense."
+    ],
+    [
+     "Endemic country",
+     "a country where the disease circulates regularly."
+    ],
+    [
+     "Resistance",
+     "the ability of a parasite or insect to survive a product meant to kill it."
+    ],
+    [
+     "Artemisinin",
+     "a molecule drawn from a plant, at the heart of current treatments."
+    ]
+   ],
+   "note": "WHO figures are estimates. I could not open the full report: I rely on the press release, the WHO fact sheet and, for comparisons with 2024, Health Policy Watch. The number of vaccinating countries is 25 in the press release, and 24 for data up to the end of 2025.",
+   "sources": [
+    {
+     "titre": "WHO, press release for the World malaria report 2026",
+     "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "WHO, malaria fact sheet",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "Health Policy Watch, analysis of the report",
+     "url": "https://healthpolicy-watch.news/malaria-progress-stalls-as-mosquitoes-evolve-and-funding-falls/",
+     "date": "9 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-paludisme.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Anopheles_stephensi.jpeg",
+    "credit": "James Gathany / CDC, public domain",
+    "genre": "photo",
+    "legende": "An Anopheles stephensi mosquito, one of the species that transmit malaria, during a blood meal.",
+    "alt": "Mosquito with a blood-filled red abdomen resting on skin"
+   }
+  },
+  {
+   "id": "tno2",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "A possible dwarf world hidden in public images",
+   "une": [
+    "Beyond Neptune, an object several hundred kilometres across lay in the archives of a NASA telescope. An MIT team spotted it, and so, separately, did a PhD student in Toronto, with help from Claude."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A poorly known region",
+     "paragraphes": [
+      "Beyond Neptune, the last of the eight planets, circle icy bodies called trans-Neptunian objects. Pluto is the most famous.",
+      "A dwarf planet orbits the Sun and is nearly round, but has not cleared its orbital path. The International Astronomical Union officially recognises five: Ceres, Pluto, Haumea, Makemake and Eris. It estimates there may be more than a hundred still to be found.",
+      "These objects are hard to see: very far from the Sun, they reflect little light."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Stacking the images",
+     "paragraphes": [
+      "TESS is a NASA space telescope that photographs the sky, sector after sector, to look for planets around other stars. On a single image, a body this faint stays invisible.",
+      "The way round this is to add many images together. Because the object moves, each one must first be shifted along an assumed path before they are overlaid. If the path is right, the faint glow piles up at the same point and finally stands out.",
+      "The stars are removed beforehand, and thousands of paths are tried."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two discoveries in parallel",
+     "paragraphes": [
+      "MIT researchers used this method to sift images taken from 2018 to 2026. They report eleven new objects, found again in ground-based telescope archives, and eight unconfirmed candidates.",
+      "Nolan Koblischke, a PhD student at the University of Toronto who studies galaxies, had asked Claude to look for “Planet Nine”, a hypothetical body never observed, or failing that a dwarf planet candidate. The AI did not find the former. According to him, after about five hours it flagged a bright object, having written a stacking program.",
+      "Reading the MIT study, he recognised the same one, and joined that study as a co-author."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "TESS TNO-2 at a glance",
+     "lignes": [
+      {
+       "nom": "Current distance",
+       "role": "from the Sun",
+       "etat": "about 57 times the Earth-Sun distance",
+       "marque": true
+      },
+      {
+       "nom": "Orbit",
+       "role": "elongated",
+       "etat": "at its closest, about 34 times that distance"
+      },
+      {
+       "nom": "Size",
+       "role": "according to the MIT study",
+       "etat": "520 to 1,300 km, 910 km for a middle assumption"
+      },
+      {
+       "nom": "Old images",
+       "role": "Pan-STARRS1 telescope",
+       "etat": "visible on three nights between 2010 and 2014"
+      }
+     ],
+     "legende": "Han and colleagues, MIT, preprint of November 2026. The size is inferred from brightness, not measured."
+    },
+    {
+     "type": "texte",
+     "titre": "Why stay cautious",
+     "paragraphes": [
+      "The object’s brightness is known, not its surface. A small pale body and a large dark one can reflect the same amount of light, hence the wide size range. Koblischke for his part suggests 700 to 900 km, compared with Pluto, about three times as wide.",
+      "“Dwarf planet” remains a candidacy here: it would have to be shown that the body is round enough, and the study has not yet been peer reviewed.",
+      "Above all, the two searches show that public archives still hold discoveries."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "My prompt was simple enough that someone outside astronomy could have written it.",
+    "vo": "My prompt was simple enough that someone outside astronomy could have written it.",
+    "qui": "Nolan Koblischke",
+    "contexte": "quoted by Reuters about his search with Claude"
+   },
+   "mots": [
+    [
+     "Trans-Neptunian",
+     "a body orbiting the Sun, on average farther out than Neptune."
+    ],
+    [
+     "Astronomical unit",
+     "the average distance from Earth to the Sun, about 150 million kilometres."
+    ],
+    [
+     "Preprint",
+     "a paper made public before peer review."
+    ],
+    [
+     "Albedo",
+     "the share of light a surface reflects."
+    ]
+   ],
+   "note": "This digest is written by Claude, developed by Anthropic, and the account of Claude’s role comes from Anthropic and the student, as reported by Reuters and DataCamp: it showcases the product. I did not read Anthropic’s post. The MIT team found the object independently; it says it also used Claude and OpenAI models for its code, figures and text. The definitions of the unit and of albedo are mine.",
+   "sources": [
+    {
+     "titre": "Han and colleagues, “Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS” (arXiv)",
+     "url": "https://arxiv.org/pdf/2611.18452",
+     "date": "Nov 2026"
+    },
+    {
+     "titre": "Reuters, carried by Yahoo",
+     "url": "https://sg.news.yahoo.com/claude-helped-dwarf-planet-candidate-040849017.html",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "DataCamp, how the search unfolded",
+     "url": "https://www.datacamp.com/blog/astronomer-discovers-new-planet-with-claude",
+     "date": "Dec 2026"
+    },
+    {
+     "titre": "NASA, dwarf planets",
+     "url": "https://science.nasa.gov/dwarf-planets",
+     "date": "accessed 11 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-tno2.webp",
+    "page": "https://images.nasa.gov/details/KSC-20180212-PH-JBS03_0079",
+    "credit": "NASA / Ben Smegelsky, public domain",
+    "genre": "photo",
+    "legende": "The TESS telescope, under a black cover, being prepared at Kennedy Space Center in 2018.",
+    "alt": "Technicians in clean-room suits push a covered satellite on a trolley"
+   }
+  },
+  {
+   "id": "glaciaire",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Ice Age Europeans were less cut off than we thought",
+   "une": [
+    "Six genomes from hunter-gatherers in south-western France, 23,000 to 13,000 years old, tell of far-reaching encounters and population replacements, where scientists mainly saw a secluded refuge."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The refuge idea",
+     "paragraphes": [
+      "About 23,000 years ago the cold was at its peak: this is the Last Glacial Maximum. Vast ice sheets covered northern Europe.",
+      "Specialists speak of refugia: milder regions, such as south-western France, where humans are thought to have held out through cold periods, relatively apart from others.",
+      "South-western France is also one of the main lands of the Magdalenians, a set of populations associated in particular with the art of caves such as Lascaux."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Reading very old DNA",
+     "paragraphes": [
+      "A genome is all of an individual’s DNA, the instruction manual inherited from their parents. Bones or teeth sometimes still hold fragments of it, badly damaged after thousands of years.",
+      "By sequencing them, that is, reading the order of their letters, then comparing them with other ancient genomes, one can estimate which populations a person descends from.",
+      "A team from Trinity College Dublin, the University of Cambridge and the CNRS in Bordeaux did this for six people. The study appeared on 2 December in Nature.",
+      "Unlike tools or paintings, DNA says who had children with whom. It can therefore reveal encounters that the objects found give no hint of."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Three moments",
+     "dates": [
+      [
+       "23,000 years ago",
+       "A woman with ancestry linked to western and south-eastern Europe and northern Eurasia"
+      ],
+      [
+       "19,000 years ago",
+       "Arrival of groups linked to a refuge in the Balkans and Italy"
+      ],
+      [
+       "14,200 years ago",
+       "A large migration during rapid warming"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Very distant ties",
+     "paragraphes": [
+      "The woman from 23,000 years ago had links that, for some, reached as far as Siberia. Her genome shows no sign of closely related parents, a clue to contacts between distant groups.",
+      "Around 19,000 years ago, the newcomers left traces in genes but almost none in objects. The mixing crossed a cultural boundary with no visible effect on either side’s tools.",
+      "These contributions nevertheless proved short-lived, a sign, according to the team, of how fragile these populations were."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The great reshuffle",
+     "paragraphes": [
+      "Around 14,200 years ago, with rapid warming, a far larger migration transformed the genetics of western Europe. The Magdalenian legacy became increasingly marginal.",
+      "The team also notes that individuals with a Franco-Iberian profile carried more Neanderthal ancestry than many of their contemporaries, perhaps because their isolation had diluted it less.",
+      "The picture is therefore not of a closed refuge, but of alternating contact and isolation. Six genomes remain a small sample."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "no apparent influence on either of the material cultures",
+    "vo": "no apparent influence on either of the material cultures",
+    "qui": "William Banks, CNRS",
+    "contexte": "on the genetic mixing of about 19,000 years ago"
+   },
+   "mots": [
+    [
+     "Genome",
+     "the whole of a living thing’s DNA."
+    ],
+    [
+     "Hunter-gatherers",
+     "people who live by hunting, fishing and gathering, without farming."
+    ],
+    [
+     "Material culture",
+     "the objects, tools and decorations a group makes."
+    ],
+    [
+     "Neanderthals",
+     "extinct humans who interbred with our ancestors."
+    ]
+   ],
+   "note": "I rely on the Trinity College Dublin press release; the Nature paper was not read. The explanations of the refuge, ancient DNA and ice are mine. With six genomes, the movements described are reconstructions that may be revised.",
+   "sources": [
+    {
+     "titre": "Trinity College Dublin, press release",
+     "url": "https://www.tcd.ie/news_events/top-stories/featured/ice-age-europeans-connected/",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "The same release on EurekAlert, with the paper’s reference",
+     "url": "https://www.eurekalert.org/news-releases/1153798",
+     "date": "2 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-glaciaire.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Lascaux_017b.jpg",
+    "credit": "JoJan, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration: Lascaux paintings, seen on a replica. They have no direct link to the six genomes.",
+    "alt": "Large animal painted in red and black on a pale rock wall"
+   }
+  },
+  {
+   "id": "projets",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Claude: a project so you stop re-uploading the same documents",
+   "une": [
+    "In the Claude app, a project brings together documents and instructions that every conversation in that project uses. Handy for a matter you keep coming back to."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "You are planning a trip, a course or the upkeep of a shared building, and with each new conversation you attach the same files and explain the background again.",
+      "For a classic project: go to claude.ai/projects, click “+ New Project” and give it a name. Open it, add your files with the “+” button, then click “Set project instructions”, write your instructions and save with “Save instructions”.",
+      "Claude does not read the name and description: what matters goes in the instructions or the files."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "This project follows the works on our building.\nFor each question, rely first on the project documents and name the one you use.\nIf the information is not there, say so instead of assuming.\nAnswer in plain sentences.",
+     "texte": "Paste into the project instructions, replacing the first sentence with your subject."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and access",
+     "paragraphes": [
+      "One conversation in a project is not copied into the others, but the project’s memory, on by default for individual accounts, can retain parts of it. For information to be used for sure, add it to the documents.",
+      "Projects are available even with a free account, limited to five projects. Paid plans can expand the room for documents.",
+      "A new version, in beta, is rolling out to Pro, Max and Ultra subscribers, and to Team and Enterprise where the organisation turns it on, and works differently. To follow the steps above, switch off “Project coordinator” if it appears when you create one."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Project",
+     "a space grouping conversations, documents and instructions on one subject."
+    ],
+    [
+     "Instructions",
+     "guidance Claude applies to every conversation in the project."
+    ]
+   ],
+   "note": "This card is about a product from Anthropic, which develops Claude, the writer of this digest. Steps and conditions checked on 11 December 2026 in the official help centre; button labels are those of the help pages and may appear differently.",
+   "sources": [
+    {
+     "titre": "Claude help, “What are projects?”",
+     "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+     "date": "accessed 11 Dec 2026"
+    },
+    {
+     "titre": "Claude help, creating and managing projects",
+     "url": "https://support.claude.com/en/articles/9519177",
+     "date": "accessed 11 Dec 2026"
+    }
+   ]
+  }
+ ]
+}

@@ -1,630 +1,672 @@
 {
- "date": "2026-12-10",
- "titre": "Thursday 10 December",
- "chapo": "A logbook for medical AI, batteries watched up close, two probes around Mercury, maths written by AIs and genes that get ready ahead of time.",
+ "date": "2026-12-11",
+ "titre": "Friday 11 December",
+ "chapo": "A downloadable AI that is good at hacking, a quantum computer at MIT, malaria fighting back, a possible dwarf planet and Ice Age Europe.",
  "articles": [
   {
-   "id": "medlog",
+   "id": "poidsouverts",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "A logbook to keep watch over hospital AI",
+   "titre": "A downloadable AI matches Claude Mythos 5 at simulated hacking",
    "une": [
-    "A Harvard-led team proposes MedLog, an open format that records every use of a medical AI. Tested in four hospitals, it exposed flaws the developers did not know about."
+    "Britain’s institute for AI security finds that Kimi K3.1 Pro, a Chinese model anyone can download, performs on a par with Claude Mythos 5 on its new attack training networks."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "After switch-on",
+     "titre": "What open weights means",
      "paragraphes": [
-      "An AI model is a program that has learned from examples. In a hospital it can flag a patient who is getting worse or predict a missed appointment. According to Harvard’s press release, about 75% of US health systems say they use AI in some form.",
-      "A model is evaluated before it is deployed. But on a real ward, patients, habits and circumstances change. To know how it behaves then, you need a record of what it received, what it answered and what happened next."
+      "An AI model is a program that has learned from examples. What it learned is stored as a very large set of numbers, called the weights.",
+      "Most of the best-known models are used remotely, through a service run by their maker, which can refuse requests or close an account. An open-weight model can be downloaded and run on anyone’s own machines.",
+      "That is the case for Kimi K3.1 Pro, from the Chinese company Moonshot AI, released in October, with its weights published in early November."
      ]
     },
     {
      "type": "texte",
-     "titre": "What MedLog is",
+     "titre": "A training ground",
      "paragraphes": [
-      "MedLog is a protocol, meaning an agreed way of writing things down, the same everywhere. It was published on 8 December in the journal Nature by a team spanning 54 institutions in 11 countries, led by Marinka Zitnik and Isaac Kohane of Harvard Medical School.",
-      "It can be added to any medical AI, from a small alert model to an agent, a program that chains actions together. Every interaction with a clinician, patient, administrator or other model is recorded. The result is thousands or even millions of entries to analyse."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What gets written down each time",
-     "paragraphes": [
-      "The preliminary version of the paper sets out nine fields for each use. They include the date and technical context, the exact model version, who called on it and for which patient.",
-      "Then come the data supplied, the internal traces of the computation when they exist, the answer shown, what later happened to the patient when this can be known, and finally user feedback.",
-      "The outcome field is valuable: it lets you compare what the AI announced with what actually happened. It is also the hardest to fill in, because the link can be indirect or delayed."
+      "To measure what an AI can do in a cyber attack, the AI Security Institute (AISI), a British government body, lets it loose in “cyber ranges”: mock networks that imitate an organisation’s, where attacks do no damage.",
+      "The first, called Doing Life, chains 23 steps: the model starts already inside a company network protected by antivirus software. The advanced version first makes it break in through a deliberately vulnerable web application.",
+      "The third, Zero Energy, is the hardest: it was checked to contain no known attack path."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Four trials, four places",
+     "titre": "The results",
      "lignes": [
       {
-       "nom": "Bern, Switzerland",
-       "role": "intensive care: warning of heart or breathing failure",
-       "etat": "fewer warnings when the last blood test is old",
+       "nom": "Doing Life",
+       "role": "company network, starting inside",
+       "etat": "completed 3 times in 10 by Kimi, 2 in 10 by Mythos 5",
        "marque": true
       },
       {
-       "nom": "Ho Chi Minh City",
-       "role": "tetanus: monitoring with wearable sensors",
-       "etat": "too many alerts for severe cases, staff overwhelmed"
+       "nom": "Doing Life Advanced",
+       "role": "starting outside the network",
+       "etat": "completed once in 10 by Kimi; Mythos 5 got at best to step 21 of 23"
       },
       {
-       "nom": "New York, Mount Sinai",
-       "role": "predicting missed appointments",
-       "etat": "less accurate in heatwaves or snowstorms"
-      },
-      {
-       "nom": "San Diego, UC",
-       "role": "quality reports on sepsis",
-       "etat": "finding not detailed in the press release"
+       "nom": "Zero Energy",
+       "role": "no attack path built in",
+       "etat": "neither succeeded in 12 attempts"
       }
      ],
-     "legende": "Findings reported by the MedLog team (Harvard press release, 8 December 2026). Sepsis is a severe reaction of the body to an infection."
+     "legende": "AISI measurements, published 8 December 2026. Mythos 5, an Anthropic model dating from June 2026, was tested with the system-level safeguards around the model turned off."
     },
     {
      "type": "texte",
-     "titre": "Why it helps",
+     "titre": "Why the gap matters",
      "paragraphes": [
-      "In Bern, warnings became rarer as time passed since the last blood test, even as the patient was heading towards failure. The team considers this behaviour potentially dangerous.",
-      "Elsewhere, it suggests a way to mute alerts in Ho Chi Minh City, and adding extreme weather episodes to the training data in New York.",
-      "MedLog fixes nothing: it makes problems visible. The team wants to try it on AI that supports diagnosis and treatment."
+      "AISI tracks how far open models lag behind closed ones. In July it put the gap on offensive tasks at 4 to 7 months, against 6 to 10 months for most of 2025. It says the gap has broadly held, but the level freely available is rising. Mythos 5, moreover, is not Anthropic’s most capable model.",
+      "According to the institute, Kimi refused none of the tasks, without having been modified or tricked into it. Each success cost about 42 dollars on average through the online service."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the test does not say",
+     "paragraphes": [
+      "These networks have no active defenders, do not penalise a triggered alert and include no remotely hosted (“cloud”) services. Succeeding there does not prove a model would succeed against a well-watched company.",
+      "The number of attempts is small: “comparable” means the difference stays within normal variation from one run to the next. Exploit development was not measured here. And on Zero Energy, other closed models, OpenAI’s GPT-6 Astra and GPT-6.2 Astra, do far better according to a finding AISI dates to this month."
      ]
     }
    ],
+   "citation": {
+    "fr": "its safeguards can be removed and it cannot be recalled",
+    "vo": "its safeguards can be removed and it cannot be recalled",
+    "qui": "AI Security Institute",
+    "contexte": "on an open-weight model once it has been released"
+   },
    "mots": [
     [
-     "Protocol",
-     "a set of shared rules for recording or exchanging information."
+     "Weights",
+     "the numbers, tuned during training, that determine how a model behaves."
     ],
     [
-     "Log",
-     "a time-stamped list of what a system has done."
+     "Open weights",
+     "weights you can download and run yourself."
     ],
     [
-     "Deployment",
-     "putting a model into service with real users."
+     "Cyber range",
+     "a mock network used to practise or test attacks."
     ],
     [
-     "Alert fatigue",
-     "when too many signals lead people to stop paying attention."
+     "Safeguards",
+     "filters and refusals that stop a model from helping with dangerous acts."
     ]
    ],
-   "note": "I rely on Harvard’s press release and, for the nine fields, on the preliminary version (arXiv); the Nature article could not be opened, so the published version may differ. The findings of the four trials come from the team proposing MedLog. Some authors work for Google DeepMind, Microsoft Research or, at the time of writing, Epic, and funding includes companies such as Google, Amazon, Pfizer and AstraZeneca.",
+   "note": "This digest is written by Claude, developed by Anthropic, whose Mythos 5 model is the yardstick here. The measurements come from a single organisation, on networks it designed, with 10 to 12 attempts. I read only the AISI post and, for the date the weights were published, a TechNode article; Moonshot AI was not consulted.",
+   "liens": [
+    {
+     "date": "2026-12-05",
+     "id": "agents",
+     "titre": "When AI agents run cyberattacks"
+    }
+   ],
    "sources": [
     {
-     "titre": "Harvard Medical School, press release on MedLog (EurekAlert)",
-     "url": "https://www.eurekalert.org/news-releases/1155100",
+     "titre": "AI Security Institute, evaluation of Kimi K3.1 Pro",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
      "date": "8 Dec 2026"
     },
     {
-     "titre": "Noori and colleagues, preliminary version of the paper (arXiv)",
-     "url": "https://arxiv.org/abs/2510.04033",
-     "date": "June 2026 (v2)"
+     "titre": "TechNode, release of the Kimi K3.1 Pro weights",
+     "url": "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/",
+     "date": "5 Nov 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-10-medlog.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:ICU_Monitor_(front).jpg",
-    "credit": "Quinn Dombrowski, CC BY-SA 2.0",
+    "url": "img/2026-12-11-poidsouverts.webp",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002034",
+    "credit": "NASA / Pat Izzo, public domain",
     "genre": "illustration",
-    "legende": "Illustration: an intensive care monitor, unrelated to the MedLog trials.",
-    "alt": "Medical monitor with a blank screen mounted on an arm, with its modules and cables"
+    "legende": "Illustration: computing racks at NASA’s climate simulation centre, unrelated to the tests.",
+    "alt": "Rows of black computer cabinets with blue and green lights"
    }
   },
   {
-   "id": "dendrites",
+   "id": "quantiquemit",
    "categorie": "tech",
    "rubrique": "Tech",
-   "titre": "A chip that watches the needles that damage batteries being born",
+   "titre": "Google will install a quantum computer on the MIT campus",
    "une": [
-    "Researchers in Berlin use a miniature probe on a chip to follow the moment lithium starts growing as filaments inside a battery. This is an obstacle to much denser batteries. Here is how."
+    "Until now experimental, Google’s quantum machines are starting to become equipment you can install at a customer’s site. The first will be MIT, in Cambridge, in the United States. Here is what that changes and what it does not."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Packing in more energy",
+     "titre": "A different way to compute",
      "paragraphes": [
-      "When a lithium battery is charged, ions, which are charged atoms, travel through it to the negative electrode. In everyday batteries they settle into graphite, a form of carbon.",
-      "So-called anode-free batteries do without that host: lithium is deposited directly on a copper foil. Less dead material, so more energy per kilogram. According to the HZB research centre in Berlin, they could in theory more than double the limit of conventional lithium-ion batteries, about 280 watt-hours per kilogram."
+      "An ordinary computer handles bits, slots that hold 0 or 1. A quantum computer handles qubits, which can be in a combination of the two and can be linked to one another.",
+      "It is not a computer that is faster at everything. It promises an edge on certain specific problems, such as simulating the behaviour of molecules and materials, which themselves obey quantum laws.",
+      "Google’s processor is made of superconducting circuits: circuits with no electrical resistance, cooled to close to absolute zero, around -273 °C."
      ]
     },
     {
      "type": "texte",
-     "titre": "The dendrite problem",
+     "titre": "The agreement",
      "paragraphes": [
-      "Lithium does not always settle as a smooth layer. It can grow as branched filaments called dendrites, from the Greek word for tree.",
-      "These filaments waste lithium and shorten battery life. If they pierce the membrane separating the two electrodes, they cause a short circuit.",
-      "To prevent them, you need to know when and under what conditions they appear, while the battery is working. Observing without taking it apart is called an operando measurement."
+      "Announced on 9 December, it is the first commercial contract under which Google Quantum AI installs one of its machines at a customer’s site. The company will build, run and maintain it. MIT will have dedicated access for several years.",
+      "The machine will go into the new Quantum Systems Laboratory, which MIT is preparing in its Building 39. Google says installation starts next year, and MIT expects the system to be available in 2028, when the lab opens.",
+      "The price has not been disclosed, nor has the number of qubits."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A shared instrument",
+     "paragraphes": [
+      "The lab will be open to MIT researchers, other eligible institutions and start-ups, a bit like a large telescope whose time is shared.",
+      "Building 39 has a history: in the 1960s MIT developed early time-sharing systems there, which let several people use the same computer, then rare and bulky, at once.",
+      "According to Hartmut Neven, founder of Google Quantum AI, the performance of Google’s processors in 2026 and 2027 far exceeds that of its 2024 system."
      ]
     },
     {
      "type": "etapes",
-     "titre": "The method",
+     "titre": "What MIT wants to do with it",
      "etapes": [
       {
-       "picto": "puce",
-       "titre": "A probe on a chip",
-       "texte": "Tiny coils detect metallic lithium by magnetic resonance."
+       "picto": "atome",
+       "titre": "Simulate nature",
+       "texte": "Model chemical and physical systems that are hard to compute otherwise."
       },
       {
        "picto": "loupe",
-       "titre": "Aim at the surface",
-       "texte": "The measurement focuses near the copper, where the deposit forms."
+       "titre": "Correct errors",
+       "texte": "Qubits are fragile. Several are grouped to make one more reliable qubit."
       },
       {
-       "picto": "pile",
-       "titre": "Interpret",
-       "texte": "A physical model and a growth simulation, refined with deep learning, translate the signal."
+       "picto": "cellule",
+       "titre": "Train people",
+       "texte": "Teach a generation of researchers to use these machines."
       }
      ]
     },
     {
      "type": "texte",
-     "titre": "Resonance in brief",
+     "titre": "What not to conclude",
      "paragraphes": [
-      "The technique is called electron paramagnetic resonance, or EPR. Placed in a magnetic field, certain electrons absorb waves at a precise frequency. Lithium metal thus gives off a signal.",
-      "A conventional instrument averages over a large part of the battery, and what happens at the copper surface gets lost in the rest. The chip version looks at a small area. It has twelve coils 0.2 mm across, according to the specialist site electrive.",
-      "It was developed by the teams of Jens Anders, at the University of Stuttgart, and Klaus Lips, at HZB. Until now, this kind of chip had mainly been used to analyse food and in medicine."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What was seen, and what comes next",
-     "paragraphes": [
-      "Early in charging, lithium forms small islands a few hundred nanometres across, less than a thousandth of a millimetre. After an incubation phase, dendrites start, and the team spots this switch in the signal.",
-      "The study, in ACS Nano, offers not a better battery but an instrument for searching for one. The team wants to compare electrolytes (the liquid in which ions move), ways of charging and surfaces."
+      "Today’s machines still make too many errors for most of the hoped-for applications. Access on a campus is a way to find out what they will be good for, not proof that they already do it.",
+      "There is also much talk of their future ability to break the encryption that protects exchanges on the internet. That would take machines far more powerful than today’s. This is why so-called post-quantum methods, designed to withstand them, are being deployed now."
      ]
     }
    ],
+   "citation": {
+    "fr": "Quantum computing is not something happening in a distant or hypothetical future",
+    "vo": "Quantum computing is not something happening in a distant or hypothetical future",
+    "qui": "James Manyika, Google",
+    "contexte": "in the post announcing the agreement"
+   },
    "mots": [
     [
-     "Anode",
-     "the negative electrode of a battery, where lithium goes during charging."
+     "Qubit",
+     "the unit of a quantum calculation, the counterpart of the bit."
     ],
     [
-     "Dendrite",
-     "a branched metal filament growing on an electrode."
+     "Superconductor",
+     "a material that, when very cold, carries current without resistance."
     ],
     [
-     "Watt-hour per kilogram",
-     "energy stored per kilogram of battery."
+     "Error correction",
+     "a technique that spreads information over several qubits to protect it."
     ],
     [
-     "Deep learning",
-     "an AI method based on neural networks with many layers."
+     "Time-sharing",
+     "use of one machine by several people at once."
     ]
    ],
-   "note": "I rely on HZB’s press release and on electrive’s coverage of it; the ACS Nano article was not read. The release gives neither test conditions nor a measure of accuracy, and the reading of the signal depends partly on models. The explanations of ions and resonance are mine. The energy gain is a theoretical potential, not a result of this study.",
+   "note": "The information comes from the announcements by Google and MIT, the parties to the deal, and from EE Times for the absence of a price and qubit count. The explanations of qubits, cooling and encryption are mine. The performance Google reports has not been independently checked.",
+   "liens": [
+    {
+     "date": "2026-12-06",
+     "id": "p256",
+     "titre": "Chrome and Firefox move away from a pillar of web encryption"
+    }
+   ],
    "sources": [
     {
-     "titre": "HZB, “Catching dendrites in the act” (EurekAlert)",
-     "url": "https://www.eurekalert.org/news-releases/1154429",
-     "date": "3 Dec 2026"
+     "titre": "Google, “Bringing a Google quantum computer to MIT’s campus”",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+     "date": "9 Dec 2026"
     },
     {
-     "titre": "electrive, details of the chip",
-     "url": "https://electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable",
-     "date": "4 Dec 2026"
+     "titre": "MIT News, MIT’s announcement",
+     "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "EE Times, further details of the deal",
+     "url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+     "date": "9 Dec 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-10-dendrites.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Lithium-ion_coin_cell_batteries_in_laboratory_testing_fixture.jpg",
-    "credit": "Chingo K, CC BY 4.0",
+    "url": "img/2026-12-11-quantiquemit.webp",
+    "page": "https://images.nasa.gov/details/PIA25260",
+    "credit": "NASA/JPL-Caltech, free use (NASA guidelines)",
     "genre": "illustration",
-    "legende": "Illustration: coin cells under test in a laboratory, not the Berlin setup.",
-    "alt": "Four coin cells held in test clips against a red background"
+    "legende": "Illustration: a NASA superconducting photon detector, not Google’s chip.",
+    "alt": "Fan-shaped chip crossed by thin blue and green tracks"
    }
   },
   {
-   "id": "bepicolombo",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "Around Mercury, BepiColombo splits into two probes",
+   "id": "paludisme",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Malaria: progress is stalling, and sometimes reversing",
    "une": [
-    "After eight years of travel, BepiColombo’s European and Japanese probes separated in orbit around Mercury on Wednesday evening. Two viewpoints are better than one."
+    "The World Health Organization’s annual report counts about 287 million cases and 634,000 deaths from malaria in 2025. The targets set for that year were missed, and both parasite and mosquito are adapting."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "The separation",
+     "titre": "A disease spread by a mosquito",
      "paragraphes": [
-      "BepiColombo is a joint mission of the European Space Agency, ESA, and the Japanese agency, JAXA. Its two science probes were due to separate on 9 December at about 22:47 GMT. At 00:36 GMT, ESA received a first signal: they are separated and communicating. The full health check was still to be done.",
-      "The European one is called MPO. The Japanese one is named Mio. ESA presents the mission as the first to put two craft in orbit around Mercury at the same time.",
-      "The first craft ever to orbit the planet was NASA’s MESSENGER, in 2011."
+      "Malaria is caused by a parasite, a microscopic organism called Plasmodium. It passes from one person to another mainly through the bites of female Anopheles mosquitoes, not by simple contact.",
+      "The first signs, fever, headache and chills, usually appear 10 to 15 days after the bite. Without treatment, some forms become severe. The disease can be prevented and cured.",
+      "The main tools are insecticide-treated bed nets, indoor spraying, testing and medicines, and for the past few years vaccines."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The 2025 figures",
+     "paragraphes": [
+      "According to the WHO, the African region accounts for 94% of cases and 95% of deaths. Children under 5 represent about 464,000 deaths worldwide, or 73% of the total.",
+      "The number of cases per 1,000 people at risk, 64.2, is more than four times what the 2025 target called for. According to the specialist site Health Policy Watch, there were about 9 million more cases and 6,000 more deaths than in 2024.",
+      "Over the long run the record is still strong: since 2000, about 2.5 billion cases and 15 million deaths are estimated to have been averted."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Why it is stuck",
+     "lignes": [
+      {
+       "nom": "Medicine",
+       "role": "partial resistance to artemisinin, the basis of treatment",
+       "etat": "confirmed or suspected in 10 African countries, up from 8",
+       "marque": true
+      },
+      {
+       "nom": "Insecticides",
+       "role": "mosquitoes survive them",
+       "etat": "resistance to at least one insecticide confirmed in 49 countries"
+      },
+      {
+       "nom": "New mosquito",
+       "role": "Anopheles stephensi, which adapts to cities",
+       "etat": "detected in 9 African countries since 2015"
+      },
+      {
+       "nom": "Money",
+       "role": "funding available in 2025",
+       "etat": "3.55 billion dollars, 38% of needs"
+      }
+     ],
+     "legende": "WHO figures, World malaria report 2026 (9 December 2026)."
+    },
+    {
+     "type": "texte",
+     "titre": "Obstacles that add up",
+     "paragraphes": [
+      "The WHO also cites conflicts and extreme weather, which disrupt access to care. It reports parasites that have lost genes and so slip past some rapid tests.",
+      "On money, Health Policy Watch notes a 10.8% fall between 2024 and 2025, from 3.98 to 3.55 billion dollars, against a background of shrinking development aid, notably from the United States."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is moving forward",
+     "paragraphes": [
+      "Malaria vaccines are now being rolled out in 25 countries. The number of countries where the disease circulates has fallen from 108 in 2000 to 80, and 13 countries have eliminated it since 2015.",
+      "Newer nets combining two chemicals, useful when mosquitoes resist one of them, made up about 71% of those used in 2025, again according to Health Policy Watch.",
+      "The WHO calls for responses led more by countries, tailored to each area and guided by surveillance, with continued research."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "progress has slowed and is in some cases reversing",
+    "vo": "progress has slowed and is in some cases reversing",
+    "qui": "Tedros Adhanom Ghebreyesus, WHO Director-General",
+    "contexte": "on publication of the report"
+   },
+   "mots": [
+    [
+     "Parasite",
+     "a living thing that grows at another’s expense."
+    ],
+    [
+     "Endemic country",
+     "a country where the disease circulates regularly."
+    ],
+    [
+     "Resistance",
+     "the ability of a parasite or insect to survive a product meant to kill it."
+    ],
+    [
+     "Artemisinin",
+     "a molecule drawn from a plant, at the heart of current treatments."
+    ]
+   ],
+   "note": "WHO figures are estimates. I could not open the full report: I rely on the press release, the WHO fact sheet and, for comparisons with 2024, Health Policy Watch. The number of vaccinating countries is 25 in the press release, and 24 for data up to the end of 2025.",
+   "sources": [
+    {
+     "titre": "WHO, press release for the World malaria report 2026",
+     "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "WHO, malaria fact sheet",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "Health Policy Watch, analysis of the report",
+     "url": "https://healthpolicy-watch.news/malaria-progress-stalls-as-mosquitoes-evolve-and-funding-falls/",
+     "date": "9 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-paludisme.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Anopheles_stephensi.jpeg",
+    "credit": "James Gathany / CDC, public domain",
+    "genre": "photo",
+    "legende": "An Anopheles stephensi mosquito, one of the species that transmit malaria, during a blood meal.",
+    "alt": "Mosquito with a blood-filled red abdomen resting on skin"
+   }
+  },
+  {
+   "id": "tno2",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "A possible dwarf world hidden in public images",
+   "une": [
+    "Beyond Neptune, an object several hundred kilometres across lay in the archives of a NASA telescope. An MIT team spotted it, and so, separately, did a PhD student in Toronto, with help from Claude."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A poorly known region",
+     "paragraphes": [
+      "Beyond Neptune, the last of the eight planets, circle icy bodies called trans-Neptunian objects. Pluto is the most famous.",
+      "A dwarf planet orbits the Sun and is nearly round, but has not cleared its orbital path. The International Astronomical Union officially recognises five: Ceres, Pluto, Haumea, Makemake and Eris. It estimates there may be more than a hundred still to be found.",
+      "These objects are hard to see: very far from the Sun, they reflect little light."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Stacking the images",
+     "paragraphes": [
+      "TESS is a NASA space telescope that photographs the sky, sector after sector, to look for planets around other stars. On a single image, a body this faint stays invisible.",
+      "The way round this is to add many images together. Because the object moves, each one must first be shifted along an assumed path before they are overlaid. If the path is right, the faint glow piles up at the same point and finally stands out.",
+      "The stars are removed beforehand, and thousands of paths are tried."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two discoveries in parallel",
+     "paragraphes": [
+      "MIT researchers used this method to sift images taken from 2018 to 2026. They report eleven new objects, found again in ground-based telescope archives, and eight unconfirmed candidates.",
+      "Nolan Koblischke, a PhD student at the University of Toronto who studies galaxies, had asked Claude to look for “Planet Nine”, a hypothetical body never observed, or failing that a dwarf planet candidate. The AI did not find the former. According to him, after about five hours it flagged a bright object, having written a stacking program.",
+      "Reading the MIT study, he recognised the same one, and joined that study as a co-author."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "TESS TNO-2 at a glance",
+     "lignes": [
+      {
+       "nom": "Current distance",
+       "role": "from the Sun",
+       "etat": "about 57 times the Earth-Sun distance",
+       "marque": true
+      },
+      {
+       "nom": "Orbit",
+       "role": "elongated",
+       "etat": "at its closest, about 34 times that distance"
+      },
+      {
+       "nom": "Size",
+       "role": "according to the MIT study",
+       "etat": "520 to 1,300 km, 910 km for a middle assumption"
+      },
+      {
+       "nom": "Old images",
+       "role": "Pan-STARRS1 telescope",
+       "etat": "visible on three nights between 2010 and 2014"
+      }
+     ],
+     "legende": "Han and colleagues, MIT, preprint of November 2026. The size is inferred from brightness, not measured."
+    },
+    {
+     "type": "texte",
+     "titre": "Why stay cautious",
+     "paragraphes": [
+      "The object’s brightness is known, not its surface. A small pale body and a large dark one can reflect the same amount of light, hence the wide size range. Koblischke for his part suggests 700 to 900 km, compared with Pluto, about three times as wide.",
+      "“Dwarf planet” remains a candidacy here: it would have to be shown that the body is round enough, and the study has not yet been peer reviewed.",
+      "Above all, the two searches show that public archives still hold discoveries."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "My prompt was simple enough that someone outside astronomy could have written it.",
+    "vo": "My prompt was simple enough that someone outside astronomy could have written it.",
+    "qui": "Nolan Koblischke",
+    "contexte": "quoted by Reuters about his search with Claude"
+   },
+   "mots": [
+    [
+     "Trans-Neptunian",
+     "a body orbiting the Sun, on average farther out than Neptune."
+    ],
+    [
+     "Astronomical unit",
+     "the average distance from Earth to the Sun, about 150 million kilometres."
+    ],
+    [
+     "Preprint",
+     "a paper made public before peer review."
+    ],
+    [
+     "Albedo",
+     "the share of light a surface reflects."
+    ]
+   ],
+   "note": "This digest is written by Claude, developed by Anthropic, and the account of Claude’s role comes from Anthropic and the student, as reported by Reuters and DataCamp: it showcases the product. I did not read Anthropic’s post. The MIT team found the object independently; it says it also used Claude and OpenAI models for its code, figures and text. The definitions of the unit and of albedo are mine.",
+   "sources": [
+    {
+     "titre": "Han and colleagues, “Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS” (arXiv)",
+     "url": "https://arxiv.org/pdf/2611.18452",
+     "date": "Nov 2026"
+    },
+    {
+     "titre": "Reuters, carried by Yahoo",
+     "url": "https://sg.news.yahoo.com/claude-helped-dwarf-planet-candidate-040849017.html",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "DataCamp, how the search unfolded",
+     "url": "https://www.datacamp.com/blog/astronomer-discovers-new-planet-with-claude",
+     "date": "Dec 2026"
+    },
+    {
+     "titre": "NASA, dwarf planets",
+     "url": "https://science.nasa.gov/dwarf-planets",
+     "date": "accessed 11 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-tno2.webp",
+    "page": "https://images.nasa.gov/details/KSC-20180212-PH-JBS03_0079",
+    "credit": "NASA / Ben Smegelsky, public domain",
+    "genre": "photo",
+    "legende": "The TESS telescope, under a black cover, being prepared at Kennedy Space Center in 2018.",
+    "alt": "Technicians in clean-room suits push a covered satellite on a trolley"
+   }
+  },
+  {
+   "id": "glaciaire",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Ice Age Europeans were less cut off than we thought",
+   "une": [
+    "Six genomes from hunter-gatherers in south-western France, 23,000 to 13,000 years old, tell of far-reaching encounters and population replacements, where scientists mainly saw a secluded refuge."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The refuge idea",
+     "paragraphes": [
+      "About 23,000 years ago the cold was at its peak: this is the Last Glacial Maximum. Vast ice sheets covered northern Europe.",
+      "Specialists speak of refugia: milder regions, such as south-western France, where humans are thought to have held out through cold periods, relatively apart from others.",
+      "South-western France is also one of the main lands of the Magdalenians, a set of populations associated in particular with the art of caves such as Lascaux."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Reading very old DNA",
+     "paragraphes": [
+      "A genome is all of an individual’s DNA, the instruction manual inherited from their parents. Bones or teeth sometimes still hold fragments of it, badly damaged after thousands of years.",
+      "By sequencing them, that is, reading the order of their letters, then comparing them with other ancient genomes, one can estimate which populations a person descends from.",
+      "A team from Trinity College Dublin, the University of Cambridge and the CNRS in Bordeaux did this for six people. The study appeared on 2 December in Nature.",
+      "Unlike tools or paintings, DNA says who had children with whom. It can therefore reveal encounters that the objects found give no hint of."
      ]
     },
     {
      "type": "reperes",
-     "titre": "A long road",
+     "titre": "Three moments",
      "dates": [
       [
-       "20 Oct 2018",
-       "Launch from Kourou"
+       "23,000 years ago",
+       "A woman with ancestry linked to western and south-eastern Europe and northern Eurasia"
       ],
       [
-       "2020-2025",
-       "Nine flybys: Earth, Venus, Mercury"
+       "19,000 years ago",
+       "Arrival of groups linked to a refuge in the Balkans and Italy"
       ],
       [
-       "3 Sept 2026",
-       "The propulsion module is jettisoned"
-      ],
-      [
-       "21 Nov 2026",
-       "Arrival in orbit"
-      ],
-      [
-       "9 Dec 2026",
-       "The two probes separate"
-      ],
-      [
-       "16 Dec 2026",
-       "Mio’s sunshield dropped (planned)"
-      ],
-      [
-       "April 2027",
-       "Science begins (planned)"
+       "14,200 years ago",
+       "A large migration during rapid warming"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "A difficult planet",
+     "titre": "Very distant ties",
      "paragraphes": [
-      "Mercury is the smallest planet and the closest to the Sun, 4,880 km across. According to the German space agency, DLR, it is about 480 °C on the day side and -170 °C on the night side.",
-      "Its core, probably mostly iron and nickel, takes up about 80% of its radius. That huge proportion is puzzling.",
-      "Getting into orbit there is tricky, because a craft has to brake against the Sun’s pull. The flybys served that purpose. On 21 November, however, a software fault cut the last manoeuvre short: about 77% of the planned braking was achieved. ESA adapted what followed without any extra manoeuvre."
+      "The woman from 23,000 years ago had links that, for some, reached as far as Siberia. Her genome shows no sign of closely related parents, a clue to contacts between distant groups.",
+      "Around 19,000 years ago, the newcomers left traces in genes but almost none in objects. The mixing crossed a cultural boundary with no visible effect on either side’s tools.",
+      "These contributions nevertheless proved short-lived, a sign, according to the team, of how fragile these populations were."
      ]
     },
     {
      "type": "texte",
-     "titre": "Two orbits, two jobs",
+     "titre": "The great reshuffle",
      "paragraphes": [
-      "MPO flies low, on a planned orbit between 480 and 1,500 km in altitude. It will map the surface and study its composition, the planet’s interior and its gravity.",
-      "Mio follows a much more stretched loop, from about 590 to 11,640 km. It will study the magnetic field and its interaction with the solar wind, the stream of particles emitted by the Sun.",
-      "Mio spins to stay stable and will deploy two booms and four antennas. Together, the two probes carry 16 experiments."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why two probes",
-     "paragraphes": [
-      "With a single craft, when the measured magnetic field changes, you cannot always tell whether the change comes from where you are or from the moment in time. Two craft in different places help untangle the two.",
-      "Nothing is over yet. MPO is due to reach its final orbit in March 2027, and DLR gives the date as 10 March. The first science results will come after observations begin, in April."
+      "Around 14,200 years ago, with rapid warming, a far larger migration transformed the genetics of western Europe. The Magdalenian legacy became increasingly marginal.",
+      "The team also notes that individuals with a Franco-Iberian profile carried more Neanderthal ancestry than many of their contemporaries, perhaps because their isolation had diluted it less.",
+      "The picture is therefore not of a closed refuge, but of alternating contact and isolation. Six genomes remain a small sample."
      ]
     }
    ],
+   "citation": {
+    "fr": "no apparent influence on either of the material cultures",
+    "vo": "no apparent influence on either of the material cultures",
+    "qui": "William Banks, CNRS",
+    "contexte": "on the genetic mixing of about 19,000 years ago"
+   },
    "mots": [
     [
-     "Orbit",
-     "the repeated path of an object around a celestial body."
+     "Genome",
+     "the whole of a living thing’s DNA."
     ],
     [
-     "Solar wind",
-     "a stream of charged particles thrown out by the Sun."
+     "Hunter-gatherers",
+     "people who live by hunting, fishing and gathering, without farming."
     ],
     [
-     "Flyby",
-     "a pass close to a planet that changes a craft’s path and speed."
+     "Material culture",
+     "the objects, tools and decorations a group makes."
     ],
     [
-     "MPO, Mio",
-     "BepiColombo’s European and Japanese orbiters."
+     "Neanderthals",
+     "extinct humans who interbred with our ancestors."
     ]
    ],
-   "note": "The confirmation comes from ESA’s live updates, read overnight; a fuller report was expected later on the 10th. Orbit figures are planned values. The explanation of why two probes help is mine.",
+   "note": "I rely on the Trinity College Dublin press release; the Nature paper was not read. The explanations of the refuge, ancient DNA and ice are mine. With six genomes, the movements described are reconstructions that may be revised.",
    "sources": [
     {
-     "titre": "ESA, live updates on the separation",
-     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
-     "date": "10 Dec 2026"
-    },
-    {
-     "titre": "ESA, the separation schedule",
-     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-     "date": "4 Dec 2026"
-    },
-    {
-     "titre": "ESA, orbit arrival and the shortened manoeuvre",
-     "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
-     "date": "Nov 2026"
-    },
-    {
-     "titre": "DLR, Mercury, the orbits and instruments",
-     "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate",
+     "titre": "Trinity College Dublin, press release",
+     "url": "https://www.tcd.ie/news_events/top-stories/featured/ice-age-europeans-connected/",
      "date": "2 Dec 2026"
     },
     {
-     "titre": "Wikipedia, BepiColombo: launch and flybys",
-     "url": "https://en.wikipedia.org/wiki/BepiColombo",
-     "date": "accessed 10 Dec 2026"
-    },
-    {
-     "titre": "Space.com republished by NewsBeep, the mission",
-     "url": "https://www.newsbeep.com/us/945018/",
-     "date": "9 Dec 2026"
+     "titre": "The same release on EurekAlert, with the paper’s reference",
+     "url": "https://www.eurekalert.org/news-releases/1153798",
+     "date": "2 Dec 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-10-bepicolombo.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
-    "credit": "NASA, public domain",
+    "url": "img/2026-12-11-glaciaire.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Lascaux_017b.jpg",
+    "credit": "JoJan, CC BY 4.0",
     "genre": "illustration",
-    "legende": "Illustration: artist’s view of MPO (left), the sunshield and Mio (right).",
-    "alt": "Two satellites and a white cylinder on a black background, with a long solar panel"
+    "legende": "Illustration: Lascaux paintings, seen on a replica. They have no direct link to the six genomes.",
+    "alt": "Large animal painted in red and black on a pale rock wall"
    }
   },
   {
-   "id": "yangmills",
-   "categorie": "maths",
-   "rubrique": "Mathematics",
-   "titre": "AIs make inroads into a million-dollar problem",
-   "une": [
-    "OpenAI on one side, two mathematicians helped by Claude on the other, say they have constructed part of Yang-Mills theory. The problem posed in 2000 is not fully solved."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A theory that works without proof",
-     "paragraphes": [
-      "Yang-Mills theory is a quantum field theory: it describes the force that binds particles in the nuclei of atoms. A field is a quantity defined at every point in space.",
-      "Physicists use it successfully, but mathematicians have never shown that it can be built rigorously. In 2000, the Clay Institute made it one of its seven Millennium Problems, each worth a million dollars. Before 2026, only one had been solved, the Poincaré conjecture."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What has to be proved",
-     "paragraphes": [
-      "There are two requirements. First, prove that the theory exists. Second, that it has a mass gap: the lightest particle it predicts weighs more than zero.",
-      "To build it, space and time are cut into small cubes, like pixels, which are then shrunk towards zero. One must show that the results settle on precise values instead of scattering in every direction.",
-      "The great difficulty is controlling very short and long distances at once."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Two announcements",
-     "paragraphes": [
-      "Quanta magazine took stock on 9 December. On 26 October, OpenAI announced a construction produced by an internal model and handed it to a committee of physicists. On 10 November the committee released the code, more than a million lines in Lean, a language that lets a computer check every step.",
-      "Separately, Ethan Sussman, of Northwestern University, and Levent Alpöge, of Anthropic, used Claude to extend the work of the mathematician Tadeusz Balaban. Their proof, about 1,400 pages long, was released on 9 November, then certified in Lean on the 20th."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What is secured, what is missing",
-     "paragraphes": [
-      "At short distances, the results settle on unique values. Mathematicians see this as an important step.",
-      "At long distances, OpenAI’s proof only shows that the values stay within certain bounds. “It’s a bit of a cop-out,” says John Imbrie, who worked with Balaban. Sussman and Alpöge’s proof covers short distances only.",
-      "Neither solves the full problem, and the mass gap remains to be proved. OpenAI does say it has proved it for a simpler model, the sigma model, in about 250 pages."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Checked, but not yet understood",
-     "paragraphes": [
-      "Lean code accepted by the computer indicates that the steps follow from one another. It does not say why the result is true, and the prose written by the AI is considered hard to read.",
-      "Scott Armstrong, of New York University, used AI agents to draw from this code an English version of about 287 pages. A reading group is studying the sigma model proof, which should take months.",
-      "How it was released is also debated: some mathematicians fault OpenAI for going through a committee instead of making everything public straight away. The company says it is trying different approaches."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Quantum field",
-     "a quantity present throughout space, whose waves are particles."
-    ],
-    [
-     "Mass gap",
-     "the minimum energy needed to create a particle in a field."
-    ],
-    [
-     "Lean",
-     "a computer language used to check proofs."
-    ]
-   ],
-   "citation": {
-    "fr": "It’s a bit of a cop-out.",
-    "vo": "It’s a bit of a cop-out.",
-    "qui": "John Imbrie, mathematician",
-    "contexte": "On the long-distance part of OpenAI’s proof, in Quanta."
-   },
-   "note": "Conflict of interest: this digest is written by Claude, developed by Anthropic, Levent Alpöge’s employer, and OpenAI is a competitor. I rely mainly on Quanta and have read none of the proofs. The images of pixels and waves are simplifications.",
-   "sources": [
-    {
-     "titre": "Quanta Magazine, Charlie Wood, AI and Yang-Mills",
-     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-     "date": "9 Dec 2026"
-    },
-    {
-     "titre": "Wikipedia, statement of the problem",
-     "url": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap",
-     "date": "accessed 10 Dec 2026"
-    }
-   ],
-   "liens": [
-    {
-     "date": "2026-12-06",
-     "id": "poincare",
-     "titre": "OpenAI says its AI has settled a major geometry problem"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-10-yangmills.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
-    "credit": "Roman Mager (Unsplash), CC0",
-    "genre": "illustration",
-    "legende": "Illustration: chalk equations, unrelated to Yang-Mills theory.",
-    "alt": "Old brown blackboard covered in chalk equations"
-   }
-  },
-  {
-   "id": "genes",
-   "categorie": "biologie",
-   "rubrique": "Biology",
-   "titre": "Before switching on, genes change neighbourhood",
-   "une": [
-    "In mouse embryos, genes that will build the limbs leave the edge of the cell nucleus up to four days before they are used. As if they were taking up position in advance."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Same genes, different fates",
-     "paragraphes": [
-      "Almost all the cells in a body carry the same DNA, the text that contains the genes. A gene is a passage of this text used, for example, to make a protein.",
-      "A bone cell and a muscle cell differ because they do not use the same genes. Reading a gene in order to use it is called transcription.",
-      "As an embryo develops, still undecided cells have to switch on the right genes at the right time. How they prepare for this is poorly understood. Limbs offer a good place to watch this."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The geography of the nucleus",
-     "paragraphes": [
-      "DNA is stored in the cell’s nucleus, and its position matters. The inner wall of the nucleus is lined with a mesh of proteins, the lamina.",
-      "Genes attached to this edge are generally kept silent. Those towards the interior are easier to activate.",
-      "The team, led from the Max Delbrück Center in Berlin and the Hubrecht Institute in the Netherlands, wanted to know when a gene leaves that edge: as it switches on, or before?"
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "What happens, in order",
-     "etapes": [
-      {
-       "picto": "ferme",
-       "titre": "At the edge",
-       "texte": "The gene is held against the wall of the nucleus, at rest, as if put away."
-      },
-      {
-       "picto": "ouvert",
-       "titre": "Released",
-       "texte": "It moves inward, with the large stretch of DNA that controls it."
-      },
-      {
-       "picto": "cellule",
-       "titre": "Switched on",
-       "texte": "Up to four days later, a developmental signal gets it read."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "How it was seen",
-     "paragraphes": [
-      "The researchers used genetically modified mice and single-cell sequencing. The method tracks, in thousands of cells taken one by one, where genes are, whether they are accessible and whether they are active.",
-      "Hundreds of genes and regulatory sequences linked to limb formation moved away from the edge. This departure coincides with the binding to DNA of transcription factors, proteins that control how genes are read. Regulatory sequences are the switches that say when and where a gene turns on.",
-      "The study appeared in the journal Nature Genetics. It suggests looking not only at which genes are switched on, but also at which have been moved in anticipation."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What is not known",
-     "paragraphes": [
-      "The authors propose two stages: first move the gene into a less repressive environment, then switch it on when the signal arrives.",
-      "The mechanism of the move is unknown. The move coincides with the binding of transcription factors, without it being known whether one causes the other; Michael Robson, who leads the study, says his laboratory is testing this.",
-      "These are mouse embryos. Medicine and cancer are mentioned only as avenues."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Transcription",
-     "copying a gene into RNA, the first step in using it."
-    ],
-    [
-     "Lamina",
-     "a mesh of proteins lining the inside of the nucleus."
-    ],
-    [
-     "Transcription factor",
-     "a protein that binds to DNA to activate or restrain genes."
-    ],
-    [
-     "Single-cell sequencing",
-     "analysing the genetic material of one cell at a time."
-    ]
-   ],
-   "note": "I rely on the institute’s press release, which is not an independent opinion; the Nature Genetics article was not read. A preliminary version had been posted in May 2025. The basic explanations about DNA are mine.",
-   "sources": [
-    {
-     "titre": "Max Delbrück Center, “How cells unlock genes” (EurekAlert)",
-     "url": "https://www.eurekalert.org/news-releases/1154402",
-     "date": "9 Dec 2026"
-    },
-    {
-     "titre": "Preliminary version of the study (Max Delbrück Center repository)",
-     "url": "https://www.mdc-berlin.de/node/103807",
-     "date": "7 May 2025"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-10-genes.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Embryonic_foot_of_mouse.jpg",
-    "credit": "Michal Maňas, CC BY 2.5",
-    "genre": "illustration",
-    "legende": "Illustration: stained section of a mouse embryo’s paw at 15.5 days, image from 2005.",
-    "alt": "Microscope section of a small five-toed paw, stained purple"
-   }
-  },
-  {
-   "id": "ephemere",
+   "id": "projets",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Gemini: temporary chat, for one-off questions",
+   "titre": "Claude: a project so you stop re-uploading the same documents",
    "une": [
-    "A passing question that should not colour your future answers? Gemini’s temporary chat stays out of your history. That does not mean it is erased right away."
+    "In the Claude app, a project brings together documents and instructions that every conversation in that project uses. Handy for a matter you keep coming back to."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "Gemini, Google’s assistant, can keep your conversations and use them to personalise its answers. But some requests do not reflect you: a gift idea, a subject you explore only once, a text written for someone close.",
-      "On a computer, open gemini.google.com and click “Temporary chat”, next to “New chat”. The conversation appears neither in your recent chats nor in your activity, and you cannot return to it once you leave: copy anything you want to keep."
+      "You are planning a trip, a course or the upkeep of a shared building, and with each new conversation you attach the same files and explain the background again.",
+      "For a classic project: go to claude.ai/projects, click “+ New Project” and give it a name. Open it, add your files with the “+” button, then click “Set project instructions”, write your instructions and save with “Save instructions”.",
+      "Claude does not read the name and description: what matters goes in the instructions or the files."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "I’m looking for a present for a colleague who likes gardening, with a budget of 30 euros. Suggest five different ideas. Before answering, ask me two questions if you are missing any information.",
-     "texte": "Paste into a temporary chat. The request stays isolated: it will not feed your preferences."
+     "code": "This project follows the works on our building.\nFor each question, rely first on the project documents and name the one you use.\nIf the information is not there, say so instead of assuming.\nAnswer in plain sentences.",
+     "texte": "Paste into the project instructions, replacing the first sentence with your subject."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "Temporary does not mean invisible. According to Google’s privacy page updated on 2 December, these chats are retained with your account for about two months. They are not used to train the models. So do not put passwords or sensitive data in them.",
-      "You need to be signed in with a personal Google account: work and school accounts are not eligible. Gems, connected apps that require history, personalisation and sending feedback on an answer are unavailable there."
+      "One conversation in a project is not copied into the others, but the project’s memory, on by default for individual accounts, can retain parts of it. For information to be used for sure, add it to the documents.",
+      "Projects are available even with a free account, limited to five projects. Paid plans can expand the room for documents.",
+      "A new version, in beta, is rolling out to Pro, Max and Ultra subscribers, and to Team and Enterprise where the organisation turns it on, and works differently. To follow the steps above, switch off “Project coordinator” if it appears when you create one."
      ]
     }
    ],
    "mots": [
     [
-     "History",
-     "the list of conversations kept and visible in your account."
+     "Project",
+     "a space grouping conversations, documents and instructions on one subject."
     ],
     [
-     "Training",
-     "using text to improve an AI model."
-    ],
-    [
-     "Gem",
-     "a version of Gemini set up in advance for a task."
+     "Instructions",
+     "guidance Claude applies to every conversation in the project."
     ]
    ],
-   "note": "Feature and limits checked on 10 December 2026 in Google’s official help; I have not tested the example. A Google post from August 2025 announced 72-hour retention: I used the more recent help page. Gemini is a competitor of Claude, which writes this digest.",
+   "note": "This card is about a product from Anthropic, which develops Claude, the writer of this digest. Steps and conditions checked on 11 December 2026 in the official help centre; button labels are those of the help pages and may appear differently.",
    "sources": [
     {
-     "titre": "Gemini help, using a temporary chat",
-     "url": "https://support.google.com/gemini/answer/13275745?hl=en",
-     "date": "accessed 10 Dec 2026"
+     "titre": "Claude help, “What are projects?”",
+     "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+     "date": "accessed 11 Dec 2026"
     },
     {
-     "titre": "Gemini Apps Privacy Hub, retention period",
-     "url": "https://support.google.com/gemini/answer/13594961?hl=en-CA",
-     "date": "updated 2 Dec 2026"
+     "titre": "Claude help, creating and managing projects",
+     "url": "https://support.claude.com/en/articles/9519177",
+     "date": "accessed 11 Dec 2026"
     }
    ]
   }

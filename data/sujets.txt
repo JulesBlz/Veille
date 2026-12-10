@@ -41,3 +41,9 @@
 2026-12-10 | maths | yangmills | Des IA entament un problème à un million de dollars
 2026-12-10 | biologie | genes | Avant de s’allumer, des gènes changent de quartier
 2026-12-10 | pratique | ephemere | Gemini : le chat temporaire, pour les questions sans lendemain
+2026-12-11 | ia | poidsouverts | Une IA à télécharger rejoint Claude Mythos 5 en piratage simulé
+2026-12-11 | tech | quantiquemit | Google va installer un ordinateur quantique sur le campus du MIT
+2026-12-11 | sante | paludisme | Paludisme : les progrès calent, parfois reculent
+2026-12-11 | espace | tno2 | Un possible monde nain caché dans des images publiques
+2026-12-11 | biologie | glaciaire | Pendant l’âge glaciaire, les Européens étaient moins isolés qu’on pensait
+2026-12-11 | pratique | projets | Claude : un projet pour ne plus recharger les mêmes documents

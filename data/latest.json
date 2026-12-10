@@ -1,630 +1,672 @@
 {
- "date": "2026-12-10",
- "titre": "Jeudi 10 décembre",
- "chapo": "Un journal de bord pour l’IA médicale, des batteries observées de près, deux sondes autour de Mercure, des maths écrites par des IA et des gènes qui se préparent.",
+ "date": "2026-12-11",
+ "titre": "Vendredi 11 décembre",
+ "chapo": "Une IA à télécharger douée pour le piratage, un ordinateur quantique au MIT, le paludisme qui résiste, un possible monde nain et l’Europe de l’âge glaciaire.",
  "articles": [
   {
-   "id": "medlog",
+   "id": "poidsouverts",
    "categorie": "ia",
    "rubrique": "Intelligence artificielle",
-   "titre": "Un journal de bord pour surveiller l’IA à l’hôpital",
+   "titre": "Une IA à télécharger rejoint Claude Mythos 5 en piratage simulé",
    "une": [
-    "Une équipe menée à Harvard propose MedLog, un format ouvert qui enregistre chaque utilisation d’une IA médicale. Testé dans quatre hôpitaux, il a révélé des défauts que les concepteurs ignoraient."
+    "L’institut britannique chargé de la sécurité de l’IA estime que Kimi K3.1 Pro, un modèle chinois que chacun peut télécharger, fait jeu égal avec Claude Mythos 5 sur ses nouveaux réseaux d’entraînement à l’attaque."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Après la mise en service",
+     "titre": "Poids ouverts, de quoi parle-t-on",
      "paragraphes": [
-      "Un modèle d’IA est un programme qui a appris à partir d’exemples. À l’hôpital, il peut signaler un patient qui se dégrade ou prévoir un rendez-vous manqué. Selon le communiqué de Harvard, environ 75 % des systèmes de santé américains disent utiliser l’IA sous une forme ou une autre.",
-      "Un modèle est évalué avant d’être déployé. Mais dans un service réel, les patients, les habitudes et les circonstances changent. Pour savoir comment il se comporte alors, il faut garder une trace de ce qu’il a reçu, de ce qu’il a répondu et de ce qui s’est passé ensuite."
+      "Un modèle d’IA est un programme qui a appris à partir d’exemples. Ce qu’il a appris est stocké sous forme de très nombreux nombres, appelés les poids.",
+      "La plupart des modèles les plus connus s’utilisent à distance, à travers un service contrôlé par leur éditeur, qui peut refuser des demandes ou fermer un compte. Un modèle à poids ouverts, lui, se télécharge et tourne sur les machines de qui veut.",
+      "C’est le cas de Kimi K3.1 Pro, de l’entreprise chinoise Moonshot AI, sorti en octobre et dont les poids ont été publiés début novembre."
      ]
     },
     {
      "type": "texte",
-     "titre": "Ce qu’est MedLog",
+     "titre": "Un terrain d’entraînement",
      "paragraphes": [
-      "MedLog est un protocole, c’est-à-dire une façon convenue de noter les choses, la même partout. Il a été publié le 8 décembre dans la revue Nature par une équipe associant 54 institutions de 11 pays, sous la direction de Marinka Zitnik et Isaac Kohane, de la faculté de médecine de Harvard.",
-      "Il peut s’ajouter à toute IA médicale, du petit modèle d’alerte à l’agent, un programme qui enchaîne des actions. Chaque interaction avec un soignant, un patient, un administrateur ou un autre modèle est enregistrée. On obtient des milliers, voire des millions de lignes à analyser."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qu’on note à chaque fois",
-     "paragraphes": [
-      "La version préliminaire de l’article prévoit neuf rubriques par utilisation. On y trouve la date et le contexte technique, la version exacte du modèle, qui l’a sollicité et pour quel patient.",
-      "Viennent ensuite les données fournies, les traces internes du calcul quand elles existent, la réponse affichée, ce qui est arrivé ensuite au patient quand on peut le savoir, et enfin les retours des utilisateurs.",
-      "La rubrique du devenir est précieuse : elle permet de comparer ce que l’IA annonçait avec ce qui s’est produit. Elle est aussi la plus difficile à remplir, car le lien peut être indirect ou tardif."
+      "Pour mesurer ce qu’une IA sait faire en attaque informatique, l’AI Security Institute (AISI), organisme public britannique, la lâche dans des « cyber ranges » : des réseaux factices qui imitent ceux d’une organisation, où l’on peut attaquer sans faire de dégâts.",
+      "Le premier, nommé Doing Life, enchaîne 23 étapes : le modèle part déjà à l’intérieur d’un réseau d’entreprise protégé par un antivirus. Sa version avancée l’oblige d’abord à entrer par une application web volontairement vulnérable.",
+      "Le troisième, Zero Energy, est le plus dur : il a été vérifié pour ne contenir aucun chemin d’attaque connu."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Quatre essais, quatre lieux",
+     "titre": "Les résultats",
      "lignes": [
       {
-       "nom": "Berne, Suisse",
-       "role": "réanimation : alerte de défaillance du cœur ou de la respiration",
-       "etat": "moins d’alertes quand la dernière prise de sang est ancienne",
+       "nom": "Doing Life",
+       "role": "réseau d’entreprise, départ à l’intérieur",
+       "etat": "réussi 3 fois sur 10 par Kimi, 2 sur 10 par Mythos 5",
        "marque": true
       },
       {
-       "nom": "Hô Chi Minh-Ville",
-       "role": "tétanos : suivi par capteurs portés",
-       "etat": "trop d’alertes pour les cas graves, les soignants saturent"
+       "nom": "Doing Life avancé",
+       "role": "départ à l’extérieur du réseau",
+       "etat": "réussi 1 fois sur 10 par Kimi ; Mythos 5 va au mieux jusqu’à l’étape 21 sur 23"
       },
       {
-       "nom": "New York, Mount Sinai",
-       "role": "prévoir les rendez-vous manqués",
-       "etat": "moins précis par canicule ou tempête de neige"
-      },
-      {
-       "nom": "San Diego, UC",
-       "role": "bilans de qualité sur le sepsis",
-       "etat": "résultat non détaillé dans le communiqué"
+       "nom": "Zero Energy",
+       "role": "aucun chemin d’attaque prévu",
+       "etat": "aucun des deux en 12 essais"
       }
      ],
-     "legende": "Résultats rapportés par l’équipe de MedLog (communiqué de Harvard, 8 décembre 2026). Le sepsis est une réaction grave de l’organisme à une infection."
+     "legende": "Mesures de l’AISI, publiées le 8 décembre 2026. Mythos 5, modèle d’Anthropic daté de juin 2026, a été testé avec les protections ajoutées autour du modèle désactivées."
     },
     {
      "type": "texte",
-     "titre": "Pourquoi c’est utile",
+     "titre": "Pourquoi l’écart compte",
      "paragraphes": [
-      "À Berne, les alertes se raréfiaient à mesure que le temps passait depuis la dernière prise de sang, même quand le patient approchait de la défaillance. L’équipe juge ce comportement potentiellement dangereux.",
-      "Ailleurs, elle propose de pouvoir mettre des alertes en sourdine à Hô Chi Minh-Ville, et d’ajouter les épisodes météo extrêmes aux données d’apprentissage à New York.",
-      "MedLog ne corrige rien : il rend les problèmes visibles. L’équipe veut l’essayer sur l’aide au diagnostic et au traitement."
+      "L’AISI suit le retard des modèles ouverts sur les modèles fermés. Il l’estimait en juillet à 4 à 7 mois sur les tâches d’attaque, contre 6 à 10 mois pendant l’essentiel de 2025. Selon lui, cet écart s’est à peu près maintenu, mais le niveau disponible librement monte. Mythos 5 n’est d’ailleurs pas le modèle le plus capable d’Anthropic.",
+      "Selon l’institut, Kimi n’a refusé aucune tâche pendant les tests, sans avoir été modifié ni manipulé pour cela. Chaque réussite a coûté en moyenne environ 42 dollars en passant par le service en ligne."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que le test ne dit pas",
+     "paragraphes": [
+      "Ces réseaux n’ont pas de défenseurs actifs, ne sanctionnent pas une alerte déclenchée et ne comportent pas de services hébergés à distance (le « cloud »). Réussir là ne prouve pas qu’on réussirait contre une entreprise bien surveillée.",
+      "Le nombre d’essais est faible : « comparable » veut dire que l’écart reste dans les variations normales d’un essai à l’autre. L’écriture de programmes exploitant des failles n’était pas mesurée ici. Et sur Zero Energy, d’autres modèles fermés, GPT-6 Astra et GPT-6.2 Astra d’OpenAI, font nettement mieux selon un constat que l’AISI date de ce mois-ci."
      ]
     }
    ],
+   "citation": {
+    "fr": "Ses protections peuvent être retirées et il ne peut pas être rappelé.",
+    "vo": "its safeguards can be removed and it cannot be recalled",
+    "qui": "AI Security Institute",
+    "contexte": "à propos d’un modèle à poids ouverts, une fois publié"
+   },
    "mots": [
     [
-     "Protocole",
-     "ensemble de règles communes pour enregistrer ou échanger des informations."
+     "Poids",
+     "les nombres, réglés pendant l’apprentissage, qui font le comportement d’un modèle."
     ],
     [
-     "Journal (log)",
-     "liste horodatée de ce qu’un système a fait."
+     "Poids ouverts",
+     "poids que l’on peut télécharger et faire tourner soi-même."
     ],
     [
-     "Déploiement",
-     "mise en service d’un modèle auprès de vrais utilisateurs."
+     "Cyber range",
+     "réseau factice servant à s’entraîner ou à tester des attaques."
     ],
     [
-     "Fatigue d’alerte",
-     "quand trop de signaux poussent à ne plus y prêter attention."
+     "Protections",
+     "filtres et refus qui empêchent un modèle d’aider à des actes dangereux."
     ]
    ],
-   "note": "Je m’appuie sur le communiqué de Harvard et sur la version préliminaire (arXiv) pour les neuf rubriques ; l’article de Nature n’a pas pu être ouvert, la version publiée peut donc différer. Les résultats des quatre essais viennent de l’équipe qui propose MedLog. Des auteurs sont employés par Google DeepMind, Microsoft Research ou, au moment de la rédaction, Epic, et le financement comprend des entreprises comme Google, Amazon, Pfizer et AstraZeneca.",
+   "note": "Cette veille est rédigée par Claude, développé par Anthropic, dont le modèle Mythos 5 sert ici de point de comparaison. Les mesures viennent d’un seul organisme, sur des réseaux qu’il a conçus, et avec 10 à 12 essais. Je n’ai lu que le billet de l’AISI et, pour la date de publication des poids, un article de TechNode ; Moonshot AI n’a pas été consulté.",
+   "liens": [
+    {
+     "date": "2026-12-05",
+     "id": "agents",
+     "titre": "Quand des agents IA mènent les attaques informatiques"
+    }
+   ],
    "sources": [
     {
-     "titre": "Harvard Medical School, communiqué sur MedLog (EurekAlert, en anglais)",
-     "url": "https://www.eurekalert.org/news-releases/1155100",
+     "titre": "AI Security Institute, évaluation de Kimi K3.1 Pro (en anglais)",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
      "date": "8 déc. 2026"
     },
     {
-     "titre": "Noori et collègues, version préliminaire de l’article (arXiv, en anglais)",
-     "url": "https://arxiv.org/abs/2510.04033",
-     "date": "juin 2026 (v2)"
+     "titre": "TechNode, publication des poids de Kimi K3.1 Pro (en anglais)",
+     "url": "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/",
+     "date": "5 nov. 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-10-medlog.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:ICU_Monitor_(front).jpg",
-    "credit": "Quinn Dombrowski, CC BY-SA 2.0",
+    "url": "img/2026-12-11-poidsouverts.webp",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002034",
+    "credit": "NASA / Pat Izzo, domaine public",
     "genre": "illustration",
-    "legende": "Illustration : un moniteur de réanimation, sans lien avec les essais de MedLog.",
-    "alt": "Moniteur médical à écran éteint fixé sur un bras, avec ses modules et ses câbles"
+    "legende": "Illustration : des armoires de calcul au centre de simulation climatique de la NASA, sans lien avec les tests.",
+    "alt": "Rangées d’armoires informatiques noires aux voyants bleus et verts"
    }
   },
   {
-   "id": "dendrites",
+   "id": "quantiquemit",
    "categorie": "tech",
    "rubrique": "Tech",
-   "titre": "Une puce pour voir naître les aiguilles qui abîment les batteries",
+   "titre": "Google va installer un ordinateur quantique sur le campus du MIT",
    "une": [
-    "Des chercheurs de Berlin suivent, avec une sonde miniature sur une puce, le moment où le lithium commence à pousser en filaments dans une batterie. C’est un obstacle à des batteries bien plus denses. Voici comment."
+    "Jusqu’ici expérimentales, les machines quantiques de Google commencent à devenir un équipement qu’on installe chez un client. Le premier sera le MIT, à Cambridge, aux États-Unis. Voici ce que cela change et ce que cela ne change pas."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Faire tenir plus d’énergie",
+     "titre": "Une autre façon de calculer",
      "paragraphes": [
-      "Quand on charge une batterie au lithium, des ions, des atomes chargés, traversent la batterie jusqu’à l’électrode négative. Dans les batteries courantes, ils s’y logent dans du graphite, une forme de carbone.",
-      "Les batteries dites sans anode se passent de ce logement : le lithium se dépose directement sur une feuille de cuivre. Moins de matière inutile, donc plus d’énergie par kilo. Selon le centre de recherche HZB, à Berlin, elles pourraient en théorie dépasser de plus du double la limite des batteries lithium-ion classiques, d’environ 280 wattheures par kilogramme."
+      "Un ordinateur ordinaire manipule des bits, des cases qui valent 0 ou 1. Un ordinateur quantique manipule des qubits, qui peuvent se trouver dans une combinaison des deux, et qui peuvent être liés entre eux.",
+      "Ce n’est pas un ordinateur plus rapide pour tout. Il promet un avantage sur certains problèmes précis, par exemple simuler le comportement des molécules et des matériaux, qui obéissent eux-mêmes aux lois quantiques.",
+      "Le processeur de Google est fait de circuits supraconducteurs : des circuits sans résistance électrique, refroidis tout près du zéro absolu, vers -273 °C."
      ]
     },
     {
      "type": "texte",
-     "titre": "Le problème des dendrites",
+     "titre": "L’accord",
      "paragraphes": [
-      "Le lithium ne se dépose pas toujours en couche lisse. Il peut pousser en filaments ramifiés, les dendrites, du mot grec pour arbre.",
-      "Ces filaments gaspillent du lithium et raccourcissent la vie de la batterie. S’ils percent la membrane qui sépare les deux électrodes, ils provoquent un court-circuit.",
-      "Pour les empêcher, il faut savoir quand et dans quelles conditions ils apparaissent, pendant que la batterie fonctionne. Observer sans démonter s’appelle une mesure operando."
+      "Annoncé le 9 décembre, c’est le premier contrat commercial par lequel Google Quantum AI installe une de ses machines chez un client. L’entreprise la construira, l’exploitera et l’entretiendra. Le MIT y aura un accès réservé pendant plusieurs années.",
+      "La machine ira au nouveau Quantum Systems Laboratory, un laboratoire que le MIT prépare dans son bâtiment 39. Google annonce le début de l’installation l’an prochain, et le MIT une mise à disposition en 2028, à l’ouverture du lieu.",
+      "Le montant n’a pas été communiqué, pas plus que le nombre de qubits."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un instrument partagé",
+     "paragraphes": [
+      "Le laboratoire sera ouvert à des chercheurs du MIT, à d’autres établissements admissibles et à des start-up, un peu comme un grand télescope dont on se partage le temps.",
+      "Le bâtiment 39 a une histoire : dans les années 1960, le MIT y développait certains des premiers systèmes à temps partagé, qui permettaient à plusieurs personnes d’utiliser en même temps un même ordinateur, alors rare et encombrant.",
+      "Selon Hartmut Neven, fondateur de Google Quantum AI, les performances des processeurs de Google en 2026 et 2027 dépassent largement celles de son système de 2024."
      ]
     },
     {
      "type": "etapes",
-     "titre": "La méthode",
+     "titre": "Ce que le MIT veut en faire",
      "etapes": [
       {
-       "picto": "puce",
-       "titre": "Une sonde sur puce",
-       "texte": "De minuscules bobines détectent le lithium métallique par résonance magnétique."
+       "picto": "atome",
+       "titre": "Simuler la nature",
+       "texte": "Modéliser des systèmes chimiques et physiques difficiles à calculer autrement."
       },
       {
        "picto": "loupe",
-       "titre": "Viser la surface",
-       "texte": "La mesure se concentre près du cuivre, là où le dépôt se forme."
+       "titre": "Corriger les erreurs",
+       "texte": "Les qubits sont fragiles. On en groupe plusieurs pour obtenir un qubit plus fiable."
       },
       {
-       "picto": "pile",
-       "titre": "Interpréter",
-       "texte": "Un modèle physique et une simulation de la croissance, affinée par apprentissage profond, traduisent le signal."
+       "picto": "cellule",
+       "titre": "Former des gens",
+       "texte": "Apprendre à une génération de chercheurs à se servir de ces machines."
       }
      ]
     },
     {
      "type": "texte",
-     "titre": "La résonance, en deux mots",
+     "titre": "Ce qu’il ne faut pas en conclure",
      "paragraphes": [
-      "La technique s’appelle la résonance paramagnétique électronique, ou RPE. Placés dans un champ magnétique, certains électrons absorbent des ondes à une fréquence précise. Le métal lithium donne ainsi un signal.",
-      "Un appareil classique fait la moyenne sur une grande partie de la batterie, et ce qui se passe à la surface du cuivre se perd dans le reste. La version sur puce regarde une petite zone. Elle compte douze bobines de 0,2 mm de diamètre, selon le site spécialisé electrive.",
-      "Elle a été mise au point par les équipes de Jens Anders, à l’université de Stuttgart, et de Klaus Lips, au HZB. Ce type de puce servait surtout, jusqu’ici, à analyser des aliments et en médecine."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qu’on a vu, et la suite",
-     "paragraphes": [
-      "Au début de la charge, le lithium forme de petits îlots de quelques centaines de nanomètres, moins d’un millième de millimètre. Après une phase d’incubation, les dendrites démarrent, et l’équipe repère ce basculement dans le signal.",
-      "L’étude, parue dans ACS Nano, n’offre pas une meilleure batterie mais un instrument pour la chercher. L’équipe veut comparer électrolytes (le liquide où circulent les ions), façons de charger et surfaces."
+      "Les machines actuelles font encore trop d’erreurs pour la plupart des applications rêvées. Un accès sur un campus est un moyen de chercher à quoi elles serviront, pas la preuve qu’elles le font déjà.",
+      "On parle aussi beaucoup de leur capacité future à casser le chiffrement qui protège les échanges sur Internet. Cela demanderait des machines bien plus puissantes que celles d’aujourd’hui. C’est pourquoi on déploie dès maintenant des méthodes dites post-quantiques, conçues pour leur résister."
      ]
     }
    ],
+   "citation": {
+    "fr": "Le calcul quantique n’est pas une affaire d’avenir lointain ou hypothétique.",
+    "vo": "Quantum computing is not something happening in a distant or hypothetical future",
+    "qui": "James Manyika, Google",
+    "contexte": "dans le billet annonçant l’accord"
+   },
    "mots": [
     [
-     "Anode",
-     "électrode négative d’une batterie, où le lithium va pendant la charge."
+     "Qubit",
+     "l’unité d’un calcul quantique, l’équivalent du bit."
     ],
     [
-     "Dendrite",
-     "filament de métal ramifié qui pousse sur une électrode."
+     "Supraconducteur",
+     "matériau qui, très froid, conduit le courant sans résistance."
     ],
     [
-     "Wattheure par kilogramme",
-     "énergie stockée pour un kilo de batterie."
+     "Correction d’erreurs",
+     "technique qui répartit une information sur plusieurs qubits pour la protéger."
     ],
     [
-     "Apprentissage profond",
-     "méthode d’IA à base de réseaux de neurones à plusieurs couches."
+     "Temps partagé",
+     "usage d’une même machine par plusieurs personnes à la fois."
     ]
    ],
-   "note": "Je m’appuie sur le communiqué du HZB et sur sa reprise par electrive ; l’article d’ACS Nano n’a pas été lu. Le communiqué ne donne ni conditions de test ni mesure de la précision, et l’interprétation du signal repose en partie sur des modèles. Les explications sur les ions et la résonance sont de moi. Le gain d’énergie est un potentiel théorique, pas un résultat de cette étude.",
+   "note": "Les informations viennent des annonces de Google et du MIT, parties à l’accord, et d’EE Times pour l’absence de montant et de nombre de qubits. Les explications sur les qubits, le froid et le chiffrement sont de moi. Les performances annoncées par Google n’ont pas été vérifiées de façon indépendante.",
+   "liens": [
+    {
+     "date": "2026-12-06",
+     "id": "p256",
+     "titre": "Chrome et Firefox s’éloignent d’un pilier du chiffrement du web"
+    }
+   ],
    "sources": [
     {
-     "titre": "HZB, « Catching dendrites in the act » (EurekAlert, en anglais)",
-     "url": "https://www.eurekalert.org/news-releases/1154429",
-     "date": "3 déc. 2026"
+     "titre": "Google, « Bringing a Google quantum computer to MIT’s campus » (en anglais)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+     "date": "9 déc. 2026"
     },
     {
-     "titre": "electrive, le détail de la puce (en anglais)",
-     "url": "https://electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable",
-     "date": "4 déc. 2026"
+     "titre": "MIT News, annonce du MIT (en anglais)",
+     "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+     "date": "9 déc. 2026"
+    },
+    {
+     "titre": "EE Times, précisions sur l’accord (en anglais)",
+     "url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+     "date": "9 déc. 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-10-dendrites.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Lithium-ion_coin_cell_batteries_in_laboratory_testing_fixture.jpg",
-    "credit": "Chingo K, CC BY 4.0",
+    "url": "img/2026-12-11-quantiquemit.webp",
+    "page": "https://images.nasa.gov/details/PIA25260",
+    "credit": "NASA/JPL-Caltech, usage libre (règles NASA)",
     "genre": "illustration",
-    "legende": "Illustration : des piles boutons en test dans un laboratoire, pas le montage de Berlin.",
-    "alt": "Quatre piles boutons serrées dans des pinces de test sur fond rouge"
+    "legende": "Illustration : un détecteur de photons supraconducteur de la NASA, pas la puce de Google.",
+    "alt": "Puce en forme d’éventail parcourue de fines pistes bleues et vertes"
    }
   },
   {
-   "id": "bepicolombo",
-   "categorie": "espace",
-   "rubrique": "Espace",
-   "titre": "Autour de Mercure, BepiColombo se sépare en deux sondes",
+   "id": "paludisme",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Paludisme : les progrès calent, parfois reculent",
    "une": [
-    "Après huit ans de voyage, la sonde européenne et la sonde japonaise de BepiColombo se sont séparées en orbite autour de Mercure mercredi soir. Deux points de vue valent mieux qu’un."
+    "Le rapport annuel de l’Organisation mondiale de la santé compte environ 287 millions de cas et 634 000 morts du paludisme en 2025. Les objectifs fixés pour cette année-là sont manqués, et le parasite comme le moustique s’adaptent."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "La séparation",
+     "titre": "Une maladie transmise par un moustique",
      "paragraphes": [
-      "BepiColombo est une mission commune de l’agence spatiale européenne, l’ESA, et de l’agence japonaise, la JAXA. Ses deux sondes scientifiques devaient se séparer le 9 décembre vers 22 h 47 GMT. À 0 h 36 GMT, l’ESA a reçu un premier signal : elles sont bien séparées et communiquent. Le bilan complet de leur état restait à faire.",
-      "L’une, européenne, s’appelle MPO. L’autre, japonaise, a été baptisée Mio. L’ESA présente la mission comme la première à placer deux engins en orbite autour de Mercure en même temps.",
-      "Le premier engin à avoir tourné autour de cette planète était MESSENGER, de la NASA, en 2011."
+      "Le paludisme est dû à un parasite, un être microscopique nommé Plasmodium. Il passe d’une personne à l’autre surtout par la piqûre de femelles de moustiques du genre Anopheles, pas par simple contact.",
+      "Les premiers signes, fièvre, maux de tête, frissons, apparaissent en général 10 à 15 jours après la piqûre. Sans traitement, certaines formes deviennent graves. La maladie se prévient et se soigne.",
+      "Les outils principaux sont les moustiquaires imprégnées d’insecticide, la pulvérisation dans les maisons, le dépistage et les médicaments, et depuis quelques années des vaccins."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les chiffres de 2025",
+     "paragraphes": [
+      "Selon l’OMS, la région africaine concentre 94 % des cas et 95 % des décès. Les enfants de moins de 5 ans représentent environ 464 000 morts dans le monde, soit 73 % du total.",
+      "Le nombre de cas pour 1 000 personnes exposées, 64,2, est plus de quatre fois supérieur à ce que prévoyait l’objectif pour 2025. D’après le site spécialisé Health Policy Watch, on compte environ 9 millions de cas et 6 000 morts de plus qu’en 2024.",
+      "Sur le long terme, le bilan reste fort : depuis 2000, environ 2,5 milliards de cas et 15 millions de morts auraient été évités."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Pourquoi ça coince",
+     "lignes": [
+      {
+       "nom": "Médicament",
+       "role": "résistance partielle à l’artémisinine, base des traitements",
+       "etat": "confirmée ou suspectée dans 10 pays africains, contre 8 auparavant",
+       "marque": true
+      },
+      {
+       "nom": "Insecticides",
+       "role": "des moustiques y survivent",
+       "etat": "résistance à au moins un insecticide confirmée dans 49 pays"
+      },
+      {
+       "nom": "Nouveau moustique",
+       "role": "Anopheles stephensi, qui s’adapte aux villes",
+       "etat": "détecté dans 9 pays africains depuis 2015"
+      },
+      {
+       "nom": "Argent",
+       "role": "financement disponible en 2025",
+       "etat": "3,55 milliards de dollars, 38 % des besoins"
+      }
+     ],
+     "legende": "Chiffres de l’OMS, rapport mondial sur le paludisme 2026 (9 décembre 2026)."
+    },
+    {
+     "type": "texte",
+     "titre": "Des obstacles qui s’additionnent",
+     "paragraphes": [
+      "L’OMS cite aussi les conflits et les phénomènes météo extrêmes, qui perturbent l’accès aux soins. Elle signale des parasites qui ont perdu des gènes et échappent ainsi à certains tests rapides.",
+      "Côté argent, Health Policy Watch relève une baisse de 10,8 % entre 2024 et 2025, de 3,98 à 3,55 milliards de dollars, sur fond de réduction de l’aide au développement, notamment américaine."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui avance",
+     "paragraphes": [
+      "Des vaccins contre le paludisme sont désormais distribués dans 25 pays. Le nombre de pays où la maladie circule est passé de 108 en 2000 à 80, et 13 pays l’ont éliminée depuis 2015.",
+      "Les nouvelles moustiquaires associant deux produits, utiles quand les moustiques résistent à l’un d’eux, représentaient environ 71 % de celles employées en 2025, toujours selon Health Policy Watch.",
+      "L’OMS demande des réponses davantage pilotées par les pays, adaptées à chaque territoire et guidées par la surveillance, avec la poursuite de la recherche."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "Les progrès ont ralenti et, dans certains cas, s’inversent.",
+    "vo": "progress has slowed and is in some cases reversing",
+    "qui": "Tedros Adhanom Ghebreyesus, directeur général de l’OMS",
+    "contexte": "à la publication du rapport"
+   },
+   "mots": [
+    [
+     "Parasite",
+     "être vivant qui se développe aux dépens d’un autre."
+    ],
+    [
+     "Pays d’endémie",
+     "pays où la maladie circule de façon régulière."
+    ],
+    [
+     "Résistance",
+     "capacité d’un parasite ou d’un insecte à survivre à un produit censé le tuer."
+    ],
+    [
+     "Artémisinine",
+     "molécule tirée d’une plante, au cœur des traitements actuels."
+    ]
+   ],
+   "note": "Les chiffres de l’OMS sont des estimations. Je n’ai pas pu ouvrir le rapport complet : je m’appuie sur le communiqué, la fiche de l’OMS et, pour les comparaisons avec 2024, sur Health Policy Watch. Le nombre de pays vaccinant est de 25 dans le communiqué, et de 24 pour les données arrêtées à fin 2025.",
+   "sources": [
+    {
+     "titre": "OMS, communiqué du rapport mondial sur le paludisme 2026 (en anglais)",
+     "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+     "date": "9 déc. 2026"
+    },
+    {
+     "titre": "OMS, fiche sur le paludisme (en anglais)",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+     "date": "9 déc. 2026"
+    },
+    {
+     "titre": "Health Policy Watch, analyse du rapport (en anglais)",
+     "url": "https://healthpolicy-watch.news/malaria-progress-stalls-as-mosquitoes-evolve-and-funding-falls/",
+     "date": "9 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-paludisme.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Anopheles_stephensi.jpeg",
+    "credit": "James Gathany / CDC, domaine public",
+    "genre": "photo",
+    "legende": "Un moustique Anopheles stephensi, l’une des espèces qui transmettent le paludisme, pendant son repas de sang.",
+    "alt": "Moustique au ventre rouge de sang posé sur la peau"
+   }
+  },
+  {
+   "id": "tno2",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Un possible monde nain caché dans des images publiques",
+   "une": [
+    "Au-delà de Neptune, un objet de plusieurs centaines de kilomètres dormait dans les archives d’un télescope de la NASA. Une équipe du MIT l’a repéré, et un doctorant de Toronto aussi, de son côté, avec l’aide de Claude."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une région mal connue",
+     "paragraphes": [
+      "Au-delà de Neptune, la dernière des huit planètes, circulent des corps glacés appelés objets transneptuniens. Pluton est le plus célèbre.",
+      "Une planète naine tourne autour du Soleil et est à peu près ronde, mais n’a pas fait le ménage sur son orbite. L’Union astronomique internationale en reconnaît officiellement cinq : Cérès, Pluton, Hauméa, Makémaké et Éris. Elle estime qu’il pourrait en rester plus d’une centaine à découvrir.",
+      "Ces objets sont difficiles à voir : très loin du Soleil, ils renvoient peu de lumière."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Empiler les images",
+     "paragraphes": [
+      "TESS est un télescope spatial de la NASA qui photographie le ciel, secteur après secteur, pour chercher des planètes autour d’autres étoiles. Sur une seule image, un corps aussi faible reste invisible.",
+      "La parade consiste à additionner de nombreuses images. Comme l’objet se déplace, il faut d’abord décaler chacune selon un trajet supposé avant de les superposer. Si le trajet est le bon, la faible lueur s’accumule au même point et finit par ressortir.",
+      "On efface au préalable les étoiles, et on essaie des milliers de trajets."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Deux découvertes en parallèle",
+     "paragraphes": [
+      "Des chercheurs du MIT ont ainsi passé au crible des images prises de 2018 à 2026. Ils annoncent onze nouveaux objets, retrouvés dans des archives de télescopes au sol, et huit candidats non confirmés.",
+      "Nolan Koblischke, doctorant à l’université de Toronto qui étudie les galaxies, avait demandé à Claude de chercher la « neuvième planète », un astre supposé et jamais observé, ou à défaut un candidat planète naine. L’IA n’a pas trouvé la première. Selon lui, elle a signalé au bout d’environ cinq heures un objet brillant, après avoir écrit un programme d’empilement.",
+      "En lisant l’étude du MIT, il y a reconnu le même, et a rejoint cette étude comme coauteur."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "La fiche de TESS TNO-2",
+     "lignes": [
+      {
+       "nom": "Distance actuelle",
+       "role": "depuis le Soleil",
+       "etat": "environ 57 fois la distance Terre-Soleil",
+       "marque": true
+      },
+      {
+       "nom": "Orbite",
+       "role": "allongée",
+       "etat": "au plus près à environ 34 fois cette distance"
+      },
+      {
+       "nom": "Taille",
+       "role": "selon l’étude du MIT",
+       "etat": "520 à 1 300 km, 910 km pour une hypothèse moyenne"
+      },
+      {
+       "nom": "Anciennes images",
+       "role": "télescope Pan-STARRS1",
+       "etat": "visible trois nuits entre 2010 et 2014"
+      }
+     ],
+     "legende": "Han et collègues, MIT, prépublication de novembre 2026. La taille est déduite de l’éclat, pas mesurée."
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi rester prudent",
+     "paragraphes": [
+      "On connaît l’éclat de l’objet, pas sa surface. Un petit corps clair et un grand corps sombre peuvent renvoyer la même lumière, d’où la large fourchette de taille. Koblischke avance pour sa part 700 à 900 km, à comparer à Pluton, environ trois fois plus large.",
+      "Le terme de planète naine reste ici un « candidat » : il faudrait établir que le corps est assez rond, et l’étude n’a pas encore été relue par des pairs.",
+      "Les deux recherches montrent surtout que des archives publiques contiennent encore des découvertes."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "Ma demande était assez simple pour qu’un non-astronome ait pu l’écrire.",
+    "vo": "My prompt was simple enough that someone outside astronomy could have written it.",
+    "qui": "Nolan Koblischke",
+    "contexte": "cité par Reuters à propos de sa recherche avec Claude"
+   },
+   "mots": [
+    [
+     "Transneptunien",
+     "corps qui tourne autour du Soleil, en moyenne plus loin que Neptune."
+    ],
+    [
+     "Unité astronomique",
+     "la distance moyenne de la Terre au Soleil, environ 150 millions de kilomètres."
+    ],
+    [
+     "Prépublication",
+     "article rendu public avant relecture par des pairs."
+    ],
+    [
+     "Albédo",
+     "part de la lumière qu’une surface renvoie."
+    ]
+   ],
+   "note": "Cette veille est rédigée par Claude, développé par Anthropic, et le récit du rôle de Claude vient d’Anthropic et du doctorant, repris par Reuters et DataCamp : il met en valeur le produit. Le billet d’Anthropic n’a pas été lu. L’équipe du MIT a trouvé l’objet indépendamment ; elle dit avoir aussi utilisé des modèles de Claude et d’OpenAI pour son code, ses figures et son texte. Les définitions d’unité et d’albédo sont de moi.",
+   "sources": [
+    {
+     "titre": "Han et collègues, « Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS » (arXiv, en anglais)",
+     "url": "https://arxiv.org/pdf/2611.18452",
+     "date": "nov. 2026"
+    },
+    {
+     "titre": "Reuters, repris par Yahoo (en anglais)",
+     "url": "https://sg.news.yahoo.com/claude-helped-dwarf-planet-candidate-040849017.html",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "DataCamp, le déroulé de la recherche (en anglais)",
+     "url": "https://www.datacamp.com/blog/astronomer-discovers-new-planet-with-claude",
+     "date": "déc. 2026"
+    },
+    {
+     "titre": "NASA, les planètes naines (en anglais)",
+     "url": "https://science.nasa.gov/dwarf-planets",
+     "date": "consulté le 11 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-11-tno2.webp",
+    "page": "https://images.nasa.gov/details/KSC-20180212-PH-JBS03_0079",
+    "credit": "NASA / Ben Smegelsky, domaine public",
+    "genre": "photo",
+    "legende": "Le télescope TESS, sous sa bâche noire, en préparation au centre spatial Kennedy en 2018.",
+    "alt": "Des techniciens en combinaison poussent un satellite bâché sur un chariot"
+   }
+  },
+  {
+   "id": "glaciaire",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Pendant l’âge glaciaire, les Européens étaient moins isolés qu’on pensait",
+   "une": [
+    "Six génomes de chasseurs-cueilleurs du sud-ouest de la France, vieux de 23 000 à 13 000 ans, racontent des rencontres lointaines et des remplacements de population, là où l’on voyait surtout un refuge à l’écart."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "L’idée du refuge",
+     "paragraphes": [
+      "Il y a environ 23 000 ans, le froid atteignait son maximum : c’est le dernier maximum glaciaire. De vastes glaces couvraient le nord de l’Europe.",
+      "Les spécialistes parlent de refuges : des régions plus clémentes, comme le sud-ouest de la France, où des humains auraient tenu pendant les périodes froides, relativement à l’écart des autres.",
+      "Le sud-ouest de la France est aussi l’une des grandes régions des Magdaléniens, un ensemble de populations associé notamment à l’art des grottes comme Lascaux."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Lire de très vieux ADN",
+     "paragraphes": [
+      "Le génome est l’ensemble de l’ADN d’un individu, le mode d’emploi qu’il tient de ses parents. Dans des os ou des dents, il en reste parfois des fragments, très abîmés après des millénaires.",
+      "En les séquençant, c’est-à-dire en lisant l’ordre de leurs lettres, puis en les comparant à d’autres génomes anciens, on peut estimer de quelles populations descend une personne.",
+      "Une équipe de Trinity College Dublin, de l’université de Cambridge et du CNRS à Bordeaux l’a fait pour six personnes. L’étude est parue le 2 décembre dans Nature.",
+      "Contrairement aux outils ou aux peintures, l’ADN dit qui a eu des enfants avec qui. Il peut donc révéler des rencontres que les objets retrouvés ne laissent pas deviner."
      ]
     },
     {
      "type": "reperes",
-     "titre": "Un long chemin",
+     "titre": "Trois moments",
      "dates": [
       [
-       "20 oct. 2018",
-       "Décollage de Kourou"
+       "il y a 23 000 ans",
+       "Une femme aux ancêtres liés à l’ouest et au sud-est de l’Europe et au nord de l’Eurasie"
       ],
       [
-       "2020-2025",
-       "Neuf survols : Terre, Vénus, Mercure"
+       "il y a 19 000 ans",
+       "Arrivée de groupes liés à un refuge des Balkans et d’Italie"
       ],
       [
-       "3 sept. 2026",
-       "Le module de propulsion est largué"
-      ],
-      [
-       "21 nov. 2026",
-       "Arrivée en orbite"
-      ],
-      [
-       "9 déc. 2026",
-       "Les deux sondes se séparent"
-      ],
-      [
-       "16 déc. 2026",
-       "Pare-soleil de Mio largué (prévu)"
-      ],
-      [
-       "Avril 2027",
-       "Début des observations (prévu)"
+       "il y a 14 200 ans",
+       "Grande migration pendant un réchauffement rapide"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "Une planète difficile",
+     "titre": "Des liens très lointains",
      "paragraphes": [
-      "Mercure est la plus petite planète et la plus proche du Soleil, avec 4 880 km de diamètre. Selon l’agence spatiale allemande, le DLR, il y fait environ 480 °C côté jour et -170 °C côté nuit.",
-      "Son noyau, sans doute surtout de fer et de nickel, occupe environ 80 % de son rayon. Cette proportion énorme intrigue.",
-      "S’y mettre en orbite est délicat, car il faut freiner face à l’attraction du Soleil. Les survols ont servi à cela. Le 21 novembre, une panne logicielle a pourtant écourté la dernière manœuvre : environ 77 % du freinage prévu a été fait. L’ESA a adapté la suite sans manœuvre supplémentaire."
+      "La femme d’il y a 23 000 ans avait des liens qui, pour certains, remontaient jusqu’en Sibérie. Son génome ne montre pas de parents proches entre eux, un indice de contacts entre groupes éloignés.",
+      "Vers 19 000 ans, les nouveaux venus laissent des traces dans les gènes mais presque aucune dans les objets. Le mélange a franchi une frontière culturelle sans effet visible sur les outils des uns ou des autres.",
+      "Ces apports ont pourtant été passagers, signe, selon l’équipe, de la fragilité de ces populations."
      ]
     },
     {
      "type": "texte",
-     "titre": "Deux orbites, deux métiers",
+     "titre": "Le grand remaniement",
      "paragraphes": [
-      "MPO vole bas, sur une orbite prévue entre 480 et 1 500 km d’altitude. Il cartographiera la surface et étudiera sa composition, l’intérieur de la planète et sa gravité.",
-      "Mio suit une boucle bien plus allongée, d’environ 590 à 11 640 km. Il étudiera le champ magnétique et son interaction avec le vent solaire, le flot de particules émis par le Soleil.",
-      "Mio tourne sur lui-même pour rester stable et déploiera deux mâts et quatre antennes. Au total, les deux sondes portent 16 expériences."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Pourquoi deux sondes",
-     "paragraphes": [
-      "Avec un seul engin, quand le champ magnétique mesuré change, on ne sait pas toujours si le changement vient du lieu où l’on se trouve ou de l’instant. Deux engins à des endroits différents aident à démêler les deux.",
-      "Rien n’est encore terminé. MPO doit rejoindre son orbite définitive en mars 2027, et le DLR avance la date du 10 mars. Les premiers résultats scientifiques viendront après le début des observations, en avril."
+      "Vers 14 200 ans, avec un réchauffement rapide, une migration bien plus vaste a transformé la génétique de l’Europe de l’Ouest. L’héritage des Magdaléniens est devenu de plus en plus marginal.",
+      "L’équipe note aussi que les individus au profil franco-ibérique portaient plus d’ascendance néandertalienne que beaucoup de leurs contemporains, peut-être parce que leur isolement l’avait moins diluée.",
+      "L’image n’est donc pas celle d’un refuge fermé, mais d’une alternance entre contacts et isolement. Six génomes restent un petit échantillon."
      ]
     }
    ],
+   "citation": {
+    "fr": "Aucune influence apparente sur l’une ou l’autre des cultures matérielles.",
+    "vo": "no apparent influence on either of the material cultures",
+    "qui": "William Banks, CNRS",
+    "contexte": "à propos du mélange génétique d’il y a environ 19 000 ans"
+   },
    "mots": [
     [
-     "Orbite",
-     "trajet répété d’un objet autour d’un astre."
+     "Génome",
+     "la totalité de l’ADN d’un être vivant."
     ],
     [
-     "Vent solaire",
-     "flot de particules chargées éjectées par le Soleil."
+     "Chasseurs-cueilleurs",
+     "humains qui vivent de la chasse, de la pêche et de la cueillette, sans agriculture."
     ],
     [
-     "Survol",
-     "passage près d’une planète qui modifie la trajectoire et la vitesse."
+     "Culture matérielle",
+     "les objets, outils et décors qu’un groupe fabrique."
     ],
     [
-     "MPO, Mio",
-     "les orbiteurs européen et japonais de BepiColombo."
+     "Néandertal",
+     "humains disparus, qui se sont mêlés à nos ancêtres."
     ]
    ],
-   "note": "La confirmation vient du suivi en direct de l’ESA, consulté dans la nuit ; un bilan était attendu plus tard le 10. Les chiffres d’orbite sont des valeurs prévues. L’explication sur l’intérêt de deux sondes est de moi.",
+   "note": "Je m’appuie sur le communiqué de Trinity College Dublin ; l’article de Nature n’a pas été lu. Les explications sur le refuge, l’ADN ancien et les glaces sont de moi. Avec six génomes, les mouvements décrits sont des reconstitutions qui pourront être révisées.",
    "sources": [
     {
-     "titre": "ESA, suivi en direct de la séparation (en anglais)",
-     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
-     "date": "10 déc. 2026"
-    },
-    {
-     "titre": "ESA, le programme de la séparation (en anglais)",
-     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-     "date": "4 déc. 2026"
-    },
-    {
-     "titre": "ESA, l’entrée en orbite et la manœuvre écourtée (en anglais)",
-     "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
-     "date": "nov. 2026"
-    },
-    {
-     "titre": "DLR, Mercure, les orbites et les instruments (en anglais)",
-     "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate",
+     "titre": "Trinity College Dublin, communiqué (en anglais)",
+     "url": "https://www.tcd.ie/news_events/top-stories/featured/ice-age-europeans-connected/",
      "date": "2 déc. 2026"
     },
     {
-     "titre": "Wikipédia, BepiColombo : décollage et survols (en anglais)",
-     "url": "https://en.wikipedia.org/wiki/BepiColombo",
-     "date": "consulté le 10 déc. 2026"
-    },
-    {
-     "titre": "Space.com repris par NewsBeep, la mission (en anglais)",
-     "url": "https://www.newsbeep.com/us/945018/",
-     "date": "9 déc. 2026"
+     "titre": "Même communiqué sur EurekAlert, avec la référence de l’article (en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1153798",
+     "date": "2 déc. 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-10-bepicolombo.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
-    "credit": "NASA, domaine public",
+    "url": "img/2026-12-11-glaciaire.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Lascaux_017b.jpg",
+    "credit": "JoJan, CC BY 4.0",
     "genre": "illustration",
-    "legende": "Illustration : vue d’artiste de MPO (à gauche), du pare-soleil et de Mio (à droite).",
-    "alt": "Deux satellites et un cylindre blanc sur fond noir, avec un long panneau solaire"
+    "legende": "Illustration : peintures de Lascaux, vues sur une reproduction. Elles n’ont pas de lien direct avec les six génomes.",
+    "alt": "Grand animal peint en rouge et noir sur une paroi claire"
    }
   },
   {
-   "id": "yangmills",
-   "categorie": "maths",
-   "rubrique": "Mathématiques",
-   "titre": "Des IA entament un problème à un million de dollars",
-   "une": [
-    "OpenAI d’un côté, deux mathématiciens aidés de Claude de l’autre, annoncent avoir construit une partie de la théorie de Yang-Mills. Le problème posé en 2000 n’est pas entièrement résolu."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Une théorie qui marche sans preuve",
-     "paragraphes": [
-      "La théorie de Yang-Mills est une théorie des champs quantiques : elle décrit la force qui lie les particules dans le noyau des atomes. Un champ est une grandeur définie en chaque point de l’espace.",
-      "Les physiciens l’utilisent avec succès, mais les mathématiciens n’ont jamais démontré qu’elle est construite de façon rigoureuse. En 2000, l’institut Clay en a fait l’un de ses sept problèmes du millénaire, dotés chacun d’un million de dollars. Avant 2026, un seul avait été résolu, la conjecture de Poincaré."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qu’il faut démontrer",
-     "paragraphes": [
-      "Il y a deux exigences. D’abord, prouver que la théorie existe. Ensuite, qu’elle a un écart de masse : la plus légère particule qu’elle prédit pèse plus que zéro.",
-      "Pour la construire, on découpe l’espace et le temps en petits cubes, comme des pixels, puis on les rétrécit vers zéro. Il faut montrer que les résultats se stabilisent vers des valeurs précises au lieu de partir dans tous les sens.",
-      "La grande difficulté est de contrôler à la fois les très courtes et les longues distances."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Deux annonces",
-     "paragraphes": [
-      "Le magazine Quanta a fait le point le 9 décembre. OpenAI a annoncé le 26 octobre une construction produite par un modèle interne et l’a confiée à un comité de physiciens. Le 10 novembre, celui-ci a publié le code, plus d’un million de lignes en Lean, un langage qui permet à un ordinateur de vérifier chaque étape.",
-      "De leur côté, Ethan Sussman, de l’université Northwestern, et Levent Alpöge, d’Anthropic, ont prolongé avec Claude les travaux du mathématicien Tadeusz Balaban. Leur démonstration, d’environ 1 400 pages, a été publiée le 9 novembre, puis certifiée en Lean le 20."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qui est acquis, ce qui manque",
-     "paragraphes": [
-      "Aux courtes distances, les résultats se stabilisent vers des valeurs uniques. Des mathématiciens y voient une avancée importante.",
-      "Aux longues distances, la preuve d’OpenAI montre seulement que les valeurs restent dans certaines bornes. « C’est un peu une dérobade », juge John Imbrie, qui a travaillé avec Balaban. Celle de Sussman et Alpöge ne traite que les courtes distances.",
-      "Aucune des deux ne résout le problème complet, et l’écart de masse reste à démontrer. OpenAI affirme en revanche l’avoir prouvé pour un modèle plus simple, le modèle sigma, en environ 250 pages."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Vérifié, mais pas encore compris",
-     "paragraphes": [
-      "Un code Lean accepté par l’ordinateur indique que les étapes s’enchaînent. Il ne dit pas pourquoi le résultat est vrai, et la prose écrite par l’IA est jugée difficile à lire.",
-      "Scott Armstrong, de l’université de New York, a utilisé des agents d’IA pour tirer de ce code une version en anglais d’environ 287 pages. Un groupe de lecture étudie la preuve du modèle sigma, ce qui devrait prendre des mois.",
-      "La façon de publier fait aussi débat : des mathématiciens reprochent à OpenAI d’être passé par un comité au lieu de tout rendre public d’emblée. L’entreprise répond qu’elle essaie différentes méthodes."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Champ quantique",
-     "grandeur présente partout dans l’espace, dont les vagues sont les particules."
-    ],
-    [
-     "Écart de masse",
-     "énergie minimale pour créer une particule dans un champ."
-    ],
-    [
-     "Lean",
-     "langage informatique qui sert à vérifier des démonstrations."
-    ]
-   ],
-   "citation": {
-    "fr": "C’est un peu une dérobade.",
-    "vo": "It’s a bit of a cop-out.",
-    "qui": "John Imbrie, mathématicien",
-    "contexte": "À propos de la partie « longues distances » de la preuve d’OpenAI, dans Quanta."
-   },
-   "note": "Conflit d’intérêts : la veille est rédigée par Claude, développé par Anthropic, employeur de Levent Alpöge, et OpenAI est un concurrent. Je m’appuie surtout sur Quanta et n’ai lu aucune des démonstrations. Les images des pixels et des vagues sont des simplifications.",
-   "sources": [
-    {
-     "titre": "Quanta Magazine, Charlie Wood, l’IA et Yang-Mills (en anglais)",
-     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-     "date": "9 déc. 2026"
-    },
-    {
-     "titre": "Wikipédia, l’énoncé du problème (en anglais)",
-     "url": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap",
-     "date": "consulté le 10 déc. 2026"
-    }
-   ],
-   "liens": [
-    {
-     "date": "2026-12-06",
-     "id": "poincare",
-     "titre": "OpenAI dit que son IA a tranché un grand problème de géométrie"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-10-yangmills.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
-    "credit": "Roman Mager (Unsplash), CC0",
-    "genre": "illustration",
-    "legende": "Illustration : des équations à la craie, sans rapport avec la théorie de Yang-Mills.",
-    "alt": "Vieux tableau brun couvert d’équations écrites à la craie"
-   }
-  },
-  {
-   "id": "genes",
-   "categorie": "biologie",
-   "rubrique": "Biologie",
-   "titre": "Avant de s’allumer, des gènes changent de quartier",
-   "une": [
-    "Chez l’embryon de souris, des gènes qui construiront les membres quittent le bord du noyau de la cellule jusqu’à quatre jours avant d’être utilisés. Comme s’ils se mettaient en place à l’avance."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Mêmes gènes, destins différents",
-     "paragraphes": [
-      "Presque toutes les cellules d’un corps portent le même ADN, le texte qui contient les gènes. Un gène est un passage de ce texte qui sert, par exemple, à fabriquer une protéine.",
-      "Une cellule d’os et une cellule de muscle diffèrent parce qu’elles n’utilisent pas les mêmes gènes. Lire un gène pour s’en servir s’appelle la transcription.",
-      "Pendant le développement d’un embryon, des cellules encore indécises doivent allumer les bons gènes au bon moment. Comment elles s’y préparent reste mal compris. Les membres, bras et pattes, offrent un bon terrain pour l’observer."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "La géographie du noyau",
-     "paragraphes": [
-      "L’ADN est rangé dans le noyau de la cellule, et sa position compte. La paroi intérieure du noyau est tapissée d’un réseau de protéines, la lamina.",
-      "Les gènes accrochés à ce bord sont en général tenus au silence. Ceux qui se trouvent vers l’intérieur sont plus faciles à activer.",
-      "L’équipe, menée par le centre Max Delbrück de Berlin et l’institut Hubrecht aux Pays-Bas, voulait savoir quand un gène quitte ce bord : en s’allumant, ou avant ?"
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "Ce qui se passe, dans l’ordre",
-     "etapes": [
-      {
-       "picto": "ferme",
-       "titre": "Au bord",
-       "texte": "Le gène est retenu contre la paroi du noyau, au repos, comme rangé à l’écart."
-      },
-      {
-       "picto": "ouvert",
-       "titre": "Détaché",
-       "texte": "Il gagne l’intérieur, avec la grande région d’ADN qui le contrôle."
-      },
-      {
-       "picto": "cellule",
-       "titre": "Allumé",
-       "texte": "Jusqu’à quatre jours plus tard, un signal du développement le fait lire."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Comment on l’a vu",
-     "paragraphes": [
-      "Les chercheurs ont utilisé des souris génétiquement modifiées et du séquençage cellule par cellule. La méthode permet de suivre, dans des milliers de cellules prises une à une, où se trouvent les gènes, s’ils sont accessibles et s’ils sont actifs.",
-      "Des centaines de gènes et de séquences de régulation liés à la formation des membres se sont éloignés du bord. Ce départ coïncide avec la fixation sur l’ADN de facteurs de transcription, des protéines qui commandent la lecture des gènes. Les séquences de régulation sont les interrupteurs qui disent quand et où un gène s’allume.",
-      "L’étude est parue dans la revue Nature Genetics. Elle suggère de regarder non seulement quels gènes sont allumés, mais aussi lesquels ont été déplacés en prévision."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qu’on ne sait pas",
-     "paragraphes": [
-      "Les auteurs proposent deux temps : déplacer d’abord le gène vers un environnement moins répressif, puis l’allumer quand le signal arrive.",
-      "Le mécanisme du déplacement est inconnu. Celui-ci coïncide avec la fixation des facteurs de transcription sans qu’on sache si l’un cause l’autre ; Michael Robson, qui dirige l’étude, dit que son laboratoire le teste.",
-      "Il s’agit d’embryons de souris. La médecine et le cancer ne sont évoqués que comme des pistes."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Transcription",
-     "copie d’un gène en ARN, première étape pour s’en servir."
-    ],
-    [
-     "Lamina",
-     "réseau de protéines qui tapisse l’intérieur du noyau."
-    ],
-    [
-     "Facteur de transcription",
-     "protéine qui se fixe sur l’ADN pour activer ou freiner des gènes."
-    ],
-    [
-     "Séquençage en cellule unique",
-     "analyse du matériel génétique d’une cellule à la fois."
-    ]
-   ],
-   "note": "Je m’appuie sur le communiqué de l’institut, qui n’est pas un avis indépendant ; l’article de Nature Genetics n’a pas été lu. Une version préliminaire avait été déposée en mai 2025. Les explications de base sur l’ADN sont de moi.",
-   "sources": [
-    {
-     "titre": "Centre Max Delbrück, « How cells unlock genes » (EurekAlert, en anglais)",
-     "url": "https://www.eurekalert.org/news-releases/1154402",
-     "date": "9 déc. 2026"
-    },
-    {
-     "titre": "Version préliminaire de l’étude (dépôt du centre Max Delbrück, en anglais)",
-     "url": "https://www.mdc-berlin.de/node/103807",
-     "date": "7 mai 2025"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-10-genes.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Embryonic_foot_of_mouse.jpg",
-    "credit": "Michal Maňas, CC BY 2.5",
-    "genre": "illustration",
-    "legende": "Illustration : coupe colorée d’une patte d’embryon de souris à 15,5 jours, image de 2005.",
-    "alt": "Coupe au microscope d’une petite patte à cinq doigts, colorée en violet"
-   }
-  },
-  {
-   "id": "ephemere",
+   "id": "projets",
    "categorie": "pratique",
    "rubrique": "À essayer",
-   "titre": "Gemini : le chat temporaire, pour les questions sans lendemain",
+   "titre": "Claude : un projet pour ne plus recharger les mêmes documents",
    "une": [
-    "Une question ponctuelle qui ne doit pas colorer vos réponses futures ? Le chat temporaire de Gemini reste hors de l’historique. Il n’est pas pour autant effacé tout de suite."
+    "Dans l’application Claude, un projet réunit des documents et des consignes que toutes les conversations de ce projet utilisent. Pratique pour un dossier auquel on revient souvent."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "À quoi ça sert",
      "paragraphes": [
-      "Gemini, l’assistant de Google, peut garder vos conversations et s’en servir pour personnaliser ses réponses. Or certaines demandes ne vous ressemblent pas : une idée de cadeau, un sujet que vous explorez une seule fois, un texte écrit pour un proche.",
-      "Sur ordinateur, ouvrez gemini.google.com et cliquez sur « Temporary chat » (chat temporaire), à côté de « New chat ». La conversation n’apparaît ni dans vos discussions récentes ni dans l’activité, et vous ne pouvez plus y revenir après l’avoir quittée : copiez ce que vous voulez garder."
+      "Vous préparez un voyage, un cours ou le suivi d’une copropriété, et à chaque nouvelle conversation vous rejoignez les mêmes fichiers et réexpliquez le contexte.",
+      "Pour un projet classique : allez sur claude.ai/projects, cliquez sur « + New Project », donnez un nom. Ouvrez-le, ajoutez vos fichiers avec le bouton « + », puis cliquez sur « Set project instructions », écrivez vos consignes et enregistrez avec « Save instructions ».",
+      "Le nom et la description ne sont pas lus par Claude : ce qui compte va dans les consignes ou les fichiers."
      ]
     },
     {
      "type": "exemple",
      "titre": "À recopier",
-     "code": "Je cherche un cadeau pour un collègue qui aime le jardinage, avec un budget de 30 euros. Propose cinq idées différentes. Avant de répondre, pose-moi deux questions si une information te manque.",
-     "texte": "À coller dans un chat temporaire. La demande reste isolée : elle n’alimentera pas vos préférences."
+     "code": "Ce projet suit les travaux de notre immeuble.\nPour chaque question, appuie-toi d’abord sur les documents du projet et nomme celui que tu utilises.\nSi l’information n’y est pas, dis-le au lieu de supposer.\nRéponds en français, en phrases simples.",
+     "texte": "À coller dans les consignes du projet, en remplaçant la première phrase par votre sujet."
     },
     {
      "type": "texte",
      "titre": "Limites et accès",
      "paragraphes": [
-      "Temporaire ne veut pas dire invisible. Selon la page de confidentialité de Google mise à jour le 2 décembre, ces chats sont conservés environ deux mois avec votre compte. Ils ne servent pas à entraîner les modèles. N’y mettez donc pas de mot de passe ni de donnée sensible.",
-      "Il faut être connecté avec un compte Google personnel : les comptes professionnels ou scolaires n’y ont pas droit. Les Gems, les applications connectées qui exigent l’historique, la personnalisation et l’envoi d’un avis sur la réponse y sont indisponibles."
+      "Une conversation du projet n’est pas recopiée dans les autres, mais la mémoire du projet, activée par défaut sur les comptes individuels, peut en retenir des éléments. Pour qu’une information serve à coup sûr, ajoutez-la aux documents.",
+      "Les projets sont accessibles même avec un compte gratuit, limité à cinq projets. Les forfaits payants peuvent étendre la place disponible pour les documents.",
+      "Une nouvelle version, en test, arrive progressivement chez les abonnés Pro, Max et Ultra, et chez Team et Enterprise si l’organisation l’active, avec un fonctionnement différent. Pour suivre les étapes ci-dessus, désactivez « Project coordinator » s’il apparaît à la création."
      ]
     }
    ],
    "mots": [
     [
-     "Historique",
-     "liste des conversations conservées et visibles dans votre compte."
+     "Projet",
+     "espace qui regroupe conversations, documents et consignes sur un même sujet."
     ],
     [
-     "Entraînement",
-     "utilisation de textes pour améliorer un modèle d’IA."
-    ],
-    [
-     "Gem",
-     "version de Gemini réglée à l’avance pour une tâche."
+     "Consignes",
+     "instructions que Claude applique à toutes les conversations du projet."
     ]
    ],
-   "note": "Fonction et limites vérifiées le 10 décembre 2026 dans l’aide officielle de Google, en anglais ; les libellés peuvent différer en français, et je n’ai pas testé l’exemple. Un billet de Google d’août 2025 annonçait une conservation de 72 heures : j’ai retenu la page d’aide la plus récente. Gemini est un concurrent de Claude, qui rédige cette veille.",
+   "note": "Cette fiche porte sur un produit d’Anthropic, qui développe Claude, rédacteur de cette veille. Étapes et conditions vérifiées le 11 décembre 2026 dans l’aide officielle ; les libellés en anglais sont ceux de l’aide et peuvent s’afficher autrement.",
    "sources": [
     {
-     "titre": "Aide Gemini, utiliser un chat temporaire (en anglais)",
-     "url": "https://support.google.com/gemini/answer/13275745?hl=en",
-     "date": "consultée le 10 déc. 2026"
+     "titre": "Aide Claude, « What are projects? » (en anglais)",
+     "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+     "date": "consulté le 11 déc. 2026"
     },
     {
-     "titre": "Gemini Apps Privacy Hub, durée de conservation (en anglais)",
-     "url": "https://support.google.com/gemini/answer/13594961?hl=en-CA",
-     "date": "mise à jour le 2 déc. 2026"
+     "titre": "Aide Claude, créer et gérer des projets (en anglais)",
+     "url": "https://support.claude.com/en/articles/9519177",
+     "date": "consulté le 11 déc. 2026"
     }
    ]
   }
