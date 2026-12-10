@@ -1,592 +1,543 @@
 {
- "date": "2026-12-10",
- "titre": "Thursday 10 December",
- "chapo": "ChatGPT will be able to pause an account, Microsoft fixes more than 1,300 flaws, malaria holds on, and two Nobel prizes are awarded: particles tracked in the ice, and interest rates.",
+ "date": "2026-12-09",
+ "titre": "Wednesday 9 December",
+ "chapo": "An AI that sharpens weather to the neighbourhood, a drone guided by moth antennae, satellite engines running on iodine, the Arctic assessment and an almost quantum object.",
  "articles": [
   {
-   "id": "alertes",
+   "id": "vernier",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "ChatGPT will be able to close a conversation and pause an account",
+   "titre": "An AI that draws the weather at neighbourhood scale",
    "une": [
-    "On 9 December, OpenAI announced new reactions from ChatGPT when a person seems fixed on violence: a warning, the end of the conversation, or even a 24-hour pause on the account."
+    "On 7 December the research institute Ai2 released Vernier, an open model that sharpens US weather forecasts from 3 km squares down to 100 m squares. It learns only from weather station measurements."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Beyond a simple refusal",
+     "titre": "An average that hides the essentials",
      "paragraphes": [
-      "ChatGPT is the chat assistant made by the company OpenAI. Like other assistants of this kind, it already refuses some requests, such as help in hurting someone. But a refusal leaves the conversation open: the person can rephrase, insist, start again.",
-      "OpenAI is adding graduated responses, developed with Moonshot, an organisation specialising in online safety and violence prevention. They target a persistent and worrying interest in violence against others, rather than a single sentence. According to the company, talking about violence alone does not trigger these measures: people can still ask about the news or about how to avoid violence."
+      "A weather forecast is computed on a grid of squares. The US model HRRR, from the agency NOAA, gives one value for each square of 3 km on a side, that is 9 km² squeezed into a single number.",
+      "Yet within those 9 km², a valley can stay sheltered from the wind while a ridge takes it head on, and a city centre holds heat that the nearby forest loses. To fight a fire, place wind turbines or protect a crop from frost, that difference matters more than the average.",
+      "Sharpening a forecast is called downscaling. It is often done with new physical simulations, which are slow and expensive."
      ]
     },
     {
-     "type": "etapes",
-     "titre": "Three levels of reaction",
-     "etapes": [
+     "type": "texte",
+     "titre": "What Vernier does",
+     "paragraphes": [
+      "Vernier comes from the Allen Institute for AI (Ai2), with researchers from MIT, UC Berkeley and the Potsdam Institute for Climate Impact Research. It was presented on 7 December.",
+      "It takes the HRRR forecast for the next two days and refines it to 100 m squares, thirty times finer. It handles three quantities: wind at 10 m above ground, temperature at 2 m and the dew point, which measures the humidity of the air. It covers the continental United States and neighbouring parts of Canada and Mexico.",
+      "It also gives several possible scenarios, with margins of uncertainty, rather than a single map."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Learning without simulating",
+     "paragraphes": [
+      "What sets Vernier apart is its training. It uses no simulation: it learns from weather station measurements. According to the researchers’ paper, 59,535 stations were used after quality control, with data from 2017 to 2025. The tests cover January to September 2026, on stations the model has never seen.",
+      "Those stations are sparse: according to Ai2, they cover less than 0.02% of the 100 m grid. To fill the gaps, the model starts from a fast physical first guess, inspired by the US Forest Service tool WindNinja, and learns only the correction to apply. It also uses terrain and yearly descriptions of the land surface called OlmoEarth."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Error reduction compared with HRRR, in %",
+     "barres": [
       {
-       "picto": "loupe",
-       "titre": "Warn",
-       "texte": "An automatic message appears in the conversation, on top of the refusal."
+       "label": "Wind at 10 m",
+       "min": 59,
+       "max": 59,
+       "ici": true
       },
       {
-       "picto": "ferme",
-       "titre": "Close",
-       "texte": "The conversation is ended with an explanation and can no longer be opened. The message suggests contacting a helpline, a professional or someone close."
+       "label": "Dew point",
+       "min": 38,
+       "max": 38
       },
       {
-       "picto": "cle",
-       "titre": "Pause",
-       "texte": "If concerning use continues, the account is paused for 24 hours. The most serious violations can lead to permanent deactivation."
+       "label": "Temperature at 2 m",
+       "min": 26,
+       "max": 26
       }
-     ]
+     ],
+     "legende": "Drop in mean absolute error, average of Vernier’s scenarios, unseen stations, January to September 2026. Authors’ own calculation (Ai2), no independent evaluation."
     },
     {
      "type": "texte",
-     "titre": "Teenagers and police",
+     "titre": "What remains to be proven",
      "paragraphes": [
-      "When a teenager’s account is linked to a parent’s, that parent may receive a notification if a conversation is closed or the account paused over serious concerns about violence. The closing message then advises the young person to talk to a trusted adult.",
-      "These measures come on top of others: training the model to refuse, checks on accounts, and reporting to law enforcement threats judged imminent. In practice, this is a reminder that a conversation with an assistant is not a private notebook: automatic warnings can appear in it, and company experts can review some accounts."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A legal background",
-     "paragraphes": [
-      "In February 2026, a shooting at a school in Tumbler Ridge, Canada, and at the shooter’s home killed eight people, not counting the shooter. According to US public radio NPR, OpenAI had deactivated the shooter’s ChatGPT account in June 2025. According to the lawsuits, it had been flagged for activity and planning related to gun violence. A second account was then opened.",
-      "Families are suing the company. They say an internal team recommended alerting the police and was overruled. OpenAI disputes this account of the decision. Its chief executive, Sam Altman, apologised to the community for not alerting the authorities."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What the figures say",
-     "paragraphes": [
-      "OpenAI gives two results. Looking back, about 60% of the accounts that ended up being reviewed by its experts would already have received a warning, a closed conversation or a pause. And during the rollout, accounts under the new protections sent 43% fewer messages signalling a risk to others than accounts without them.",
-      "The method behind these figures is not detailed. The announcement does not say how many people are interrupted wrongly. OpenAI acknowledges that no technique can predict for certain who will act, and promises a first report on the subject in early 2027."
+      "Ai2 calls it an early research release. Against WeatherNext 3, Google DeepMind’s model, Vernier does better on wind and temperature, but not on dew point (mean error of 1.52 °C against 1.46 °C).",
+      "The authors point out limits: the strongest winds and extreme temperatures are underestimated, precipitation is not handled and the model is restricted to the HRRR area.",
+      "The code, the model weights and the data are published, so other teams can redo the measurements."
      ]
     }
    ],
-   "citation": {
-    "fr": "In violence prevention, reaching people earlier increases the chances of changing their course.",
-    "vo": "In violence prevention, reaching people earlier increases the chances of changing their course.",
-    "qui": "Vidhya Ramalingam, Moonshot",
-    "contexte": "quoted in OpenAI’s announcement"
-   },
    "mots": [
     [
-     "Chat assistant",
-     "an AI program that you talk to through messages."
+     "Downscaling",
+     "going from a coarse-grid forecast to a finer map."
     ],
     [
-     "Rollout",
-     "the gradual release of a new feature to users."
+     "Dew point",
+     "temperature at which air becomes fully saturated with water vapour; the higher it is, the more humid the air."
+    ],
+    [
+     "HRRR",
+     "NOAA’s short-term forecast model, on a 3 km grid."
+    ],
+    [
+     "Ensemble",
+     "a set of slightly different forecasts that shows the uncertainty."
     ]
    ],
-   "note": "The measures and figures come from OpenAI, an interested party that is being sued; there is no independent evaluation. The Tumbler Ridge background comes from NPR (2 Sept. 2026), and as far as I know the plaintiffs’ claims have not been ruled on. The remark about privacy is mine. This digest is written by Claude, developed by Anthropic, a competitor of OpenAI.",
+   "note": "The figures come from Ai2 and from its researchers’ paper, which I read only in part (about the first 100,000 characters) and which shows no publication date; I verified nothing independently and do not know whether the paper was peer reviewed. The link between a finer grid and use cases (fire, frost) is my own explanation. Licence of the published files not checked.",
    "sources": [
     {
-     "titre": "OpenAI, announcement with Moonshot",
-     "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-     "date": "9 Dec. 2026"
+     "titre": "Ai2, Vernier announcement",
+     "url": "https://allenai.org/blog/weather-downscaling",
+     "date": "7 Dec 2026"
     },
     {
-     "titre": "NPR, new lawsuits after the Tumbler Ridge shooting",
-     "url": "https://npr.org/2026/09/02/nx-s1-5953021/openai-tumbler-ridge-mass-shooting",
-     "date": "2 Sept. 2026"
+     "titre": "Shah and colleagues, Vernier paper",
+     "url": "https://arxiv.org/pdf/2611.39922",
+     "date": "2026, day not shown"
     }
    ]
   },
   {
-   "id": "correctifs",
+   "id": "papillon",
    "categorie": "tech",
    "rubrique": "Tech",
-   "titre": "More than 1,300 flaws fixed in one go at Microsoft",
+   "titre": "A drone that follows a smell using moth antennae",
    "une": [
-    "Microsoft’s December update, released on the 8th, closes more than 1,300 security holes. The company credits these unusual volumes to progress in AI, which helps find the defects."
+    "Researchers at the University of Tokyo mounted two sensors made of moth antennae on a drone. The side that detects the smell first shows where it comes from. For now, it is a proof of concept."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "The Tuesday appointment",
+     "titre": "Finding where a smell comes from",
      "paragraphes": [
-      "Software contains mistakes. Some let an attacker get in, read data or take control of a machine: these are security flaws. Each recorded flaw gets a number, called a CVE, so that everyone can talk about the same defect.",
-      "Microsoft releases its fixes once a month, on the second Tuesday, an event nicknamed “Patch Tuesday”. December’s, the last of 2026, contains at least 1,326 of them according to specialist journalist Brian Krebs, including 105 rated critical. It is the second largest in the company’s history. In January there were barely more than 100, according to Computer Weekly."
+      "Locating the source of a smell matters in many cases: a chemical leak, a smouldering fire, a hazardous area better not explored on foot. Artificial chemical sensors exist, but they are often less sensitive than an animal’s nose.",
+      "Male moths follow, from a distance, the chemical trail left by a female. Researchers at the University of Tokyo had an idea: instead of imitating a moth antenna, use a real one as the sensor and mount it on a drone."
      ]
     },
     {
      "type": "texte",
-     "titre": "AI is hunting for defects",
+     "titre": "Listening to an antenna’s neurons",
      "paragraphes": [
-      "Finding a flaw mostly took time from specialists who read and tested code. AI models can now assist them and go through far more code. Microsoft explains the run of large updates in recent months by this progress, and the record was set in October, with about 1,400 flaws.",
-      "One example this month: a serious flaw named NemesIIS, which affects web servers, was found by the company Searchlight Cyber with help from OpenAI models. The same tools can serve attackers, who try to exploit a flaw before the patch is installed."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Three urgent cases for companies",
-     "lignes": [
-      {
-       "nom": "Exchange (email)",
-       "role": "a booby-trapped email opened in the web version can give access to the mailbox",
-       "marque": true,
-       "etat": "under attack, stopgap only"
-      },
-      {
-       "nom": "Azure API Management",
-       "role": "access credentials were stolen",
-       "etat": "fixed, keys to change"
-      },
-      {
-       "nom": "NemesIIS (web servers)",
-       "role": "remote code execution without a password",
-       "etat": "fixed, to install"
-      }
-     ],
-     "legende": "Sources: Krebs on Security, Computer Weekly and SOCRadar, 8 and 9 December 2026."
-    },
-    {
-     "type": "texte",
-     "titre": "The price of speed",
-     "paragraphes": [
-      "Fixing fast has a cost. An update can itself break something, and companies have less time to test it. Microsoft’s chief executive, Satya Nadella, has warned that these more numerous patches create instability.",
-      "The number of flaws does not tell the whole story. An analysis by the site i10X counts 23 flaws already exploited on the day of their fix across all of 2026, against 24 in 2025, while the total has soared. Dustin Childs, of the Zero Day Initiative, a programme that pays for the discovery of flaws, believes the thing to measure now is how fast people are protected rather than how many defects there are."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What about you?",
-     "paragraphes": [
-      "The three urgent cases in the table mainly concern IT departments. The online version of Exchange, run by Microsoft, is not affected by the email flaw. The older 2016 and 2019 versions installed in companies will not get a fix.",
-      "On a personal Windows computer, the useful step remains simple: open Settings, then Windows Update, install the updates and restart. Krebs advises backing up your data first. The same habit applies to your phone and browser, whose makers also release fixes regularly."
-     ]
-    }
-   ],
-   "citation": {
-    "fr": "Raw volume is a vanity metric.",
-    "vo": "Raw volume is a vanity metric.",
-    "qui": "Dustin Childs, Zero Day Initiative",
-    "contexte": "quoted by Computer Weekly"
-   },
-   "mots": [
-    [
-     "Flaw",
-     "a software defect that an attacker can exploit."
-    ],
-    [
-     "CVE",
-     "a public number that identifies a flaw."
-    ],
-    [
-     "Patch",
-     "an update that repairs a defect."
-    ],
-    [
-     "Remote code execution",
-     "running your own program on someone else’s machine, over the network."
-    ]
-   ],
-   "note": "The count varies with what is included: 1,326 to 1,329 this month according to Krebs and SOCRadar, more with third-party components. The sentences on how flaw hunting works, the risk from attackers and the advice on Windows, phones and browsers are my explanations. Nadella’s remarks are reported by GeekWire.",
-   "liens": [
-    {
-     "date": "2026-12-05",
-     "id": "agents",
-     "titre": "When AI agents run cyberattacks"
-    }
-   ],
-   "sources": [
-    {
-     "titre": "Krebs on Security, December update",
-     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-     "date": "8 Dec. 2026"
-    },
-    {
-     "titre": "Computer Weekly, “No holiday cheer for cyber teams”",
-     "url": "https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday",
-     "date": "8 Dec. 2026"
-    },
-    {
-     "titre": "SOCRadar, details of the December flaws",
-     "url": "https://socradar.io/blog/december-2026-patch-tuesday/",
-     "date": "Dec. 2026"
-    },
-    {
-     "titre": "GeekWire, the effects of the flood of flaws",
-     "url": "https://www.geekwire.com/2026/how-the-surge-in-ai-discovered-bugs-is-straining-microsoft-security-and-threatening-tech-stability/",
-     "date": "20 Nov. 2026"
-    },
-    {
-     "titre": "i10X, analysis of the year’s figures",
-     "url": "https://i10x.ai/news/analysis-patch-tuesday-december-2026-ai-cve-flood-zero-days",
-     "date": "Dec. 2026"
-    }
-   ]
-  },
-  {
-   "id": "paludisme",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Malaria: millions of lives saved, but progress is stalling",
-   "une": [
-    "The World Health Organization’s annual report, published on 9 December, estimates that malaria killed 634,000 people in 2025. The targets set for that year were missed."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A very old disease",
-     "paragraphes": [
-      "Malaria is caused by a microscopic parasite, Plasmodium. It passes from one person to another through the bite of certain mosquitoes, the Anopheles. It causes fever and can kill quickly, especially young children. The disease can be prevented and treated: insecticide-treated bed nets, preventive medicines, rapid tests, treatments and, recently, vaccines.",
-      "Each year the World Health Organization (WHO) takes stock. According to it, the effort since 2000 has prevented about 2.5 billion cases and 15 million deaths. The number of countries where the disease circulates has fallen from 108 to 80."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The 2025 toll",
-     "paragraphes": [
-      "WHO estimates there were 287 million cases and 634,000 deaths in 2025. Of those deaths, 464,000 were children under five, nearly three in four.",
-      "In 2016, countries adopted a global strategy with numerical milestones. Those for 2025 have been missed worldwide. There are 64.2 cases per 1,000 people at risk, more than four times the level aimed for.",
-      "There is good news too: 13 countries have eliminated the disease since 2015, and vaccines are now being rolled out in 25 countries."
-     ]
-    },
-    {
-     "type": "barres",
-     "titre": "Countries that reached the 2025 milestone, out of 93",
-     "barres": [
-      {
-       "label": "For fewer cases",
-       "min": 25,
-       "max": 25,
-       "ici": true
-      },
-      {
-       "label": "For fewer deaths",
-       "min": 36,
-       "max": 36
-      }
-     ],
-     "legende": "Number of countries, out of 93. Source: WHO, World malaria report 2026."
-    },
-    {
-     "type": "texte",
-     "titre": "When the tools wear out",
-     "paragraphes": [
-      "The parasite and the mosquito evolve. The main recommended treatment relies on artemisinin, a molecule that comes from a plant. Partial resistance to this molecule is confirmed or suspected in 10 African countries, up from 8 in the previous report.",
-      "On the mosquito side, resistance to insecticides is confirmed in at least one place in 49 countries. Another concern: Anopheles stephensi, a species from elsewhere, has been spotted in nine African countries since 2015. Most malaria mosquitoes in Africa live mainly in the countryside; this one also thrives in cities."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Money is short",
-     "paragraphes": [
-      "In 2025, the fight had 3.55 billion dollars available, only 38% of what WHO considers necessary. Added to this are conflicts, which cut access to care, and extreme weather, which disrupts health systems.",
-      "WHO asks affected countries to take more of a lead in their response, with national funding backed by international solidarity. It also recommends relying on case surveillance to send limited resources where they will help most, and continuing to fund research. The strategy’s next major deadline is 2030."
-     ]
-    }
-   ],
-   "citation": {
-    "fr": "This report shows that progress has slowed and is in some cases reversing.",
-    "vo": "This report shows that progress has slowed and is in some cases reversing.",
-    "qui": "Tedros Adhanom Ghebreyesus, WHO Director-General",
-    "contexte": "reported by UN News, 9 December"
-   },
-   "mots": [
-    [
-     "Anopheles",
-     "the group of mosquitoes that transmits malaria."
-    ],
-    [
-     "Resistance",
-     "the ability of a parasite or insect to survive a product that used to kill it."
-    ],
-    [
-     "Artemisinin",
-     "the molecule at the heart of today’s main treatments."
-    ],
-    [
-     "WHO",
-     "the United Nations agency in charge of health."
-    ]
-   ],
-   "note": "All figures are WHO estimates; I have not read the full 197-page report, only its news release, its presentation page and the UN News summary. The description of the disease is mine.",
-   "sources": [
-    {
-     "titre": "WHO, news release of 9 December",
-     "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
-     "date": "9 Dec. 2026"
-    },
-    {
-     "titre": "WHO, World malaria report 2026, overview",
-     "url": "https://www.who.int/publications/i/item/9789240127111",
-     "date": "9 Dec. 2026"
-    },
-    {
-     "titre": "UN News, the fight since 2000",
-     "url": "https://news.un.org/en/story/2026/12/1168965",
-     "date": "9 Dec. 2026"
-    }
-   ]
-  },
-  {
-   "id": "neutrinos",
-   "categorie": "autre",
-   "rubrique": "Physics",
-   "titre": "Physics Nobel: a cubic kilometre of ice to look at the sky",
-   "une": [
-    "Francis Halzen receives the 2026 Nobel Prize in Physics in Stockholm this 10 December for IceCube, a detector buried under the South Pole that catches almost elusive particles from very far away."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Ghost particles",
-     "paragraphes": [
-      "A neutrino is a particle with no electric charge and almost no mass. It passes through matter almost without ever touching it. According to the Nobel committee, about 65 billion neutrinos from the Sun pass through the nail of your little finger every second.",
-      "This discretion has an advantage. Light can be stopped by cosmic dust, and charged particles are deflected by magnetic fields. Neutrinos travel almost in a straight line: the direction they arrive from can show where they come from, and therefore which violent objects in the Universe accelerate particles."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The idea: use the ice",
-     "paragraphes": [
-      "Catching such a rare particle takes a gigantic detector. When a neutrino does at last hit an atomic nucleus, it produces a charged particle that gives off a faint blue glow in a transparent medium.",
-      "Other projects aimed at using sea water. Francis Halzen, a physicist born in Belgium in 1944 and a professor at the University of Wisconsin, proposed Antarctic ice in the 1980s. Deep down it is very dark and very clear: light travels about 300 metres in it before being absorbed. The South Pole also offered a research station already in place."
+      "A moth’s antenna carries neurons that react to odour molecules. When one touches them, they fire small electrical impulses. A sensor called an electroantennogram, or EAG, picks up those signals.",
+      "An earlier study had used the antennae of male silk moths in a sensor sensitive to bombykol, the female’s sex pheromone. A pheromone is a molecule an animal releases to communicate with others of its species."
      ]
     },
     {
      "type": "etapes",
-     "titre": "How IceCube sees",
+     "titre": "How the drone finds its way",
      "etapes": [
       {
-       "picto": "goutte",
-       "titre": "Drill",
-       "texte": "86 cables go down into the ice, only during the austral summer."
-      },
-      {
        "picto": "puce",
-       "titre": "Capture",
-       "texte": "5,160 light sensors are placed between 1,450 and 2,450 metres deep."
+       "titre": "Two sensors",
+       "texte": "One EAG sensor is mounted on each side of the drone."
       },
       {
        "picto": "loupe",
-       "titre": "Sort",
-       "texte": "The glow draws a track. The rare distant neutrinos must be picked out from more than a hundred million particles of atmospheric origin per day."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What has been found",
-     "paragraphes": [
-      "The first sensors were lowered in the early 1990s, with a smaller detector called AMANDA. IceCube reached its full size, one cubic kilometre, in 2011.",
-      "In 2013, the team announced the first evidence of high-energy neutrinos from deep space, confirmed a few years later. Since then, IceCube has detected some coming from our own galaxy, the Milky Way. Dozens also seem to come from an active galaxy called NGC 1068, with a very energetic core, but the committee considers the evidence still too weak to say so for certain."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A prize for a gamble",
-     "paragraphes": [
-      "Halzen is the only physics laureate this year, a first since 1992 according to the magazine Physics Today. Yet IceCube is a collective work: more than 400 scientists collaborate on it, and the laureate paid tribute to those who joined at the start, with no guarantee of success.",
-      "The planned next step is called IceCube-Gen2. This detector would cover about eight cubic kilometres of ice, to collect more neutrinos and trace them back to their sources more precisely. It is still only a project. What is at stake is another way of observing the Universe, alongside light."
-     ]
-    }
-   ],
-   "citation": {
-    "fr": "This was kind of an adventure where success was not guaranteed",
-    "vo": "This was kind of an adventure where success was not guaranteed",
-    "qui": "Francis Halzen",
-    "contexte": "quoted by Physics Today"
-   },
-   "mots": [
-    [
-     "Neutrino",
-     "a neutral, very light particle that barely interacts with matter."
-    ],
-    [
-     "Cosmic rays",
-     "high-energy particles coming from space."
-    ],
-    [
-     "Austral summer",
-     "summer in the southern hemisphere, roughly November to February in Antarctica."
-    ]
-   ],
-   "note": "The scientific facts come mainly from the Nobel committee’s popular text and from Physics Today. The sentence about the value of a different way of observing is my summary. I have not read IceCube’s publications.",
-   "sources": [
-    {
-     "titre": "Nobel committee, popular explanation (PDF)",
-     "url": "https://www.nobelprize.org/uploads/2026/10/popular-physicsprize2026-1.pdf",
-     "date": "Oct. 2026"
-    },
-    {
-     "titre": "Physics Today, profile of the laureate",
-     "url": "https://physicstoday.aip.org/news/francis-halzen-to-receive-2026-nobel-prize-in-physics-for-cosmic-neutrino-detection",
-     "date": "Oct. 2026"
-    }
-   ]
-  },
-  {
-   "id": "stabilisation",
-   "categorie": "economie",
-   "rubrique": "Economy",
-   "titre": "Economics Nobel: why central banks move their rates",
-   "une": [
-    "Robert Hall and Michael Woodford receive the 2026 economics prize for rebuilding, from the decisions of households and firms, the models that guide the fight against inflation and crises."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Smoothing the ups and downs",
-     "paragraphes": [
-      "An economy goes through jolts. In a recession, unemployment rises. When it overheats, prices surge: that is inflation. Stabilisation policy tries to cushion these swings, notably through the central bank. The bank sets an interest rate that influences the cost of credit: raising it slows spending, lowering it encourages it.",
-      "Until the 1970s, governments relied on relationships thought to be stable, for instance between inflation and unemployment. With the oil shocks, both rose together. The old landmarks were no longer enough, and it became necessary to understand how people react to policies."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Hall: we spend according to the future",
-     "paragraphes": [
-      "Robert Hall, of Stanford University, started from an idea: a household sets its spending by what it expects to earn in the future, not only by this month’s pay. Its consumption therefore already reflects what it expects. It should change only when unexpected news arrives.",
-      "In 1978, Hall tested this prediction: can changes in consumption be guessed in advance? The data largely confirmed that they cannot. Economists now had a way to build anticipation, meaning what people foresee, into their models."
-     ]
-    },
-    {
-     "type": "barres",
-     "titre": "Households as seen by Hall and Mishkin, %",
-     "barres": [
-      {
-       "label": "Behave as the theory predicts",
-       "min": 80,
-       "max": 80,
-       "ici": true
+       "titre": "Compare",
+       "texte": "If the right one detects the smell before the left one, the source is assumed to be on the right, and the other way round."
       },
       {
-       "label": "Live hand to mouth",
-       "min": 20,
-       "max": 20
+       "picto": "pile",
+       "titre": "Decide on board",
+       "texte": "Compact circuits amplify and measure the signals, then a microcontroller processes them in real time, with no outside computer."
       }
-     ],
-     "legende": "Rough orders of magnitude, 1982 study of American families followed from 1969 to 1975, reported by the Nobel committee. Shares vary across countries and periods."
-    },
-    {
-     "type": "texte",
-     "titre": "Woodford: the banks’ method",
-     "paragraphes": [
-      "Michael Woodford, of Columbia University, brought these ideas together in a model, detailed in a 2003 book. Households look ahead, and firms do not change their prices every day, because it is costly. The model then shows how a decision on rates is passed on to activity and inflation.",
-      "It yields advice: when inflation rises, raise the rate by more than inflation has risen; and explain your intentions clearly. Announcing the future path of rates already acts today, if people believe it. This practice, called forward guidance, mattered after the 2008 crisis, when rates were close to zero."
      ]
     },
     {
      "type": "texte",
-     "titre": "Useful, with limits",
+     "titre": "Why a delay is enough",
      "paragraphes": [
-      "Central banks and finance ministries around the world use models of this family. According to the Nobel committee, recessions and bouts of inflation have not disappeared, but they tend to last less long than before.",
-      "There are criticisms. The basic model largely leaves out commercial banks and the risk of their failure, which was at the heart of the 2008 crisis. Distant announcements by central banks also have effects in it that are too strong to be believable, a problem still under discussion. The prize, created by Sweden’s central bank, comes with 12 million Swedish kronor."
+      "The principle resembles that of our two ears: a sound coming from the right reaches the right ear slightly before the left, and the brain infers the direction. Here it is not a sound but a smell carried by the air, and the difference is measured between two antennae.",
+      "This comparison avoids having to measure the concentration of the molecule precisely. It is enough to know which side reacts first."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What was tested",
+     "paragraphes": [
+      "Two tests are described. First, the drone hovers while bombykol is applied at short range, on its left or right. The system identified the right direction.",
+      "Then fans create an airflow and the pheromone is released at regular intervals upwind, with the drone about 1 m from the source. The nearest sensor detects the smell first, and that delay steers the drone.",
+      "The researchers worried that propeller airflow, vibration and electrical noise would drown these very weak signals. The responses to the smell remained measurable while hovering."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A proof of concept",
+     "paragraphes": [
+      "Yuji Sukekawa, of the University of Tokyo, calls it a proof of concept: the tests took place indoors, with a fairly strong smell. Sensitivity, stability, reproducibility and sensor lifetime still need to improve, since the sensors rely on insect antennae.",
+      "In the longer term, the team imagines locating odour sources in dangerous places, for example to monitor the air around industrial sites.",
+      "The report gives neither the number of trials nor a success rate."
      ]
     }
    ],
-   "citation": {
-    "fr": "better equipped to deal with shocks in the economy",
-    "vo": "better equipped to deal with shocks in the economy",
-    "qui": "John Hassler, chair of the prize committee",
-    "contexte": "about the laureates’ contribution, reported by Reuters in October"
-   },
    "mots": [
     [
-     "Central bank",
-     "a public institution that manages the currency and sets the main interest rates."
+     "Electroantennogram (EAG)",
+     "measurement of the electrical signals an insect antenna produces when it smells something."
     ],
     [
-     "Inflation",
-     "a general and lasting rise in prices."
+     "Pheromone",
+     "molecule an animal releases to communicate with its own kind."
     ],
     [
-     "Recession",
-     "a decline in economic activity."
+     "Bombykol",
+     "sex pheromone of the female silk moth."
     ],
     [
-     "Forward guidance",
-     "a central bank’s announcement of what it intends to do with its rates."
+     "Proof of concept",
+     "first trial showing an idea can work, without being ready."
     ]
    ],
-   "note": "This economics prize, created in memory of Alfred Nobel, is not one of the five original prizes. Sources: the committee’s popular text and scientific background (the latter read in part), and a Reuters report carried by The Star. The criticism about commercial banks comes from a summary on the site The Daily Brief.",
+   "note": "I rely on IEEE Spectrum’s report (Journal Watch column); I could not open the IEEE Sensors Letters paper, whose link Spectrum provides. The general explanations (moths, the comparison with the ear, the benefit of the method) are mine.",
    "sources": [
     {
-     "titre": "Prize committee, popular explanation (PDF)",
-     "url": "https://www.nobelprize.org/uploads/2026/10/popular-economicsciencesprize2026.pdf",
-     "date": "12 Oct. 2026"
+     "titre": "IEEE Spectrum, “Drone Uses Moth Antennae to Follow Scents”",
+     "url": "https://spectrum.ieee.org/moth-antenna-detector-drone",
+     "date": "6 Dec 2026"
     },
     {
-     "titre": "Prize committee, scientific background (PDF)",
-     "url": "https://www.nobelprize.org/uploads/2026/10/advanced-economicsciencesprize2026.pdf",
-     "date": "12 Oct. 2026"
-    },
-    {
-     "titre": "The Star (Reuters), announcement of the laureates",
-     "url": "https://www.thestar.com.my/news/world/2026/10/12/americans-hall-and-woodford-win-2026-nobel-economics-prize",
-     "date": "12 Oct. 2026"
-    },
-    {
-     "titre": "The Daily Brief, contributions and criticisms",
-     "url": "https://thedailybrief.zerodha.com/p/breaking-down-the-nobel-prize-for",
+     "titre": "IEEE Sensors Letters, original paper (link given by Spectrum, not opened)",
+     "url": "https://ieeexplore.ieee.org/document/11689872",
      "date": "2026"
     }
    ]
   },
   {
-   "id": "synthid",
+   "id": "iode",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Xenon is getting scarce: satellite engines are switching to iodine",
+   "une": [
+    "The small electric engines of satellites burn xenon, an expensive and scarce gas. Several teams are testing solid iodine. A first commercial iodine engine is announced for a launch in February."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "An engine that pushes little but for long",
+     "paragraphes": [
+      "A satellite needs to correct its orbit, dodge debris or change position. Many use Hall-effect thrusters for this, electric engines: they strip electrons from the atoms of a gas, then accelerate those particles with an electric field.",
+      "The thrust is weak, but the gas is used sparingly. These engines flew on Soviet and then Russian satellites from the 1970s, and on ESA’s since 2003, IEEE Spectrum recalls."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The xenon bottleneck",
+     "paragraphes": [
+      "The usual gas is xenon. It is expensive and scarce. According to the article’s estimate, a constellation of 2,000 satellites would need about 100 tonnes a year, while world production is about 60 tonnes.",
+      "Ukraine was a major supplier, and the Russian invasion pushed prices up. Starlink has used argon instead of xenon, but that gas has its own limits in performance and storage."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Xenon: need and production, in tonnes per year",
+     "barres": [
+      {
+       "label": "Need of a 2,000-satellite constellation",
+       "min": 100,
+       "max": 100,
+       "ici": true
+      },
+      {
+       "label": "World production",
+       "min": 60,
+       "max": 60
+      }
+     ],
+     "legende": "Estimates reported by IEEE Spectrum, 7 December 2026. Orders of magnitude, not measurements."
+    },
+    {
+     "type": "texte",
+     "titre": "Iodine, its strengths and its trap",
+     "paragraphes": [
+      "Solid iodine can be stored unpressurised, at about three times the density of xenon, and it is cheaper and more abundant. But once vaporised, it is corrosive.",
+      "The hard part is the hollow cathode, the component that supplies electrons: according to Trevor Lafleur of the University of New South Wales, no long-term stable iodine-compatible cathode exists yet.",
+      "Iodine engines already exist, but they are gridded ion thrusters, not Hall-effect engines. Those from Busek and ThrustMe give about 1 mN with under 100 W, for satellites under 100 kg."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Three iodine Hall-thruster programmes",
+     "lignes": [
+      {
+       "nom": "ThrustMe JPT150",
+       "role": "200 to 330 W, 7 to 12 mN, ground test in 2025",
+       "marque": true,
+       "etat": "launch planned for February"
+      },
+      {
+       "nom": "Busek",
+       "role": "600 W tested on xenon, 1,100 h at NASA Glenn in 2018",
+       "etat": "all-iodine demo in preparation"
+      },
+      {
+       "nom": "Safran PPS X00",
+       "role": "500 to 1,200 W, 15 cumulative hours in November",
+       "etat": "ground test"
+      }
+     ],
+     "legende": "Source: IEEE Spectrum, 7 Dec 2026, from the teams quoted. Different tests, figures not comparable."
+    },
+    {
+     "type": "texte",
+     "titre": "What remains to be proven",
+     "paragraphes": [
+      "ThrustMe’s JPT150 reached 85 to 90% of the efficiency of an equivalent xenon system in a 2025 ground test. It is to fly on MarbleSat-1, an Earth-imaging satellite. At Safran, Benjamin Esteves says feeding enough iodine is hard and that Europe lacks suitable test facilities.",
+      "James Szabo of Busek says space qualification can take up to two years. Another route is zinc, favoured by Todd Bailey (Muon Space): cheaper, compatible with current cathodes, but conductive."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Hall-effect thruster",
+     "electric engine that ionises a gas and accelerates it with an electric field."
+    ],
+    [
+     "Xenon",
+     "an expensive noble gas used as fuel for these engines."
+    ],
+    [
+     "Hollow cathode",
+     "component that supplies the electrons needed for the engine to work."
+    ],
+    [
+     "mN",
+     "millinewton, a thousandth of a newton: a very small thrust."
+    ]
+   ],
+   "note": "Almost everything comes from a single article, IEEE Spectrum’s (Rachel Berkowitz, 7 Dec 2026); I did not consult the companies’ own releases. The figures are those of the teams quoted and the source does not give the year of the February launch. The definitions are mine.",
+   "sources": [
+    {
+     "titre": "IEEE Spectrum, “An Iodine-Powered Hall-Effect Thruster Prepares to Go to Space”",
+     "url": "https://spectrum.ieee.org/iodine-hall-effect-thruster",
+     "date": "7 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "arctique",
+   "categorie": "climat",
+   "rubrique": "Climate",
+   "titre": "Arctic: record-green tundra, a sea turned corrosive",
+   "une": [
+    "The yearly Arctic assessment, released on 8 December, reports record greenness of the tundra and a first: a major ocean basin with corrosive conditions. It appears without NOAA’s support."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "An assessment that changes hands",
+     "paragraphes": [
+      "The Arctic Report Card takes stock of the region each year. The 21st edition was presented on 8 December at the meeting of the American Geophysical Union (AGU), in San Francisco.",
+      "The report used to be produced with NOAA, the US climate and ocean agency. It withdrew its production support, and the AGU took on publication. According to editor Twila Moon, quoted by the AGU’s magazine Eos, most authors carried on, with the same peer review as in previous years."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Warm, but highly contrasted",
+     "paragraphes": [
+      "2026 is the sixth-warmest year on record in the Arctic, and the last ten years are the ten warmest. The region is warming up to four times faster than the global average.",
+      "The year was nevertheless contrasted. Part of the North American Arctic had its coldest conditions in more than 50 years, including a Yukon winter at that level, while the Eurasian Arctic was very warm. Scandinavia had its shortest snow season on record, northern Russia its longest."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The tundra is greening",
+     "paragraphes": [
+      "The tundra is the low, treeless vegetation of high latitudes. Satellites track its “greening” through the light it reflects: the greener and denser it is, the higher the index.",
+      "In 2026, tundra greenness reached its highest level on record, according to Eos’s summary. The report sees it as a sign of more productive vegetation. Nature, for its part, headlines a record Arctic greenness in 2026."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Less ice, more acidic water",
+     "paragraphes": [
+      "The March sea-ice maximum is the lowest of the 48 years of satellite records, about 21,000 km² below the previous record set in 2025. The September minimum ranks tied for 10th lowest. According to Walter Meier of the NSIDC, the Arctic has lost about 97% of its ice older than four years.",
+      "The Pacific Arctic has become the first major ocean basin with extensive corrosive conditions. Arctic waters are acidifying up to four times faster than the global ocean. The decline of snow crab and red king crab may be linked, through changes in the food web."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Land, ice sheets, animals",
+     "paragraphes": [
+      "Greenland lost mass for the 30th year in a row. In the Canadian Arctic, fire activity is high for the fourth year running, while Alaska burned its smallest area since 1995. Fires help turn the region into a source of CO₂ rather than a sink, a conclusion already drawn by the 2024 edition.",
+      "For polar bears, nine of the 20 subpopulations lack data. Kristin Laidre of the University of Washington judges sea-ice loss to be the main long-term threat."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Tundra",
+     "cold plain with low, treeless vegetation."
+    ],
+    [
+     "Corrosive water",
+     "water acidic enough to attack calcium-based shells and skeletons."
+    ],
+    [
+     "NSIDC",
+     "the US National Snow and Ice Data Center."
+    ],
+    [
+     "Carbon sink",
+     "an environment that absorbs more CO₂ than it releases."
+    ]
+   ],
+   "note": "I could not open the report itself (arcticreportcard.org): the figures come from the summary in Eos, the magazine of the AGU, which handles the publication. From Nature I could read only the headline. The greenness index and its comparison with past years are not given by these sources. The definitions are mine.",
+   "sources": [
+    {
+     "titre": "Eos, “The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones”",
+     "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "Nature, “Fast-warming Arctic sets record for greenness in 2026” (headline only)",
+     "url": "https://www.nature.com/articles/d41586-026-04018-7",
+     "date": "8 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "levier",
+   "categorie": "autre",
+   "rubrique": "Physics",
+   "titre": "A 70-micrometre lever brought almost to a quantum state",
+   "une": [
+    "MIT physicists have “squeezed” the motion of a tiny lever almost down to its calmest quantum state. It is the largest object obtained this way, according to the team, which publishes in Nature Physics."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Quantum, at the scale of objects",
+     "paragraphes": [
+      "Atoms obey quantum physics: their position and speed cannot be known with infinite precision. For an everyday object, that limit goes unnoticed.",
+      "Physicists nevertheless want to know how far a visible object can be brought to behave in a quantum way, notably to learn whether gravity acts on it as it does on an atom. Every object has a lowest-energy state, called the ground state, where it keeps just one quantum of energy, the smallest possible amount."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Squeezing a motion",
+     "paragraphes": [
+      "“Squeezing” means reducing the uncertainty on one quantity, for example position, at the price of a larger uncertainty on the other, speed.",
+      "The team uses conditional squeezing. The object’s motion is measured continuously with light, then that measurement is processed with a mathematical filter (a Wiener filter) to know where the object is at each instant. The measurement itself disturbs the object, and the method takes advantage of that back-action. The lever starts with thousands of quanta of energy, and the goal is to remove almost all of them to approach the ground state."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The experiment",
+     "paragraphes": [
+      "The object is a lever about 70 micrometres long, shaped like a lollipop, made of highly reflective layers. It is about 1,000 times larger than the nanoscale beads of earlier conditional-squeezing experiments.",
+      "It sits in an optical cavity, a space between mirrors where light bounces: each photon interacts with the lever about 1,000 times before leaving. The setup is cooled to about 50 kelvins, around -223 °C, in a refrigerator at Louisiana State University."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "A change of scale",
+     "symbole": "× 1 000",
+     "texte": "The lever is about 1,000 times larger than the beads previously used with this method, according to MIT. It is the largest object brought this close to a quantum state this way, according to the team."
+    },
+    {
+     "type": "texte",
+     "titre": "Nearly, but not quite",
+     "paragraphes": [
+      "At the start, the lever holds thousands of quanta of energy. The measurements brought it down to the last few quanta above the ground state. The state is therefore “nearly quantum”, not exactly the ground state: Vivishek Sudhir of MIT compares the gap to a walk to Madison Square Garden where you end up about two blocks off.",
+      "The team sees this as a step toward tests of how gravity acts on quantum objects, which it plans to attempt with larger objects; no gravity test is reported."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Quantum",
+     "the smallest amount of energy a system can exchange."
+    ],
+    [
+     "Ground state",
+     "the lowest-energy state of a system."
+    ],
+    [
+     "Optical cavity",
+     "a space between two mirrors where light bounces."
+    ],
+    [
+     "Kelvin",
+     "unit of temperature; 0 K is absolute zero, about -273 °C."
+    ]
+   ],
+   "note": "I rely on MIT’s press release (Jennifer Chu, 7 Dec) and a ScienceDaily repost; I did not read the Nature Physics paper. The explanations of uncertainty and squeezing are mine, simplified. The link with gravity is a goal of the team, not a result.",
+   "sources": [
+    {
+     "titre": "MIT News, “Physicists ‘squeeze’ the largest object yet, approaching a quantum state”",
+     "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+     "date": "7 Dec 2026"
+    },
+    {
+     "titre": "Nature Physics, original paper (link given by MIT, not opened)",
+     "url": "https://www.nature.com/articles/s41567-026-03537-4",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "claudemd",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Check whether an image comes from Google’s AI",
+   "titre": "Claude Code: a CLAUDE.md file so you stop repeating yourself",
    "une": [
-    "A doubtful image is going around? The Gemini app can look in it for the invisible mark Google places in content created with its AI tools."
+    "In Claude Code, each session starts with a blank context. A CLAUDE.md file at the project root holds your instructions, read at the start of every session."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "Someone sends you a spectacular photo and you hesitate to forward it. Google writes an invisible watermark, SynthID, into the images, videos and sounds produced by its AI tools. Gemini, its assistant, knows how to look for it.",
-      "On gemini.google.com, signed in to your account, click “Add files”, upload a single file, then ask your question. For a screenshot, crop tightly around the image and avoid collages of several thumbnails."
+      "You ask Claude Code to change a project and repeat the same instructions every session: how to run the tests, which indentation, where to put files. Claude Code is Anthropic’s tool that reads your code, edits files and runs commands.",
+      "According to its documentation, each session starts with a blank context window, and CLAUDE.md files carry your instructions from one session to the next. To create one, type /init in a session: Claude analyses the project and proposes a file with the test commands and conventions it finds. If a file already exists, /init suggests improvements instead of overwriting it."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "Was this image created or edited by an AI? Tell me what the SynthID watermark and the Content Credentials indicate, and state what you cannot verify.",
-     "texte": "Send it with the image. Content Credentials are a record of origin, attached to some files, that traces how they were created and edited."
+     "code": "# Mon projet\n- Lance `npm test` avant chaque commit.\n- Indentation : 2 espaces.\n- Les gestionnaires d’API sont dans `src/api/handlers/`.\n- Réponds en français.",
+     "texte": "Save it as CLAUDE.md at the project root, then adapt it. Each line is concrete enough to be checked, as the documentation recommends."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "A detected watermark points to content created or edited, wholly or partly, by Google’s AI. No watermark proves nothing: the image may come from another tool. Google’s help states that, for SynthID, Gemini can currently only recognise content from Google. A small edit or a very simple image can also give an uncertain result.",
-      "You need a personal account or an eligible Workspace account. Files are limited to 100 MB, and the quota is about 10 image checks per 24 hours. If in doubt, also look for the original source."
+      "Claude reads this file as context, not as an enforced rule. To block an action whatever it decides, the documentation recommends a PreToolUse hook. Aim for under 200 lines per file: beyond that, adherence drops, and two contradictory instructions may be settled arbitrarily.",
+      "The /doctor prompt-audit command flags outdated or contradictory instructions (version 2.1.283 or later). Access: most interfaces require a Claude subscription or an Anthropic Console account."
      ]
     }
    ],
    "mots": [
     [
-     "Invisible watermark",
-     "a signal hidden in a file, undetectable to the eye, that software can read."
+     "CLAUDE.md",
+     "an instructions file Claude Code reads at the start of every session."
     ],
     [
-     "SynthID",
-     "Google’s watermarking technique."
+     "Context",
+     "the text the model has in front of it during a session."
     ],
     [
-     "Content Credentials",
-     "a standard that attaches information about its origin to a file."
+     "Hook",
+     "a command that runs automatically before or after a Claude Code action."
     ]
    ],
-   "note": "Features and limits read on 10 December 2026 in the official Gemini help; the copy of the page consulted dated from mid-November, and quotas may have changed. Google announced in May that OpenAI and others were adopting SynthID, so the limit to Google content stated in the help may have changed. The independent review could not open that help page. I have not tested the procedure. This digest is written by Claude, by Anthropic, a competitor of Google.",
+   "note": "This sheet is about a product from Anthropic, which develops Claude, the writer of this digest. Features and commands checked on 9 December 2026 in the official Claude Code documentation; the example is mine and I have not tested it.",
    "sources": [
     {
-     "titre": "Gemini Help, verifying AI-generated content",
-     "url": "https://support.google.com/gemini/answer/16722517?hl=en",
-     "date": "consulted 10 Dec. 2026"
+     "titre": "Claude Code, “How Claude remembers your project”",
+     "url": "https://code.claude.com/docs/en/memory",
+     "date": "accessed 9 Dec 2026"
     },
     {
-     "titre": "Google, understanding where content comes from",
-     "url": "https://blog.google/innovation-and-ai/products/identifying-ai-generated-media-online/",
-     "date": "19 May 2026"
+     "titre": "Claude Code, overview and access",
+     "url": "https://code.claude.com/docs/en/overview",
+     "date": "accessed 9 Dec 2026"
     }
    ]
   }
