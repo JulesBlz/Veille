@@ -640,9 +640,9 @@
      "type": "texte",
      "titre": "Limites et accès",
      "paragraphes": [
-      "Une conversation du projet n’est pas recopiée dans les autres, mais la mémoire du projet, activée par défaut sur les comptes individuels, peut en retenir des éléments. Pour qu’une information serve à coup sûr, ajoutez-la aux documents.",
-      "Les projets sont accessibles même avec un compte gratuit, limité à cinq projets. Les forfaits payants peuvent étendre la place disponible pour les documents.",
-      "Une nouvelle version, en test, arrive progressivement chez les abonnés Pro, Max et Ultra, et chez Team et Enterprise si l’organisation l’active, avec un fonctionnement différent. Pour suivre les étapes ci-dessus, désactivez « Project coordinator » s’il apparaît à la création."
+      "Une conversation n’est pas recopiée dans les autres, mais la mémoire du projet, active par défaut sur les comptes individuels, peut en retenir des éléments. Pour être sûr, ajoutez l’information aux documents.",
+      "Les projets existent aussi en gratuit, cinq au maximum.",
+      "Une nouvelle version en test, différente, se déploie sur les offres payantes (sur activation pour Team et Enterprise). Pour les étapes ci-dessus, désactivez « Project coordinator » s’il apparaît."
      ]
     }
    ],

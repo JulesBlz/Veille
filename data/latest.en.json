@@ -640,9 +640,9 @@
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "One conversation in a project is not copied into the others, but the project’s memory, on by default for individual accounts, can retain parts of it. For information to be used for sure, add it to the documents.",
-      "Projects are available even with a free account, limited to five projects. Paid plans can expand the room for documents.",
-      "A new version, in beta, is rolling out to Pro, Max and Ultra subscribers, and to Team and Enterprise where the organisation turns it on, and works differently. To follow the steps above, switch off “Project coordinator” if it appears when you create one."
+      "One conversation is not copied into the others, but the project’s memory, on by default for individual accounts, can retain parts of it. To be sure, add the information to the documents.",
+      "Projects also exist on the free plan, five at most.",
+      "A different version, in beta, is rolling out to paid plans (Team and Enterprise must turn it on). For the steps above, switch off “Project coordinator” if it appears."
      ]
     }
    ],
