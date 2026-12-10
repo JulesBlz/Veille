@@ -1,0 +1,632 @@
+{
+ "date": "2026-12-10",
+ "titre": "Thursday 10 December",
+ "chapo": "A logbook for medical AI, batteries watched up close, two probes around Mercury, maths written by AIs and genes that get ready ahead of time.",
+ "articles": [
+  {
+   "id": "medlog",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "A logbook to keep watch over hospital AI",
+   "une": [
+    "A Harvard-led team proposes MedLog, an open format that records every use of a medical AI. Tested in four hospitals, it exposed flaws the developers did not know about."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "After switch-on",
+     "paragraphes": [
+      "An AI model is a program that has learned from examples. In a hospital it can flag a patient who is getting worse or predict a missed appointment. According to Harvard’s press release, about 75% of US health systems say they use AI in some form.",
+      "A model is evaluated before it is deployed. But on a real ward, patients, habits and circumstances change. To know how it behaves then, you need a record of what it received, what it answered and what happened next."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What MedLog is",
+     "paragraphes": [
+      "MedLog is a protocol, meaning an agreed way of writing things down, the same everywhere. It was published on 8 December in the journal Nature by a team spanning 54 institutions in 11 countries, led by Marinka Zitnik and Isaac Kohane of Harvard Medical School.",
+      "It can be added to any medical AI, from a small alert model to an agent, a program that chains actions together. Every interaction with a clinician, patient, administrator or other model is recorded. The result is thousands or even millions of entries to analyse."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What gets written down each time",
+     "paragraphes": [
+      "The preliminary version of the paper sets out nine fields for each use. They include the date and technical context, the exact model version, who called on it and for which patient.",
+      "Then come the data supplied, the internal traces of the computation when they exist, the answer shown, what later happened to the patient when this can be known, and finally user feedback.",
+      "The outcome field is valuable: it lets you compare what the AI announced with what actually happened. It is also the hardest to fill in, because the link can be indirect or delayed."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Four trials, four places",
+     "lignes": [
+      {
+       "nom": "Bern, Switzerland",
+       "role": "intensive care: warning of heart or breathing failure",
+       "etat": "fewer warnings when the last blood test is old",
+       "marque": true
+      },
+      {
+       "nom": "Ho Chi Minh City",
+       "role": "tetanus: monitoring with wearable sensors",
+       "etat": "too many alerts for severe cases, staff overwhelmed"
+      },
+      {
+       "nom": "New York, Mount Sinai",
+       "role": "predicting missed appointments",
+       "etat": "less accurate in heatwaves or snowstorms"
+      },
+      {
+       "nom": "San Diego, UC",
+       "role": "quality reports on sepsis",
+       "etat": "finding not detailed in the press release"
+      }
+     ],
+     "legende": "Findings reported by the MedLog team (Harvard press release, 8 December 2026). Sepsis is a severe reaction of the body to an infection."
+    },
+    {
+     "type": "texte",
+     "titre": "Why it helps",
+     "paragraphes": [
+      "In Bern, warnings became rarer as time passed since the last blood test, even as the patient was heading towards failure. The team considers this behaviour potentially dangerous.",
+      "Elsewhere, it suggests a way to mute alerts in Ho Chi Minh City, and adding extreme weather episodes to the training data in New York.",
+      "MedLog fixes nothing: it makes problems visible. The team wants to try it on AI that supports diagnosis and treatment."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Protocol",
+     "a set of shared rules for recording or exchanging information."
+    ],
+    [
+     "Log",
+     "a time-stamped list of what a system has done."
+    ],
+    [
+     "Deployment",
+     "putting a model into service with real users."
+    ],
+    [
+     "Alert fatigue",
+     "when too many signals lead people to stop paying attention."
+    ]
+   ],
+   "note": "I rely on Harvard’s press release and, for the nine fields, on the preliminary version (arXiv); the Nature article could not be opened, so the published version may differ. The findings of the four trials come from the team proposing MedLog. Some authors work for Google DeepMind, Microsoft Research or, at the time of writing, Epic, and funding includes companies such as Google, Amazon, Pfizer and AstraZeneca.",
+   "sources": [
+    {
+     "titre": "Harvard Medical School, press release on MedLog (EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1155100",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "Noori and colleagues, preliminary version of the paper (arXiv)",
+     "url": "https://arxiv.org/abs/2510.04033",
+     "date": "June 2026 (v2)"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-medlog.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:ICU_Monitor_(front).jpg",
+    "credit": "Quinn Dombrowski, CC BY-SA 2.0",
+    "genre": "illustration",
+    "legende": "Illustration: an intensive care monitor, unrelated to the MedLog trials.",
+    "alt": "Medical monitor with a blank screen mounted on an arm, with its modules and cables"
+   }
+  },
+  {
+   "id": "dendrites",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "A chip that watches the needles that damage batteries being born",
+   "une": [
+    "Researchers in Berlin use a miniature probe on a chip to follow the moment lithium starts growing as filaments inside a battery. This is an obstacle to much denser batteries. Here is how."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Packing in more energy",
+     "paragraphes": [
+      "When a lithium battery is charged, ions, which are charged atoms, travel through it to the negative electrode. In everyday batteries they settle into graphite, a form of carbon.",
+      "So-called anode-free batteries do without that host: lithium is deposited directly on a copper foil. Less dead material, so more energy per kilogram. According to the HZB research centre in Berlin, they could in theory more than double the limit of conventional lithium-ion batteries, about 280 watt-hours per kilogram."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The dendrite problem",
+     "paragraphes": [
+      "Lithium does not always settle as a smooth layer. It can grow as branched filaments called dendrites, from the Greek word for tree.",
+      "These filaments waste lithium and shorten battery life. If they pierce the membrane separating the two electrodes, they cause a short circuit.",
+      "To prevent them, you need to know when and under what conditions they appear, while the battery is working. Observing without taking it apart is called an operando measurement."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "The method",
+     "etapes": [
+      {
+       "picto": "puce",
+       "titre": "A probe on a chip",
+       "texte": "Tiny coils detect metallic lithium by magnetic resonance."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Aim at the surface",
+       "texte": "The measurement focuses near the copper, where the deposit forms."
+      },
+      {
+       "picto": "pile",
+       "titre": "Interpret",
+       "texte": "A physical model and a growth simulation, refined with deep learning, translate the signal."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Resonance in brief",
+     "paragraphes": [
+      "The technique is called electron paramagnetic resonance, or EPR. Placed in a magnetic field, certain electrons absorb waves at a precise frequency. Lithium metal thus gives off a signal.",
+      "A conventional instrument averages over a large part of the battery, and what happens at the copper surface gets lost in the rest. The chip version looks at a small area. It has twelve coils 0.2 mm across, according to the specialist site electrive.",
+      "It was developed by the teams of Jens Anders, at the University of Stuttgart, and Klaus Lips, at HZB. Until now, this kind of chip had mainly been used to analyse food and in medicine."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What was seen, and what comes next",
+     "paragraphes": [
+      "Early in charging, lithium forms small islands a few hundred nanometres across, less than a thousandth of a millimetre. After an incubation phase, dendrites start, and the team spots this switch in the signal.",
+      "The study, in ACS Nano, offers not a better battery but an instrument for searching for one. The team wants to compare electrolytes (the liquid in which ions move), ways of charging and surfaces."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Anode",
+     "the negative electrode of a battery, where lithium goes during charging."
+    ],
+    [
+     "Dendrite",
+     "a branched metal filament growing on an electrode."
+    ],
+    [
+     "Watt-hour per kilogram",
+     "energy stored per kilogram of battery."
+    ],
+    [
+     "Deep learning",
+     "an AI method based on neural networks with many layers."
+    ]
+   ],
+   "note": "I rely on HZB’s press release and on electrive’s coverage of it; the ACS Nano article was not read. The release gives neither test conditions nor a measure of accuracy, and the reading of the signal depends partly on models. The explanations of ions and resonance are mine. The energy gain is a theoretical potential, not a result of this study.",
+   "sources": [
+    {
+     "titre": "HZB, “Catching dendrites in the act” (EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1154429",
+     "date": "3 Dec 2026"
+    },
+    {
+     "titre": "electrive, details of the chip",
+     "url": "https://electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable",
+     "date": "4 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-dendrites.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithium-ion_coin_cell_batteries_in_laboratory_testing_fixture.jpg",
+    "credit": "Chingo K, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration: coin cells under test in a laboratory, not the Berlin setup.",
+    "alt": "Four coin cells held in test clips against a red background"
+   }
+  },
+  {
+   "id": "bepicolombo",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Around Mercury, BepiColombo splits into two probes",
+   "une": [
+    "After eight years of travel, BepiColombo’s European and Japanese probes separated in orbit around Mercury on Wednesday evening. Two viewpoints are better than one."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The separation",
+     "paragraphes": [
+      "BepiColombo is a joint mission of the European Space Agency, ESA, and the Japanese agency, JAXA. Its two science probes were due to separate on 9 December at about 22:47 GMT. At 00:36 GMT, ESA received a first signal: they are separated and communicating. The full health check was still to be done.",
+      "The European one is called MPO. The Japanese one is named Mio. ESA presents the mission as the first to put two craft in orbit around Mercury at the same time.",
+      "The first craft ever to orbit the planet was NASA’s MESSENGER, in 2011."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "A long road",
+     "dates": [
+      [
+       "20 Oct 2018",
+       "Launch from Kourou"
+      ],
+      [
+       "2020-2025",
+       "Nine flybys: Earth, Venus, Mercury"
+      ],
+      [
+       "3 Sept 2026",
+       "The propulsion module is jettisoned"
+      ],
+      [
+       "21 Nov 2026",
+       "Arrival in orbit"
+      ],
+      [
+       "9 Dec 2026",
+       "The two probes separate"
+      ],
+      [
+       "16 Dec 2026",
+       "Mio’s sunshield dropped (planned)"
+      ],
+      [
+       "April 2027",
+       "Science begins (planned)"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A difficult planet",
+     "paragraphes": [
+      "Mercury is the smallest planet and the closest to the Sun, 4,880 km across. According to the German space agency, DLR, it is about 480 °C on the day side and -170 °C on the night side.",
+      "Its core, probably mostly iron and nickel, takes up about 80% of its radius. That huge proportion is puzzling.",
+      "Getting into orbit there is tricky, because a craft has to brake against the Sun’s pull. The flybys served that purpose. On 21 November, however, a software fault cut the last manoeuvre short: about 77% of the planned braking was achieved. ESA adapted what followed without any extra manoeuvre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two orbits, two jobs",
+     "paragraphes": [
+      "MPO flies low, on a planned orbit between 480 and 1,500 km in altitude. It will map the surface and study its composition, the planet’s interior and its gravity.",
+      "Mio follows a much more stretched loop, from about 590 to 11,640 km. It will study the magnetic field and its interaction with the solar wind, the stream of particles emitted by the Sun.",
+      "Mio spins to stay stable and will deploy two booms and four antennas. Together, the two probes carry 16 experiments."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why two probes",
+     "paragraphes": [
+      "With a single craft, when the measured magnetic field changes, you cannot always tell whether the change comes from where you are or from the moment in time. Two craft in different places help untangle the two.",
+      "Nothing is over yet. MPO is due to reach its final orbit in March 2027, and DLR gives the date as 10 March. The first science results will come after observations begin, in April."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Orbit",
+     "the repeated path of an object around a celestial body."
+    ],
+    [
+     "Solar wind",
+     "a stream of charged particles thrown out by the Sun."
+    ],
+    [
+     "Flyby",
+     "a pass close to a planet that changes a craft’s path and speed."
+    ],
+    [
+     "MPO, Mio",
+     "BepiColombo’s European and Japanese orbiters."
+    ]
+   ],
+   "note": "The confirmation comes from ESA’s live updates, read overnight; a fuller report was expected later on the 10th. Orbit figures are planned values. The explanation of why two probes help is mine.",
+   "sources": [
+    {
+     "titre": "ESA, live updates on the separation",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+     "date": "10 Dec 2026"
+    },
+    {
+     "titre": "ESA, the separation schedule",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+     "date": "4 Dec 2026"
+    },
+    {
+     "titre": "ESA, orbit arrival and the shortened manoeuvre",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+     "date": "Nov 2026"
+    },
+    {
+     "titre": "DLR, Mercury, the orbits and instruments",
+     "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "Wikipedia, BepiColombo: launch and flybys",
+     "url": "https://en.wikipedia.org/wiki/BepiColombo",
+     "date": "accessed 10 Dec 2026"
+    },
+    {
+     "titre": "Space.com republished by NewsBeep, the mission",
+     "url": "https://www.newsbeep.com/us/945018/",
+     "date": "9 Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-bepicolombo.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
+    "credit": "NASA, public domain",
+    "genre": "illustration",
+    "legende": "Illustration: artist’s view of MPO (left), the sunshield and Mio (right).",
+    "alt": "Two satellites and a white cylinder on a black background, with a long solar panel"
+   }
+  },
+  {
+   "id": "yangmills",
+   "categorie": "maths",
+   "rubrique": "Mathematics",
+   "titre": "AIs make inroads into a million-dollar problem",
+   "une": [
+    "OpenAI on one side, two mathematicians helped by Claude on the other, say they have constructed part of Yang-Mills theory. The problem posed in 2000 is not fully solved."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A theory that works without proof",
+     "paragraphes": [
+      "Yang-Mills theory is a quantum field theory: it describes the force that binds particles in the nuclei of atoms. A field is a quantity defined at every point in space.",
+      "Physicists use it successfully, but mathematicians have never shown that it can be built rigorously. In 2000, the Clay Institute made it one of its seven Millennium Problems, each worth a million dollars. Before 2026, only one had been solved, the Poincaré conjecture."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What has to be proved",
+     "paragraphes": [
+      "There are two requirements. First, prove that the theory exists. Second, that it has a mass gap: the lightest particle it predicts weighs more than zero.",
+      "To build it, space and time are cut into small cubes, like pixels, which are then shrunk towards zero. One must show that the results settle on precise values instead of scattering in every direction.",
+      "The great difficulty is controlling very short and long distances at once."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two announcements",
+     "paragraphes": [
+      "Quanta magazine took stock on 9 December. On 26 October, OpenAI announced a construction produced by an internal model and handed it to a committee of physicists. On 10 November the committee released the code, more than a million lines in Lean, a language that lets a computer check every step.",
+      "Separately, Ethan Sussman, of Northwestern University, and Levent Alpöge, of Anthropic, used Claude to extend the work of the mathematician Tadeusz Balaban. Their proof, about 1,400 pages long, was released on 9 November, then certified in Lean on the 20th."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is secured, what is missing",
+     "paragraphes": [
+      "At short distances, the results settle on unique values. Mathematicians see this as an important step.",
+      "At long distances, OpenAI’s proof only shows that the values stay within certain bounds. “It’s a bit of a cop-out,” says John Imbrie, who worked with Balaban. Sussman and Alpöge’s proof covers short distances only.",
+      "Neither solves the full problem, and the mass gap remains to be proved. OpenAI does say it has proved it for a simpler model, the sigma model, in about 250 pages."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Checked, but not yet understood",
+     "paragraphes": [
+      "Lean code accepted by the computer indicates that the steps follow from one another. It does not say why the result is true, and the prose written by the AI is considered hard to read.",
+      "Scott Armstrong, of New York University, used AI agents to draw from this code an English version of about 287 pages. A reading group is studying the sigma model proof, which should take months.",
+      "How it was released is also debated: some mathematicians fault OpenAI for going through a committee instead of making everything public straight away. The company says it is trying different approaches."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Quantum field",
+     "a quantity present throughout space, whose waves are particles."
+    ],
+    [
+     "Mass gap",
+     "the minimum energy needed to create a particle in a field."
+    ],
+    [
+     "Lean",
+     "a computer language used to check proofs."
+    ]
+   ],
+   "citation": {
+    "fr": "It’s a bit of a cop-out.",
+    "vo": "It’s a bit of a cop-out.",
+    "qui": "John Imbrie, mathematician",
+    "contexte": "On the long-distance part of OpenAI’s proof, in Quanta."
+   },
+   "note": "Conflict of interest: this digest is written by Claude, developed by Anthropic, Levent Alpöge’s employer, and OpenAI is a competitor. I rely mainly on Quanta and have read none of the proofs. The images of pixels and waves are simplifications.",
+   "sources": [
+    {
+     "titre": "Quanta Magazine, Charlie Wood, AI and Yang-Mills",
+     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "Wikipedia, statement of the problem",
+     "url": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap",
+     "date": "accessed 10 Dec 2026"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-06",
+     "id": "poincare",
+     "titre": "OpenAI says its AI has settled a major geometry problem"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-yangmills.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
+    "credit": "Roman Mager (Unsplash), CC0",
+    "genre": "illustration",
+    "legende": "Illustration: chalk equations, unrelated to Yang-Mills theory.",
+    "alt": "Old brown blackboard covered in chalk equations"
+   }
+  },
+  {
+   "id": "genes",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Before switching on, genes change neighbourhood",
+   "une": [
+    "In mouse embryos, genes that will build the limbs leave the edge of the cell nucleus up to four days before they are used. As if they were taking up position in advance."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Same genes, different fates",
+     "paragraphes": [
+      "Almost all the cells in a body carry the same DNA, the text that contains the genes. A gene is a passage of this text used, for example, to make a protein.",
+      "A bone cell and a muscle cell differ because they do not use the same genes. Reading a gene in order to use it is called transcription.",
+      "As an embryo develops, still undecided cells have to switch on the right genes at the right time. How they prepare for this is poorly understood. Limbs offer a good place to watch this."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The geography of the nucleus",
+     "paragraphes": [
+      "DNA is stored in the cell’s nucleus, and its position matters. The inner wall of the nucleus is lined with a mesh of proteins, the lamina.",
+      "Genes attached to this edge are generally kept silent. Those towards the interior are easier to activate.",
+      "The team, led from the Max Delbrück Center in Berlin and the Hubrecht Institute in the Netherlands, wanted to know when a gene leaves that edge: as it switches on, or before?"
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "What happens, in order",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "At the edge",
+       "texte": "The gene is held against the wall of the nucleus, at rest, as if put away."
+      },
+      {
+       "picto": "ouvert",
+       "titre": "Released",
+       "texte": "It moves inward, with the large stretch of DNA that controls it."
+      },
+      {
+       "picto": "cellule",
+       "titre": "Switched on",
+       "texte": "Up to four days later, a developmental signal gets it read."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How it was seen",
+     "paragraphes": [
+      "The researchers used genetically modified mice and single-cell sequencing. The method tracks, in thousands of cells taken one by one, where genes are, whether they are accessible and whether they are active.",
+      "Hundreds of genes and regulatory sequences linked to limb formation moved away from the edge. This departure coincides with the binding to DNA of transcription factors, proteins that control how genes are read. Regulatory sequences are the switches that say when and where a gene turns on.",
+      "The study appeared in the journal Nature Genetics. It suggests looking not only at which genes are switched on, but also at which have been moved in anticipation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is not known",
+     "paragraphes": [
+      "The authors propose two stages: first move the gene into a less repressive environment, then switch it on when the signal arrives.",
+      "The mechanism of the move is unknown. The move coincides with the binding of transcription factors, without it being known whether one causes the other; Michael Robson, who leads the study, says his laboratory is testing this.",
+      "These are mouse embryos. Medicine and cancer are mentioned only as avenues."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Transcription",
+     "copying a gene into RNA, the first step in using it."
+    ],
+    [
+     "Lamina",
+     "a mesh of proteins lining the inside of the nucleus."
+    ],
+    [
+     "Transcription factor",
+     "a protein that binds to DNA to activate or restrain genes."
+    ],
+    [
+     "Single-cell sequencing",
+     "analysing the genetic material of one cell at a time."
+    ]
+   ],
+   "note": "I rely on the institute’s press release, which is not an independent opinion; the Nature Genetics article was not read. A preliminary version had been posted in May 2025. The basic explanations about DNA are mine.",
+   "sources": [
+    {
+     "titre": "Max Delbrück Center, “How cells unlock genes” (EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1154402",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "Preliminary version of the study (Max Delbrück Center repository)",
+     "url": "https://www.mdc-berlin.de/node/103807",
+     "date": "7 May 2025"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-genes.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Embryonic_foot_of_mouse.jpg",
+    "credit": "Michal Maňas, CC BY 2.5",
+    "genre": "illustration",
+    "legende": "Illustration: stained section of a mouse embryo’s paw at 15.5 days, image from 2005.",
+    "alt": "Microscope section of a small five-toed paw, stained purple"
+   }
+  },
+  {
+   "id": "ephemere",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Gemini: temporary chat, for one-off questions",
+   "une": [
+    "A passing question that should not colour your future answers? Gemini’s temporary chat stays out of your history. That does not mean it is erased right away."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "Gemini, Google’s assistant, can keep your conversations and use them to personalise its answers. But some requests do not reflect you: a gift idea, a subject you explore only once, a text written for someone close.",
+      "On a computer, open gemini.google.com and click “Temporary chat”, next to “New chat”. The conversation appears neither in your recent chats nor in your activity, and you cannot return to it once you leave: copy anything you want to keep."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "I’m looking for a present for a colleague who likes gardening, with a budget of 30 euros. Suggest five different ideas. Before answering, ask me two questions if you are missing any information.",
+     "texte": "Paste into a temporary chat. The request stays isolated: it will not feed your preferences."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and access",
+     "paragraphes": [
+      "Temporary does not mean invisible. According to Google’s privacy page updated on 2 December, these chats are retained with your account for about two months. They are not used to train the models. So do not put passwords or sensitive data in them.",
+      "You need to be signed in with a personal Google account: work and school accounts are not eligible. Gems, connected apps that require history, personalisation and sending feedback on an answer are unavailable there."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "History",
+     "the list of conversations kept and visible in your account."
+    ],
+    [
+     "Training",
+     "using text to improve an AI model."
+    ],
+    [
+     "Gem",
+     "a version of Gemini set up in advance for a task."
+    ]
+   ],
+   "note": "Feature and limits checked on 10 December 2026 in Google’s official help; I have not tested the example. A Google post from August 2025 announced 72-hour retention: I used the more recent help page. Gemini is a competitor of Claude, which writes this digest.",
+   "sources": [
+    {
+     "titre": "Gemini help, using a temporary chat",
+     "url": "https://support.google.com/gemini/answer/13275745?hl=en",
+     "date": "accessed 10 Dec 2026"
+    },
+    {
+     "titre": "Gemini Apps Privacy Hub, retention period",
+     "url": "https://support.google.com/gemini/answer/13594961?hl=en-CA",
+     "date": "updated 2 Dec 2026"
+    }
+   ]
+  }
+ ]
+}

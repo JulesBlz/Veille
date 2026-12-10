@@ -1,0 +1,632 @@
+{
+ "date": "2026-12-10",
+ "titre": "Jeudi 10 décembre",
+ "chapo": "Un journal de bord pour l’IA médicale, des batteries observées de près, deux sondes autour de Mercure, des maths écrites par des IA et des gènes qui se préparent.",
+ "articles": [
+  {
+   "id": "medlog",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Un journal de bord pour surveiller l’IA à l’hôpital",
+   "une": [
+    "Une équipe menée à Harvard propose MedLog, un format ouvert qui enregistre chaque utilisation d’une IA médicale. Testé dans quatre hôpitaux, il a révélé des défauts que les concepteurs ignoraient."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Après la mise en service",
+     "paragraphes": [
+      "Un modèle d’IA est un programme qui a appris à partir d’exemples. À l’hôpital, il peut signaler un patient qui se dégrade ou prévoir un rendez-vous manqué. Selon le communiqué de Harvard, environ 75 % des systèmes de santé américains disent utiliser l’IA sous une forme ou une autre.",
+      "Un modèle est évalué avant d’être déployé. Mais dans un service réel, les patients, les habitudes et les circonstances changent. Pour savoir comment il se comporte alors, il faut garder une trace de ce qu’il a reçu, de ce qu’il a répondu et de ce qui s’est passé ensuite."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’est MedLog",
+     "paragraphes": [
+      "MedLog est un protocole, c’est-à-dire une façon convenue de noter les choses, la même partout. Il a été publié le 8 décembre dans la revue Nature par une équipe associant 54 institutions de 11 pays, sous la direction de Marinka Zitnik et Isaac Kohane, de la faculté de médecine de Harvard.",
+      "Il peut s’ajouter à toute IA médicale, du petit modèle d’alerte à l’agent, un programme qui enchaîne des actions. Chaque interaction avec un soignant, un patient, un administrateur ou un autre modèle est enregistrée. On obtient des milliers, voire des millions de lignes à analyser."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’on note à chaque fois",
+     "paragraphes": [
+      "La version préliminaire de l’article prévoit neuf rubriques par utilisation. On y trouve la date et le contexte technique, la version exacte du modèle, qui l’a sollicité et pour quel patient.",
+      "Viennent ensuite les données fournies, les traces internes du calcul quand elles existent, la réponse affichée, ce qui est arrivé ensuite au patient quand on peut le savoir, et enfin les retours des utilisateurs.",
+      "La rubrique du devenir est précieuse : elle permet de comparer ce que l’IA annonçait avec ce qui s’est produit. Elle est aussi la plus difficile à remplir, car le lien peut être indirect ou tardif."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Quatre essais, quatre lieux",
+     "lignes": [
+      {
+       "nom": "Berne, Suisse",
+       "role": "réanimation : alerte de défaillance du cœur ou de la respiration",
+       "etat": "moins d’alertes quand la dernière prise de sang est ancienne",
+       "marque": true
+      },
+      {
+       "nom": "Hô Chi Minh-Ville",
+       "role": "tétanos : suivi par capteurs portés",
+       "etat": "trop d’alertes pour les cas graves, les soignants saturent"
+      },
+      {
+       "nom": "New York, Mount Sinai",
+       "role": "prévoir les rendez-vous manqués",
+       "etat": "moins précis par canicule ou tempête de neige"
+      },
+      {
+       "nom": "San Diego, UC",
+       "role": "bilans de qualité sur le sepsis",
+       "etat": "résultat non détaillé dans le communiqué"
+      }
+     ],
+     "legende": "Résultats rapportés par l’équipe de MedLog (communiqué de Harvard, 8 décembre 2026). Le sepsis est une réaction grave de l’organisme à une infection."
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi c’est utile",
+     "paragraphes": [
+      "À Berne, les alertes se raréfiaient à mesure que le temps passait depuis la dernière prise de sang, même quand le patient approchait de la défaillance. L’équipe juge ce comportement potentiellement dangereux.",
+      "Ailleurs, elle propose de pouvoir mettre des alertes en sourdine à Hô Chi Minh-Ville, et d’ajouter les épisodes météo extrêmes aux données d’apprentissage à New York.",
+      "MedLog ne corrige rien : il rend les problèmes visibles. L’équipe veut l’essayer sur l’aide au diagnostic et au traitement."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Protocole",
+     "ensemble de règles communes pour enregistrer ou échanger des informations."
+    ],
+    [
+     "Journal (log)",
+     "liste horodatée de ce qu’un système a fait."
+    ],
+    [
+     "Déploiement",
+     "mise en service d’un modèle auprès de vrais utilisateurs."
+    ],
+    [
+     "Fatigue d’alerte",
+     "quand trop de signaux poussent à ne plus y prêter attention."
+    ]
+   ],
+   "note": "Je m’appuie sur le communiqué de Harvard et sur la version préliminaire (arXiv) pour les neuf rubriques ; l’article de Nature n’a pas pu être ouvert, la version publiée peut donc différer. Les résultats des quatre essais viennent de l’équipe qui propose MedLog. Des auteurs sont employés par Google DeepMind, Microsoft Research ou, au moment de la rédaction, Epic, et le financement comprend des entreprises comme Google, Amazon, Pfizer et AstraZeneca.",
+   "sources": [
+    {
+     "titre": "Harvard Medical School, communiqué sur MedLog (EurekAlert, en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1155100",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "Noori et collègues, version préliminaire de l’article (arXiv, en anglais)",
+     "url": "https://arxiv.org/abs/2510.04033",
+     "date": "juin 2026 (v2)"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-medlog.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:ICU_Monitor_(front).jpg",
+    "credit": "Quinn Dombrowski, CC BY-SA 2.0",
+    "genre": "illustration",
+    "legende": "Illustration : un moniteur de réanimation, sans lien avec les essais de MedLog.",
+    "alt": "Moniteur médical à écran éteint fixé sur un bras, avec ses modules et ses câbles"
+   }
+  },
+  {
+   "id": "dendrites",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Une puce pour voir naître les aiguilles qui abîment les batteries",
+   "une": [
+    "Des chercheurs de Berlin suivent, avec une sonde miniature sur une puce, le moment où le lithium commence à pousser en filaments dans une batterie. C’est un obstacle à des batteries bien plus denses. Voici comment."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Faire tenir plus d’énergie",
+     "paragraphes": [
+      "Quand on charge une batterie au lithium, des ions, des atomes chargés, traversent la batterie jusqu’à l’électrode négative. Dans les batteries courantes, ils s’y logent dans du graphite, une forme de carbone.",
+      "Les batteries dites sans anode se passent de ce logement : le lithium se dépose directement sur une feuille de cuivre. Moins de matière inutile, donc plus d’énergie par kilo. Selon le centre de recherche HZB, à Berlin, elles pourraient en théorie dépasser de plus du double la limite des batteries lithium-ion classiques, d’environ 280 wattheures par kilogramme."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le problème des dendrites",
+     "paragraphes": [
+      "Le lithium ne se dépose pas toujours en couche lisse. Il peut pousser en filaments ramifiés, les dendrites, du mot grec pour arbre.",
+      "Ces filaments gaspillent du lithium et raccourcissent la vie de la batterie. S’ils percent la membrane qui sépare les deux électrodes, ils provoquent un court-circuit.",
+      "Pour les empêcher, il faut savoir quand et dans quelles conditions ils apparaissent, pendant que la batterie fonctionne. Observer sans démonter s’appelle une mesure operando."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "La méthode",
+     "etapes": [
+      {
+       "picto": "puce",
+       "titre": "Une sonde sur puce",
+       "texte": "De minuscules bobines détectent le lithium métallique par résonance magnétique."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Viser la surface",
+       "texte": "La mesure se concentre près du cuivre, là où le dépôt se forme."
+      },
+      {
+       "picto": "pile",
+       "titre": "Interpréter",
+       "texte": "Un modèle physique et une simulation de la croissance, affinée par apprentissage profond, traduisent le signal."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La résonance, en deux mots",
+     "paragraphes": [
+      "La technique s’appelle la résonance paramagnétique électronique, ou RPE. Placés dans un champ magnétique, certains électrons absorbent des ondes à une fréquence précise. Le métal lithium donne ainsi un signal.",
+      "Un appareil classique fait la moyenne sur une grande partie de la batterie, et ce qui se passe à la surface du cuivre se perd dans le reste. La version sur puce regarde une petite zone. Elle compte douze bobines de 0,2 mm de diamètre, selon le site spécialisé electrive.",
+      "Elle a été mise au point par les équipes de Jens Anders, à l’université de Stuttgart, et de Klaus Lips, au HZB. Ce type de puce servait surtout, jusqu’ici, à analyser des aliments et en médecine."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’on a vu, et la suite",
+     "paragraphes": [
+      "Au début de la charge, le lithium forme de petits îlots de quelques centaines de nanomètres, moins d’un millième de millimètre. Après une phase d’incubation, les dendrites démarrent, et l’équipe repère ce basculement dans le signal.",
+      "L’étude, parue dans ACS Nano, n’offre pas une meilleure batterie mais un instrument pour la chercher. L’équipe veut comparer électrolytes (le liquide où circulent les ions), façons de charger et surfaces."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Anode",
+     "électrode négative d’une batterie, où le lithium va pendant la charge."
+    ],
+    [
+     "Dendrite",
+     "filament de métal ramifié qui pousse sur une électrode."
+    ],
+    [
+     "Wattheure par kilogramme",
+     "énergie stockée pour un kilo de batterie."
+    ],
+    [
+     "Apprentissage profond",
+     "méthode d’IA à base de réseaux de neurones à plusieurs couches."
+    ]
+   ],
+   "note": "Je m’appuie sur le communiqué du HZB et sur sa reprise par electrive ; l’article d’ACS Nano n’a pas été lu. Le communiqué ne donne ni conditions de test ni mesure de la précision, et l’interprétation du signal repose en partie sur des modèles. Les explications sur les ions et la résonance sont de moi. Le gain d’énergie est un potentiel théorique, pas un résultat de cette étude.",
+   "sources": [
+    {
+     "titre": "HZB, « Catching dendrites in the act » (EurekAlert, en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1154429",
+     "date": "3 déc. 2026"
+    },
+    {
+     "titre": "electrive, le détail de la puce (en anglais)",
+     "url": "https://electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable",
+     "date": "4 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-dendrites.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithium-ion_coin_cell_batteries_in_laboratory_testing_fixture.jpg",
+    "credit": "Chingo K, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : des piles boutons en test dans un laboratoire, pas le montage de Berlin.",
+    "alt": "Quatre piles boutons serrées dans des pinces de test sur fond rouge"
+   }
+  },
+  {
+   "id": "bepicolombo",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Autour de Mercure, BepiColombo se sépare en deux sondes",
+   "une": [
+    "Après huit ans de voyage, la sonde européenne et la sonde japonaise de BepiColombo se sont séparées en orbite autour de Mercure mercredi soir. Deux points de vue valent mieux qu’un."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "La séparation",
+     "paragraphes": [
+      "BepiColombo est une mission commune de l’agence spatiale européenne, l’ESA, et de l’agence japonaise, la JAXA. Ses deux sondes scientifiques devaient se séparer le 9 décembre vers 22 h 47 GMT. À 0 h 36 GMT, l’ESA a reçu un premier signal : elles sont bien séparées et communiquent. Le bilan complet de leur état restait à faire.",
+      "L’une, européenne, s’appelle MPO. L’autre, japonaise, a été baptisée Mio. L’ESA présente la mission comme la première à placer deux engins en orbite autour de Mercure en même temps.",
+      "Le premier engin à avoir tourné autour de cette planète était MESSENGER, de la NASA, en 2011."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Un long chemin",
+     "dates": [
+      [
+       "20 oct. 2018",
+       "Décollage de Kourou"
+      ],
+      [
+       "2020-2025",
+       "Neuf survols : Terre, Vénus, Mercure"
+      ],
+      [
+       "3 sept. 2026",
+       "Le module de propulsion est largué"
+      ],
+      [
+       "21 nov. 2026",
+       "Arrivée en orbite"
+      ],
+      [
+       "9 déc. 2026",
+       "Les deux sondes se séparent"
+      ],
+      [
+       "16 déc. 2026",
+       "Pare-soleil de Mio largué (prévu)"
+      ],
+      [
+       "Avril 2027",
+       "Début des observations (prévu)"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une planète difficile",
+     "paragraphes": [
+      "Mercure est la plus petite planète et la plus proche du Soleil, avec 4 880 km de diamètre. Selon l’agence spatiale allemande, le DLR, il y fait environ 480 °C côté jour et -170 °C côté nuit.",
+      "Son noyau, sans doute surtout de fer et de nickel, occupe environ 80 % de son rayon. Cette proportion énorme intrigue.",
+      "S’y mettre en orbite est délicat, car il faut freiner face à l’attraction du Soleil. Les survols ont servi à cela. Le 21 novembre, une panne logicielle a pourtant écourté la dernière manœuvre : environ 77 % du freinage prévu a été fait. L’ESA a adapté la suite sans manœuvre supplémentaire."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Deux orbites, deux métiers",
+     "paragraphes": [
+      "MPO vole bas, sur une orbite prévue entre 480 et 1 500 km d’altitude. Il cartographiera la surface et étudiera sa composition, l’intérieur de la planète et sa gravité.",
+      "Mio suit une boucle bien plus allongée, d’environ 590 à 11 640 km. Il étudiera le champ magnétique et son interaction avec le vent solaire, le flot de particules émis par le Soleil.",
+      "Mio tourne sur lui-même pour rester stable et déploiera deux mâts et quatre antennes. Au total, les deux sondes portent 16 expériences."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi deux sondes",
+     "paragraphes": [
+      "Avec un seul engin, quand le champ magnétique mesuré change, on ne sait pas toujours si le changement vient du lieu où l’on se trouve ou de l’instant. Deux engins à des endroits différents aident à démêler les deux.",
+      "Rien n’est encore terminé. MPO doit rejoindre son orbite définitive en mars 2027, et le DLR avance la date du 10 mars. Les premiers résultats scientifiques viendront après le début des observations, en avril."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Orbite",
+     "trajet répété d’un objet autour d’un astre."
+    ],
+    [
+     "Vent solaire",
+     "flot de particules chargées éjectées par le Soleil."
+    ],
+    [
+     "Survol",
+     "passage près d’une planète qui modifie la trajectoire et la vitesse."
+    ],
+    [
+     "MPO, Mio",
+     "les orbiteurs européen et japonais de BepiColombo."
+    ]
+   ],
+   "note": "La confirmation vient du suivi en direct de l’ESA, consulté dans la nuit ; un bilan était attendu plus tard le 10. Les chiffres d’orbite sont des valeurs prévues. L’explication sur l’intérêt de deux sondes est de moi.",
+   "sources": [
+    {
+     "titre": "ESA, suivi en direct de la séparation (en anglais)",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+     "date": "10 déc. 2026"
+    },
+    {
+     "titre": "ESA, le programme de la séparation (en anglais)",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+     "date": "4 déc. 2026"
+    },
+    {
+     "titre": "ESA, l’entrée en orbite et la manœuvre écourtée (en anglais)",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+     "date": "nov. 2026"
+    },
+    {
+     "titre": "DLR, Mercure, les orbites et les instruments (en anglais)",
+     "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "Wikipédia, BepiColombo : décollage et survols (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/BepiColombo",
+     "date": "consulté le 10 déc. 2026"
+    },
+    {
+     "titre": "Space.com repris par NewsBeep, la mission (en anglais)",
+     "url": "https://www.newsbeep.com/us/945018/",
+     "date": "9 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-bepicolombo.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
+    "credit": "NASA, domaine public",
+    "genre": "illustration",
+    "legende": "Illustration : vue d’artiste de MPO (à gauche), du pare-soleil et de Mio (à droite).",
+    "alt": "Deux satellites et un cylindre blanc sur fond noir, avec un long panneau solaire"
+   }
+  },
+  {
+   "id": "yangmills",
+   "categorie": "maths",
+   "rubrique": "Mathématiques",
+   "titre": "Des IA entament un problème à un million de dollars",
+   "une": [
+    "OpenAI d’un côté, deux mathématiciens aidés de Claude de l’autre, annoncent avoir construit une partie de la théorie de Yang-Mills. Le problème posé en 2000 n’est pas entièrement résolu."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une théorie qui marche sans preuve",
+     "paragraphes": [
+      "La théorie de Yang-Mills est une théorie des champs quantiques : elle décrit la force qui lie les particules dans le noyau des atomes. Un champ est une grandeur définie en chaque point de l’espace.",
+      "Les physiciens l’utilisent avec succès, mais les mathématiciens n’ont jamais démontré qu’elle est construite de façon rigoureuse. En 2000, l’institut Clay en a fait l’un de ses sept problèmes du millénaire, dotés chacun d’un million de dollars. Avant 2026, un seul avait été résolu, la conjecture de Poincaré."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’il faut démontrer",
+     "paragraphes": [
+      "Il y a deux exigences. D’abord, prouver que la théorie existe. Ensuite, qu’elle a un écart de masse : la plus légère particule qu’elle prédit pèse plus que zéro.",
+      "Pour la construire, on découpe l’espace et le temps en petits cubes, comme des pixels, puis on les rétrécit vers zéro. Il faut montrer que les résultats se stabilisent vers des valeurs précises au lieu de partir dans tous les sens.",
+      "La grande difficulté est de contrôler à la fois les très courtes et les longues distances."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Deux annonces",
+     "paragraphes": [
+      "Le magazine Quanta a fait le point le 9 décembre. OpenAI a annoncé le 26 octobre une construction produite par un modèle interne et l’a confiée à un comité de physiciens. Le 10 novembre, celui-ci a publié le code, plus d’un million de lignes en Lean, un langage qui permet à un ordinateur de vérifier chaque étape.",
+      "De leur côté, Ethan Sussman, de l’université Northwestern, et Levent Alpöge, d’Anthropic, ont prolongé avec Claude les travaux du mathématicien Tadeusz Balaban. Leur démonstration, d’environ 1 400 pages, a été publiée le 9 novembre, puis certifiée en Lean le 20."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui est acquis, ce qui manque",
+     "paragraphes": [
+      "Aux courtes distances, les résultats se stabilisent vers des valeurs uniques. Des mathématiciens y voient une avancée importante.",
+      "Aux longues distances, la preuve d’OpenAI montre seulement que les valeurs restent dans certaines bornes. « C’est un peu une dérobade », juge John Imbrie, qui a travaillé avec Balaban. Celle de Sussman et Alpöge ne traite que les courtes distances.",
+      "Aucune des deux ne résout le problème complet, et l’écart de masse reste à démontrer. OpenAI affirme en revanche l’avoir prouvé pour un modèle plus simple, le modèle sigma, en environ 250 pages."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Vérifié, mais pas encore compris",
+     "paragraphes": [
+      "Un code Lean accepté par l’ordinateur indique que les étapes s’enchaînent. Il ne dit pas pourquoi le résultat est vrai, et la prose écrite par l’IA est jugée difficile à lire.",
+      "Scott Armstrong, de l’université de New York, a utilisé des agents d’IA pour tirer de ce code une version en anglais d’environ 287 pages. Un groupe de lecture étudie la preuve du modèle sigma, ce qui devrait prendre des mois.",
+      "La façon de publier fait aussi débat : des mathématiciens reprochent à OpenAI d’être passé par un comité au lieu de tout rendre public d’emblée. L’entreprise répond qu’elle essaie différentes méthodes."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Champ quantique",
+     "grandeur présente partout dans l’espace, dont les vagues sont les particules."
+    ],
+    [
+     "Écart de masse",
+     "énergie minimale pour créer une particule dans un champ."
+    ],
+    [
+     "Lean",
+     "langage informatique qui sert à vérifier des démonstrations."
+    ]
+   ],
+   "citation": {
+    "fr": "C’est un peu une dérobade.",
+    "vo": "It’s a bit of a cop-out.",
+    "qui": "John Imbrie, mathématicien",
+    "contexte": "À propos de la partie « longues distances » de la preuve d’OpenAI, dans Quanta."
+   },
+   "note": "Conflit d’intérêts : la veille est rédigée par Claude, développé par Anthropic, employeur de Levent Alpöge, et OpenAI est un concurrent. Je m’appuie surtout sur Quanta et n’ai lu aucune des démonstrations. Les images des pixels et des vagues sont des simplifications.",
+   "sources": [
+    {
+     "titre": "Quanta Magazine, Charlie Wood, l’IA et Yang-Mills (en anglais)",
+     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+     "date": "9 déc. 2026"
+    },
+    {
+     "titre": "Wikipédia, l’énoncé du problème (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap",
+     "date": "consulté le 10 déc. 2026"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-06",
+     "id": "poincare",
+     "titre": "OpenAI dit que son IA a tranché un grand problème de géométrie"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-yangmills.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
+    "credit": "Roman Mager (Unsplash), CC0",
+    "genre": "illustration",
+    "legende": "Illustration : des équations à la craie, sans rapport avec la théorie de Yang-Mills.",
+    "alt": "Vieux tableau brun couvert d’équations écrites à la craie"
+   }
+  },
+  {
+   "id": "genes",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Avant de s’allumer, des gènes changent de quartier",
+   "une": [
+    "Chez l’embryon de souris, des gènes qui construiront les membres quittent le bord du noyau de la cellule jusqu’à quatre jours avant d’être utilisés. Comme s’ils se mettaient en place à l’avance."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Mêmes gènes, destins différents",
+     "paragraphes": [
+      "Presque toutes les cellules d’un corps portent le même ADN, le texte qui contient les gènes. Un gène est un passage de ce texte qui sert, par exemple, à fabriquer une protéine.",
+      "Une cellule d’os et une cellule de muscle diffèrent parce qu’elles n’utilisent pas les mêmes gènes. Lire un gène pour s’en servir s’appelle la transcription.",
+      "Pendant le développement d’un embryon, des cellules encore indécises doivent allumer les bons gènes au bon moment. Comment elles s’y préparent reste mal compris. Les membres, bras et pattes, offrent un bon terrain pour l’observer."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La géographie du noyau",
+     "paragraphes": [
+      "L’ADN est rangé dans le noyau de la cellule, et sa position compte. La paroi intérieure du noyau est tapissée d’un réseau de protéines, la lamina.",
+      "Les gènes accrochés à ce bord sont en général tenus au silence. Ceux qui se trouvent vers l’intérieur sont plus faciles à activer.",
+      "L’équipe, menée par le centre Max Delbrück de Berlin et l’institut Hubrecht aux Pays-Bas, voulait savoir quand un gène quitte ce bord : en s’allumant, ou avant ?"
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Ce qui se passe, dans l’ordre",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "Au bord",
+       "texte": "Le gène est retenu contre la paroi du noyau, au repos, comme rangé à l’écart."
+      },
+      {
+       "picto": "ouvert",
+       "titre": "Détaché",
+       "texte": "Il gagne l’intérieur, avec la grande région d’ADN qui le contrôle."
+      },
+      {
+       "picto": "cellule",
+       "titre": "Allumé",
+       "texte": "Jusqu’à quatre jours plus tard, un signal du développement le fait lire."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Comment on l’a vu",
+     "paragraphes": [
+      "Les chercheurs ont utilisé des souris génétiquement modifiées et du séquençage cellule par cellule. La méthode permet de suivre, dans des milliers de cellules prises une à une, où se trouvent les gènes, s’ils sont accessibles et s’ils sont actifs.",
+      "Des centaines de gènes et de séquences de régulation liés à la formation des membres se sont éloignés du bord. Ce départ coïncide avec la fixation sur l’ADN de facteurs de transcription, des protéines qui commandent la lecture des gènes. Les séquences de régulation sont les interrupteurs qui disent quand et où un gène s’allume.",
+      "L’étude est parue dans la revue Nature Genetics. Elle suggère de regarder non seulement quels gènes sont allumés, mais aussi lesquels ont été déplacés en prévision."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’on ne sait pas",
+     "paragraphes": [
+      "Les auteurs proposent deux temps : déplacer d’abord le gène vers un environnement moins répressif, puis l’allumer quand le signal arrive.",
+      "Le mécanisme du déplacement est inconnu. Celui-ci coïncide avec la fixation des facteurs de transcription sans qu’on sache si l’un cause l’autre ; Michael Robson, qui dirige l’étude, dit que son laboratoire le teste.",
+      "Il s’agit d’embryons de souris. La médecine et le cancer ne sont évoqués que comme des pistes."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Transcription",
+     "copie d’un gène en ARN, première étape pour s’en servir."
+    ],
+    [
+     "Lamina",
+     "réseau de protéines qui tapisse l’intérieur du noyau."
+    ],
+    [
+     "Facteur de transcription",
+     "protéine qui se fixe sur l’ADN pour activer ou freiner des gènes."
+    ],
+    [
+     "Séquençage en cellule unique",
+     "analyse du matériel génétique d’une cellule à la fois."
+    ]
+   ],
+   "note": "Je m’appuie sur le communiqué de l’institut, qui n’est pas un avis indépendant ; l’article de Nature Genetics n’a pas été lu. Une version préliminaire avait été déposée en mai 2025. Les explications de base sur l’ADN sont de moi.",
+   "sources": [
+    {
+     "titre": "Centre Max Delbrück, « How cells unlock genes » (EurekAlert, en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1154402",
+     "date": "9 déc. 2026"
+    },
+    {
+     "titre": "Version préliminaire de l’étude (dépôt du centre Max Delbrück, en anglais)",
+     "url": "https://www.mdc-berlin.de/node/103807",
+     "date": "7 mai 2025"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-genes.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Embryonic_foot_of_mouse.jpg",
+    "credit": "Michal Maňas, CC BY 2.5",
+    "genre": "illustration",
+    "legende": "Illustration : coupe colorée d’une patte d’embryon de souris à 15,5 jours, image de 2005.",
+    "alt": "Coupe au microscope d’une petite patte à cinq doigts, colorée en violet"
+   }
+  },
+  {
+   "id": "ephemere",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Gemini : le chat temporaire, pour les questions sans lendemain",
+   "une": [
+    "Une question ponctuelle qui ne doit pas colorer vos réponses futures ? Le chat temporaire de Gemini reste hors de l’historique. Il n’est pas pour autant effacé tout de suite."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Gemini, l’assistant de Google, peut garder vos conversations et s’en servir pour personnaliser ses réponses. Or certaines demandes ne vous ressemblent pas : une idée de cadeau, un sujet que vous explorez une seule fois, un texte écrit pour un proche.",
+      "Sur ordinateur, ouvrez gemini.google.com et cliquez sur « Temporary chat » (chat temporaire), à côté de « New chat ». La conversation n’apparaît ni dans vos discussions récentes ni dans l’activité, et vous ne pouvez plus y revenir après l’avoir quittée : copiez ce que vous voulez garder."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "Je cherche un cadeau pour un collègue qui aime le jardinage, avec un budget de 30 euros. Propose cinq idées différentes. Avant de répondre, pose-moi deux questions si une information te manque.",
+     "texte": "À coller dans un chat temporaire. La demande reste isolée : elle n’alimentera pas vos préférences."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "Temporaire ne veut pas dire invisible. Selon la page de confidentialité de Google mise à jour le 2 décembre, ces chats sont conservés environ deux mois avec votre compte. Ils ne servent pas à entraîner les modèles. N’y mettez donc pas de mot de passe ni de donnée sensible.",
+      "Il faut être connecté avec un compte Google personnel : les comptes professionnels ou scolaires n’y ont pas droit. Les Gems, les applications connectées qui exigent l’historique, la personnalisation et l’envoi d’un avis sur la réponse y sont indisponibles."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Historique",
+     "liste des conversations conservées et visibles dans votre compte."
+    ],
+    [
+     "Entraînement",
+     "utilisation de textes pour améliorer un modèle d’IA."
+    ],
+    [
+     "Gem",
+     "version de Gemini réglée à l’avance pour une tâche."
+    ]
+   ],
+   "note": "Fonction et limites vérifiées le 10 décembre 2026 dans l’aide officielle de Google, en anglais ; les libellés peuvent différer en français, et je n’ai pas testé l’exemple. Un billet de Google d’août 2025 annonçait une conservation de 72 heures : j’ai retenu la page d’aide la plus récente. Gemini est un concurrent de Claude, qui rédige cette veille.",
+   "sources": [
+    {
+     "titre": "Aide Gemini, utiliser un chat temporaire (en anglais)",
+     "url": "https://support.google.com/gemini/answer/13275745?hl=en",
+     "date": "consultée le 10 déc. 2026"
+    },
+    {
+     "titre": "Gemini Apps Privacy Hub, durée de conservation (en anglais)",
+     "url": "https://support.google.com/gemini/answer/13594961?hl=en-CA",
+     "date": "mise à jour le 2 déc. 2026"
+    }
+   ]
+  }
+ ]
+}

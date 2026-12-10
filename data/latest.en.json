@@ -1,543 +1,630 @@
 {
- "date": "2026-12-09",
- "titre": "Wednesday 9 December",
- "chapo": "An AI that sharpens weather to the neighbourhood, a drone guided by moth antennae, satellite engines running on iodine, the Arctic assessment and an almost quantum object.",
+ "date": "2026-12-10",
+ "titre": "Thursday 10 December",
+ "chapo": "A logbook for medical AI, batteries watched up close, two probes around Mercury, maths written by AIs and genes that get ready ahead of time.",
  "articles": [
   {
-   "id": "vernier",
+   "id": "medlog",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "An AI that draws the weather at neighbourhood scale",
+   "titre": "A logbook to keep watch over hospital AI",
    "une": [
-    "On 7 December the research institute Ai2 released Vernier, an open model that sharpens US weather forecasts from 3 km squares down to 100 m squares. It learns only from weather station measurements."
+    "A Harvard-led team proposes MedLog, an open format that records every use of a medical AI. Tested in four hospitals, it exposed flaws the developers did not know about."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "An average that hides the essentials",
+     "titre": "After switch-on",
      "paragraphes": [
-      "A weather forecast is computed on a grid of squares. The US model HRRR, from the agency NOAA, gives one value for each square of 3 km on a side, that is 9 km² squeezed into a single number.",
-      "Yet within those 9 km², a valley can stay sheltered from the wind while a ridge takes it head on, and a city centre holds heat that the nearby forest loses. To fight a fire, place wind turbines or protect a crop from frost, that difference matters more than the average.",
-      "Sharpening a forecast is called downscaling. It is often done with new physical simulations, which are slow and expensive."
+      "An AI model is a program that has learned from examples. In a hospital it can flag a patient who is getting worse or predict a missed appointment. According to Harvard’s press release, about 75% of US health systems say they use AI in some form.",
+      "A model is evaluated before it is deployed. But on a real ward, patients, habits and circumstances change. To know how it behaves then, you need a record of what it received, what it answered and what happened next."
      ]
     },
     {
      "type": "texte",
-     "titre": "What Vernier does",
+     "titre": "What MedLog is",
      "paragraphes": [
-      "Vernier comes from the Allen Institute for AI (Ai2), with researchers from MIT, UC Berkeley and the Potsdam Institute for Climate Impact Research. It was presented on 7 December.",
-      "It takes the HRRR forecast for the next two days and refines it to 100 m squares, thirty times finer. It handles three quantities: wind at 10 m above ground, temperature at 2 m and the dew point, which measures the humidity of the air. It covers the continental United States and neighbouring parts of Canada and Mexico.",
-      "It also gives several possible scenarios, with margins of uncertainty, rather than a single map."
+      "MedLog is a protocol, meaning an agreed way of writing things down, the same everywhere. It was published on 8 December in the journal Nature by a team spanning 54 institutions in 11 countries, led by Marinka Zitnik and Isaac Kohane of Harvard Medical School.",
+      "It can be added to any medical AI, from a small alert model to an agent, a program that chains actions together. Every interaction with a clinician, patient, administrator or other model is recorded. The result is thousands or even millions of entries to analyse."
      ]
     },
     {
      "type": "texte",
-     "titre": "Learning without simulating",
+     "titre": "What gets written down each time",
      "paragraphes": [
-      "What sets Vernier apart is its training. It uses no simulation: it learns from weather station measurements. According to the researchers’ paper, 59,535 stations were used after quality control, with data from 2017 to 2025. The tests cover January to September 2026, on stations the model has never seen.",
-      "Those stations are sparse: according to Ai2, they cover less than 0.02% of the 100 m grid. To fill the gaps, the model starts from a fast physical first guess, inspired by the US Forest Service tool WindNinja, and learns only the correction to apply. It also uses terrain and yearly descriptions of the land surface called OlmoEarth."
-     ]
-    },
-    {
-     "type": "barres",
-     "titre": "Error reduction compared with HRRR, in %",
-     "barres": [
-      {
-       "label": "Wind at 10 m",
-       "min": 59,
-       "max": 59,
-       "ici": true
-      },
-      {
-       "label": "Dew point",
-       "min": 38,
-       "max": 38
-      },
-      {
-       "label": "Temperature at 2 m",
-       "min": 26,
-       "max": 26
-      }
-     ],
-     "legende": "Drop in mean absolute error, average of Vernier’s scenarios, unseen stations, January to September 2026. Authors’ own calculation (Ai2), no independent evaluation."
-    },
-    {
-     "type": "texte",
-     "titre": "What remains to be proven",
-     "paragraphes": [
-      "Ai2 calls it an early research release. Against WeatherNext 3, Google DeepMind’s model, Vernier does better on wind and temperature, but not on dew point (mean error of 1.52 °C against 1.46 °C).",
-      "The authors point out limits: the strongest winds and extreme temperatures are underestimated, precipitation is not handled and the model is restricted to the HRRR area.",
-      "The code, the model weights and the data are published, so other teams can redo the measurements."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Downscaling",
-     "going from a coarse-grid forecast to a finer map."
-    ],
-    [
-     "Dew point",
-     "temperature at which air becomes fully saturated with water vapour; the higher it is, the more humid the air."
-    ],
-    [
-     "HRRR",
-     "NOAA’s short-term forecast model, on a 3 km grid."
-    ],
-    [
-     "Ensemble",
-     "a set of slightly different forecasts that shows the uncertainty."
-    ]
-   ],
-   "note": "The figures come from Ai2 and from its researchers’ paper, which I read only in part (about the first 100,000 characters) and which shows no publication date; I verified nothing independently and do not know whether the paper was peer reviewed. The link between a finer grid and use cases (fire, frost) is my own explanation. Licence of the published files not checked.",
-   "sources": [
-    {
-     "titre": "Ai2, Vernier announcement",
-     "url": "https://allenai.org/blog/weather-downscaling",
-     "date": "7 Dec 2026"
-    },
-    {
-     "titre": "Shah and colleagues, Vernier paper",
-     "url": "https://arxiv.org/pdf/2611.39922",
-     "date": "2026, day not shown"
-    }
-   ]
-  },
-  {
-   "id": "papillon",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "A drone that follows a smell using moth antennae",
-   "une": [
-    "Researchers at the University of Tokyo mounted two sensors made of moth antennae on a drone. The side that detects the smell first shows where it comes from. For now, it is a proof of concept."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Finding where a smell comes from",
-     "paragraphes": [
-      "Locating the source of a smell matters in many cases: a chemical leak, a smouldering fire, a hazardous area better not explored on foot. Artificial chemical sensors exist, but they are often less sensitive than an animal’s nose.",
-      "Male moths follow, from a distance, the chemical trail left by a female. Researchers at the University of Tokyo had an idea: instead of imitating a moth antenna, use a real one as the sensor and mount it on a drone."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Listening to an antenna’s neurons",
-     "paragraphes": [
-      "A moth’s antenna carries neurons that react to odour molecules. When one touches them, they fire small electrical impulses. A sensor called an electroantennogram, or EAG, picks up those signals.",
-      "An earlier study had used the antennae of male silk moths in a sensor sensitive to bombykol, the female’s sex pheromone. A pheromone is a molecule an animal releases to communicate with others of its species."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "How the drone finds its way",
-     "etapes": [
-      {
-       "picto": "puce",
-       "titre": "Two sensors",
-       "texte": "One EAG sensor is mounted on each side of the drone."
-      },
-      {
-       "picto": "loupe",
-       "titre": "Compare",
-       "texte": "If the right one detects the smell before the left one, the source is assumed to be on the right, and the other way round."
-      },
-      {
-       "picto": "pile",
-       "titre": "Decide on board",
-       "texte": "Compact circuits amplify and measure the signals, then a microcontroller processes them in real time, with no outside computer."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why a delay is enough",
-     "paragraphes": [
-      "The principle resembles that of our two ears: a sound coming from the right reaches the right ear slightly before the left, and the brain infers the direction. Here it is not a sound but a smell carried by the air, and the difference is measured between two antennae.",
-      "This comparison avoids having to measure the concentration of the molecule precisely. It is enough to know which side reacts first."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What was tested",
-     "paragraphes": [
-      "Two tests are described. First, the drone hovers while bombykol is applied at short range, on its left or right. The system identified the right direction.",
-      "Then fans create an airflow and the pheromone is released at regular intervals upwind, with the drone about 1 m from the source. The nearest sensor detects the smell first, and that delay steers the drone.",
-      "The researchers worried that propeller airflow, vibration and electrical noise would drown these very weak signals. The responses to the smell remained measurable while hovering."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A proof of concept",
-     "paragraphes": [
-      "Yuji Sukekawa, of the University of Tokyo, calls it a proof of concept: the tests took place indoors, with a fairly strong smell. Sensitivity, stability, reproducibility and sensor lifetime still need to improve, since the sensors rely on insect antennae.",
-      "In the longer term, the team imagines locating odour sources in dangerous places, for example to monitor the air around industrial sites.",
-      "The report gives neither the number of trials nor a success rate."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Electroantennogram (EAG)",
-     "measurement of the electrical signals an insect antenna produces when it smells something."
-    ],
-    [
-     "Pheromone",
-     "molecule an animal releases to communicate with its own kind."
-    ],
-    [
-     "Bombykol",
-     "sex pheromone of the female silk moth."
-    ],
-    [
-     "Proof of concept",
-     "first trial showing an idea can work, without being ready."
-    ]
-   ],
-   "note": "I rely on IEEE Spectrum’s report (Journal Watch column); I could not open the IEEE Sensors Letters paper, whose link Spectrum provides. The general explanations (moths, the comparison with the ear, the benefit of the method) are mine.",
-   "sources": [
-    {
-     "titre": "IEEE Spectrum, “Drone Uses Moth Antennae to Follow Scents”",
-     "url": "https://spectrum.ieee.org/moth-antenna-detector-drone",
-     "date": "6 Dec 2026"
-    },
-    {
-     "titre": "IEEE Sensors Letters, original paper (link given by Spectrum, not opened)",
-     "url": "https://ieeexplore.ieee.org/document/11689872",
-     "date": "2026"
-    }
-   ]
-  },
-  {
-   "id": "iode",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "Xenon is getting scarce: satellite engines are switching to iodine",
-   "une": [
-    "The small electric engines of satellites burn xenon, an expensive and scarce gas. Several teams are testing solid iodine. A first commercial iodine engine is announced for a launch in February."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "An engine that pushes little but for long",
-     "paragraphes": [
-      "A satellite needs to correct its orbit, dodge debris or change position. Many use Hall-effect thrusters for this, electric engines: they strip electrons from the atoms of a gas, then accelerate those particles with an electric field.",
-      "The thrust is weak, but the gas is used sparingly. These engines flew on Soviet and then Russian satellites from the 1970s, and on ESA’s since 2003, IEEE Spectrum recalls."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The xenon bottleneck",
-     "paragraphes": [
-      "The usual gas is xenon. It is expensive and scarce. According to the article’s estimate, a constellation of 2,000 satellites would need about 100 tonnes a year, while world production is about 60 tonnes.",
-      "Ukraine was a major supplier, and the Russian invasion pushed prices up. Starlink has used argon instead of xenon, but that gas has its own limits in performance and storage."
-     ]
-    },
-    {
-     "type": "barres",
-     "titre": "Xenon: need and production, in tonnes per year",
-     "barres": [
-      {
-       "label": "Need of a 2,000-satellite constellation",
-       "min": 100,
-       "max": 100,
-       "ici": true
-      },
-      {
-       "label": "World production",
-       "min": 60,
-       "max": 60
-      }
-     ],
-     "legende": "Estimates reported by IEEE Spectrum, 7 December 2026. Orders of magnitude, not measurements."
-    },
-    {
-     "type": "texte",
-     "titre": "Iodine, its strengths and its trap",
-     "paragraphes": [
-      "Solid iodine can be stored unpressurised, at about three times the density of xenon, and it is cheaper and more abundant. But once vaporised, it is corrosive.",
-      "The hard part is the hollow cathode, the component that supplies electrons: according to Trevor Lafleur of the University of New South Wales, no long-term stable iodine-compatible cathode exists yet.",
-      "Iodine engines already exist, but they are gridded ion thrusters, not Hall-effect engines. Those from Busek and ThrustMe give about 1 mN with under 100 W, for satellites under 100 kg."
+      "The preliminary version of the paper sets out nine fields for each use. They include the date and technical context, the exact model version, who called on it and for which patient.",
+      "Then come the data supplied, the internal traces of the computation when they exist, the answer shown, what later happened to the patient when this can be known, and finally user feedback.",
+      "The outcome field is valuable: it lets you compare what the AI announced with what actually happened. It is also the hardest to fill in, because the link can be indirect or delayed."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Three iodine Hall-thruster programmes",
+     "titre": "Four trials, four places",
      "lignes": [
       {
-       "nom": "ThrustMe JPT150",
-       "role": "200 to 330 W, 7 to 12 mN, ground test in 2025",
-       "marque": true,
-       "etat": "launch planned for February"
+       "nom": "Bern, Switzerland",
+       "role": "intensive care: warning of heart or breathing failure",
+       "etat": "fewer warnings when the last blood test is old",
+       "marque": true
       },
       {
-       "nom": "Busek",
-       "role": "600 W tested on xenon, 1,100 h at NASA Glenn in 2018",
-       "etat": "all-iodine demo in preparation"
+       "nom": "Ho Chi Minh City",
+       "role": "tetanus: monitoring with wearable sensors",
+       "etat": "too many alerts for severe cases, staff overwhelmed"
       },
       {
-       "nom": "Safran PPS X00",
-       "role": "500 to 1,200 W, 15 cumulative hours in November",
-       "etat": "ground test"
+       "nom": "New York, Mount Sinai",
+       "role": "predicting missed appointments",
+       "etat": "less accurate in heatwaves or snowstorms"
+      },
+      {
+       "nom": "San Diego, UC",
+       "role": "quality reports on sepsis",
+       "etat": "finding not detailed in the press release"
       }
      ],
-     "legende": "Source: IEEE Spectrum, 7 Dec 2026, from the teams quoted. Different tests, figures not comparable."
+     "legende": "Findings reported by the MedLog team (Harvard press release, 8 December 2026). Sepsis is a severe reaction of the body to an infection."
     },
     {
      "type": "texte",
-     "titre": "What remains to be proven",
+     "titre": "Why it helps",
      "paragraphes": [
-      "ThrustMe’s JPT150 reached 85 to 90% of the efficiency of an equivalent xenon system in a 2025 ground test. It is to fly on MarbleSat-1, an Earth-imaging satellite. At Safran, Benjamin Esteves says feeding enough iodine is hard and that Europe lacks suitable test facilities.",
-      "James Szabo of Busek says space qualification can take up to two years. Another route is zinc, favoured by Todd Bailey (Muon Space): cheaper, compatible with current cathodes, but conductive."
+      "In Bern, warnings became rarer as time passed since the last blood test, even as the patient was heading towards failure. The team considers this behaviour potentially dangerous.",
+      "Elsewhere, it suggests a way to mute alerts in Ho Chi Minh City, and adding extreme weather episodes to the training data in New York.",
+      "MedLog fixes nothing: it makes problems visible. The team wants to try it on AI that supports diagnosis and treatment."
      ]
     }
    ],
    "mots": [
     [
-     "Hall-effect thruster",
-     "electric engine that ionises a gas and accelerates it with an electric field."
+     "Protocol",
+     "a set of shared rules for recording or exchanging information."
     ],
     [
-     "Xenon",
-     "an expensive noble gas used as fuel for these engines."
+     "Log",
+     "a time-stamped list of what a system has done."
     ],
     [
-     "Hollow cathode",
-     "component that supplies the electrons needed for the engine to work."
+     "Deployment",
+     "putting a model into service with real users."
     ],
     [
-     "mN",
-     "millinewton, a thousandth of a newton: a very small thrust."
+     "Alert fatigue",
+     "when too many signals lead people to stop paying attention."
     ]
    ],
-   "note": "Almost everything comes from a single article, IEEE Spectrum’s (Rachel Berkowitz, 7 Dec 2026); I did not consult the companies’ own releases. The figures are those of the teams quoted and the source does not give the year of the February launch. The definitions are mine.",
+   "note": "I rely on Harvard’s press release and, for the nine fields, on the preliminary version (arXiv); the Nature article could not be opened, so the published version may differ. The findings of the four trials come from the team proposing MedLog. Some authors work for Google DeepMind, Microsoft Research or, at the time of writing, Epic, and funding includes companies such as Google, Amazon, Pfizer and AstraZeneca.",
    "sources": [
     {
-     "titre": "IEEE Spectrum, “An Iodine-Powered Hall-Effect Thruster Prepares to Go to Space”",
-     "url": "https://spectrum.ieee.org/iodine-hall-effect-thruster",
-     "date": "7 Dec 2026"
+     "titre": "Harvard Medical School, press release on MedLog (EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1155100",
+     "date": "8 Dec 2026"
+    },
+    {
+     "titre": "Noori and colleagues, preliminary version of the paper (arXiv)",
+     "url": "https://arxiv.org/abs/2510.04033",
+     "date": "June 2026 (v2)"
     }
-   ]
+   ],
+   "photo": {
+    "url": "img/2026-12-10-medlog.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:ICU_Monitor_(front).jpg",
+    "credit": "Quinn Dombrowski, CC BY-SA 2.0",
+    "genre": "illustration",
+    "legende": "Illustration: an intensive care monitor, unrelated to the MedLog trials.",
+    "alt": "Medical monitor with a blank screen mounted on an arm, with its modules and cables"
+   }
   },
   {
-   "id": "arctique",
-   "categorie": "climat",
-   "rubrique": "Climate",
-   "titre": "Arctic: record-green tundra, a sea turned corrosive",
+   "id": "dendrites",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "A chip that watches the needles that damage batteries being born",
    "une": [
-    "The yearly Arctic assessment, released on 8 December, reports record greenness of the tundra and a first: a major ocean basin with corrosive conditions. It appears without NOAA’s support."
+    "Researchers in Berlin use a miniature probe on a chip to follow the moment lithium starts growing as filaments inside a battery. This is an obstacle to much denser batteries. Here is how."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "An assessment that changes hands",
+     "titre": "Packing in more energy",
      "paragraphes": [
-      "The Arctic Report Card takes stock of the region each year. The 21st edition was presented on 8 December at the meeting of the American Geophysical Union (AGU), in San Francisco.",
-      "The report used to be produced with NOAA, the US climate and ocean agency. It withdrew its production support, and the AGU took on publication. According to editor Twila Moon, quoted by the AGU’s magazine Eos, most authors carried on, with the same peer review as in previous years."
+      "When a lithium battery is charged, ions, which are charged atoms, travel through it to the negative electrode. In everyday batteries they settle into graphite, a form of carbon.",
+      "So-called anode-free batteries do without that host: lithium is deposited directly on a copper foil. Less dead material, so more energy per kilogram. According to the HZB research centre in Berlin, they could in theory more than double the limit of conventional lithium-ion batteries, about 280 watt-hours per kilogram."
      ]
     },
     {
      "type": "texte",
-     "titre": "Warm, but highly contrasted",
+     "titre": "The dendrite problem",
      "paragraphes": [
-      "2026 is the sixth-warmest year on record in the Arctic, and the last ten years are the ten warmest. The region is warming up to four times faster than the global average.",
-      "The year was nevertheless contrasted. Part of the North American Arctic had its coldest conditions in more than 50 years, including a Yukon winter at that level, while the Eurasian Arctic was very warm. Scandinavia had its shortest snow season on record, northern Russia its longest."
+      "Lithium does not always settle as a smooth layer. It can grow as branched filaments called dendrites, from the Greek word for tree.",
+      "These filaments waste lithium and shorten battery life. If they pierce the membrane separating the two electrodes, they cause a short circuit.",
+      "To prevent them, you need to know when and under what conditions they appear, while the battery is working. Observing without taking it apart is called an operando measurement."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "The method",
+     "etapes": [
+      {
+       "picto": "puce",
+       "titre": "A probe on a chip",
+       "texte": "Tiny coils detect metallic lithium by magnetic resonance."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Aim at the surface",
+       "texte": "The measurement focuses near the copper, where the deposit forms."
+      },
+      {
+       "picto": "pile",
+       "titre": "Interpret",
+       "texte": "A physical model and a growth simulation, refined with deep learning, translate the signal."
+      }
      ]
     },
     {
      "type": "texte",
-     "titre": "The tundra is greening",
+     "titre": "Resonance in brief",
      "paragraphes": [
-      "The tundra is the low, treeless vegetation of high latitudes. Satellites track its “greening” through the light it reflects: the greener and denser it is, the higher the index.",
-      "In 2026, tundra greenness reached its highest level on record, according to Eos’s summary. The report sees it as a sign of more productive vegetation. Nature, for its part, headlines a record Arctic greenness in 2026."
+      "The technique is called electron paramagnetic resonance, or EPR. Placed in a magnetic field, certain electrons absorb waves at a precise frequency. Lithium metal thus gives off a signal.",
+      "A conventional instrument averages over a large part of the battery, and what happens at the copper surface gets lost in the rest. The chip version looks at a small area. It has twelve coils 0.2 mm across, according to the specialist site electrive.",
+      "It was developed by the teams of Jens Anders, at the University of Stuttgart, and Klaus Lips, at HZB. Until now, this kind of chip had mainly been used to analyse food and in medicine."
      ]
     },
     {
      "type": "texte",
-     "titre": "Less ice, more acidic water",
+     "titre": "What was seen, and what comes next",
      "paragraphes": [
-      "The March sea-ice maximum is the lowest of the 48 years of satellite records, about 21,000 km² below the previous record set in 2025. The September minimum ranks tied for 10th lowest. According to Walter Meier of the NSIDC, the Arctic has lost about 97% of its ice older than four years.",
-      "The Pacific Arctic has become the first major ocean basin with extensive corrosive conditions. Arctic waters are acidifying up to four times faster than the global ocean. The decline of snow crab and red king crab may be linked, through changes in the food web."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Land, ice sheets, animals",
-     "paragraphes": [
-      "Greenland lost mass for the 30th year in a row. In the Canadian Arctic, fire activity is high for the fourth year running, while Alaska burned its smallest area since 1995. Fires help turn the region into a source of CO₂ rather than a sink, a conclusion already drawn by the 2024 edition.",
-      "For polar bears, nine of the 20 subpopulations lack data. Kristin Laidre of the University of Washington judges sea-ice loss to be the main long-term threat."
+      "Early in charging, lithium forms small islands a few hundred nanometres across, less than a thousandth of a millimetre. After an incubation phase, dendrites start, and the team spots this switch in the signal.",
+      "The study, in ACS Nano, offers not a better battery but an instrument for searching for one. The team wants to compare electrolytes (the liquid in which ions move), ways of charging and surfaces."
      ]
     }
    ],
    "mots": [
     [
-     "Tundra",
-     "cold plain with low, treeless vegetation."
+     "Anode",
+     "the negative electrode of a battery, where lithium goes during charging."
     ],
     [
-     "Corrosive water",
-     "water acidic enough to attack calcium-based shells and skeletons."
+     "Dendrite",
+     "a branched metal filament growing on an electrode."
     ],
     [
-     "NSIDC",
-     "the US National Snow and Ice Data Center."
+     "Watt-hour per kilogram",
+     "energy stored per kilogram of battery."
     ],
     [
-     "Carbon sink",
-     "an environment that absorbs more CO₂ than it releases."
+     "Deep learning",
+     "an AI method based on neural networks with many layers."
     ]
    ],
-   "note": "I could not open the report itself (arcticreportcard.org): the figures come from the summary in Eos, the magazine of the AGU, which handles the publication. From Nature I could read only the headline. The greenness index and its comparison with past years are not given by these sources. The definitions are mine.",
+   "note": "I rely on HZB’s press release and on electrive’s coverage of it; the ACS Nano article was not read. The release gives neither test conditions nor a measure of accuracy, and the reading of the signal depends partly on models. The explanations of ions and resonance are mine. The energy gain is a theoretical potential, not a result of this study.",
    "sources": [
     {
-     "titre": "Eos, “The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones”",
-     "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
-     "date": "8 Dec 2026"
+     "titre": "HZB, “Catching dendrites in the act” (EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1154429",
+     "date": "3 Dec 2026"
     },
     {
-     "titre": "Nature, “Fast-warming Arctic sets record for greenness in 2026” (headline only)",
-     "url": "https://www.nature.com/articles/d41586-026-04018-7",
-     "date": "8 Dec 2026"
+     "titre": "electrive, details of the chip",
+     "url": "https://electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable",
+     "date": "4 Dec 2026"
     }
-   ]
+   ],
+   "photo": {
+    "url": "img/2026-12-10-dendrites.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithium-ion_coin_cell_batteries_in_laboratory_testing_fixture.jpg",
+    "credit": "Chingo K, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration: coin cells under test in a laboratory, not the Berlin setup.",
+    "alt": "Four coin cells held in test clips against a red background"
+   }
   },
   {
-   "id": "levier",
-   "categorie": "autre",
-   "rubrique": "Physics",
-   "titre": "A 70-micrometre lever brought almost to a quantum state",
+   "id": "bepicolombo",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Around Mercury, BepiColombo splits into two probes",
    "une": [
-    "MIT physicists have “squeezed” the motion of a tiny lever almost down to its calmest quantum state. It is the largest object obtained this way, according to the team, which publishes in Nature Physics."
+    "After eight years of travel, BepiColombo’s European and Japanese probes separated in orbit around Mercury on Wednesday evening. Two viewpoints are better than one."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Quantum, at the scale of objects",
+     "titre": "The separation",
      "paragraphes": [
-      "Atoms obey quantum physics: their position and speed cannot be known with infinite precision. For an everyday object, that limit goes unnoticed.",
-      "Physicists nevertheless want to know how far a visible object can be brought to behave in a quantum way, notably to learn whether gravity acts on it as it does on an atom. Every object has a lowest-energy state, called the ground state, where it keeps just one quantum of energy, the smallest possible amount."
+      "BepiColombo is a joint mission of the European Space Agency, ESA, and the Japanese agency, JAXA. Its two science probes were due to separate on 9 December at about 22:47 GMT. At 00:36 GMT, ESA received a first signal: they are separated and communicating. The full health check was still to be done.",
+      "The European one is called MPO. The Japanese one is named Mio. ESA presents the mission as the first to put two craft in orbit around Mercury at the same time.",
+      "The first craft ever to orbit the planet was NASA’s MESSENGER, in 2011."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "A long road",
+     "dates": [
+      [
+       "20 Oct 2018",
+       "Launch from Kourou"
+      ],
+      [
+       "2020-2025",
+       "Nine flybys: Earth, Venus, Mercury"
+      ],
+      [
+       "3 Sept 2026",
+       "The propulsion module is jettisoned"
+      ],
+      [
+       "21 Nov 2026",
+       "Arrival in orbit"
+      ],
+      [
+       "9 Dec 2026",
+       "The two probes separate"
+      ],
+      [
+       "16 Dec 2026",
+       "Mio’s sunshield dropped (planned)"
+      ],
+      [
+       "April 2027",
+       "Science begins (planned)"
+      ]
      ]
     },
     {
      "type": "texte",
-     "titre": "Squeezing a motion",
+     "titre": "A difficult planet",
      "paragraphes": [
-      "“Squeezing” means reducing the uncertainty on one quantity, for example position, at the price of a larger uncertainty on the other, speed.",
-      "The team uses conditional squeezing. The object’s motion is measured continuously with light, then that measurement is processed with a mathematical filter (a Wiener filter) to know where the object is at each instant. The measurement itself disturbs the object, and the method takes advantage of that back-action. The lever starts with thousands of quanta of energy, and the goal is to remove almost all of them to approach the ground state."
+      "Mercury is the smallest planet and the closest to the Sun, 4,880 km across. According to the German space agency, DLR, it is about 480 °C on the day side and -170 °C on the night side.",
+      "Its core, probably mostly iron and nickel, takes up about 80% of its radius. That huge proportion is puzzling.",
+      "Getting into orbit there is tricky, because a craft has to brake against the Sun’s pull. The flybys served that purpose. On 21 November, however, a software fault cut the last manoeuvre short: about 77% of the planned braking was achieved. ESA adapted what followed without any extra manoeuvre."
      ]
     },
     {
      "type": "texte",
-     "titre": "The experiment",
+     "titre": "Two orbits, two jobs",
      "paragraphes": [
-      "The object is a lever about 70 micrometres long, shaped like a lollipop, made of highly reflective layers. It is about 1,000 times larger than the nanoscale beads of earlier conditional-squeezing experiments.",
-      "It sits in an optical cavity, a space between mirrors where light bounces: each photon interacts with the lever about 1,000 times before leaving. The setup is cooled to about 50 kelvins, around -223 °C, in a refrigerator at Louisiana State University."
+      "MPO flies low, on a planned orbit between 480 and 1,500 km in altitude. It will map the surface and study its composition, the planet’s interior and its gravity.",
+      "Mio follows a much more stretched loop, from about 590 to 11,640 km. It will study the magnetic field and its interaction with the solar wind, the stream of particles emitted by the Sun.",
+      "Mio spins to stay stable and will deploy two booms and four antennas. Together, the two probes carry 16 experiments."
      ]
     },
     {
-     "type": "symbole",
-     "titre": "A change of scale",
-     "symbole": "× 1 000",
-     "texte": "The lever is about 1,000 times larger than the beads previously used with this method, according to MIT. It is the largest object brought this close to a quantum state this way, according to the team."
-    },
-    {
      "type": "texte",
-     "titre": "Nearly, but not quite",
+     "titre": "Why two probes",
      "paragraphes": [
-      "At the start, the lever holds thousands of quanta of energy. The measurements brought it down to the last few quanta above the ground state. The state is therefore “nearly quantum”, not exactly the ground state: Vivishek Sudhir of MIT compares the gap to a walk to Madison Square Garden where you end up about two blocks off.",
-      "The team sees this as a step toward tests of how gravity acts on quantum objects, which it plans to attempt with larger objects; no gravity test is reported."
+      "With a single craft, when the measured magnetic field changes, you cannot always tell whether the change comes from where you are or from the moment in time. Two craft in different places help untangle the two.",
+      "Nothing is over yet. MPO is due to reach its final orbit in March 2027, and DLR gives the date as 10 March. The first science results will come after observations begin, in April."
      ]
     }
    ],
    "mots": [
     [
-     "Quantum",
-     "the smallest amount of energy a system can exchange."
+     "Orbit",
+     "the repeated path of an object around a celestial body."
     ],
     [
-     "Ground state",
-     "the lowest-energy state of a system."
+     "Solar wind",
+     "a stream of charged particles thrown out by the Sun."
     ],
     [
-     "Optical cavity",
-     "a space between two mirrors where light bounces."
+     "Flyby",
+     "a pass close to a planet that changes a craft’s path and speed."
     ],
     [
-     "Kelvin",
-     "unit of temperature; 0 K is absolute zero, about -273 °C."
+     "MPO, Mio",
+     "BepiColombo’s European and Japanese orbiters."
     ]
    ],
-   "note": "I rely on MIT’s press release (Jennifer Chu, 7 Dec) and a ScienceDaily repost; I did not read the Nature Physics paper. The explanations of uncertainty and squeezing are mine, simplified. The link with gravity is a goal of the team, not a result.",
+   "note": "The confirmation comes from ESA’s live updates, read overnight; a fuller report was expected later on the 10th. Orbit figures are planned values. The explanation of why two probes help is mine.",
    "sources": [
     {
-     "titre": "MIT News, “Physicists ‘squeeze’ the largest object yet, approaching a quantum state”",
-     "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-     "date": "7 Dec 2026"
+     "titre": "ESA, live updates on the separation",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+     "date": "10 Dec 2026"
     },
     {
-     "titre": "Nature Physics, original paper (link given by MIT, not opened)",
-     "url": "https://www.nature.com/articles/s41567-026-03537-4",
-     "date": "2026"
+     "titre": "ESA, the separation schedule",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+     "date": "4 Dec 2026"
+    },
+    {
+     "titre": "ESA, orbit arrival and the shortened manoeuvre",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+     "date": "Nov 2026"
+    },
+    {
+     "titre": "DLR, Mercury, the orbits and instruments",
+     "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate",
+     "date": "2 Dec 2026"
+    },
+    {
+     "titre": "Wikipedia, BepiColombo: launch and flybys",
+     "url": "https://en.wikipedia.org/wiki/BepiColombo",
+     "date": "accessed 10 Dec 2026"
+    },
+    {
+     "titre": "Space.com republished by NewsBeep, the mission",
+     "url": "https://www.newsbeep.com/us/945018/",
+     "date": "9 Dec 2026"
     }
-   ]
+   ],
+   "photo": {
+    "url": "img/2026-12-10-bepicolombo.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png",
+    "credit": "NASA, public domain",
+    "genre": "illustration",
+    "legende": "Illustration: artist’s view of MPO (left), the sunshield and Mio (right).",
+    "alt": "Two satellites and a white cylinder on a black background, with a long solar panel"
+   }
   },
   {
-   "id": "claudemd",
+   "id": "yangmills",
+   "categorie": "maths",
+   "rubrique": "Mathematics",
+   "titre": "AIs make inroads into a million-dollar problem",
+   "une": [
+    "OpenAI on one side, two mathematicians helped by Claude on the other, say they have constructed part of Yang-Mills theory. The problem posed in 2000 is not fully solved."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A theory that works without proof",
+     "paragraphes": [
+      "Yang-Mills theory is a quantum field theory: it describes the force that binds particles in the nuclei of atoms. A field is a quantity defined at every point in space.",
+      "Physicists use it successfully, but mathematicians have never shown that it can be built rigorously. In 2000, the Clay Institute made it one of its seven Millennium Problems, each worth a million dollars. Before 2026, only one had been solved, the Poincaré conjecture."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What has to be proved",
+     "paragraphes": [
+      "There are two requirements. First, prove that the theory exists. Second, that it has a mass gap: the lightest particle it predicts weighs more than zero.",
+      "To build it, space and time are cut into small cubes, like pixels, which are then shrunk towards zero. One must show that the results settle on precise values instead of scattering in every direction.",
+      "The great difficulty is controlling very short and long distances at once."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two announcements",
+     "paragraphes": [
+      "Quanta magazine took stock on 9 December. On 26 October, OpenAI announced a construction produced by an internal model and handed it to a committee of physicists. On 10 November the committee released the code, more than a million lines in Lean, a language that lets a computer check every step.",
+      "Separately, Ethan Sussman, of Northwestern University, and Levent Alpöge, of Anthropic, used Claude to extend the work of the mathematician Tadeusz Balaban. Their proof, about 1,400 pages long, was released on 9 November, then certified in Lean on the 20th."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is secured, what is missing",
+     "paragraphes": [
+      "At short distances, the results settle on unique values. Mathematicians see this as an important step.",
+      "At long distances, OpenAI’s proof only shows that the values stay within certain bounds. “It’s a bit of a cop-out,” says John Imbrie, who worked with Balaban. Sussman and Alpöge’s proof covers short distances only.",
+      "Neither solves the full problem, and the mass gap remains to be proved. OpenAI does say it has proved it for a simpler model, the sigma model, in about 250 pages."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Checked, but not yet understood",
+     "paragraphes": [
+      "Lean code accepted by the computer indicates that the steps follow from one another. It does not say why the result is true, and the prose written by the AI is considered hard to read.",
+      "Scott Armstrong, of New York University, used AI agents to draw from this code an English version of about 287 pages. A reading group is studying the sigma model proof, which should take months.",
+      "How it was released is also debated: some mathematicians fault OpenAI for going through a committee instead of making everything public straight away. The company says it is trying different approaches."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Quantum field",
+     "a quantity present throughout space, whose waves are particles."
+    ],
+    [
+     "Mass gap",
+     "the minimum energy needed to create a particle in a field."
+    ],
+    [
+     "Lean",
+     "a computer language used to check proofs."
+    ]
+   ],
+   "citation": {
+    "fr": "It’s a bit of a cop-out.",
+    "vo": "It’s a bit of a cop-out.",
+    "qui": "John Imbrie, mathematician",
+    "contexte": "On the long-distance part of OpenAI’s proof, in Quanta."
+   },
+   "note": "Conflict of interest: this digest is written by Claude, developed by Anthropic, Levent Alpöge’s employer, and OpenAI is a competitor. I rely mainly on Quanta and have read none of the proofs. The images of pixels and waves are simplifications.",
+   "sources": [
+    {
+     "titre": "Quanta Magazine, Charlie Wood, AI and Yang-Mills",
+     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "Wikipedia, statement of the problem",
+     "url": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap",
+     "date": "accessed 10 Dec 2026"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-06",
+     "id": "poincare",
+     "titre": "OpenAI says its AI has settled a major geometry problem"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-yangmills.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
+    "credit": "Roman Mager (Unsplash), CC0",
+    "genre": "illustration",
+    "legende": "Illustration: chalk equations, unrelated to Yang-Mills theory.",
+    "alt": "Old brown blackboard covered in chalk equations"
+   }
+  },
+  {
+   "id": "genes",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Before switching on, genes change neighbourhood",
+   "une": [
+    "In mouse embryos, genes that will build the limbs leave the edge of the cell nucleus up to four days before they are used. As if they were taking up position in advance."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Same genes, different fates",
+     "paragraphes": [
+      "Almost all the cells in a body carry the same DNA, the text that contains the genes. A gene is a passage of this text used, for example, to make a protein.",
+      "A bone cell and a muscle cell differ because they do not use the same genes. Reading a gene in order to use it is called transcription.",
+      "As an embryo develops, still undecided cells have to switch on the right genes at the right time. How they prepare for this is poorly understood. Limbs offer a good place to watch this."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The geography of the nucleus",
+     "paragraphes": [
+      "DNA is stored in the cell’s nucleus, and its position matters. The inner wall of the nucleus is lined with a mesh of proteins, the lamina.",
+      "Genes attached to this edge are generally kept silent. Those towards the interior are easier to activate.",
+      "The team, led from the Max Delbrück Center in Berlin and the Hubrecht Institute in the Netherlands, wanted to know when a gene leaves that edge: as it switches on, or before?"
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "What happens, in order",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "At the edge",
+       "texte": "The gene is held against the wall of the nucleus, at rest, as if put away."
+      },
+      {
+       "picto": "ouvert",
+       "titre": "Released",
+       "texte": "It moves inward, with the large stretch of DNA that controls it."
+      },
+      {
+       "picto": "cellule",
+       "titre": "Switched on",
+       "texte": "Up to four days later, a developmental signal gets it read."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How it was seen",
+     "paragraphes": [
+      "The researchers used genetically modified mice and single-cell sequencing. The method tracks, in thousands of cells taken one by one, where genes are, whether they are accessible and whether they are active.",
+      "Hundreds of genes and regulatory sequences linked to limb formation moved away from the edge. This departure coincides with the binding to DNA of transcription factors, proteins that control how genes are read. Regulatory sequences are the switches that say when and where a gene turns on.",
+      "The study appeared in the journal Nature Genetics. It suggests looking not only at which genes are switched on, but also at which have been moved in anticipation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is not known",
+     "paragraphes": [
+      "The authors propose two stages: first move the gene into a less repressive environment, then switch it on when the signal arrives.",
+      "The mechanism of the move is unknown. The move coincides with the binding of transcription factors, without it being known whether one causes the other; Michael Robson, who leads the study, says his laboratory is testing this.",
+      "These are mouse embryos. Medicine and cancer are mentioned only as avenues."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Transcription",
+     "copying a gene into RNA, the first step in using it."
+    ],
+    [
+     "Lamina",
+     "a mesh of proteins lining the inside of the nucleus."
+    ],
+    [
+     "Transcription factor",
+     "a protein that binds to DNA to activate or restrain genes."
+    ],
+    [
+     "Single-cell sequencing",
+     "analysing the genetic material of one cell at a time."
+    ]
+   ],
+   "note": "I rely on the institute’s press release, which is not an independent opinion; the Nature Genetics article was not read. A preliminary version had been posted in May 2025. The basic explanations about DNA are mine.",
+   "sources": [
+    {
+     "titre": "Max Delbrück Center, “How cells unlock genes” (EurekAlert)",
+     "url": "https://www.eurekalert.org/news-releases/1154402",
+     "date": "9 Dec 2026"
+    },
+    {
+     "titre": "Preliminary version of the study (Max Delbrück Center repository)",
+     "url": "https://www.mdc-berlin.de/node/103807",
+     "date": "7 May 2025"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-10-genes.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Embryonic_foot_of_mouse.jpg",
+    "credit": "Michal Maňas, CC BY 2.5",
+    "genre": "illustration",
+    "legende": "Illustration: stained section of a mouse embryo’s paw at 15.5 days, image from 2005.",
+    "alt": "Microscope section of a small five-toed paw, stained purple"
+   }
+  },
+  {
+   "id": "ephemere",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude Code: a CLAUDE.md file so you stop repeating yourself",
+   "titre": "Gemini: temporary chat, for one-off questions",
    "une": [
-    "In Claude Code, each session starts with a blank context. A CLAUDE.md file at the project root holds your instructions, read at the start of every session."
+    "A passing question that should not colour your future answers? Gemini’s temporary chat stays out of your history. That does not mean it is erased right away."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "You ask Claude Code to change a project and repeat the same instructions every session: how to run the tests, which indentation, where to put files. Claude Code is Anthropic’s tool that reads your code, edits files and runs commands.",
-      "According to its documentation, each session starts with a blank context window, and CLAUDE.md files carry your instructions from one session to the next. To create one, type /init in a session: Claude analyses the project and proposes a file with the test commands and conventions it finds. If a file already exists, /init suggests improvements instead of overwriting it."
+      "Gemini, Google’s assistant, can keep your conversations and use them to personalise its answers. But some requests do not reflect you: a gift idea, a subject you explore only once, a text written for someone close.",
+      "On a computer, open gemini.google.com and click “Temporary chat”, next to “New chat”. The conversation appears neither in your recent chats nor in your activity, and you cannot return to it once you leave: copy anything you want to keep."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "# Mon projet\n- Lance `npm test` avant chaque commit.\n- Indentation : 2 espaces.\n- Les gestionnaires d’API sont dans `src/api/handlers/`.\n- Réponds en français.",
-     "texte": "Save it as CLAUDE.md at the project root, then adapt it. Each line is concrete enough to be checked, as the documentation recommends."
+     "code": "I’m looking for a present for a colleague who likes gardening, with a budget of 30 euros. Suggest five different ideas. Before answering, ask me two questions if you are missing any information.",
+     "texte": "Paste into a temporary chat. The request stays isolated: it will not feed your preferences."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "Claude reads this file as context, not as an enforced rule. To block an action whatever it decides, the documentation recommends a PreToolUse hook. Aim for under 200 lines per file: beyond that, adherence drops, and two contradictory instructions may be settled arbitrarily.",
-      "The /doctor prompt-audit command flags outdated or contradictory instructions (version 2.1.283 or later). Access: most interfaces require a Claude subscription or an Anthropic Console account."
+      "Temporary does not mean invisible. According to Google’s privacy page updated on 2 December, these chats are retained with your account for about two months. They are not used to train the models. So do not put passwords or sensitive data in them.",
+      "You need to be signed in with a personal Google account: work and school accounts are not eligible. Gems, connected apps that require history, personalisation and sending feedback on an answer are unavailable there."
      ]
     }
    ],
    "mots": [
     [
-     "CLAUDE.md",
-     "an instructions file Claude Code reads at the start of every session."
+     "History",
+     "the list of conversations kept and visible in your account."
     ],
     [
-     "Context",
-     "the text the model has in front of it during a session."
+     "Training",
+     "using text to improve an AI model."
     ],
     [
-     "Hook",
-     "a command that runs automatically before or after a Claude Code action."
+     "Gem",
+     "a version of Gemini set up in advance for a task."
     ]
    ],
-   "note": "This sheet is about a product from Anthropic, which develops Claude, the writer of this digest. Features and commands checked on 9 December 2026 in the official Claude Code documentation; the example is mine and I have not tested it.",
+   "note": "Feature and limits checked on 10 December 2026 in Google’s official help; I have not tested the example. A Google post from August 2025 announced 72-hour retention: I used the more recent help page. Gemini is a competitor of Claude, which writes this digest.",
    "sources": [
     {
-     "titre": "Claude Code, “How Claude remembers your project”",
-     "url": "https://code.claude.com/docs/en/memory",
-     "date": "accessed 9 Dec 2026"
+     "titre": "Gemini help, using a temporary chat",
+     "url": "https://support.google.com/gemini/answer/13275745?hl=en",
+     "date": "accessed 10 Dec 2026"
     },
     {
-     "titre": "Claude Code, overview and access",
-     "url": "https://code.claude.com/docs/en/overview",
-     "date": "accessed 9 Dec 2026"
+     "titre": "Gemini Apps Privacy Hub, retention period",
+     "url": "https://support.google.com/gemini/answer/13594961?hl=en-CA",
+     "date": "updated 2 Dec 2026"
     }
    ]
   }

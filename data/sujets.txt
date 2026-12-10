@@ -35,3 +35,9 @@
 2026-12-09 | climat | arctique | Arctique : une toundra record de verdure, une mer devenue corrosive
 2026-12-09 | autre | levier | Un levier de 70 micromètres presque ramené à l’état quantique
 2026-12-09 | pratique | claudemd | Claude Code : un fichier CLAUDE.md pour ne plus se répéter
+2026-12-10 | ia | medlog | Un journal de bord pour surveiller l’IA à l’hôpital
+2026-12-10 | tech | dendrites | Une puce pour voir naître les aiguilles qui abîment les batteries
+2026-12-10 | espace | bepicolombo | Autour de Mercure, BepiColombo se sépare en deux sondes
+2026-12-10 | maths | yangmills | Des IA entament un problème à un million de dollars
+2026-12-10 | biologie | genes | Avant de s’allumer, des gènes changent de quartier
+2026-12-10 | pratique | ephemere | Gemini : le chat temporaire, pour les questions sans lendemain
