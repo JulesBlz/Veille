@@ -47,3 +47,9 @@
 2026-12-11 | espace | tno2 | Un possible monde nain caché dans des images publiques
 2026-12-11 | biologie | glaciaire | Pendant l’âge glaciaire, les Européens étaient moins isolés qu’on pensait
 2026-12-11 | pratique | projets | Claude : un projet pour ne plus recharger les mêmes documents
+2026-12-12 | ia | astra | GPT-6.3 Astra : un modèle d’OpenAI qui voit, entend et travaille plus d’un jour
+2026-12-12 | tech | humanoides | Des batteries solides pour alimenter les robots humanoïdes
+2026-12-12 | espace | gaia | Gaia livre sa quatrième carte : 2,8 milliards d’objets et 23 trous noirs dormants
+2026-12-12 | sante | microglie | Alzheimer : chez la souris, freiner une voie immunitaire aide à nettoyer le cerveau
+2026-12-12 | concept | boltzmann | Les cerveaux de Boltzmann, ou l’absurde qui sert de test à la cosmologie
+2026-12-12 | pratique | raison | Donner la raison de la consigne, pas seulement la consigne
