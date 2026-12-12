@@ -53,3 +53,9 @@
 2026-12-12 | sante | microglie | Alzheimer : chez la souris, freiner une voie immunitaire aide à nettoyer le cerveau
 2026-12-12 | concept | boltzmann | Les cerveaux de Boltzmann, ou l’absurde qui sert de test à la cosmologie
 2026-12-12 | pratique | raison | Donner la raison de la consigne, pas seulement la consigne
+2026-12-13 | ia | kinases | AlphaFold Kinome : une IA propose qui actionne les interrupteurs de nos cellules
+2026-12-13 | tech | memoire | La mémoire manque : téléphones et ordinateurs vont coûter plus cher en 2027
+2026-12-13 | espace | geminides | Les Géminides culminent cette nuit, sous un ciel presque sans Lune
+2026-12-13 | energie | hh70 | Fusion : une entreprise chinoise dit avoir tenu un plasma plus de trois heures
+2026-12-13 | biologie | meduse | Comment la méduse « immortelle » retourne en enfance
+2026-12-13 | pratique | arobase | Claude Code : désigner un fichier avec @

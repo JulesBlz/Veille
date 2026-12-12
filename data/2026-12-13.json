@@ -1,0 +1,651 @@
+{
+ "date": "2026-12-13",
+ "titre": "Dimanche 13 décembre",
+ "chapo": "Une IA qui désigne les interrupteurs des cellules, la mémoire informatique qui manque, les Géminides cette nuit, un plasma de fusion tenu trois heures selon une entreprise et la méduse qui rajeunit.",
+ "articles": [
+  {
+   "id": "kinases",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "AlphaFold Kinome : une IA propose qui actionne les interrupteurs de nos cellules",
+   "une": [
+    "Google DeepMind a publié le 10 décembre plus de 150 millions de prédictions sur les kinases, des enzymes qui allument ou éteignent d’autres protéines. Ce sont des pistes à vérifier au laboratoire, gratuites pour la recherche non commerciale."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Des interrupteurs chimiques",
+     "paragraphes": [
+      "Une cellule fonctionne grâce à des protéines, de grosses molécules qui font presque tout le travail. Beaucoup changent de comportement quand on leur accroche un petit groupe chimique contenant du phosphore, le phosphate. C’est la phosphorylation.",
+      "Les enzymes qui posent ces phosphates s’appellent des kinases. On peut les comparer à des mains qui actionnent des interrupteurs : elles jouent un rôle dans la croissance et la division des cellules ou la réparation de l’ADN.",
+      "Le problème : pour plus de 95 % des emplacements où un phosphate a été observé sur une protéine, on ne sait pas quelle kinase l’a posé, selon DeepMind."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que fait le modèle",
+     "paragraphes": [
+      "AlphaFold est la famille d’IA de DeepMind qui prédit la forme en trois dimensions des molécules du vivant. AlphaFold Kinome s’appuie sur AlphaFold 3.",
+      "Il modélise ensemble la kinase, la protéine visée entière et les petites molécules nécessaires à la réaction. Pour chaque emplacement, il classe les kinases candidates et attache un niveau de confiance, de très faible à très élevé.",
+      "Le résultat publié compte plus de 150 millions de prédictions pour six espèces : l’humain, la souris, la mouche du vinaigre, un ver et deux levures. Elles sont versées dans la base AlphaFold, tenue avec l’Institut européen de bio-informatique."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les tests annoncés",
+     "lignes": [
+      {
+       "nom": "Kinases humaines",
+       "role": "372 kinases à sérine ou thréonine, sur des emplacements jamais vus",
+       "etat": "la bonne figure en général dans les 12 premières",
+       "marque": true
+      },
+      {
+       "nom": "Essais de laboratoire",
+       "role": "criblages sur de courts fragments de protéines",
+       "etat": "la bonne figure dans les 33 premières"
+      },
+      {
+       "nom": "Levure à fission",
+       "role": "109 kinases, espèce absente de l’entraînement",
+       "etat": "rang médian de la bonne : 4"
+      },
+      {
+       "nom": "Confiance très élevée",
+       "role": "prédictions les mieux notées chez l’humain",
+       "etat": "rang médian de la bonne : 5"
+      }
+     ],
+     "legende": "Chiffres de Google DeepMind, 10 décembre 2026. Plus le rang est petit, plus la liste à vérifier est courte."
+    },
+    {
+     "type": "texte",
+     "titre": "À quoi cela peut servir",
+     "paragraphes": [
+      "Un chercheur qui découvre un phosphate suspect sur une protéine doit aujourd’hui tester de nombreuses kinases. Une liste courte et classée lui dit par où commencer.",
+      "Selon DeepMind, des essais chez la levure ont montré qu’en bloquant une kinase précise, la phosphorylation de certaines cibles nouvellement désignées diminuait.",
+      "Une prédiction reste une hypothèse. Le modèle ignore dans quel tissu, à quel endroit de la cellule et à quel moment la rencontre a lieu. Deux protéines qui s’emboîtent bien à l’écran peuvent ne jamais se croiser dans le corps."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’il faut garder en tête",
+     "paragraphes": [
+      "Les prédictions sont gratuites pour la recherche non commerciale. L’étude qui les décrit est une prépublication, c’est-à-dire un article pas encore relu par des experts indépendants.",
+      "Les comparaisons viennent de DeepMind, qui évalue son propre outil. La catégorie de confiance la plus basse est signalée pour que l’utilisateur s’abstienne."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Protéine",
+     "grosse molécule faite d’une chaîne d’acides aminés, qui assure la plupart des fonctions d’une cellule."
+    ],
+    [
+     "Kinase",
+     "enzyme qui accroche un phosphate à une autre molécule, souvent pour l’activer ou la désactiver."
+    ],
+    [
+     "Phosphorylation",
+     "ajout d’un phosphate sur une protéine."
+    ],
+    [
+     "Prépublication",
+     "article scientifique diffusé avant relecture par des pairs."
+    ]
+   ],
+   "note": "J’ai lu le billet de Google DeepMind et un article de presse, pas la prépublication. Les performances sont mesurées par l’auteur de l’outil et n’ont pas été vérifiées de façon indépendante. La comparaison avec les interrupteurs est la mienne.",
+   "sources": [
+    {
+     "titre": "Google DeepMind, AlphaFold Kinome : cartographier le câblage de la cellule (en anglais)",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "date": "10 déc. 2026"
+    },
+    {
+     "titre": "DigitalToday, DeepMind présente AlphaFold Kinome (en anglais)",
+     "url": "https://www.digitaltoday.co.kr/en/view/138285/google-deepmind-unveils-alphafold-kinome-ai-model-to-predict-cell-signalling",
+     "date": "11 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-13-kinases.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Kinase_active_001.png",
+    "credit": "Chaos, CC BY-SA 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : à gauche la structure d’une kinase (c-Kit) déterminée en laboratoire, à droite le détail du site où se loge la molécule qui fournit le phosphate. Ce n’est pas une prédiction d’AlphaFold Kinome.",
+    "alt": "Structure d’une protéine en rubans colorés avec une petite molécule en son centre, et schéma de son site actif"
+   }
+  },
+  {
+   "id": "memoire",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "La mémoire manque : téléphones et ordinateurs vont coûter plus cher en 2027",
+   "une": [
+    "L’IA absorbe une grande part des puces mémoire produites dans le monde. Le cabinet IDC prévoit en 2027 un nouveau recul des livraisons de téléphones et d’ordinateurs, avec des prix en hausse, et pas de vrai soulagement avant la seconde moitié de 2028."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Deux sortes de puces",
+     "paragraphes": [
+      "Tout téléphone ou ordinateur contient deux types de mémoire. La DRAM, ou mémoire vive, garde ce que l’appareil est en train d’utiliser et s’efface à l’extinction. La NAND conserve les photos, les applications et les fichiers, même sans courant.",
+      "Les centres de données qui font tourner l’IA réclament eux aussi ces puces, en très grandes quantités. Selon IDC, un cabinet qui étudie les marchés technologiques, leurs commandes et les contrats signés sur plusieurs années accaparent désormais environ la moitié de la capacité disponible.",
+      "Ce qui reste pour les appareils grand public se raréfie et se paie plus cher."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Moins d’appareils livrés",
+     "paragraphes": [
+      "Dans ses prévisions publiées le 2 décembre, IDC attend 1,09 milliard de smartphones livrés en 2026, en baisse de 14 %, puis 953 millions en 2027, encore 12,6 % de moins.",
+      "Pour les ordinateurs, il prévoit 255 millions d’unités en 2026 puis 227 millions en 2027, soit un recul de 11,2 %.",
+      "Les fabricants qui ont réservé leurs puces tôt, par des contrats longs, peuvent maintenir leurs volumes. Les autres reçoivent des quantités limitées. La mémoire n’est pas la seule cause : IDC cite aussi une demande faible, des stocks chez les distributeurs et l’inflation."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les prévisions d’IDC",
+     "lignes": [
+      {
+       "nom": "Prix moyen d’un smartphone, 2026",
+       "role": "586 dollars",
+       "etat": "en hausse de 28,7 %"
+      },
+      {
+       "nom": "Prix moyen d’un smartphone, 2027",
+       "role": "682 dollars",
+       "etat": "en hausse de 16,5 %",
+       "marque": true
+      },
+      {
+       "nom": "Smartphones à moins de 200 dollars",
+       "role": "533 millions en 2025",
+       "etat": "environ 180 millions attendus en 2027"
+      },
+      {
+       "nom": "Prix moyen des PC, 2027",
+       "role": "ordinateurs",
+       "etat": "en hausse de 15,7 %"
+      }
+     ],
+     "legende": "Prévisions d’IDC publiées le 2 décembre 2026. Un prix moyen monte aussi quand les modèles les moins chers disparaissent."
+    },
+    {
+     "type": "texte",
+     "titre": "L’entrée de gamme en première ligne",
+     "paragraphes": [
+      "C’est le bas de gamme qui souffre le plus : IDC prévoyait auparavant 285 millions d’appareils à moins de 200 dollars en 2027, il n’en attend plus qu’environ 180 millions.",
+      "Il table sur des hausses de 10 à 30 % chez toutes les grandes marques. La reprise et le paiement échelonné prendront plus de place, et l’occasion aussi : la mémoire récupérée sur d’anciens appareils, surtout chez les fabricants chinois, pourrait alimenter jusqu’à 10 % environ du marché des smartphones."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Jusqu’à quand ?",
+     "paragraphes": [
+      "IDC ne voit pas de détente avant la seconde moitié de 2028. De nouvelles capacités de production sont attendues en 2028. Il prévient que les serveurs et l’IA seront servis en premier, et qu’un ralentissement de l’IA ne libérerait probablement pas vite des puces, les contrats courant jusqu’en 2030 ou 2031.",
+      "Ce sont des prévisions, qu’IDC révise souvent. Pour un particulier, la leçon pratique est modeste : si un appareil fonctionne encore, le garder a désormais un intérêt financier plus net. S’il faut le remplacer, IDC conseille au contraire de ne pas attendre."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "DRAM",
+     "mémoire vive, rapide et effacée quand on coupe le courant."
+    ],
+    [
+     "NAND",
+     "mémoire qui conserve les données sans courant, utilisée pour le stockage."
+    ],
+    [
+     "Centre de données",
+     "bâtiment rempli d’ordinateurs, qui fournit des services par internet, dont l’IA."
+    ],
+    [
+     "Livraisons",
+     "appareils expédiés par les fabricants aux vendeurs, pas exactement les ventes aux clients."
+    ]
+   ],
+   "note": "J’ai lu la page de prévisions d’IDC, pas son étude complète, payante. Ce sont des estimations d’un seul cabinet. Le conseil de la dernière page est le mien. La veille est rédigée par Claude, développé par Anthropic, une entreprise d’IA dont les besoins contribuent à la demande en puces.",
+   "liens": [
+    {
+     "date": "2026-12-05",
+     "id": "puces",
+     "titre": "L’Europe veut un bureau commun pour dessiner ses puces"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "IDC, smartphones et PC attendus en baisse à deux chiffres en 2027 (en anglais)",
+     "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+     "date": "2 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-13-memoire.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Samsung_8GB_DDR4-2400_ECC_Registered_RDIMM_M393A1G40EB1-CRC0Q_-_rear_view.jpg",
+    "credit": "ITEagle Europe, Sebastiaan Broekhoven, CC BY-SA 4.0",
+    "genre": "photo",
+    "legende": "Une barrette de mémoire vive (DRAM) de 8 Go, ici un modèle destiné aux serveurs.",
+    "alt": "Barrette de mémoire verte avec des puces noires alignées, posée sur du carton"
+   }
+  },
+  {
+   "id": "geminides",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Les Géminides culminent cette nuit, sous un ciel presque sans Lune",
+   "une": [
+    "La pluie d’étoiles filantes des Géminides atteint son maximum dans la nuit du 13 au 14 décembre. La NASA annonce environ 50 météores par heure sous un ciel bien noir, avec une Lune peu gênante. Aucun instrument n’est nécessaire."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Quand et comment regarder",
+     "paragraphes": [
+      "Le maximum tombe cette nuit, de dimanche à lundi. Selon la NASA, le meilleur moment est vers 3 heures du matin, heure locale, mais on peut commencer dès 21 ou 22 heures. La pluie reste active du 4 au 17 décembre, beaucoup plus faiblement en dehors du pic.",
+      "Éloignez-vous des lampadaires, allongez-vous et regardez une large portion du ciel. Les yeux ont besoin d’au moins 30 minutes pour s’habituer à l’obscurité, et un écran de téléphone ruine cette adaptation.",
+      "Les météores semblent jaillir de la constellation des Gémeaux, d’où leur nom, mais ils peuvent apparaître n’importe où."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’est une étoile filante",
+     "paragraphes": [
+      "Ce n’est pas une étoile. C’est un petit grain de matière qui entre dans l’atmosphère à très grande vitesse et s’illumine en se consumant. Pour les Géminides, la NASA donne environ 35 kilomètres par seconde.",
+      "Ces grains circulent autour du Soleil en une traînée. Chaque année à la même période, la Terre la traverse, et le spectacle revient.",
+      "Le chiffre de 50 par heure vaut pour un ciel clair et sombre. En ville, on en verra bien moins. Sous un ciel vraiment noir, la NASA évoque presque un météore par minute au plus fort."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un astéroïde comme source",
+     "paragraphes": [
+      "La plupart des pluies d’étoiles filantes viennent de comètes, des corps glacés qui sèment des poussières en se réchauffant. Les Géminides font exception : leur origine est Phaéton, un astéroïde rocheux d’environ 5 kilomètres qui fait le tour du Soleil en 1,4 an.",
+      "Il a été découvert le 11 octobre 1983 par le satellite infrarouge IRAS, et l’astronome Fred Whipple l’a relié à la pluie.",
+      "Comment un caillou produit-il autant de débris ? Ce n’est pas tranché. La NASA cite une perte de matière à chaque passage près du Soleil, ou une rupture il y a environ deux mille ans, par rotation trop rapide ou collision. Certains scientifiques parlent d’une comète éteinte."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Les repères",
+     "dates": [
+      [
+       "Milieu des années 1800",
+       "Premières Géminides signalées, 10 à 20 par heure"
+      ],
+      [
+       "11 oct. 1983",
+       "Découverte de Phaéton"
+      ],
+      [
+       "4 au 17 déc. 2026",
+       "Période d’activité"
+      ],
+      [
+       "13 au 14 déc.",
+       "Maximum, vers 3 h du matin"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi elles valent l’effort",
+     "paragraphes": [
+      "La pluie s’est beaucoup renforcée depuis ses débuts : de 10 à 20 météores par heure à l’origine, la NASA cite désormais jusqu’à 150 dans des conditions parfaites, et environ 50 sous un ciel clair et sombre cette année. Les Géminides sont aussi brillantes, rapides et souvent jaunâtres selon la NASA, et elles sont visibles depuis le monde entier.",
+      "Pas besoin de télescope ni de jumelles, qui réduiraient au contraire la portion de ciel observée. Une seule condition échappe à tout calcul : la météo. Si le ciel est couvert cette nuit, les soirées voisines offrent encore des météores, mais nettement moins."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Météore",
+     "trait lumineux produit par un grain qui brûle dans l’atmosphère."
+    ],
+    [
+     "Astéroïde",
+     "corps rocheux ou métallique qui tourne autour du Soleil, plus petit qu’une planète."
+    ],
+    [
+     "Comète",
+     "corps fait de glaces et de poussières qui développe une chevelure près du Soleil."
+    ],
+    [
+     "Radiant",
+     "point du ciel d’où les météores d’une pluie semblent partir."
+    ]
+   ],
+   "note": "Les horaires et les taux sont ceux de la NASA et supposent de bonnes conditions ; la hauteur des Gémeaux et le résultat varient selon la latitude. L’origine exacte des débris reste discutée.",
+   "sources": [
+    {
+     "titre": "NASA, guide des Géminides 2026 (en anglais)",
+     "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "NASA Science, les Géminides (en anglais)",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+     "date": "consulté le 13 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-13-geminides.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Meteor_showers,_First_Place_(ann21047j).jpg",
+    "credit": "Dai Jianfeng/IAU OAE, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : des Géminides dans le ciel de Chine, image primée en 2021. Ce n’est pas la pluie de cette année.",
+    "alt": "Nombreux traits lumineux dans un ciel étoilé au-dessus d’un arbre nu et d’un paysage enneigé"
+   }
+  },
+  {
+   "id": "hh70",
+   "categorie": "energie",
+   "rubrique": "Énergie",
+   "titre": "Fusion : une entreprise chinoise dit avoir tenu un plasma plus de trois heures",
+   "une": [
+    "Energy Singularity annonce que son réacteur expérimental HH70 a maintenu un plasma à environ 10 millions de degrés pendant 11 339 secondes. La durée impressionne, mais la température reste loin du nécessaire et rien n’a encore été relu par des experts indépendants."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le but de la fusion",
+     "paragraphes": [
+      "La fusion consiste à assembler des noyaux atomiques légers, ce qui libère beaucoup d’énergie. C’est ce qui fait briller le Soleil. Sur Terre, il faut chauffer un gaz jusqu’à ce qu’il devienne un plasma, une soupe de particules chargées, à des températures extrêmes.",
+      "Aucune paroi ne supporterait ce contact. Un tokamak, chambre en forme d’anneau, tient donc le plasma à distance avec de puissants champs magnétiques.",
+      "Pour produire de l’électricité, il faudra réunir à la fois une température très élevée, assez de particules et un maintien durable. Réussir un seul de ces critères ne suffit pas."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui est annoncé",
+     "paragraphes": [
+      "Le 8 décembre, Energy Singularity, société privée de Shanghai, a indiqué que HH70 avait tenu un plasma pendant 11 339 secondes, soit environ 3 heures et 9 minutes, à sa 10 534e expérience.",
+      "La température annoncée, environ 10 millions de degrés, est celle des électrons. Or ce sont surtout les ions, les noyaux, qui doivent être très chauds pour fusionner.",
+      "HH70 utilise des aimants supraconducteurs dits à haute température, qui conduisent le courant sans résistance et permettent de faire des machines plus compactes. L’entreprise le présente comme le premier tokamak entièrement équipé ainsi. Son premier plasma date de juin 2024."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "La progression selon l’entreprise",
+     "lignes": [
+      {
+       "nom": "Expérience 5 319",
+       "role": "durée du plasma",
+       "etat": "120 secondes"
+      },
+      {
+       "nom": "Expérience 5 609",
+       "role": "durée du plasma",
+       "etat": "335 secondes"
+      },
+      {
+       "nom": "Expérience 5 755",
+       "role": "durée du plasma",
+       "etat": "1 337 secondes"
+      },
+      {
+       "nom": "Expérience 10 534",
+       "role": "durée du plasma",
+       "etat": "11 339 secondes",
+       "marque": true
+      }
+     ],
+     "legende": "Chiffres d’Energy Singularity, communiqué du 8 décembre 2026, non vérifiés de façon indépendante."
+    },
+    {
+     "type": "texte",
+     "titre": "Comparer avec prudence",
+     "paragraphes": [
+      "En février 2025, le tokamak public français WEST, au CEA de Cadarache, avait tenu un plasma 1 337 secondes à 50 millions de degrés avec 2 mégawatts de chauffage. Le CEA le présentait alors comme un record. La durée chinoise n’est pourtant pas inédite : le petit tokamak japonais TRIAM-1M a rapporté en 2004 une décharge de 5 heures et 16 minutes.",
+      "La machine chinoise annonce une durée plus de huit fois supérieure, mais à une température cinq fois plus basse. L’entreprise ne publie ni la densité ni la puissance de chauffage : la durée seule ne dit pas quelle machine est la plus proche d’un réacteur."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui manque",
+     "paragraphes": [
+      "L’entreprise n’a publié ni article relu par des pairs ni bilan d’énergie. Rien n’indique que le réacteur ait produit de la puissance de fusion.",
+      "Tenir longtemps reste un vrai sujet d’ingénierie : évacuer la chaleur des parois et piloter le plasma en continu. La société dit avoir traité ces points, sans détailler les mesures. Elle prévoit une machine suivante, HH170. À suivre : la publication de données détaillées, et une montée en température des ions."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Plasma",
+     "gaz si chaud que les électrons se séparent des noyaux ; il conduit l’électricité."
+    ],
+    [
+     "Tokamak",
+     "chambre en anneau où des champs magnétiques confinent un plasma."
+    ],
+    [
+     "Supraconducteur",
+     "matériau qui conduit le courant sans résistance quand il est suffisamment refroidi."
+    ],
+    [
+     "Ion",
+     "atome qui a perdu ou gagné des électrons ; ici, essentiellement le noyau."
+    ]
+   ],
+   "note": "J’ai lu le communiqué de l’entreprise, la page du CEA et un article d’analyse. Le résultat n’a pas été vérifié de façon indépendante. La durée que l’entreprise donne pour son précédent record, 1 337 secondes, est identique à celle de WEST : je la rapporte telle quelle, sans pouvoir l’expliquer. Le rapport entre les durées et les températures est mon calcul.",
+   "liens": [
+    {
+     "date": "2026-12-04",
+     "id": "fusion",
+     "titre": "Fusion : l’Union européenne présente sa première stratégie"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Energy Singularity, HH70 au-delà de 10 000 secondes (en anglais)",
+     "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "XenoSpectrum, analyse de l’annonce de HH70 (en anglais)",
+     "url": "https://xenospectrum.com/en/energy-singularity-hh70-11339-seconds-plasma/",
+     "date": "déc. 2026"
+    },
+    {
+     "titre": "CEA, WEST bat le record de durée d’un plasma (en anglais)",
+     "url": "https://cea.fr/english/Pages/News/nuclear-fusion-west-beats-the-world-record-for-plasma-duration.aspx",
+     "date": "18 févr. 2025"
+    },
+    {
+     "titre": "Zushi et al., expériences de longue durée sur TRIAM-1M (en anglais)",
+     "url": "https://fire.pppl.gov/iaea04_zushi.pdf",
+     "date": "nov. 2004"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-13-hh70.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Tokamak_WEST.jpg",
+    "credit": "Christophe Roux / IRFM, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : l’intérieur de la chambre du tokamak français WEST, et non HH70.",
+    "alt": "Intérieur en anneau d’un tokamak, parois métalliques, avec une personne en combinaison blanche"
+   }
+  },
+  {
+   "id": "meduse",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Comment la méduse « immortelle » retourne en enfance",
+   "une": [
+    "Turritopsis dohrnii, une petite méduse, peut revenir de l’âge adulte à un stade juvénile. Une étude parue le 10 décembre dans la revue Cell décrit les cellules et les gènes en jeu. Elle ne donne pas de recette contre le vieillissement humain."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une vie à deux formes",
+     "paragraphes": [
+      "Beaucoup de méduses passent par deux formes. Le polype vit fixé à un support, comme une minuscule plante à tentacules, et bourgeonne des méduses. La méduse nage, se reproduit, puis meurt.",
+      "Turritopsis dohrnii peut faire le chemin inverse. Une méduse adulte se replie, traverse des stades que les chercheurs nomment « quatre feuilles », « bulle » et « kyste », puis redevient un polype. Ce retour prend de deux jours à une semaine.",
+      "Immortelle ne veut pas dire indestructible : dans la nature, elle meurt de maladies ou mangée par d’autres animaux."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Des cellules qui changent de métier",
+     "paragraphes": [
+      "L’équipe d’Evgeny Rogaev, à l’université Sirius en Russie, avec des chercheurs italiens, a analysé les cellules une par une et mesuré quels gènes s’activent pendant le retour en arrière.",
+      "Certaines cellules se transforment en types qui n’avaient pas été décrits. Les auteurs appellent cela la « transmorphose ». Cela ne suffit pas : des cellules souches, capables de produire des cellules spécialisées, doivent aussi mûrir pour que le processus aboutisse.",
+      "On peut le déclencher au laboratoire : par un choc de chaleur chez des méduses sauvages, ou avec une molécule appelée SAHA, qui modifie l’emballage de l’ADN, chez des méduses élevées."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Trois particularités de son génome",
+     "lignes": [
+      {
+       "nom": "Séquences répétées",
+       "role": "nombreux bouts d’ADN recopiés",
+       "etat": "certains peuvent déplacer des gènes"
+      },
+      {
+       "nom": "Gènes Wnt",
+       "role": "signaux qui organisent le corps",
+       "etat": "plus nombreux que chez les autres méduses"
+      },
+      {
+       "nom": "Gènes RAS",
+       "role": "relais qui transmettent des ordres dans la cellule",
+       "etat": "plus nombreux que chez tout autre animal étudié",
+       "marque": true
+      }
+     ],
+     "legende": "D’après le communiqué de Cell Press sur l’étude parue dans Cell, 10 décembre 2026."
+    },
+    {
+     "type": "texte",
+     "titre": "Le rôle inattendu de RAS",
+     "paragraphes": [
+      "Chez l’humain, des gènes RAS déréglés sont connus pour leur rôle dans des cancers. Chez la méduse, bloquer l’activité de RAS déclenche le retour au stade polype.",
+      "Les chercheurs ont aussi vu s’activer pendant ce retour la voie FoxO, un ensemble de signaux associé à la longévité chez plusieurs organismes, et une protéine qui régule des gènes, le facteur nucléaire I, qui pourrait coordonner les changements."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’on peut en attendre",
+     "paragraphes": [
+      "Des mécanismes voisins existent chez les mammifères, et les auteurs espèrent que leur étude guidera la recherche sur la longévité et la régénération.",
+      "La prudence s’impose. Il s’agit d’un animal très simple, qui refait tout son corps et change de forme de vie, ce que nos tissus ne font pas. Rien ne montre que cela puisse s’appliquer à un humain, ni que bloquer RAS rajeunisse autre chose que cette méduse. L’intérêt est surtout de comprendre comment des cellules déjà spécialisées peuvent changer de destin sans que l’animal se désorganise."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "« Des sous-familles précises de gènes RAS sont fortement amplifiées chez cet animal. »",
+    "vo": "specific subfamilies of GTPase RAS genes are substantially amplified in this animal.",
+    "qui": "Evgeny Rogaev, université Sirius",
+    "contexte": "Sur l’une des particularités du génome, cité par Courthouse News le 10 décembre 2026."
+   },
+   "mots": [
+    [
+     "Polype",
+     "forme fixée du cycle de vie de certaines méduses."
+    ],
+    [
+     "Génome",
+     "ensemble de l’ADN d’un être vivant."
+    ],
+    [
+     "Cellule souche",
+     "cellule peu spécialisée, capable d’en produire d’autres types."
+    ],
+    [
+     "Gène",
+     "portion d’ADN qui porte une instruction, souvent pour fabriquer une protéine."
+    ]
+   ],
+   "note": "Je n’ai pas pu lire l’article de Cell : j’ai lu le communiqué de l’éditeur et des articles de Courthouse News, Discover Magazine et Gizmodo. La description générale du cycle polype et méduse relève des connaissances de base.",
+   "sources": [
+    {
+     "titre": "Cell Press sur EurekAlert, les secrets de la méduse immortelle (en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1154428",
+     "date": "10 déc. 2026"
+    },
+    {
+     "titre": "Courthouse News, comment la méduse rembobine sa vie (en anglais)",
+     "url": "https://www.courthousenews.com/scientists-find-clues-to-how-immortal-jellyfish-rewinds-its-life/",
+     "date": "10 déc. 2026"
+    },
+    {
+     "titre": "Discover Magazine, les secrets cellulaires de la méduse (en anglais)",
+     "url": "https://www.discovermagazine.com/cellular-secrets-to-the-immortal-jellyfish-s-ability-to-rejuvenate-itself-unraveled-50105",
+     "date": "déc. 2026"
+    },
+    {
+     "titre": "Gizmodo, comment fonctionne la méduse immortelle (en anglais)",
+     "url": "https://gizmodo.com/this-jellyfish-is-basically-immortal-scientists-finally-know-how-it-works-2000851316",
+     "date": "10 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-13-meduse.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg",
+    "credit": "Karen J. Osborn, CC0",
+    "genre": "photo",
+    "legende": "Une méduse Turritopsis dohrnii.",
+    "alt": "Petite méduse blanche et ronde au centre jaune, sur fond noir"
+   }
+  },
+  {
+   "id": "arobase",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Claude Code : désigner un fichier avec @",
+   "une": [
+    "Au lieu de décrire un fichier et d’attendre que l’assistant le cherche, on le désigne par le signe @ suivi de son chemin. La demande devient précise et le contenu est joint directement."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Claude Code est un outil d’Anthropic : un assistant qui lit les fichiers d’un dossier, les modifie et lance des commandes. Il n’est pas réservé au code. La documentation cite aussi les dossiers de notes.",
+      "Imaginez un dossier d’association avec plusieurs comptes rendus. « Résume la dernière réunion » oblige l’assistant à deviner lequel. En écrivant @ puis le chemin du fichier, vous levez le doute.",
+      "Tapez @ : un menu de suggestions s’ouvre, et la touche Tab complète le chemin."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "Lis @notes/reunion-novembre.md et fais la liste des décisions prises, avec pour chacune la personne responsable. Si une décision n’a pas de responsable, écris-le au lieu d’en choisir un.",
+     "texte": "Remplacez le chemin par celui d’un de vos fichiers. Avec un dossier, par exemple @notes, l’assistant reçoit la liste des fichiers, pas leur contenu."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "Le contenu d’un fichier est joint s’il tient dans la limite de lecture, 25 000 jetons par défaut (un jeton est un fragment de mot) ; un fichier texte de plus de 256 Ko n’est pas inclus. On peut en citer plusieurs dans un message. Les fichiers CLAUDE.md du même dossier et des dossiers parents sont ajoutés au passage.",
+      "N’y désignez pas un fichier contenant des mots de passe : son contenu part dans la conversation.",
+      "La plupart des versions de Claude Code demandent un abonnement Claude payant ou un compte développeur Anthropic ; certaines acceptent aussi des fournisseurs tiers."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Chemin",
+     "adresse d’un fichier dans les dossiers, par exemple notes/reunion.md."
+    ],
+    [
+     "Jeton",
+     "fragment de texte, unité que compte un modèle de langage."
+    ]
+   ],
+   "note": "Fiche sur un produit d’Anthropic, qui développe Claude, rédacteur de cette veille. Fonctionnement vérifié le 13 décembre 2026 dans la documentation officielle. L’exemple est de moi et je ne l’ai pas testé. D’autres assistants offrent des mécanismes proches que je n’ai pas vérifiés.",
+   "sources": [
+    {
+     "titre": "Documentation de Claude Code, usages courants (en anglais)",
+     "url": "https://code.claude.com/docs/en/common-workflows",
+     "date": "consulté le 13 déc. 2026"
+    },
+    {
+     "titre": "Documentation de Claude Code, présentation (en anglais)",
+     "url": "https://code.claude.com/docs/en/overview",
+     "date": "consulté le 13 déc. 2026"
+    }
+   ]
+  }
+ ]
+}
