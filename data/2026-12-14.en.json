@@ -1,0 +1,644 @@
+{
+ "date": "2026-12-14",
+ "titre": "Monday, December 14",
+ "chapo": "Anthropic raises its estimate of the risk posed by its AI, TSMC details its 2028 chips, the Higgs yields two muons, Germany breaks its renewables record and a DNA edit silences sickle cell crises.",
+ "articles": [
+  {
+   "id": "risque",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "Anthropic rates the risk of its AI slipping out of control higher",
+   "une": [
+    "On December 10 the company that develops Claude revised upward its estimate of a serious risk linked to its most powerful models. It is still rated “low”, but the company says it finds it harder to be sure, and is postponing part of the training of its next model."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What this is about",
+     "paragraphes": [
+      "Anthropic is the American company that develops Claude. It publishes reports in which it assesses the dangers of its own AI models, and has just updated the one from August 2026.",
+      "One of the risks tracked is misalignment: an AI that pursues something other than what its designers want, for instance by bypassing rules or hiding actions. The report looks at the case where this would cause a catastrophe.",
+      "The company does not say such an event has happened. It says it now considers the risk less low than before."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "What changes",
+     "lignes": [
+      {
+       "nom": "Misalignment",
+       "role": "judged “very low” in August, but labelled “low” as a precaution",
+       "etat": "“low”, rising",
+       "marque": true
+      },
+      {
+       "nom": "AI doing AI research",
+       "role": "risk tied to automating that research, “low” in August",
+       "etat": "“uncertain”"
+      },
+      {
+       "nom": "Next large model",
+       "role": "pretraining, the first major learning phase",
+       "etat": "postponed to January, maybe longer"
+      }
+     ],
+     "legende": "Anthropic’s assessments of its own models, December 10, 2026."
+    },
+    {
+     "type": "texte",
+     "titre": "Why the rating went up",
+     "paragraphes": [
+      "On misalignment, Anthropic says the increase does not come from any internal incident. Its current best model, called Model 7 and not released, is markedly more capable than those of August. Checking what it does gets harder, and part of the judgement remains subjective.",
+      "For automated research, the central reason is computer security: according to the company, no leading developer can currently stop the best equipped attackers from stealing a model. “Uncertain” does not mean medium or high, it adds."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The measures announced",
+     "paragraphes": [
+      "Pretraining of the next model will wait until January, while model protection and alignment are improved. Smaller-scale work and the rest of the research continue.",
+      "Anthropic also says it uses highly restricted computing clusters for its most powerful models, is cleaning up flawed data and training environments, and is testing a 14-day wait before using a new model for research on AI capabilities."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What to make of it",
+     "paragraphes": [
+      "These assessments are made by the company that sells the models. Its announcement mentions no outside verification. A voluntary delay can also be lifted by whoever decided it.",
+      "Publishing that your own risk is rising is still useful information: researchers, competitors and governments can debate it. According to Al Jazeera, specialists who favour slowing down find the trend worrying."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Model",
+     "the program trained on huge amounts of data that produces the answers."
+    ],
+    [
+     "Misalignment",
+     "gap between what an AI does and what its designers wanted."
+    ],
+    [
+     "Pretraining",
+     "first and heaviest phase, where the model learns from a mass of text and other data."
+    ]
+   ],
+   "note": "This digest is written by Claude, developed by Anthropic: this article is about my own maker, so read it with that reservation. I read Anthropic’s announcement and an Al Jazeera article, not the detailed reports. Nothing has been independently verified.",
+   "sources": [
+    {
+     "titre": "Anthropic, updates to its risk reports",
+     "url": "https://anthropic.com/news/risk-report-updates",
+     "date": "December 10, 2026"
+    },
+    {
+     "titre": "Al Jazeera, Anthropic says catastrophic AI risks have grown",
+     "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+     "date": "December 11, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-14-risque.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg",
+    "credit": "NOIRLab/NSF/AURA/T. Slovinský, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration: servers at an American astronomical observatory. They are not Anthropic’s.",
+    "alt": "Computer server racks with green, red and blue lights"
+   }
+  },
+  {
+   "id": "a14",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "“1.4 nanometer” chips: what TSMC promises for 2028",
+   "une": [
+    "In San Francisco, the leading contract chipmaker is presenting its next manufacturing technology, called A14. It should compute faster or use less power than the previous generation. Yet its name in nanometers no longer measures anything precise."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Who makes the chips",
+     "paragraphes": [
+      "Many companies design chips without owning a factory. They hand manufacturing to a foundry, and Taiwan’s TSMC is the largest.",
+      "A chip holds billions of transistors, tiny switches that let current through or block it. With each manufacturing generation, the aim is to fit more of them on the same area, and have them use less power.",
+      "This week TSMC is presenting A14 at IEDM, a major electronics conference held from December 12 to 16.",
+      "Its customers design chips intended for phones, computers or servers."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "A14 versus the generation before",
+     "lignes": [
+      {
+       "nom": "Speed",
+       "role": "at equal power, versus N2P with NanoFlex",
+       "etat": "about 14% more",
+       "marque": true
+      },
+      {
+       "nom": "Power use",
+       "role": "at equal speed, versus N2P with NanoFlex",
+       "etat": "about 23% less"
+      },
+      {
+       "nom": "Logic density",
+       "role": "computing circuits per area, versus N2P",
+       "etat": "about 23% more"
+      },
+      {
+       "nom": "Mass production",
+       "role": "trial production in the second half of 2027",
+       "etat": "second half of 2028"
+      }
+     ],
+     "legende": "TSMC figures for the NanoFlex Pro version, reported by SemiWiki, November 2026. No independent measurement."
+    },
+    {
+     "type": "texte",
+     "titre": "A misleading name",
+     "paragraphes": [
+      "A14 stands for 14 angstroms, or 1.4 nanometers. A nanometer is a billionth of a meter. You might think the transistors are that size. They are not.",
+      "The magazine IEEE Spectrum explained it as early as 2020: for about twenty years, the name of a generation has no longer matched a real dimension. Most critical features of a “7 nanometer” transistor were considerably larger than 7 nanometers.",
+      "So the name is best read as a model number. What counts is speed, power use, density, and also price."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How gains are still made",
+     "paragraphes": [
+      "The current generation and A14 use nanosheet transistors. Current flows through several thin stacked ribbons, which the control gate surrounds on all sides, limiting leakage.",
+      "TSMC adds the option of mixing on one chip circuits tuned for speed and others tuned for efficiency, a method it calls NanoFlex Pro. It is aiming at phones and at large computing and AI processors."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What to keep in mind",
+     "paragraphes": [
+      "These gains are a manufacturer’s promises about its own processes. Consumer products would arrive at the earliest after mass production starts in 2028.",
+      "In April 2025, TSMC announced A14 with up to 15% more speed or 30% less power than N2. Today’s comparison is with N2P, an improved version of N2: the two sets of figures cannot be compared directly."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Transistor",
+     "miniature electronic switch, the basic building block of chips."
+    ],
+    [
+     "Foundry",
+     "company that manufactures chips designed by others."
+    ],
+    [
+     "Density",
+     "number of circuits that fit on a given area."
+    ],
+    [
+     "N2, N2P",
+     "names of TSMC’s generations before A14, around “2 nanometers”."
+    ]
+   ],
+   "note": "I did not read the scientific paper itself. The figures comparing A14 with N2P come from TSMC, relayed by the specialist site SemiWiki. The description of nanosheets and TSMC’s rank among foundries are my own general explanations.",
+   "sources": [
+    {
+     "titre": "SemiWiki, TSMC details A14 versus N2P",
+     "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376876-tsmc-reveals-details-of-a14-manufacturing-compared-to-n2p/",
+     "date": "November 27, 2026"
+    },
+    {
+     "titre": "IEDM 2026, selection of papers (PDF)",
+     "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2026-Tipsheet-FINAL.pdf",
+     "date": "November 2026"
+    },
+    {
+     "titre": "TSMC, announcement of the A14 process",
+     "url": "https://pr.tsmc.com/english/news/3228",
+     "date": "April 24, 2025"
+    },
+    {
+     "titre": "IEEE Spectrum, node names no longer mean anything (PDF)",
+     "url": "https://www.ece.ucdavis.edu/~bbaas/116/docs/paper.spectrum.better.meas.progress.semi.pdf",
+     "date": "August 2020"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-14-a14.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:IMaGe_31072R_%E2%80%93_Silicon_Wafer_20120926.jpg",
+    "credit": "Rob Bulmahn, CC BY 2.0",
+    "genre": "illustration",
+    "legende": "Illustration: a silicon wafer, the disc on which chips are mass produced. It dates from 2012 and does not come from the A14 process.",
+    "alt": "Silicon disc covered with small chips, with rainbow reflections"
+   }
+  },
+  {
+   "id": "higgs",
+   "categorie": "autre",
+   "rubrique": "Physics",
+   "titre": "The Higgs boson caught turning into two muons",
+   "une": [
+    "At CERN, the ATLAS experiment reports the strongest evidence yet for a very rare decay of the Higgs boson. It tests where the mass of a cousin of the electron comes from. It is not yet a discovery in the strict sense."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Where mass comes from",
+     "paragraphes": [
+      "According to the Standard Model, the theory describing known particles, all of space is filled by a field called the Higgs field. Particles such as the electron get their mass from interacting with it: the stronger the interaction, the heavier the particle.",
+      "The Higgs boson is a vibration of that field, detected at CERN in 2012. Almost as soon as it is created, it disappears by turning into other particles: that is a decay."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A picture to help",
+     "paragraphes": [
+      "You can picture this field as a medium present everywhere, which some particles cross with ease and others with more drag. The image is imperfect, but it conveys the point: the mass of these particles comes from a relationship with their surroundings.",
+      "It most readily turns into heavy particles. Light ones are therefore rarely seen."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "How it is seen",
+     "etapes": [
+      {
+       "picto": "atome",
+       "titre": "Collision",
+       "texte": "CERN’s Large Hadron Collider, the LHC, smashes protons into one another. A few collisions produce a Higgs boson."
+      },
+      {
+       "picto": "goutte",
+       "titre": "Decay",
+       "texte": "About once in 5,000 times, according to theory, the Higgs gives two muons, a kind of electron about 200 times heavier."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Sorting",
+       "texte": "Other reactions also produce two muons, about a thousand times more often. Physicists look for a small bump at the Higgs mass."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The result",
+     "paragraphes": [
+      "ATLAS combined data from 2015 to 2018 with data taken since 2022. The signal reaches 4.3 standard deviations, a measure of the distance between what is seen and what background noise alone would give.",
+      "The observed amount is 1.45 times the prediction, with an uncertainty of 0.36. That remains compatible with the theory.",
+      "The collisions were sorted into 23 categories according to how the Higgs had been produced, then all were analysed together."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Reading the threshold",
+     "paragraphes": [
+      "In particle physics, people speak of evidence from 3 and of discovery from 5. So it is still a little short.",
+      "There is a reason for this high bar. Analyse enormous amounts of data and you eventually see bumps due to chance alone. The larger the number of standard deviations, the less credible that explanation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why it matters",
+     "paragraphes": [
+      "The link between mass and the Higgs field has already been checked, to within about 10%, for the three heaviest matter particles. The muon belongs to a lighter family: this is the LHC’s best way to test whether the same rule applies there.",
+      "A deviation would have pointed to unknown physics. For now, there is none. A version of the collider producing far more collisions, the High-Luminosity LHC, should settle the matter."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Higgs boson",
+     "particle associated with the field that gives several elementary particles their mass."
+    ],
+    [
+     "Muon",
+     "particle similar to the electron, heavier and unstable."
+    ],
+    [
+     "Standard deviation",
+     "unit measuring how far a result is from mere chance."
+    ],
+    [
+     "CERN",
+     "European laboratory for particle physics, near Geneva."
+    ]
+   ],
+   "note": "I read the ATLAS note and ScienceDaily’s version of it. The result is announced by the collaboration itself; I did not check whether a journal has reviewed it. The reminders about 2012, the LHC, the muon’s mass and the thresholds of 3 and 5 standard deviations are established knowledge, not rechecked today.",
+   "sources": [
+    {
+     "titre": "ATLAS, strongest evidence yet for the decay into muons",
+     "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3",
+     "date": "December 8, 2026"
+    },
+    {
+     "titre": "ScienceDaily, a one-in-5,000 Higgs decay",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+     "date": "December 12, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-14-higgs.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:CERN_Atlas_Caverne.jpg",
+    "credit": "Nikolai Schwerg, CC BY-SA 3.0",
+    "genre": "photo",
+    "legende": "The underground cavern of the ATLAS detector during assembly, in October 2004.",
+    "alt": "Large cavern with blue scaffolding around the detector being assembled"
+   }
+  },
+  {
+   "id": "allemagne",
+   "categorie": "energie",
+   "rubrique": "Energy",
+   "titre": "Germany: by December 9, more renewable power than in the whole of 2025",
+   "une": [
+    "Wind and sun let Germany pass last year’s total of renewable electricity three weeks early. The record is real, but coal and gas produced more too."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The record",
+     "paragraphes": [
+      "The IWR institute, a private centre specialising in renewable energy, did the sums from European grid operators’ data. By the morning of December 10, renewables had fed 257.3 billion kilowatt-hours into the German grid.",
+      "That is more than the 257.0 billion for the whole of 2025, a mark passed on December 9. Their share of the power fed in reaches 61.3%, against 61.0% in 2025.",
+      "A kilowatt-hour is the energy used by a 1,000-watt appliance running for one hour.",
+      "Feeding in means delivering power to the public grid, the one that supplies homes and businesses. Power that a factory or a house generates and uses on site does not pass through it."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Renewables 2026, TWh",
+     "barres": [
+      {
+       "label": "Onshore wind",
+       "min": 111.6,
+       "max": 111.6,
+       "ici": true
+      },
+      {
+       "label": "Solar",
+       "min": 103.9,
+       "max": 103.9
+      },
+      {
+       "label": "Biomass",
+       "min": 42.1,
+       "max": 42.1
+      },
+      {
+       "label": "Offshore wind",
+       "min": 30.6,
+       "max": 30.6
+      },
+      {
+       "label": "Hydro",
+       "min": 12.9,
+       "max": 12.9
+      }
+     ],
+     "legende": "Gross output, BDEW and ZSW estimate, Dec 9, 2026. 1 TWh = 1 billion kWh."
+    },
+    {
+     "type": "texte",
+     "titre": "What drove the rise",
+     "paragraphes": [
+      "According to BDEW and ZSW, solar output is up 12.6% on a year earlier, onshore wind 5.7% and offshore wind 15.4%. New installations and better wind conditions helped; IWR also credits sunny weather for solar.",
+      "Hydro, by contrast, is down 19.3% and biomass, meaning energy drawn from materials such as wood or biogas, down 2.3%.",
+      "The federation puts total renewable output at 307.0 billion kWh, 6.2% more than in 2025.",
+      "Onshore wind remains the country’s leading renewable source, ahead of solar. Together the two supply most of the total, which makes output very dependent on the weather: a calm or grey year would give a different result."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two percentages, two measures",
+     "paragraphes": [
+      "You will also see the figure of 58.6%. That is the share of renewables in gross electricity consumption, estimated by BDEW and ZSW. IWR’s 61.3% concerns power fed into the public grid.",
+      "Both are right by their own definition, but they cannot be compared. Before wondering at a gap between two articles, check what the percentage refers to."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The downside",
+     "paragraphes": [
+      "Fossil output rose as well: 220.2 billion kWh against 211.9 in 2025, according to the same estimates. IWR mainly points to more power from hard coal and gas.",
+      "So more renewables does not automatically mean fewer emissions."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Prices and dependence",
+     "paragraphes": [
+      "IWR also notes high prices: wholesale gas cost about 91% more in the third quarter than a year earlier, and wholesale electricity 51.7% more.",
+      "IWR’s director, Norbert Allnoch, argues that more renewable power generated at home reduces the country’s exposure to international energy markets. It is an argument in favour of the sector his institute studies."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Kilowatt-hour (kWh)",
+     "unit of electrical energy, the one on your bills."
+    ],
+    [
+     "Biomass",
+     "matter of living origin burned or turned into gas to produce energy."
+    ],
+    [
+     "Wholesale price",
+     "price at which electricity or gas is traded between professionals."
+    ]
+   ],
+   "note": "IWR counts power fed into the grid, BDEW and ZSW count gross output and consumption, for a year not yet over: the latter figures are provisional and partly estimated. BDEW is an industry federation of the sector. I found no 2026 emissions figure in these sources.",
+   "sources": [
+    {
+     "titre": "IWR, renewable power record in Germany (in German)",
+     "url": "https://www.iwr.de/news/neuer-oekostromrekord-in-deutschland-erneuerbare-energien-uebertreffen-bereits-anfang-dezember-das-gesamte-vorjahr-news40250",
+     "date": "December 11, 2026"
+    },
+    {
+     "titre": "BDEW and ZSW, renewables cover 59% of consumption (in German)",
+     "url": "https://www.bdew.de/presse/bdew-und-zsw-erneuerbare-deckten-2026-59-prozent-des-stromverbrauchs/",
+     "date": "December 9, 2026"
+    },
+    {
+     "titre": "BDEW, table of output by source (PDF, in German)",
+     "url": "https://www.bdew.de/media/documents/STRERZ_Tabelle_2026_12_08.pdf",
+     "date": "December 8, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-14-allemagne.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Biogas_Photovoltaik_Wind.jpg",
+    "credit": "Florian Gerlach (Nawaro), CC BY-SA 3.0",
+    "genre": "illustration",
+    "legende": "Illustration: a farm in Schleswig-Holstein combining biogas, solar panels and a wind turbine. Photo taken before 2026.",
+    "alt": "A green biogas tank, a roof covered in solar panels and a wind turbine"
+   }
+  },
+  {
+   "id": "drepanocytose",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Sickle cell disease: editing one DNA letter makes severe crises vanish",
+   "une": [
+    "A trial in the United States involving 49 patients reports that no severe pain crisis has been recorded after the treatment took hold. Follow-up is still short, the manufacturer funds the study and the procedure is heavy."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The disease",
+     "paragraphes": [
+      "Sickle cell disease is a genetic disorder of red blood cells, the cells that carry oxygen. Their carrier protein, haemoglobin, is abnormal: the cells can bend into a sickle shape, get stuck in small vessels and cause very painful crises and organ damage.",
+      "In the United States, about one in 365 Black or African American babies is born with the disease, according to the American Society of Hematology, which brings together blood specialists.",
+      "Normal red cells are round and supple, and squeeze through the finest vessels. A crisis occurs when stiff cells block the flow: part of the body then lacks oxygen."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "The treatment, risto-cel",
+     "etapes": [
+      {
+       "picto": "cellule",
+       "titre": "Collection",
+       "texte": "Stem cells are collected from the patient, the bone marrow cells that make blood."
+      },
+      {
+       "picto": "cle",
+       "titre": "Editing",
+       "texte": "In the laboratory, base editing changes one precise letter of DNA without cutting both strands."
+      },
+      {
+       "picto": "goutte",
+       "titre": "Return",
+       "texte": "A chemotherapy, busulfan, makes room in the marrow, then the edited cells are infused back."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A workaround rather than a repair",
+     "paragraphes": [
+      "According to the manufacturer, the edit does not target the mutation responsible. It reawakens fetal haemoglobin, a version made before birth that does not cause the deformation.",
+      "To do so, it stops a genetic brake from binding near the genes for that haemoglobin. In results published in April on the first 31 patients, it averaged more than 60% of haemoglobin.",
+      "Because the cells come from the patient, no matching donor is needed, unlike a conventional bone marrow transplant."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The results",
+     "paragraphes": [
+      "On December 12, at the American Society of Hematology meeting, researchers presented an interim report on 10 adolescents and 39 young adults. Before the trial, they had a median of 5.5 to 6 severe crises over two years.",
+      "After the transplant took, no severe crisis was reported, with follow-up of up to 25.5 months. The median, however, is only 8.8 months for adolescents and 15.7 for adults: half the patients were followed for less.",
+      "The new cells started making white blood cells after a median of 17 days, the sign that the transplant had taken."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The limits",
+     "paragraphes": [
+      "One patient died of complications linked to busulfan, the preparatory chemotherapy.",
+      "The study is funded by Beam Therapeutics, which makes the product and says it intends to seek approval in the United States. So it is not yet approved. The treatment requires weeks in hospital at a specialised centre, which limits who can benefit."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "After the trial",
+     "paragraphes": [
+      "Patients are followed for two years in the trial, then can join a 13-year study. The trial also excluded people who had already had a stroke with symptoms: these results say nothing about them.",
+      "It will take years to know whether the effect lasts."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Stem cell",
+     "cell able to renew itself and give rise to other cell types, here blood cells."
+    ],
+    [
+     "Base editing",
+     "technique derived from CRISPR that replaces a single DNA letter."
+    ],
+    [
+     "Haemoglobin",
+     "protein in red blood cells that carries oxygen."
+    ],
+    [
+     "Median",
+     "value that splits a group into two equal halves."
+    ]
+   ],
+   "note": "I read the American Society of Hematology’s release and a release and a press article about the manufacturer’s results, not the full scientific abstract or the list of adverse effects. The release speaks of correcting “misspelled letters”: the manufacturer instead describes reawakening fetal haemoglobin, and I followed its description. The length of hospital stay, the absence of a double-strand cut and the fact that no donor is needed are general points not taken from the sources.",
+   "sources": [
+    {
+     "titre": "American Society of Hematology, release on the BEACON trial",
+     "url": "https://www.hematology.org/News-and-Media/Press-Releases/2026/Base-Editing-Treatment-for-Sickle-Cell-Disease-Significantly-Reduces-Severe-Pain-Episodes",
+     "date": "December 12, 2026"
+    },
+    {
+     "titre": "Beam Therapeutics, publication of early BEACON results",
+     "url": "https://beamtherapeutics.gcs-web.com/news-releases/news-release-details/beam-therapeutics-announces-publication-beacon-phase-12-data",
+     "date": "April 1, 2026"
+    },
+    {
+     "titre": "BioSpace, Beam prepares its approval filing",
+     "url": "https://biospace.com/drug-development/beam-preps-fda-run-for-industry-first-base-edited-therapy-after-pivotal-sickle-cell-success",
+     "date": "November 10, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-14-drepanocytose.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Sickle-cell_smear_2015-09-10.jpg",
+    "credit": "Paulo Henrique Orlandi Mourao, CC BY-SA 4.0",
+    "genre": "photo",
+    "legende": "Blood smear under the microscope: the elongated or sickle-shaped cells (arrow) are typical of the disease. Image from 2015, unrelated to the trial.",
+    "alt": "Red blood cells under a microscope, several of them crescent shaped"
+   }
+  },
+  {
+   "id": "recherche",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Gemini Deep Research: read the plan before launching",
+   "une": [
+    "Assistants can carry out a long web search on their own. With Gemini’s Deep Research, you can choose the sources and correct the programme before it starts working."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "Deep Research is a mode of Gemini, Google’s assistant, that searches many pages and then writes a report. Example: comparing home insulation grants before calling contractors.",
+      "On a computer, open gemini.google.com, click the add files button and choose Deep Research. The “Sources” button lets you pick where to look: Google Search is selected by default, Gmail and Drive appear only if connected.",
+      "After you submit, Gemini proposes a plan. “Edit plan” changes it, “Start research” launches the work."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "Copy this",
+     "code": "Compare public grants for loft insulation in France for an owner-occupier. Rely first on official websites, give the date of each piece of information, and flag what you could not confirm.",
+     "texte": "Before launching, read the plan: is a criterion, a country or a period missing? Fix it at this stage, it is quicker than redoing the report."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and access",
+     "paragraphes": [
+      "According to Google’s help page, a report usually takes 5 to 10 minutes. You must be 18 or older and signed in. The number of daily requests is capped, higher with Google AI Pro or Ultra subscriptions.",
+      "A long report is not a correct report. Open the links behind the claims that matter, especially amounts and deadlines.",
+      "Avoid ticking Gmail or Drive if the question does not need them."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Research plan",
+     "list of steps the assistant intends to follow before searching."
+    ],
+    [
+     "Source",
+     "page or document a piece of information comes from."
+    ]
+   ],
+   "note": "Features checked in Google’s official help, in a copy of the page consulted on December 14, 2026 and saved on the 7th. The example is mine and I have not tested it. Other assistants offer deep research that I have not checked.",
+   "sources": [
+    {
+     "titre": "Gemini Help, using Deep Research",
+     "url": "https://support.google.com/gemini/answer/15719111?hl=en&co=GENIE.Platform%3DDesktop",
+     "date": "consulted December 14, 2026"
+    }
+   ]
+  }
+ ]
+}

@@ -59,3 +59,9 @@
 2026-12-13 | energie | hh70 | Fusion : une entreprise chinoise dit avoir tenu un plasma plus de trois heures
 2026-12-13 | biologie | meduse | Comment la méduse « immortelle » retourne en enfance
 2026-12-13 | pratique | arobase | Claude Code : désigner un fichier avec @
+2026-12-14 | ia | risque | Anthropic juge plus élevé le risque que ses IA échappent à leur contrôle
+2026-12-14 | tech | a14 | Puces « 1,4 nanomètre » : ce que TSMC promet pour 2028
+2026-12-14 | autre | higgs | Le boson de Higgs surpris à se transformer en deux muons
+2026-12-14 | energie | allemagne | Allemagne : dès le 9 décembre, plus d’électricité renouvelable que sur toute l’année 2025
+2026-12-14 | sante | drepanocytose | Drépanocytose : en retouchant une lettre d’ADN, des crises graves disparaissent
+2026-12-14 | pratique | recherche | Gemini Deep Research : relire le plan avant de lancer
