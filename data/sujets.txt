@@ -65,3 +65,9 @@
 2026-12-14 | energie | allemagne | Allemagne : dès le 9 décembre, plus d’électricité renouvelable que sur toute l’année 2025
 2026-12-14 | sante | drepanocytose | Drépanocytose : en retouchant une lettre d’ADN, des crises graves disparaissent
 2026-12-14 | pratique | recherche | Gemini Deep Research : relire le plan avant de lancer
+2026-12-15 | ia | riemann | Hypothèse de Riemann : OpenAI publie à son tour une preuve écrite par une IA
+2026-12-15 | tech | appels | Faux appels d’un proche : comment Android tente de les démasquer
+2026-12-15 | espace | imap | Aux confins du système solaire, une sonde découvre un « filament »
+2026-12-15 | sante | coeur3d | Filmer 78 000 cœurs en 3D pour lire leurs mouvements
+2026-12-15 | materiaux | epee | Le métal d’une épée viking trahit une probable contrefaçon
+2026-12-15 | pratique | rewind | Claude Code : revenir en arrière avec /rewind

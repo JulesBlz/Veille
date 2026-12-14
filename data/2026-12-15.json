@@ -1,0 +1,645 @@
+{
+ "date": "2026-12-15",
+ "titre": "Mardi 15 décembre",
+ "chapo": "OpenAI publie une preuve liée à l’hypothèse de Riemann, Android traque les faux appels, une sonde découvre un filament au bord du système solaire, 78 000 cœurs sont filmés en 3D et une épée viking avoue sa copie.",
+ "articles": [
+  {
+   "id": "riemann",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Hypothèse de Riemann : OpenAI publie à son tour une preuve écrite par une IA",
+   "une": [
+    "Le 12 décembre, OpenAI a mis en ligne une démonstration annoncée d’une version élargie de l’un des plus célèbres problèmes de mathématiques. Des vérifications par ordinateur passent. Je n’ai trouvé aucune relecture complète publiée par des mathématiciens."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le problème",
+     "paragraphes": [
+      "En 1859, l’Allemand Bernhard Riemann étudie la répartition des nombres premiers, ceux qui ne se divisent que par 1 et par eux-mêmes, comme 2, 3, 5 ou 7.",
+      "Il relie cette répartition aux « zéros » d’une fonction, c’est-à-dire aux valeurs pour lesquelles elle vaut zéro. Il suppose que les zéros qui comptent sont tous alignés sur une même droite. C’est l’hypothèse de Riemann.",
+      "Jusqu’à cet automne, personne n’avait su la démontrer. L’Institut Clay, une fondation, offre un million de dollars pour sa résolution."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’OpenAI annonce",
+     "paragraphes": [
+      "L’entreprise a ajouté 12 manuscrits à son dépôt public de mathématiques. L’un d’eux, d’environ 145 pages, annonce une preuve de l’hypothèse de Riemann « étendue ».",
+      "Celle-ci porte sur une grande famille de fonctions du même type, attachées à d’autres systèmes de nombres. L’hypothèse d’origine n’en est qu’un cas particulier : prouver la version étendue prouverait donc les deux.",
+      "Selon OpenAI, la grande majorité des résultats du dépôt vient d’un modèle interne qui n’est pas public."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Comment on vérifie",
+     "paragraphes": [
+      "La preuve est aussi écrite en Lean, un langage dans lequel un programme contrôle chaque pas d’un raisonnement. Une erreur de logique fait échouer le contrôle.",
+      "Michael Rubinstein, de l’université de Waterloo, a relancé ces contrôles : environ 200 000 lignes réparties en 1 083 fichiers, acceptées sans autre hypothèse que les trois règles de base de Lean. Andrew Sutherland, du MIT, rapporte aussi un résultat positif. Tous deux se sont aidés de Claude Code, un outil d’Anthropic.",
+      "Limite importante : Lean confirme ce qui est écrit dans son langage. Des humains doivent encore vérifier que cet énoncé dit bien la même chose que le problème, et comprendre l’argument."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Un mois agité",
+     "dates": [
+      [
+       "20 nov.",
+       "Levent Alpöge, d’Anthropic, publie une preuve en Lean de l’hypothèse, trouvée avec un Claude non publié"
+      ],
+      [
+       "21 nov.",
+       "Les équipes de Lean et Mathlib la certifient"
+      ],
+      [
+       "4 déc.",
+       "L’Institut Clay salue l’annonce, sans dire que la preuve est jugée correcte"
+      ],
+      [
+       "Début déc.",
+       "Il annonce aussi la version étendue, sans preuves complètes"
+      ],
+      [
+       "12 déc.",
+       "OpenAI publie son manuscrit sur la version étendue"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Où en est le prix",
+     "paragraphes": [
+      "Les règles de l’Institut Clay demandent une publication reconnue, au moins deux ans d’attente et une acceptation générale par les mathématiciens. Un contrôle par ordinateur ne remplace aucune de ces conditions.",
+      "Le mathématicien Abhishek Saha, à propos du texte d’OpenAI, note qu’il s’appuie beaucoup sur deux autres manuscrits eux aussi produits par une IA. Il le compare à un rêve psychédélique d’une IA surhumaine, très éloigné des mathématiques humaines habituelles.",
+      "Une preuve sert d’ordinaire à comprendre pourquoi quelque chose est vrai. C’est cette partie qui reste à faire."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Nombre premier",
+     "nombre entier plus grand que 1 qui n’a pas d’autre diviseur que 1 et lui-même."
+    ],
+    [
+     "Zéro d’une fonction",
+     "valeur de départ pour laquelle le résultat de la fonction est zéro."
+    ],
+    [
+     "Lean",
+     "langage informatique qui permet de vérifier une démonstration pas à pas."
+    ],
+    [
+     "Manuscrit",
+     "texte scientifique pas encore relu ni publié par une revue."
+    ]
+   ],
+   "citation": {
+    "fr": "« Un moment d’une immense portée historique. »",
+    "vo": "a moment of enormous historic significance",
+    "qui": "L’Institut de mathématiques Clay",
+    "contexte": "Sur l’annonce du 20 novembre liée à Anthropic, communiqué du 4 décembre, cité par XenoSpectrum."
+   },
+   "note": "La veille est rédigée par Claude, développé par Anthropic, qui est partie prenante de cette histoire et concurrent d’OpenAI. Je n’ai pas lu les manuscrits et je ne peux pas juger les preuves. La chronologie de novembre et la position de l’Institut Clay viennent de sources secondaires (WinBuzzer, XenoSpectrum).",
+   "liens": [
+    {
+     "date": "2026-12-06",
+     "id": "poincare",
+     "titre": "OpenAI dit que son IA a tranché un grand problème de géométrie"
+    },
+    {
+     "date": "2026-12-10",
+     "id": "yangmills",
+     "titre": "Des IA entament un problème à un million de dollars"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Michael Rubinstein, vérification de la preuve d’OpenAI (en anglais)",
+     "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+     "date": "12 déc. 2026"
+    },
+    {
+     "titre": "The Decoder, les réactions de mathématiciens (en anglais)",
+     "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+     "date": "13 déc. 2026"
+    },
+    {
+     "titre": "Dépôt de mathématiques d’OpenAI (en anglais)",
+     "url": "https://github.com/openai/math",
+     "date": "consulté le 15 déc. 2026"
+    },
+    {
+     "titre": "XenoSpectrum, les règles du prix Clay (en anglais)",
+     "url": "https://xenospectrum.com/en/clay-institute-riemann-proof-prize-rules/",
+     "date": "7 déc. 2026"
+    },
+    {
+     "titre": "WinBuzzer, la preuve liée à Claude et le prix (en anglais)",
+     "url": "https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/",
+     "date": "2 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-15-riemann.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeta0.5_100.svg",
+    "credit": "Geek3, CC BY-SA 3.0",
+    "genre": "illustration",
+    "legende": "Illustration : la fonction zêta de Riemann sur la droite critique. Quand les deux courbes passent par zéro en même temps, on tient un zéro.",
+    "alt": "Quatre graphiques superposés de courbes bleues et rouges qui oscillent autour de zéro"
+   }
+  },
+  {
+   "id": "appels",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Faux appels d’un proche : comment Android tente de les démasquer",
+   "une": [
+    "Un escroc peut afficher sur votre écran le numéro d’une personne que vous connaissez. Google demande désormais au vrai téléphone de ce contact s’il est bien en train d’appeler, et a étendu en décembre plusieurs protections contre les arnaques."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Le problème",
+     "paragraphes": [
+      "Le nom qui s’affiche quand le téléphone sonne n’est pas une preuve. Des techniques permettent d’imiter le numéro d’un proche, d’une banque ou d’un employeur.",
+      "Un escroc qui se fait passer pour votre enfant ou votre patron, parfois avec une voix imitée par IA, profite de cette confiance pour réclamer de l’argent ou un code.",
+      "Plutôt que d’analyser la voix, la « détection des faux appels » de Google, lancée en juin 2026, vérifie d’où part l’appel.",
+      "L’enjeu est lourd. Google cite l’agence américaine de protection des consommateurs, la FTC : 2,95 milliards de dollars perdus aux États-Unis en 2024 à cause d’escrocs se faisant passer pour d’autres."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Comment ça marche",
+     "etapes": [
+      {
+       "picto": "ouvert",
+       "titre": "Signal discret",
+       "texte": "Quand un contact vous appelle, son téléphone envoie au vôtre une confirmation chiffrée par RCS, le successeur du SMS."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Vérification",
+       "texte": "Si ce signal manque, votre téléphone interroge en silence le vrai appareil de ce contact."
+      },
+      {
+       "picto": "cle",
+       "titre": "Alerte",
+       "texte": "Si le vrai appareil répond qu’il n’appelle pas, un avertissement vous conseille de raccrocher."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les conditions",
+     "paragraphes": [
+      "Il faut Android 12 ou plus récent, et que les deux personnes utilisent l’application Téléphone de Google, avec Contacts et Messages de Google et le RCS actif.",
+      "La fonction est activée par défaut et peut être coupée dans les réglages. Elle avertit mais ne raccroche pas à votre place.",
+      "Elle ne couvre ni les appels d’inconnus, ni les proches qui utilisent une autre application d’appel, comme les possesseurs d’iPhone. L’absence d’alerte ne prouve donc rien."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que décembre ajoute",
+     "paragraphes": [
+      "Google dit que la fonction a signalé plus d’un million d’appels suspects et qu’avec l’Inde elle est disponible dans le monde entier.",
+      "La détection des messages vocaux d’arnaque, faite sur l’appareil, arrive notamment en France. Pendant un appel avec un inconnu, Android bloque aussi les options pour développeurs, qu’un escroc pourrait vous faire ouvrir.",
+      "Sur Android 17, le mode Protection avancée range certains réglages dans des options « expert », à activer une par une, pensées pour les personnes visées par des attaques ciblées.",
+      "Avec la mise à jour de décembre d’Android 17, ce mode peut aussi être mis en pause pendant trois heures, après quoi il se réactive seul."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le bon réflexe",
+     "paragraphes": [
+      "Aucune de ces protections n’est complète. Face à une demande urgente d’argent ou de code, le geste le plus sûr reste de raccrocher et de rappeler soi-même la personne avec le numéro déjà enregistré.",
+      "On peut aussi convenir en famille d’un mot de passe oral, qu’un imitateur ne connaîtra pas.",
+      "Et un code reçu par SMS ne se dicte à personne au téléphone, même à quelqu’un qui dit travailler pour votre banque."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Usurpation de numéro",
+     "technique qui fait afficher sur l’écran un numéro qui n’est pas le vrai."
+    ],
+    [
+     "RCS",
+     "norme de messagerie mobile qui remplace peu à peu le SMS et passe par internet."
+    ],
+    [
+     "Chiffré",
+     "codé de façon à n’être lisible que par le destinataire."
+    ]
+   ],
+   "note": "Toutes les fonctions et tous les chiffres viennent de Google, qui vend Android, et n’ont pas été mesurés par un tiers. Je n’ai pas testé la fonction. La disponibilité peut varier selon l’appareil et le pays. Les conseils de la dernière page sont les miens.",
+   "sources": [
+    {
+     "titre": "Google, la détection des faux appels (en anglais)",
+     "url": "https://blog.google/security/android-fake-call-detection/",
+     "date": "2 juin 2026"
+    },
+    {
+     "titre": "Google, nouvelles protections Android (en anglais)",
+     "url": "https://blog.google/security/new-android-security-features-dec-2026/",
+     "date": "1er déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-15-appels.webp",
+    "page": "https://www.pexels.com/photo/device-electronics-hands-mobile-phone-242427/",
+    "credit": "JÉSHOOTS, licence gratuite Pexels",
+    "genre": "illustration",
+    "legende": "Illustration : un téléphone tenu en main. La photo ne montre pas la fonction décrite.",
+    "alt": "Deux mains tenant un téléphone à l’écran éteint, devant une voiture floue"
+   }
+  },
+  {
+   "id": "imap",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Aux confins du système solaire, une sonde découvre un « filament »",
+   "une": [
+    "La sonde IMAP de la NASA dresse la carte la plus fine à ce jour de la bulle que le Soleil gonfle autour de nous. Ses six premiers mois font apparaître une structure que l’on n’avait jamais vue."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une bulle autour du Soleil",
+     "paragraphes": [
+      "Le Soleil souffle en permanence un flot de particules chargées, le vent solaire. Ce vent creuse dans le gaz qui remplit l’espace entre les étoiles une immense bulle, l’héliosphère. La Terre et toutes les planètes sont à l’intérieur.",
+      "Sa frontière arrête en partie les particules très énergétiques venues de la galaxie. La comprendre aide à savoir ce qui protège notre voisinage.",
+      "Elle est très lointaine : les sondes Voyager 1 et 2 l’ont franchie en 2012 et 2018, à environ 120 fois la distance entre la Terre et le Soleil."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Voir de loin",
+     "paragraphes": [
+      "IMAP, lancée en 2025, ne va pas là-bas. Elle tourne autour d’un point d’équilibre situé à environ 1,5 million de kilomètres de la Terre, en direction du Soleil.",
+      "Elle capte des atomes neutres énergétiques. Aux confins de la bulle, une particule chargée peut arracher un électron à un atome et devenir neutre. N’étant plus déviée par les champs magnétiques, elle file en ligne droite, et certaines reviennent vers nous.",
+      "En notant leur direction et leur énergie, on reconstruit une image de la frontière.",
+      "L’intérêt de cette méthode est de cartographier tout le pourtour depuis un seul endroit, alors qu’une sonde Voyager ne mesure que le point précis qu’elle traverse."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le filament",
+     "paragraphes": [
+      "La nouveauté est un filet vaporeux, que les chercheurs appellent le filament. Il suggère que le bord de l’héliosphère n’est pas lisse, mais festonné, et qu’il change avec le temps.",
+      "Les scientifiques le relient au cycle d’environ 11 ans du Soleil, qui passe d’une activité faible à une activité forte. Il s’agirait du premier indice d’un tourbillon de ce type à la frontière. C’est une interprétation qui reste à confirmer.",
+      "Le « ruban » et la « ceinture » sont des motifs repérés sur les cartes de missions antérieures. Des cartes plus nettes permettent de voir leur forme réelle."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Ce que les cartes changent",
+     "lignes": [
+      {
+       "nom": "Filament",
+       "role": "structure jamais observée jusqu’ici",
+       "etat": "nouveau",
+       "marque": true
+      },
+      {
+       "nom": "Ruban",
+       "role": "bande brillante connue depuis une mission précédente, IBEX",
+       "etat": "bien plus étroit"
+      },
+      {
+       "nom": "Ceinture",
+       "role": "structure identifiée auparavant",
+       "etat": "plutôt plusieurs objets distincts"
+      }
+     ],
+     "legende": "Résultats des six premiers mois d’IMAP, présentés par l’équipe les 7 et 8 décembre 2026."
+    },
+    {
+     "type": "texte",
+     "titre": "Un voisinage qui change",
+     "paragraphes": [
+      "Les données indiquent aussi que le système solaire se trouve là où deux nuages de gaz interstellaire se recouvrent. Selon la NASA, il sortira de cette zone au cours des prochains millénaires.",
+      "IMAP est dirigée par David McComas, de l’université de Princeton, et le laboratoire de physique appliquée de Johns Hopkins pilote la sonde.",
+      "Ces résultats ne portent que sur le début de la mission. Des mois d’observation supplémentaires diront comment le filament évolue."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Héliosphère",
+     "bulle créée par le vent solaire autour du Soleil et des planètes."
+    ],
+    [
+     "Vent solaire",
+     "flot continu de particules chargées émis par le Soleil."
+    ],
+    [
+     "Atome neutre énergétique",
+     "atome rapide sans charge électrique, qui voyage en ligne droite."
+    ],
+    [
+     "Milieu interstellaire",
+     "gaz et poussières très dilués entre les étoiles."
+    ]
+   ],
+   "note": "Résultats présentés en conférence par l’équipe de la mission ; je n’ai pas trouvé ni lu d’article évalué par des pairs. Les distances des sondes Voyager viennent d’Orbital Wire. L’explication des atomes neutres est une simplification de ma part, et la distance de 1,5 million de kilomètres vient de mes connaissances (la NASA arrondit à un million de miles).",
+   "sources": [
+    {
+     "titre": "NASA, IMAP révèle de nouvelles structures (en anglais)",
+     "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "NASA, animation du filament (en anglais)",
+     "url": "https://science.nasa.gov/svs/filament-structure-found-at-solar-systems-edge-with-nasas-imap/",
+     "date": "8 déc. 2026"
+    },
+    {
+     "titre": "Orbital Wire, les résultats d’IMAP (en anglais)",
+     "url": "https://orbital-wire.com/astronomy-astrophysics/nasa-imap-reveals-heliosphere-edge-structures/",
+     "date": "14 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-15-imap.webp",
+    "page": "https://science.nasa.gov/svs/filament-structure-found-at-solar-systems-edge-with-nasas-imap/",
+    "credit": "NASA Scientific Visualization Studio",
+    "genre": "illustration",
+    "legende": "Illustration : visualisation par ordinateur de l’héliosphère, avec le Soleil et les orbites des planètes. Ce n’est pas une photographie.",
+    "alt": "Bulle allongée violette et rose sur fond étoilé, avec un petit point lumineux à l’intérieur"
+   }
+  },
+  {
+   "id": "coeur3d",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Filmer 78 000 cœurs en 3D pour lire leurs mouvements",
+   "une": [
+    "Des chercheurs britanniques ont emprunté au cinéma la capture de mouvement pour transformer des IRM en cœurs animés. La façon dont le muscle bouge signale des risques et des gènes que les mesures habituelles laissaient passer."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Au-delà d’un chiffre",
+     "paragraphes": [
+      "Pour juger un cœur, les médecins regardent souvent la fraction d’éjection : la part du sang que le ventricule gauche, la principale chambre de pompage, chasse à chaque battement.",
+      "C’est utile mais sommaire. Deux cœurs peuvent expulser la même proportion de sang tout en se tordant, se serrant et se relâchant différemment.",
+      "L’équipe du laboratoire des sciences médicales du Conseil britannique de la recherche médicale et de l’Imperial College de Londres a voulu décrire ce mouvement en entier.",
+      "Une IRM du cœur enregistre pourtant bien plus : une suite d’images montrant comment chaque région de la paroi avance, recule et s’épaissit. L’essentiel de cette information n’est d’ordinaire pas exploité."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "La méthode",
+     "etapes": [
+      {
+       "picto": "loupe",
+       "titre": "Des IRM",
+       "texte": "Elles viennent de 78 113 participants de UK Biobank, une grande base britannique de données de santé de volontaires."
+      },
+      {
+       "picto": "atome",
+       "titre": "Des points suivis",
+       "texte": "Comme pour animer un personnage au cinéma, 1 200 points sont suivis sur le ventricule gauche de chaque cœur, sur 50 images par battement."
+      },
+      {
+       "picto": "puce",
+       "titre": "Une IA",
+       "texte": "Elle cherche des motifs de mouvement parmi environ 4,7 milliards de points."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui ressort",
+     "paragraphes": [
+      "Certains motifs de mouvement vont avec un risque plus élevé d’accident cardiaque majeur, comme un infarctus, ou d’attaque cérébrale dans les cinq ans.",
+      "En les rapprochant de l’ADN, l’équipe a repéré 39 régions du génome jusque-là non associées au mouvement du cœur. L’approche trouve environ deux fois plus de régions que les mesures classiques, et environ les deux tiers des signaux auraient échappé à celles-ci.",
+      "Ces régions sont des pistes pour de futurs médicaments, pas des traitements.",
+      "Les gènes en cause ne sont pas tous actifs dans le muscle : beaucoup le sont dans des cellules nerveuses, des cellules de l’immunité ou des fibroblastes, qui fabriquent le tissu cicatriciel."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Mode de vie",
+     "paragraphes": [
+      "Le tabac et une pollution de l’air plus forte vont avec un cœur qui se relâche moins bien entre deux battements. Le café et l’alcool sont eux aussi liés à des différences de mouvement.",
+      "Le temps passé chaque semaine au téléphone portable ressort également. Les chercheurs le traitent comme un indice indirect d’autres habitudes, pas comme un effet du téléphone.",
+      "Ces liens sont des corrélations : ils ne montrent pas qu’un facteur cause le changement."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’il reste à faire",
+     "paragraphes": [
+      "L’étude est publiée dans la revue Nature Communications. Des données génétiques indépendantes, notamment des États-Unis et de Finlande, confirment le lien entre ces régions de l’ADN et des maladies cardiaques.",
+      "Une prédiction statistique sur un grand groupe ne suffit pas à dire quoi faire pour un patient donné. Il faudrait montrer que cette mesure change les décisions et améliore la santé.",
+      "Les volontaires de UK Biobank ne représentent pas non plus toute la population."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "IRM",
+     "imagerie par résonance magnétique, qui produit des images de l’intérieur du corps sans rayons X."
+    ],
+    [
+     "Ventricule gauche",
+     "cavité du cœur qui envoie le sang vers tout le corps."
+    ],
+    [
+     "Génome",
+     "ensemble de l’ADN d’un être vivant."
+    ],
+    [
+     "Corrélation",
+     "deux choses qui varient ensemble, sans que l’une cause forcément l’autre."
+    ]
+   ],
+   "note": "J’ai lu le communiqué de l’organisme public de recherche britannique (UKRI), pas l’article de la revue. Le financement vient de la British Heart Foundation, du laboratoire Bayer et de l’institut de recherche du système de santé britannique (NIHR) ; Bayer peut avoir un intérêt à ces pistes. Les réserves sur l’usage clinique et la représentativité sont les miennes.",
+   "sources": [
+    {
+     "titre": "UKRI, des films 3D du cœur par capture de mouvement (en anglais)",
+     "url": "https://www.ukri.org/news/motion-capture-creates-first-3d-movies-of-peoples-hearts/",
+     "date": "14 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-15-coeur3d.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Athletes_heart_cmri.gif",
+    "credit": "Athletearrhythmia, CC BY-SA 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : IRM du cœur d’un athlète en bonne santé, nettement agrandi. Elle ne vient pas de l’étude.",
+    "alt": "Image en noir et blanc d’une IRM montrant les quatre cavités d’un cœur"
+   }
+  },
+  {
+   "id": "epee",
+   "categorie": "materiaux",
+   "rubrique": "Matériaux et histoire",
+   "titre": "Le métal d’une épée viking trahit une probable contrefaçon",
+   "une": [
+    "Trouvée en Finlande, une épée porte le nom prestigieux d’Ulfberht, mais mal écrit. L’analyse chimique de son métal va dans le même sens que la faute : c’était sans doute une copie."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une marque célèbre",
+     "paragraphes": [
+      "Aux Xe et XIe siècles circulent en Europe des épées dont la lame porte, incrusté, le mot Ulfberht. C’était probablement le nom d’un forgeron ou d’un atelier, sans doute de Rhénanie, dans l’actuelle Allemagne.",
+      "Elles étaient réputées et chères. On en connaît environ 170 en Europe.",
+      "Comme toute marque recherchée, celle-ci a été imitée. Les copies contenaient souvent un fer pauvre en carbone et mêlé de scories, des résidus de fonte, ce qui les rendait cassantes.",
+      "L’inscription était faite de métal incrusté dans la lame. Sa forme habituelle comporte des croix : « +ULFBERH+T »."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La faute de Pöytyä",
+     "paragraphes": [
+      "Parmi les quelque 450 épées et fragments de l’époque viking trouvés en Finlande, l’une, découverte à Pöytyä, dans le sud-ouest, porte une inscription fautive.",
+      "Ce fut le premier indice. Elisabeth Holmqvist-Sipilä et Mikko Moilanen, de l’université d’Helsinki, ont voulu savoir si le métal racontait la même histoire.",
+      "Ils ont analysé 14 épées trouvées dans le pays.",
+      "Une faute ne suffit pas à elle seule : un artisan qui ne savait pas lire pouvait recopier des lettres de travers. D’où l’intérêt d’un second indice, indépendant de l’écriture."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Faire parler le métal",
+     "etapes": [
+      {
+       "picto": "loupe",
+       "titre": "Composition",
+       "texte": "On mesure les éléments chimiques présents dans le fer, en petites quantités compris."
+      },
+      {
+       "picto": "atome",
+       "titre": "Plomb",
+       "texte": "Le plomb existe en plusieurs variantes, les isotopes. Leurs proportions varient selon le minerai et servent d’empreinte."
+      },
+      {
+       "picto": "cle",
+       "titre": "Comparaison",
+       "texte": "Des empreintes proches suggèrent une matière ou un savoir-faire commun ; des empreintes éloignées, une autre origine."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les résultats",
+     "paragraphes": [
+      "Le métal de l’épée de Pöytyä se distingue nettement de celui des autres. Cela appuie l’idée d’une copie. Elle a peut-être été forgée en Finlande, mais les chercheurs ne peuvent pas le confirmer.",
+      "Une autre épée, de Hattula, réserve une surprise : les différentes parties de sa lame n’ont pas la même composition, signe qu’on a assemblé des fers de plusieurs provenances.",
+      "Six épées d’aspect différent ont au contraire des signatures au plomb très proches.",
+      "Pour l’archéologie, l’enjeu dépasse une seule arme : ces empreintes aident à comprendre d’où venait le fer et comment les savoir-faire circulaient entre les régions."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’on peut en dire",
+     "paragraphes": [
+      "Ce travail rappelle qu’un objet se lit aussi par sa matière : la forme et l’inscription peuvent tromper, la composition est plus difficile à imiter.",
+      "Mais 14 épées forment un petit échantillon, et une différence de métal ne désigne pas à elle seule un faussaire ni un lieu. Des épées authentiques venues d’ailleurs et d’autres analyses permettraient de préciser la comparaison.",
+      "Les travaux sont parus en décembre dans la revue Fennoscandia Archaeologica."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Scories",
+     "résidus non métalliques qui restent après la fonte du minerai."
+    ],
+    [
+     "Isotope",
+     "variante d’un même élément chimique, de masse différente."
+    ],
+    [
+     "Époque viking",
+     "période qui va à peu près de la fin du VIIIe au milieu du XIe siècle."
+    ]
+   ],
+   "note": "J’ai lu les communiqués de l’université d’Helsinki, en anglais et en finnois, pas l’article complet. Les remarques sur la portée d’une faute d’écriture et d’une analyse de matière sont mon raisonnement. La définition de l’époque viking est une explication générale de ma part.",
+   "sources": [
+    {
+     "titre": "Université d’Helsinki, une possible copie d’Ulfberht (en anglais)",
+     "url": "https://www.helsinki.fi/en/news/culture/viking-age-knock-metal-analysis-points-copied-ulfberht-sword-finland",
+     "date": "14 déc. 2026"
+    },
+    {
+     "titre": "Communiqué en finnois (STT Info)",
+     "url": "https://www.sttinfo.fi/tiedote/72584482/metalli-tukee-epailya-poytyan-viikinkiajan-miekka-jaljittelee-kuuluisaa-ulfberhtia?lang=fi",
+     "date": "14 déc. 2026"
+    },
+    {
+     "titre": "BrightSurf, reprise du communiqué avec la référence de l’étude (en anglais)",
+     "url": "https://www.brightsurf.com/news/L7VERKO8/a-viking-age-knock-off-metal-analysis-points-to-a-copied-ulfberht-sword-in-finland.html",
+     "date": "14 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-15-epee.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Schwert_2_Ulfberht.jpg",
+    "credit": "Wolfgang Sauber, CC BY-SA 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : une autre épée Ulfberht, trouvée à Schwedt en Allemagne et photographiée en exposition en 2016. Ce n’est pas celle de l’étude.",
+    "alt": "Poignée et début de lame d’une épée ancienne portant des lettres claires, sur fond sombre"
+   }
+  },
+  {
+   "id": "rewind",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Claude Code : revenir en arrière avec /rewind",
+   "une": [
+    "Une demande a mené le code dans une mauvaise direction ? Claude Code garde des points de retour et permet de reprendre avant elle."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Claude Code est l’outil d’Anthropic qui modifie des fichiers de code à partir de demandes en langage courant. Exemple : vous demandez une nouvelle mise en page, le résultat ne vous convient pas.",
+      "Chaque message qui lance un travail crée un point de retour. Tapez /rewind, ou appuyez deux fois sur Échap quand la zone de saisie est vide, puis choisissez le message visé.",
+      "Vous pouvez ensuite restaurer le code et la conversation, seulement la conversation, ou seulement le code."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "/rewind",
+     "texte": "Ouvre le menu des points de retour. Choisissez la demande à annuler, puis « Restore code and conversation ». Votre ancien message revient dans la zone de saisie : reformulez-le."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "Seuls les fichiers que Claude a modifiés avec ses outils d’édition sont suivis. Un fichier modifié uniquement par une commande du terminal reste tel quel.",
+      "Restaurer peut aussi écraser vos propres retouches sur un fichier que Claude avait édité : copiez-les avant. Et ce n’est pas un remplaçant de Git, l’outil qui garde l’historique d’un projet.",
+      "La plupart des interfaces de Claude Code demandent un abonnement Claude ou un compte Anthropic Console."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Point de retour",
+     "état des fichiers et de la conversation que l’on peut retrouver."
+    ],
+    [
+     "Terminal",
+     "fenêtre où l’on pilote l’ordinateur en tapant des commandes."
+    ]
+   ],
+   "note": "Fiche sur un produit d’Anthropic, rédigée par Claude : d’autres outils ont leurs propres moyens d’annuler. Fonctions vérifiées dans la documentation officielle le 15 décembre 2026, sans essai de ma part.",
+   "sources": [
+    {
+     "titre": "Documentation Claude Code, points de retour (en anglais)",
+     "url": "https://code.claude.com/docs/en/checkpointing",
+     "date": "consulté le 15 déc. 2026"
+    },
+    {
+     "titre": "Documentation Claude Code, présentation et accès (en anglais)",
+     "url": "https://code.claude.com/docs/en/overview",
+     "date": "consulté le 15 déc. 2026"
+    }
+   ]
+  }
+ ]
+}
