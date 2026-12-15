@@ -1,643 +1,621 @@
 {
- "date": "2026-12-15",
- "titre": "Tuesday 15 December",
- "chapo": "OpenAI releases a proof tied to the Riemann hypothesis, Android hunts fake calls, a probe finds a filament at the edge of the solar system, 78,000 hearts are filmed in 3D and a Viking sword gives itself away as a copy.",
+ "date": "2026-12-16",
+ "titre": "Wednesday, December 16",
+ "chapo": "Google hands your errands and appointments to an agent, thinner wires conduct better than copper, Europe prepares its own crew spacecraft, a rare disease gets its first treatment and some birds leave earlier without necessarily having adapted.",
  "articles": [
   {
-   "id": "riemann",
+   "id": "agent",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Riemann hypothesis: OpenAI releases its own AI-written proof",
+   "titre": "Gemini becomes an agent: it calls businesses and can pay for you",
    "une": [
-    "On 12 December, OpenAI posted a claimed proof of a broadened version of one of the most famous problems in mathematics. Computer checks pass. I found no full review published by mathematicians."
+    "On December 14, Google began rolling out in four countries a free assistant that does more than answer. It acts in your email, your calendar and on websites, under your control."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "The problem",
+     "titre": "Answering or acting",
      "paragraphes": [
-      "In 1859 the German Bernhard Riemann studied how prime numbers are spread out, the numbers divisible only by 1 and themselves, such as 2, 3, 5 or 7.",
-      "He linked that spread to the “zeros” of a function, meaning the values at which it equals zero. He supposed that the zeros that matter all lie on one straight line. This is the Riemann hypothesis.",
-      "Until this autumn, nobody had managed to prove it. The Clay Institute, a foundation, offers a million dollars for its resolution."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What OpenAI announces",
-     "paragraphes": [
-      "The company added 12 manuscripts to its public mathematics repository. One of them, about 145 pages long, claims a proof of the “extended” Riemann hypothesis.",
-      "That version concerns a large family of functions of the same kind, attached to other number systems. The original hypothesis is just one special case, so proving the extended one would prove both.",
-      "According to OpenAI, the vast majority of the results in the repository come from an internal model that is not public."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "How it is checked",
-     "paragraphes": [
-      "The proof is also written in Lean, a language in which a program checks every step of an argument. A logical mistake makes the check fail.",
-      "Michael Rubinstein of the University of Waterloo re-ran those checks: about 200,000 lines in 1,083 files, accepted with no assumption beyond Lean’s three basic rules. Andrew Sutherland of MIT also reports a positive result. Both used Claude Code, an Anthropic tool, to help.",
-      "An important limit: Lean confirms what is written in its language. Humans still have to check that this statement really says the same thing as the problem, and understand the argument."
-     ]
-    },
-    {
-     "type": "reperes",
-     "titre": "A busy month",
-     "dates": [
-      [
-       "20 Nov",
-       "Levent Alpöge of Anthropic releases a Lean proof of the hypothesis, found with an unreleased Claude"
-      ],
-      [
-       "21 Nov",
-       "The Lean and Mathlib teams certify it"
-      ],
-      [
-       "4 Dec",
-       "The Clay Institute welcomes the announcement, without saying the proof is judged correct"
-      ],
-      [
-       "Early Dec",
-       "He also announces the extended version, without complete proofs"
-      ],
-      [
-       "12 Dec",
-       "OpenAI releases its manuscript on the extended version"
-      ]
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Where the prize stands",
-     "paragraphes": [
-      "The Clay Institute’s rules require a recognised publication, a wait of at least two years and general acceptance by mathematicians. A computer check replaces none of these conditions.",
-      "The mathematician Abhishek Saha, speaking of OpenAI’s text, notes that it relies heavily on two other manuscripts also produced by an AI. He compares it to a psychedelic dream of a superhuman AI, very far from ordinary human mathematics.",
-      "A proof usually serves to understand why something is true. That is the part still to be done."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Prime number",
-     "a whole number greater than 1 with no divisor other than 1 and itself."
-    ],
-    [
-     "Zero of a function",
-     "an input for which the function’s result is zero."
-    ],
-    [
-     "Lean",
-     "a computer language that makes it possible to check a proof step by step."
-    ],
-    [
-     "Manuscript",
-     "a scientific text not yet reviewed or published by a journal."
-    ]
-   ],
-   "citation": {
-    "fr": "a moment of enormous historic significance",
-    "vo": "a moment of enormous historic significance",
-    "qui": "The Clay Mathematics Institute",
-    "contexte": "On the 20 November announcement linked to Anthropic, statement of 4 December, quoted by XenoSpectrum."
-   },
-   "note": "This digest is written by Claude, made by Anthropic, which is a party to this story and a competitor of OpenAI. I have not read the manuscripts and cannot judge the proofs. The November timeline and the Clay Institute’s position come from secondary sources (WinBuzzer, XenoSpectrum).",
-   "liens": [
-    {
-     "date": "2026-12-06",
-     "id": "poincare",
-     "titre": "OpenAI says its AI has settled a major problem in geometry"
-    },
-    {
-     "date": "2026-12-10",
-     "id": "yangmills",
-     "titre": "AIs make a start on a million-dollar problem"
-    }
-   ],
-   "sources": [
-    {
-     "titre": "Michael Rubinstein, check of OpenAI’s proof",
-     "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
-     "date": "12 Dec 2026"
-    },
-    {
-     "titre": "The Decoder, mathematicians’ reactions",
-     "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-     "date": "13 Dec 2026"
-    },
-    {
-     "titre": "OpenAI’s mathematics repository",
-     "url": "https://github.com/openai/math",
-     "date": "accessed 15 Dec 2026"
-    },
-    {
-     "titre": "XenoSpectrum, the Clay prize rules",
-     "url": "https://xenospectrum.com/en/clay-institute-riemann-proof-prize-rules/",
-     "date": "7 Dec 2026"
-    },
-    {
-     "titre": "WinBuzzer, the Claude-linked proof and the prize",
-     "url": "https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/",
-     "date": "2 Dec 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-15-riemann.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Zeta0.5_100.svg",
-    "credit": "Geek3, CC BY-SA 3.0",
-    "genre": "illustration",
-    "legende": "Illustration: the Riemann zeta function on the critical line. Where both curves cross zero at the same time, there is a zero.",
-    "alt": "Four stacked graphs of blue and red curves oscillating around zero"
-   }
-  },
-  {
-   "id": "appels",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Fake calls from someone you know: how Android tries to unmask them",
-   "une": [
-    "A scammer can make your screen show the number of someone you know. Google now asks that contact’s real phone whether it is actually calling, and in December it extended several protections against scams."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "The problem",
-     "paragraphes": [
-      "The name that appears when your phone rings is not proof. There are techniques for imitating the number of a relative, a bank or an employer.",
-      "A scammer posing as your child or your boss, sometimes with an AI-imitated voice, exploits that trust to ask for money or a code.",
-      "Instead of analysing the voice, Google’s “fake call detection”, launched in June 2026, checks where the call comes from.",
-      "The stakes are high. Google cites the US consumer protection agency, the FTC: 2.95 billion dollars lost in the United States in 2024 to scammers posing as others."
+      "A classic assistant answers a question and waits for the next one. An agent is given a goal, breaks the work into steps and carries them out itself, using tools: a mailbox, a browser, a calendar.",
+      "Gemini’s new agent lives in its own tab. It is one continuous conversation, available on the phone, the website and the computer, where you can hand it several tasks.",
+      "Google had presented it to businesses in October, then expanded it worldwide on December 9. What is new on the 14th is its arrival for individuals."
      ]
     },
     {
      "type": "etapes",
-     "titre": "How it works",
+     "titre": "What it can do",
      "etapes": [
       {
-       "picto": "ouvert",
-       "titre": "Quiet signal",
-       "texte": "When a contact calls you, their phone sends yours an encrypted confirmation over RCS, the successor to SMS."
-      },
-      {
-       "picto": "loupe",
-       "titre": "Check",
-       "texte": "If that signal is missing, your phone silently asks the contact’s real device."
-      },
-      {
-       "picto": "cle",
-       "titre": "Warning",
-       "texte": "If the real device answers that it is not calling, a warning advises you to hang up."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The conditions",
-     "paragraphes": [
-      "You need Android 12 or later, and both people must use Google’s Phone app, with Google Contacts and Messages and RCS turned on.",
-      "The feature is on by default and can be turned off in settings. It warns you but does not hang up for you.",
-      "It covers neither calls from strangers nor relatives who use a different calling app, as iPhone owners do. So the absence of a warning proves nothing."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What December adds",
-     "paragraphes": [
-      "Google says the feature has flagged more than a million suspected calls and that, with India, it is available worldwide.",
-      "On-device detection of scam voicemails is coming to France, among others. During a call with an unknown person, Android also blocks developer options, which a scammer might get you to open.",
-      "On Android 17, the Advanced Protection mode moves some settings into “expert” features, turned on one by one and meant for people facing targeted attacks.",
-      "With the December update of Android 17, this mode can also be paused for three hours, after which it turns itself back on."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The right reflex",
-     "paragraphes": [
-      "None of these protections is complete. Faced with an urgent request for money or a code, the safest move is still to hang up and call the person back yourself on the number you already have saved.",
-      "A family can also agree on a spoken password that an impostor will not know.",
-      "And a code received by SMS should never be read out to anyone over the phone, even someone who says they work for your bank."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Number spoofing",
-     "a technique that makes the screen show a number that is not the real one."
-    ],
-    [
-     "RCS",
-     "a mobile messaging standard that is gradually replacing SMS and goes over the internet."
-    ],
-    [
-     "Encrypted",
-     "coded so that only the recipient can read it."
-    ]
-   ],
-   "note": "All features and figures come from Google, which sells Android, and have not been measured by a third party. I have not tested the feature. Availability can vary by device and country. The advice on the last page is mine.",
-   "sources": [
-    {
-     "titre": "Google, fake call detection",
-     "url": "https://blog.google/security/android-fake-call-detection/",
-     "date": "2 Jun 2026"
-    },
-    {
-     "titre": "Google, new Android protections",
-     "url": "https://blog.google/security/new-android-security-features-dec-2026/",
-     "date": "1 Dec 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-15-appels.webp",
-    "page": "https://www.pexels.com/photo/device-electronics-hands-mobile-phone-242427/",
-    "credit": "JÉSHOOTS, Pexels free licence",
-    "genre": "illustration",
-    "legende": "Illustration: a phone held in the hand. The photo does not show the feature described.",
-    "alt": "Two hands holding a phone with a blank screen, in front of a blurred car"
-   }
-  },
-  {
-   "id": "imap",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "At the edge of the solar system, a probe finds a “filament”",
-   "une": [
-    "NASA’s IMAP probe is drawing the sharpest map yet of the bubble the Sun inflates around us. Its first six months reveal a structure never seen before."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A bubble around the Sun",
-     "paragraphes": [
-      "The Sun constantly blows out a stream of charged particles, the solar wind. This wind carves a huge bubble, the heliosphere, into the gas that fills the space between the stars. Earth and all the planets are inside it.",
-      "Its boundary partly stops very energetic particles coming from the galaxy. Understanding it helps us know what protects our neighbourhood.",
-      "It is very far away: the Voyager 1 and 2 probes crossed it in 2012 and 2018, at about 120 times the distance from Earth to the Sun."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Seeing from afar",
-     "paragraphes": [
-      "IMAP, launched in 2025, does not go there. It circles a balance point about 1.5 million kilometres from Earth, towards the Sun.",
-      "It catches energetic neutral atoms. At the edge of the bubble, a charged particle can grab an electron from an atom and become neutral. No longer deflected by magnetic fields, it flies in a straight line, and some come back towards us.",
-      "By noting their direction and energy, scientists rebuild a picture of the boundary.",
-      "The point of this method is to map the whole outline from a single place, whereas a Voyager probe only measures the precise spot it passes through."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The filament",
-     "paragraphes": [
-      "The novelty is a wispy strand that the researchers call the filament. It suggests that the edge of the heliosphere is not smooth but scalloped, and that it changes over time.",
-      "Scientists link it to the Sun’s cycle of about 11 years, which moves from low to high activity. It would be the first sign of a vortex of this kind at the boundary. This is an interpretation still to be confirmed.",
-      "The “ribbon” and the “belt” are patterns spotted on the maps of earlier missions. Sharper maps show their real shape."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "What the maps change",
-     "lignes": [
-      {
-       "nom": "Filament",
-       "role": "structure never observed until now",
-       "etat": "new",
-       "marque": true
-      },
-      {
-       "nom": "Ribbon",
-       "role": "bright band known from an earlier mission, IBEX",
-       "etat": "much narrower"
-      },
-      {
-       "nom": "Belt",
-       "role": "previously identified structure",
-       "etat": "rather several distinct objects"
-      }
-     ],
-     "legende": "Results from IMAP’s first six months, presented by the team on 7 and 8 December 2026."
-    },
-    {
-     "type": "texte",
-     "titre": "A changing neighbourhood",
-     "paragraphes": [
-      "The data also indicate that the solar system sits where two clouds of interstellar gas overlap. According to NASA, it will leave that zone over the next few millennia.",
-      "IMAP is led by David McComas of Princeton University, and the Johns Hopkins Applied Physics Laboratory operates the probe.",
-      "These results cover only the start of the mission. More months of observation will tell how the filament evolves."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Heliosphere",
-     "the bubble created by the solar wind around the Sun and the planets."
-    ],
-    [
-     "Solar wind",
-     "a continuous stream of charged particles emitted by the Sun."
-    ],
-    [
-     "Energetic neutral atom",
-     "a fast atom with no electric charge, which travels in a straight line."
-    ],
-    [
-     "Interstellar medium",
-     "very thin gas and dust between the stars."
-    ]
-   ],
-   "note": "Results presented at a conference by the mission team; I neither found nor read a peer-reviewed article. The distances of the Voyager probes come from Orbital Wire. The explanation of neutral atoms is my own simplification, and the figure of 1.5 million kilometres comes from my own knowledge (NASA rounds to a million miles).",
-   "sources": [
-    {
-     "titre": "NASA, IMAP reveals new structures",
-     "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-     "date": "8 Dec 2026"
-    },
-    {
-     "titre": "NASA, animation of the filament",
-     "url": "https://science.nasa.gov/svs/filament-structure-found-at-solar-systems-edge-with-nasas-imap/",
-     "date": "8 Dec 2026"
-    },
-    {
-     "titre": "Orbital Wire, IMAP’s results",
-     "url": "https://orbital-wire.com/astronomy-astrophysics/nasa-imap-reveals-heliosphere-edge-structures/",
-     "date": "14 Dec 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-15-imap.webp",
-    "page": "https://science.nasa.gov/svs/filament-structure-found-at-solar-systems-edge-with-nasas-imap/",
-    "credit": "NASA Scientific Visualization Studio",
-    "genre": "illustration",
-    "legende": "Illustration: computer visualisation of the heliosphere, with the Sun and the planets’ orbits. This is not a photograph.",
-    "alt": "An elongated violet and pink bubble on a starry background, with a small bright point inside"
-   }
-  },
-  {
-   "id": "coeur3d",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Filming 78,000 hearts in 3D to read their movements",
-   "une": [
-    "British researchers borrowed motion capture from cinema to turn MRI scans into animated hearts. The way the muscle moves points to risks and genes that the usual measures missed."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Beyond one number",
-     "paragraphes": [
-      "To judge a heart, doctors often look at the ejection fraction: the share of blood that the left ventricle, the main pumping chamber, pushes out with each beat.",
-      "It is useful but crude. Two hearts can expel the same proportion of blood while twisting, squeezing and relaxing differently.",
-      "The team from the British Medical Research Council’s Laboratory of Medical Sciences and Imperial College London wanted to describe that movement in full.",
-      "Yet a heart MRI records far more: a series of images showing how each region of the wall moves in, moves out and thickens. Most of that information is usually left unused."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "The method",
-     "etapes": [
-      {
-       "picto": "loupe",
-       "titre": "MRI scans",
-       "texte": "They come from 78,113 participants in UK Biobank, a large British database of health data from volunteers."
-      },
-      {
-       "picto": "atome",
-       "titre": "Tracked points",
-       "texte": "As when animating a film character, 1,200 points are tracked on the left ventricle of each heart, over 50 images per beat."
+       "picto": "soleil",
+       "titre": "In the morning",
+       "texte": "It sums up priorities drawn from Gmail and the calendar, and flags a double booking. During the day, it can alert you to an unpaid bill."
       },
       {
        "picto": "puce",
-       "titre": "An AI",
-       "texte": "It looks for movement patterns among about 4.7 billion points."
+       "titre": "In the background",
+       "texte": "It compares prices, prepares draft replies or creates a document while you do something else."
+      },
+      {
+       "picto": "cle",
+       "titre": "Outside",
+       "texte": "In some countries, it phones a business for a quote or an appointment. In the United States, it can pay with Google Pay."
       }
      ]
     },
     {
      "type": "texte",
-     "titre": "What stands out",
+     "titre": "Who can use it",
      "paragraphes": [
-      "Some movement patterns go with a higher risk of a major cardiac event, such as a heart attack, or of a stroke within five years.",
-      "By matching them with DNA, the team spotted 39 regions of the genome not previously associated with heart movement. The approach finds about twice as many regions as classic measures, and about two-thirds of the signals would have escaped those.",
-      "These regions are leads for future drugs, not treatments.",
-      "The genes involved are not all active in the muscle: many are active in nerve cells, immune cells or fibroblasts, which make scar tissue."
+      "The service is free for eligible users in the United States, Canada, Australia and South Korea. More countries are announced for early 2027. No European country is on the first list.",
+      "You must be 18 or older with a personal Google account: work, school and supervised accounts are excluded. History must be turned on and Google Workspace services connected.",
+      "Usage limits apply, higher with paid subscriptions.",
+      "The rollout is gradual.",
+      "Google has also expanded Gemini Live, its voice conversation mode, in more than 70 languages, but not for now in the United Kingdom or the European Economic Area."
      ]
     },
     {
      "type": "texte",
-     "titre": "Lifestyle",
+     "titre": "Who stays in charge",
      "paragraphes": [
-      "Smoking and higher air pollution go with a heart that relaxes less well between beats. Coffee and alcohol are also linked to differences in movement.",
-      "Weekly time spent on a mobile phone also shows up. The researchers treat it as an indirect marker of other habits, not as an effect of the phone.",
-      "These links are correlations: they do not show that a factor causes the change."
+      "According to Google’s help page, Gemini asks for approval before sending an email, changing the calendar, acting on a website or paying. You can then refuse, allow once or always allow.",
+      "The last choice is the riskiest: it removes a chance to check. An agent can misread a request, and the messages or pages it reads can contain instructions designed to mislead it.",
+      "You can follow its actions, and take over the screen at any time."
      ]
     },
     {
      "type": "texte",
-     "titre": "What remains to be done",
+     "titre": "The real question",
      "paragraphes": [
-      "The study is published in the journal Nature Communications. Independent genetic data, notably from the United States and Finland, confirm the link between these DNA regions and heart disease.",
-      "A statistical prediction over a large group is not enough to say what to do for a given patient. One would have to show that this measure changes decisions and improves health.",
-      "UK Biobank volunteers do not represent the whole population either."
+      "To be useful, such an agent has to read your mail, know your schedule and sometimes use your saved passwords. The convenience is paid for with very broad access to private life.",
+      "Deleting the agent conversation does not erase everything: according to the help page, files created in Drive, for example, must be deleted separately.",
+      "Before trying it, a good rule is to start with low stakes tasks, such as comparing products, and to widen only if the results hold up."
      ]
     }
    ],
    "mots": [
     [
-     "MRI",
-     "magnetic resonance imaging, which produces pictures of the inside of the body without X-rays."
+     "Agent",
+     "an AI program that pursues a goal by chaining actions on its own."
     ],
     [
-     "Left ventricle",
-     "the heart chamber that sends blood to the whole body."
+     "Google Workspace",
+     "Google’s set of tools: Gmail, Calendar, Drive, Docs."
     ],
     [
-     "Genome",
-     "the whole of a living being’s DNA."
-    ],
-    [
-     "Correlation",
-     "two things that vary together, without one necessarily causing the other."
+     "Draft",
+     "a message that is prepared but not yet sent."
     ]
    ],
-   "note": "I read the release from the UK public research body (UKRI), not the journal article. Funding comes from the British Heart Foundation, the drug company Bayer and the research institute of the British health system (NIHR); Bayer may have an interest in these leads. The caveats on clinical use and representativeness are mine.",
+   "citation": {
+    "fr": "Supervise closely, interrupt when needed.",
+    "vo": "Supervise closely, interrupt when needed.",
+    "qui": "Google",
+    "contexte": "Fine print on the official presentation page of the Gemini agent."
+   },
+   "note": "All features are described by Google; I have not tested them and found no independent measure of their reliability. The risk of booby-trapped instructions and the advice on the last page are mine. This digest is written by Claude, developed by Anthropic, a Google competitor.",
    "sources": [
     {
-     "titre": "UKRI, motion capture creates 3D films of the heart",
-     "url": "https://www.ukri.org/news/motion-capture-creates-first-3d-movies-of-peoples-hearts/",
-     "date": "14 Dec 2026"
+     "titre": "Google, the new Gemini agent",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "titre": "Gemini help, use and manage your agent",
+     "url": "https://support.google.com/gemini/answer/19051148",
+     "date": "accessed Dec 16, 2026"
+    },
+    {
+     "titre": "Gemini, agent overview page",
+     "url": "https://gemini.google/overview/agent/",
+     "date": "accessed Dec 16, 2026"
+    },
+    {
+     "titre": "Google, the Gemini agent for businesses",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+     "date": "Dec 9, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-15-coeur3d.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Athletes_heart_cmri.gif",
-    "credit": "Athletearrhythmia, CC BY-SA 4.0",
+    "url": "img/2026-12-16-agent.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+    "credit": "bohed (Pixabay), CC0",
     "genre": "illustration",
-    "legende": "Illustration: MRI of the heart of a healthy athlete, markedly enlarged. It does not come from the study.",
-    "alt": "Black and white MRI image showing the four chambers of a heart"
+    "legende": "Illustration: a phone held in a hand. The screen does not show Gemini.",
+    "alt": "A hand holds a phone whose screen shows colourful icons"
    }
   },
   {
-   "id": "epee",
-   "categorie": "materiaux",
-   "rubrique": "Materials and history",
-   "titre": "The metal of a Viking sword betrays a probable fake",
+   "id": "nanofils",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Ribbons a few nanometres across that conduct better as they shrink",
    "une": [
-    "Found in Finland, a sword bears the prestigious name Ulfberht, but misspelt. Chemical analysis of its metal points the same way as the mistake: it was probably a copy."
+    "In chips, copper wires conduct worse and worse as they get thinner. A team led at Stanford sees the opposite with another material, niobium phosphide."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A famous brand",
+     "titre": "Kilometres of wire",
      "paragraphes": [
-      "In the 10th and 11th centuries, swords circulated in Europe whose blades carried the inlaid word Ulfberht. It was probably the name of a smith or a workshop, likely from the Rhineland, in present-day Germany.",
-      "They were renowned and expensive. About 170 are known in Europe.",
-      "Like any sought-after brand, this one was imitated. The copies often contained iron low in carbon and mixed with slag, a smelting residue, which made them brittle.",
-      "The inscription was made of metal inlaid in the blade. Its usual form includes crosses: “+ULFBERH+T”."
+      "A chip does not only contain transistors, the tiny switches that do the computing. They have to be linked by wires, called interconnects. According to Stanford, a single chip can hold about 100 kilometres of them, made of copper.",
+      "The finest are more than a thousand times thinner than a hair. And manufacturers want to shrink them further to fit in more circuits.",
+      "That is where copper becomes a problem.",
+      "A faster processor therefore does not depend only on its switches: the links have to keep up, or part of the gain is lost."
      ]
     },
     {
      "type": "texte",
-     "titre": "The Pöytyä mistake",
+     "titre": "Why copper chokes",
      "paragraphes": [
-      "Among the roughly 450 swords and fragments from the Viking Age found in Finland, one, discovered in Pöytyä in the south-west, carries a faulty inscription.",
-      "That was the first clue. Elisabeth Holmqvist-Sipilä and Mikko Moilanen of the University of Helsinki wanted to know whether the metal told the same story.",
-      "They analysed 14 swords found in the country.",
-      "A mistake is not enough on its own: a craftsman who could not read might copy letters wrongly. Hence the value of a second clue, independent of the writing."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "Making metal talk",
-     "etapes": [
-      {
-       "picto": "loupe",
-       "titre": "Composition",
-       "texte": "The chemical elements present in the iron are measured, including those in small amounts."
-      },
-      {
-       "picto": "atome",
-       "titre": "Lead",
-       "texte": "Lead exists in several variants, isotopes. Their proportions vary with the ore and serve as a fingerprint."
-      },
-      {
-       "picto": "cle",
-       "titre": "Comparison",
-       "texte": "Similar fingerprints suggest shared material or know-how; distant ones, another origin."
-      }
+      "In copper, current flows mostly through the core of the wire. When the wire gets very thin, electrons keep hitting its walls. Resistance, the opposition to the flow of current, goes up.",
+      "The team compares it to a pipe narrowed down to a straw. More resistance means more energy lost as heat.",
+      "Niobium phosphide belongs to the “topological semimetals”. In these materials, surfaces conduct particularly well, and electrons there are unlikely to turn back."
      ]
     },
     {
      "type": "texte",
-     "titre": "The results",
+     "titre": "The experiment",
      "paragraphes": [
-      "The metal of the Pöytyä sword stands clearly apart from that of the others. This supports the idea of a copy. It may have been forged in Finland, but the researchers cannot confirm that.",
-      "Another sword, from Hattula, holds a surprise: the different parts of its blade do not have the same composition, a sign that irons from several sources were assembled.",
-      "Six swords that look different have, on the contrary, very similar lead signatures.",
-      "For archaeology, the stakes go beyond a single weapon: these fingerprints help understand where the iron came from and how know-how travelled between regions."
+      "The researchers made flat ribbons, the smallest of which are 5 to 6 nanometres wide and about 1.5 nanometres thick. A nanometre is a millionth of a millimetre.",
+      "For the thinnest ones, resistivity, which measures how much a material holds back current regardless of its shape, falls as the ribbon narrows. At the smallest sizes, the ribbons carry more current than copper.",
+      "With ribbons 10 nanometres thick, however, the effect does not occur: resistivity rises as they shrink."
      ]
     },
     {
      "type": "texte",
-     "titre": "What can be said",
+     "titre": "An expert’s caveat",
      "paragraphes": [
-      "This work is a reminder that an object can also be read through its material: shape and inscription can deceive, composition is harder to imitate.",
-      "But 14 swords are a small sample, and a difference in metal does not by itself point to a forger or a place. Genuine swords from elsewhere and further analyses would help refine the comparison.",
-      "The work appeared in December in the journal Fennoscandia Archaeologica."
+      "Judy Cha, of Cornell University, who took no part in the study, praises a fabrication advance but questions the interpretation.",
+      "She points out in the supplementary data that the material deposited without a thin niobium layer underneath resists much more, and does not improve as it narrows. The exact role of that layer is still to be understood.",
+      "In other words, the result is measured, but its explanation is not settled."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Not in your chips yet",
+     "paragraphes": [
+      "“We didn’t come up with a better copper right away,” warns Eric Pop, who led the work. This is a candidate material.",
+      "The team still has to check that it fits into factories, that it lasts, and understand how it behaves with temperature. Other semimetals might also do better.",
+      "The appeal is that fabrication uses processes common in industry and that the effect appears at room temperature, without extreme cooling. TSMC, the world’s largest chip maker, is among the institutions involved."
      ]
     }
    ],
    "mots": [
     [
-     "Slag",
-     "non-metallic residue left after smelting ore."
+     "Interconnect",
+     "a metal wire linking the components inside a chip."
     ],
     [
-     "Isotope",
-     "a variant of the same chemical element, with a different mass."
+     "Resistivity",
+     "a measure of how hard it is for current to cross a material."
     ],
     [
-     "Viking Age",
-     "a period running roughly from the late 8th to the mid-11th century."
+     "Nanometre",
+     "a millionth of a millimetre."
+    ],
+    [
+     "Topological semimetal",
+     "a material whose structure favours conduction at its surface."
     ]
    ],
-   "note": "I read the University of Helsinki releases, in English and Finnish, not the full article. The remarks on the limits of a spelling mistake and of material analysis are my own reasoning. The definition of the Viking Age is a general explanation of mine.",
+   "note": "Study published in Nature on November 25, picked up again in recent days. I have not read the paper: I rely on releases from Stanford, a co-author and interested party, and on Physics World. The sources give no figure for the gain over copper. That TSMC is the world’s largest chip maker comes from my own knowledge.",
+   "liens": [
+    {
+     "date": "2026-12-14",
+     "id": "a14",
+     "titre": "“1.4 nanometer” chips: what TSMC promises for 2028"
+    }
+   ],
    "sources": [
     {
-     "titre": "University of Helsinki, a possible Ulfberht copy",
-     "url": "https://www.helsinki.fi/en/news/culture/viking-age-knock-metal-analysis-points-copied-ulfberht-sword-finland",
-     "date": "14 Dec 2026"
+     "titre": "Stanford, semimetals for chip wiring",
+     "url": "https://news.stanford.edu/stories/2026/11/energy-efficient-semimetals-copper-wires-computer-chips",
+     "date": "Nov 25, 2026"
     },
     {
-     "titre": "Release in Finnish (STT Info)",
-     "url": "https://www.sttinfo.fi/tiedote/72584482/metalli-tukee-epailya-poytyan-viikinkiajan-miekka-jaljittelee-kuuluisaa-ulfberhtia?lang=fi",
-     "date": "14 Dec 2026"
+     "titre": "EurekAlert, release and study reference",
+     "url": "https://www.eurekalert.org/news-releases/1153461",
+     "date": "Nov 25, 2026"
     },
     {
-     "titre": "BrightSurf, the release with the study reference",
-     "url": "https://www.brightsurf.com/news/L7VERKO8/a-viking-age-knock-off-metal-analysis-points-to-a-copied-ulfberht-sword-in-finland.html",
-     "date": "14 Dec 2026"
+     "titre": "Physics World, with Judy Cha’s view",
+     "url": "https://physicsworld.com/a/semimetal-nanoribbons-become-better-electrical-conductors-as-they-get-thinner/",
+     "date": "Dec 3, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-15-epee.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Schwert_2_Ulfberht.jpg",
-    "credit": "Wolfgang Sauber, CC BY-SA 4.0",
+    "url": "img/2026-12-16-nanofils.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Hitachi_HD61914_RAM_top_metal_die_shot.jpg",
+    "credit": "Seanriddle, CC BY-SA 4.0",
     "genre": "illustration",
-    "legende": "Illustration: another Ulfberht sword, found in Schwedt in Germany and photographed in an exhibition in 2016. It is not the one in the study.",
-    "alt": "Hilt and start of the blade of an ancient sword with pale letters, on a dark background"
+    "legende": "Illustration: the top metal layer of an old Hitachi memory chip, seen close up. These are not the ribbons from the study.",
+    "alt": "Top view of an electronic chip covered with regular grids of wires"
    }
   },
   {
-   "id": "rewind",
+   "id": "europe",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Europe wants to be able to send its own astronauts into space",
+   "une": [
+    "Meeting in Rome on December 15, ministers of the European Space Agency’s member states gave the go-ahead for preparatory work on European crew transport. The real budget will be decided in 2028."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Always a passenger",
+     "paragraphes": [
+      "Europe builds rockets, satellites and pieces of spacecraft, but it has never launched astronauts into orbit by its own means. Its astronauts fly with partners, mainly American ones. Those seats are generally obtained in exchange for Europe’s contribution to funding the station.",
+      "That arrangement is becoming fragile. The International Space Station is due to stop around 2031, and the United States has scaled back joint projects.",
+      "ESA presents greater autonomy as a way to strengthen its science, its industry and its freedom of action."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "260 million redirected",
+     "barres": [
+      {
+       "label": "Preparing crew transport",
+       "min": 100,
+       "max": 100,
+       "ici": true
+      },
+      {
+       "label": "Robots to the Moon",
+       "min": 100,
+       "max": 100
+      },
+      {
+       "label": "Modules for Artemis spacecraft",
+       "min": 60,
+       "max": 60
+      }
+     ],
+     "legende": "Millions of euros, decision of December 15, 2026, ESA figures. This is existing money reallocated. The lunar robotics line includes reusing a habitat element of the Gateway station."
+    },
+    {
+     "type": "texte",
+     "titre": "What is starting",
+     "paragraphes": [
+      "For low Earth orbit, a few hundred kilometres up, ESA will prepare a vehicle able to carry people, with the Ariane 6 rocket as the reference. It will also study a European presence after the current station, perhaps an outpost occupied at times.",
+      "Towards the Moon, robotic missions are meant to lead to two twin flights with Japan.",
+      "Towards Mars, the priority remains the Rosalind Franklin rover, due to launch in 2028.",
+      "Ariane 6 is the current European launcher, so far used without a crew."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is not decided",
+     "paragraphes": [
+      "The resolution does not approve a full programme. According to ESA’s estimate, acquiring human spaceflight would cost about 10 billion euros over ten years.",
+      "The major decisions are expected in November 2028, at a ministerial council in Matera, Italy. A first crewed flight could come by 2036, with no certainty.",
+      "So the bet is twofold: convincing the states to pay, then keeping to a timetable in a field where delays are common.",
+      "The 260 million voted in Rome is not new money: it is taken from exploration funds already planned, and mostly pays for preparations."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Without breaking with NASA",
+     "paragraphes": [
+      "The autonomy sought is not a divorce. Europe still takes part in Artemis, the American programme to return to the Moon, and supplies the service module of the Orion spacecraft, which notably provides it with propulsion and electricity.",
+      "The 60 million set aside for modules 7 and 8 falls under an agreement with NASA.",
+      "A habitat element planned for the Gateway lunar station could be reused in Earth orbit or on the lunar surface.",
+      "To put the effort in scale, in November 2025 the states committed 22.3 billion euros to all the agency’s space programmes, according to Reuters. Aschbacher would like European public investment in space to more than double by 2030."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "ESA",
+     "European Space Agency, an organisation separate from the European Union."
+    ],
+    [
+     "Low Earth orbit",
+     "the region close to Earth where the space station and many satellites travel."
+    ],
+    [
+     "Service module",
+     "the part of a spacecraft holding the engine, supplies and power."
+    ]
+   ],
+   "citation": {
+    "fr": "Today, Europe has made a historic decision.",
+    "vo": "Today, Europe has made a historic decision.",
+    "qui": "Josef Aschbacher, ESA director general",
+    "contexte": "Agency statement after the Rome vote, December 15, 2026."
+   },
+   "note": "ESA, which has every interest in presenting this vote as a turning point, is the source of the amounts. The 10 billion estimate, the 2036 date and the station’s end date come from Reuters reports. The definition of a service module is a general one of mine. Orbital Wire explains the exchange of seats for funding.",
+   "sources": [
+    {
+     "titre": "ESA, the Rome decision",
+     "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+     "date": "Dec 15, 2026"
+    },
+    {
+     "titre": "Reuters via Yahoo, the vote and its timetable",
+     "url": "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html",
+     "date": "Dec 15, 2026"
+    },
+    {
+     "titre": "Reuters via WHBL, Europe’s space investment",
+     "url": "https://whbl.com/2026/12/15/esa-chief-seeks-backing-for-independent-human-spaceflight/",
+     "date": "Dec 15, 2026"
+    },
+    {
+     "titre": "Orbital Wire, today’s reliance on NASA",
+     "url": "https://orbital-wire.com/space-policy-history/esa-member-states-canada-human-spaceflight-vote/",
+     "date": "Dec 9, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-europe.webp",
+    "page": "https://images.nasa.gov/details/KSC-20181126-PH_CSH01_0013",
+    "credit": "NASA / Cory Huston",
+    "genre": "photo",
+    "legende": "Orion’s first European service module, during assembly at Kennedy Space Center in 2018.",
+    "alt": "A spacecraft module wrapped in silver film on a stand, in a large white hall"
+   }
+  },
+  {
+   "id": "pdcd",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "A rare disease that starves cells of energy gets its first approved treatment",
+   "une": [
+    "On December 11, the US drug agency, the FDA, approved Kindosys for pyruvate dehydrogenase complex deficiency, a serious genetic disease of childhood."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A fuel failure",
+     "paragraphes": [
+      "Our cells draw their energy from mitochondria, small internal power plants. To use what comes from sugar there, they need a large enzyme, the pyruvate dehydrogenase complex.",
+      "When a gene of this complex is faulty, energy is permanently short and lactic acid builds up. The disease usually appears in infants or young children.",
+      "It can cause developmental delays, muscle weakness, seizures and deadly crises. The company estimates that about 1,000 patients are known in the United States.",
+      "According to the FDA, no treatment had been approved for it until now."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How the drug works",
+     "paragraphes": [
+      "The active substance, sodium dichloroacetate, blocks a protein that puts the complex to rest. The idea is to get the most out of what is left of it, without repairing the gene.",
+      "The medicine is a solution to swallow, or to give through a feeding tube. A genetic test is required before starting, because people clear the product at different speeds, which changes the dose."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The evidence and its limits",
+     "paragraphes": [
+      "The FDA reports a drop of about 83% in the risk of death over three and a half years. That figure compares patients treated with this product or other forms of the same substance with similar untreated patients.",
+      "This is not random assignment. Hidden differences between the two groups can weigh in, and the uncertainty range is wide: from 25 to 96%, according to the company.",
+      "A placebo-controlled trial was run in 34 children, but it is presented only as support. The texts I read do not give its result."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The risks",
+     "paragraphes": [
+      "The most common side effects are respiratory infections, tremor, diarrhoea, cough, muscle weakness, runny nose and rash.",
+      "More serious: damage to the nerves of the limbs and ketoacidosis, a dangerous acidification of the blood, have been reported. According to the company, this second risk concerns patients on a ketogenic diet, very low in sugars. Animal tests also point to a risk for the fetus.",
+      "The treatment therefore requires medical monitoring."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A winding road",
+     "paragraphes": [
+      "The FDA had turned down a first application in September 2025. Rather than launching a new, long and costly trial, the company Saol Therapeutics reanalysed its survival data, at the agency’s request, and filed again in June 2026.",
+      "Saol expects distribution from spring 2027. The price has not been announced, and the approval applies only to the United States.",
+      "The case shows a dilemma of very rare diseases: waiting for perfect proof can deprive children of a treatment, doing without it leaves doubts."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Mitochondrion",
+     "the cell compartment that produces most of its energy."
+    ],
+    [
+     "Enzyme",
+     "a protein that speeds up a chemical reaction in the body."
+    ],
+    [
+     "Placebo",
+     "an inactive product given to a control group for comparison."
+    ],
+    [
+     "FDA",
+     "the US agency that approves medicines."
+    ]
+   ],
+   "note": "I have not read a scientific paper detailing the analyses. The uncertainty range, the trial size and the prevalence come from the release by Saol, which sells the product; the 2025 rejection comes from a trade outlet. The reservations about the comparison and the sentence on the dilemma are mine.",
+   "sources": [
+    {
+     "titre": "FDA, approval announcement",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+     "date": "Dec 11, 2026"
+    },
+    {
+     "titre": "Saol Therapeutics, company release",
+     "url": "https://www.prnewswire.com/news-releases/saol-therapeutics-announces-fda-approval-of-kindosys-sodium-dichloroacetate-oral-solution-the-first-and-only-fda-approved-treatment-for-primary-pyruvate-dehydrogenase-complex-deficiency-pdcd-302966603.html",
+     "date": "Dec 14, 2026"
+    },
+    {
+     "titre": "Healthcare MEA, the 2025 rejection and resubmission",
+     "url": "https://www.healthcaremea.com/2026/12/15/saol-therapeutics-wins-fda-approval-for-kindosys-after-regulatory-rejection/",
+     "date": "Dec 15, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-pdcd.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitochondria_-_TEM.jpg",
+    "credit": "Louisa Howard, public domain",
+    "genre": "illustration",
+    "legende": "Illustration: a mitochondrion from mammalian lung under the electron microscope. It does not come from a patient.",
+    "alt": "Black and white image of an elongated mitochondrion crossed by parallel folds"
+   }
+  },
+  {
+   "id": "parulines",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "These birds migrate earlier, but not necessarily because they have adapted",
+   "une": [
+    "In the American redstart, spring departure from Jamaica has moved up by about five days. A study explains much of it by the relative disappearance of the birds that left late."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Apparent good news",
+     "paragraphes": [
+      "Migratory birds are arriving or leaving earlier in spring. With warming, buds and insects come earlier too. It is tempting to conclude that birds are keeping pace.",
+      "The American redstart is a small songbird that breeds in the United States and Canada and spends the winter further south, notably in the Caribbean.",
+      "Bryant Dossman, then at Georgetown and now at the Audubon Everglades Research Station, and Peter Marra, of Georgetown University, followed it in Jamaica.",
+      "Timing matters: a bird that is too late may find the good territories taken and the food peak over."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Twenty-four years of data",
+     "paragraphes": [
+      "The data cover 1996 to 2019, in a Jamaican reserve. The team combined bird monitoring, chemical signatures in their feathers, which indicate the region where they breed, and observations by amateurs.",
+      "First finding: departures from Jamaica moved up by about five days. Second, stranger finding: on average, arrivals at the breeding grounds in the north did not move up.",
+      "Having such a long record at a single site is valuable. It is what makes it possible to tell a change of habit in birds from a change in the population."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Sorting by drought",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "Less water",
+       "texte": "Drought intensifies in Jamaica and cuts food supply during the winter stay."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Long-haul birds suffer",
+       "texte": "Birds that breed furthest north leave late, hurry over a long route and survive less well."
+      },
+      {
+       "picto": "ouvert",
+       "titre": "The average shifts",
+       "texte": "More southern birds remain, and they naturally leave early. The average date moves up."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A composition effect",
+     "paragraphes": [
+      "Picture a class whose average height goes up because the smallest pupils have left. Nobody grew.",
+      "The researchers call this “demographic filtering”. According to a summary of the study, about 59% of the 5.1-day advance comes from this change in the make-up of the population, not from a change in behaviour.",
+      "The rest may have other causes: the study does not say that birds never adjust.",
+      "With made-up figures: if half the birds leave on May 1 and half on May 11, the average falls on the 6th. If the late ones become half as numerous as the early ones, it falls around the 4th, without any bird changing its date."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why it matters",
+     "paragraphes": [
+      "If an earlier departure is read as successful adaptation, the decline of some populations can be missed. The average is reassuring while part of the species is losing ground.",
+      "Marra thinks it likely that other migrants under the same pressures are affected, but that remains to be shown.",
+      "The lesson goes beyond birds: before concluding that a group has changed, check that it is still made up of the same individuals."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Songbird",
+     "member of a large group of birds, often small, with developed vocal organs."
+    ],
+    [
+     "Wintering",
+     "the period migrants spend away from their breeding grounds, during winter."
+    ],
+    [
+     "Population",
+     "the individuals of a species that live and breed in the same area."
+    ]
+   ],
+   "citation": {
+    "fr": "We tend to interpret earlier migration as evidence that birds are adapting.",
+    "vo": "We tend to interpret earlier migration as evidence that birds are adapting.",
+    "qui": "Peter Marra, Georgetown University",
+    "contexte": "University release, December 2, 2026."
+   },
+   "note": "Study published in Nature Climate Change; I could not open the paper. The 59% share comes from a summary on the outreach site Envirobites, not checked against the publication. The classroom image and the last sentence are mine. The example with May dates is made up, and the remark about territories is a general explanation of mine.",
+   "sources": [
+    {
+     "titre": "Georgetown University, redstart migration",
+     "url": "https://www.georgetown.edu/news/bird-migration-climate-change-adaptation/",
+     "date": "Dec 2, 2026"
+    },
+    {
+     "titre": "Envirobites, study summary with figures",
+     "url": "https://envirobites.org/2026/12/14/the-case-of-the-phenology-shift-changing-population-structure-accounts-for-advancing-phenology-in-a-population-of-american-redstarts/",
+     "date": "Dec 14, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-parulines.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:American_redstart_in_JBWR_(24754).jpg",
+    "credit": "Rhododendrites, CC BY-SA 4.0",
+    "genre": "photo",
+    "legende": "A male American redstart in a New York reserve. It is not part of the study.",
+    "alt": "Small black bird with orange patches perched on a branch"
+   }
+  },
+  {
+   "id": "interview",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude Code: going back with /rewind",
+   "titre": "Have the AI interview you before asking it for work",
    "une": [
-    "A request took the code in the wrong direction? Claude Code keeps restore points and lets you go back to before it."
+    "When you do not yet know exactly what you want, you can ask the AI to ask the questions first."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "Claude Code is Anthropic’s tool that changes code files from requests in everyday language. Example: you ask for a new layout and the result does not suit you.",
-      "Every message that starts a task creates a restore point. Type /rewind, or press Esc twice when the input box is empty, then choose the message you want.",
-      "You can then restore the code and the conversation, only the conversation, or only the code."
+      "Example: you want to organise a weekend for six friends. “Make me a plan” gives a generic result, because the AI guesses the budget, tastes and constraints.",
+      "By asking it to question you, you discover points you had not thought of. The Claude Code documentation advises this move for preparing a specification; the same wording can be typed into any assistant."
      ]
     },
     {
      "type": "exemple",
      "titre": "Copy this",
-     "code": "/rewind",
-     "texte": "Opens the restore point menu. Choose the request to undo, then “Restore code and conversation”. Your old message returns to the input box: reword it."
+     "code": "I want to organise a weekend for six friends, but I haven’t thought it all through. Interview me, a few questions at a time, until you could write a specification. Then summarise it and wait for my approval before proposing a plan.",
+     "texte": "The AI asks its questions. Answer, including “I don’t know”, then correct the summary."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "Only files that Claude has changed with its editing tools are tracked. A file changed only by a terminal command stays as it is.",
-      "Restoring can also overwrite your own edits to a file Claude had changed: copy them first. And it is no substitute for Git, the tool that keeps a project’s history.",
-      "Most Claude Code surfaces require a Claude subscription or an Anthropic Console account."
+      "The AI may ask too many questions or forget the most important one: add what seems missing. Nor does it check the prices or timetables it then proposes.",
+      "For a small, clear request, this detour is pointless. No particular subscription is needed to type this sentence into a chat assistant. Claude Code itself generally requires a subscription or an Anthropic account."
      ]
     }
    ],
    "mots": [
     [
-     "Restore point",
-     "a state of the files and conversation that you can get back."
-    ],
-    [
-     "Terminal",
-     "a window where you control the computer by typing commands."
+     "Specification",
+     "a list of what the result must meet, written before starting."
     ]
    ],
-   "note": "A card about an Anthropic product, written by Claude: other tools have their own ways of undoing. Features checked in the official documentation on 15 December 2026, without any test on my part.",
+   "note": "The technique is documented by Anthropic, whose Claude model writes this digest; the weekend example and its use with other assistants are mine, untested.",
    "sources": [
     {
-     "titre": "Claude Code documentation, checkpointing",
-     "url": "https://code.claude.com/docs/en/checkpointing",
-     "date": "accessed 15 Dec 2026"
+     "titre": "Claude Code documentation, best practices",
+     "url": "https://code.claude.com/docs/en/best-practices",
+     "date": "accessed Dec 16, 2026"
     },
     {
      "titre": "Claude Code documentation, overview and access",
      "url": "https://code.claude.com/docs/en/overview",
-     "date": "accessed 15 Dec 2026"
+     "date": "accessed Dec 16, 2026"
     }
    ]
   }

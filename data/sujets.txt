@@ -71,3 +71,9 @@
 2026-12-15 | sante | coeur3d | Filmer 78 000 cœurs en 3D pour lire leurs mouvements
 2026-12-15 | materiaux | epee | Le métal d’une épée viking trahit une probable contrefaçon
 2026-12-15 | pratique | rewind | Claude Code : revenir en arrière avec /rewind
+2026-12-16 | ia | agent | Gemini devient un agent : il appelle les commerces et peut payer à votre place
+2026-12-16 | tech | nanofils | Des rubans de quelques nanomètres qui conduisent mieux quand ils rétrécissent
+2026-12-16 | espace | europe | L’Europe veut pouvoir envoyer elle-même des astronautes dans l’espace
+2026-12-16 | sante | pdcd | Une maladie rare où les cellules manquent d’énergie reçoit son premier traitement autorisé
+2026-12-16 | biologie | parulines | Ces oiseaux migrent plus tôt, mais ce n’est pas forcément qu’ils se sont adaptés
+2026-12-16 | pratique | interview | Se faire interviewer par l’IA avant de lui demander un travail

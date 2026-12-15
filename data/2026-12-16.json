@@ -1,0 +1,623 @@
+{
+ "date": "2026-12-16",
+ "titre": "Mercredi 16 décembre",
+ "chapo": "Google confie vos courses et vos rendez-vous à un agent, des fils plus fins conduisent mieux que le cuivre, l’Europe prépare son vaisseau habité, une maladie rare reçoit un premier traitement et des oiseaux partent plus tôt sans forcément s’être adaptés.",
+ "articles": [
+  {
+   "id": "agent",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Gemini devient un agent : il appelle les commerces et peut payer à votre place",
+   "une": [
+    "Le 14 décembre, Google a commencé à déployer dans quatre pays un assistant gratuit qui ne se contente plus de répondre. Il agit dans vos courriels, votre agenda et des sites web, sous votre contrôle."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Répondre ou agir",
+     "paragraphes": [
+      "Un assistant classique répond à une question puis attend la suivante. Un agent reçoit un objectif, découpe le travail en étapes et les exécute lui-même, avec des outils : une messagerie, un navigateur, un agenda.",
+      "Le nouvel agent de Gemini s’installe dans un onglet à part. Il s’agit d’une seule conversation continue, retrouvée sur le téléphone, le site web et l’ordinateur, où l’on peut lui confier plusieurs tâches.",
+      "Google l’avait présenté aux entreprises en octobre, puis étendu au monde entier le 9 décembre. La nouveauté du 14 est son arrivée pour les particuliers."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Ce qu’il peut faire",
+     "etapes": [
+      {
+       "picto": "soleil",
+       "titre": "Le matin",
+       "texte": "Il résume les priorités tirées de Gmail et de l’agenda, et signale un double rendez-vous. Dans la journée, il peut alerter sur une facture impayée."
+      },
+      {
+       "picto": "puce",
+       "titre": "En arrière-plan",
+       "texte": "Il compare des prix, prépare des brouillons de réponse ou crée un document pendant que vous faites autre chose."
+      },
+      {
+       "picto": "cle",
+       "titre": "Dehors",
+       "texte": "Selon les pays, il téléphone à un commerce pour un devis ou un rendez-vous. Aux États-Unis, il peut payer avec Google Pay."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qui y a accès",
+     "paragraphes": [
+      "Le service est gratuit pour les utilisateurs admissibles des États-Unis, du Canada, d’Australie et de Corée du Sud. D’autres pays sont annoncés pour le début de 2027. Aucun pays européen ne figure sur la première liste.",
+      "Il faut avoir 18 ans et un compte Google personnel, non supervisé. L’historique doit être activé et les services Google Workspace connectés.",
+      "Des limites d’usage s’appliquent, plus larges avec les abonnements payants.",
+      "Le déploiement est progressif.",
+      "Google a aussi enrichi Gemini Live, son mode de conversation vocale, dans plus de 70 langues, mais pas pour l’instant au Royaume-Uni ni dans l’Espace économique européen."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qui garde la main",
+     "paragraphes": [
+      "D’après l’aide de Google, Gemini demande l’accord avant d’envoyer un courriel, de modifier l’agenda, d’agir sur un site ou de payer. On choisit alors de refuser, d’autoriser une fois ou d’autoriser toujours.",
+      "Le dernier choix est le plus risqué : il retire une occasion de vérifier. Un agent peut mal comprendre une demande, et les messages ou pages qu’il lit peuvent contenir des instructions destinées à le tromper.",
+      "On peut suivre ses actions, et reprendre l’écran à tout moment."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La vraie question",
+     "paragraphes": [
+      "Pour être utile, un tel agent doit lire votre courrier, connaître votre emploi du temps et parfois utiliser vos mots de passe enregistrés. La commodité se paie par un accès très large à la vie privée.",
+      "Supprimer la conversation de l’agent n’efface pas tout : selon l’aide, les fichiers créés dans Drive, par exemple, doivent être supprimés séparément.",
+      "Avant de l’essayer, un bon repère est de commencer par des tâches sans enjeu, comme une comparaison de produits, puis d’élargir seulement si les résultats tiennent."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Agent",
+     "programme d’IA qui poursuit un objectif en enchaînant lui-même des actions."
+    ],
+    [
+     "Google Workspace",
+     "ensemble des outils de Google : Gmail, Agenda, Drive, Docs."
+    ],
+    [
+     "Brouillon",
+     "message préparé mais pas encore envoyé."
+    ]
+   ],
+   "citation": {
+    "fr": "« Surveillez de près, interrompez quand il le faut. »",
+    "vo": "Supervise closely, interrupt when needed.",
+    "qui": "Google",
+    "contexte": "Mention de bas de page sur la présentation officielle de l’agent Gemini."
+   },
+   "note": "Toutes les fonctions sont décrites par Google ; je ne les ai pas testées et je n’ai trouvé aucune mesure indépendante de leur fiabilité. Le risque d’instructions piégées et les conseils de la dernière page sont les miens. La veille est rédigée par Claude, développé par Anthropic, concurrent de Google.",
+   "sources": [
+    {
+     "titre": "Google, le nouvel agent Gemini (en anglais)",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "date": "14 déc. 2026"
+    },
+    {
+     "titre": "Aide Gemini, utiliser et gérer son agent (en anglais)",
+     "url": "https://support.google.com/gemini/answer/19051148",
+     "date": "consulté le 16 déc. 2026"
+    },
+    {
+     "titre": "Gemini, page de présentation de l’agent (en anglais)",
+     "url": "https://gemini.google/overview/agent/",
+     "date": "consulté le 16 déc. 2026"
+    },
+    {
+     "titre": "Google, l’agent Gemini pour les entreprises (en anglais)",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+     "date": "9 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-agent.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+    "credit": "bohed (Pixabay), CC0",
+    "genre": "illustration",
+    "legende": "Illustration : un téléphone en main. L’écran ne montre pas Gemini.",
+    "alt": "Une main tient un téléphone dont l’écran affiche des icônes colorées"
+   }
+  },
+  {
+   "id": "nanofils",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Des rubans de quelques nanomètres qui conduisent mieux quand ils rétrécissent",
+   "une": [
+    "Dans les puces, les fils de cuivre conduisent de plus en plus mal à mesure qu’on les affine. Une équipe menée à Stanford observe l’inverse avec un autre matériau, le phosphure de niobium."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Des kilomètres de fils",
+     "paragraphes": [
+      "Une puce ne contient pas que des transistors, ces minuscules interrupteurs qui calculent. Il faut les relier entre eux par des fils, appelés interconnexions. Selon Stanford, une seule puce peut en renfermer environ 100 kilomètres, en cuivre.",
+      "Les plus fins sont plus de mille fois plus minces qu’un cheveu. Or les fabricants veulent encore les réduire pour loger davantage de circuits.",
+      "C’est là que le cuivre pose problème.",
+      "Un processeur plus rapide ne dépend donc pas que de ses interrupteurs : les liaisons doivent suivre, sinon une partie du gain se perd."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi le cuivre s’étouffe",
+     "paragraphes": [
+      "Dans le cuivre, le courant passe surtout par le cœur du fil. Quand celui-ci devient très mince, les électrons heurtent sans cesse ses parois. La résistance, c’est-à-dire l’opposition au passage du courant, augmente.",
+      "L’équipe compare cela à un tuyau qu’on rétrécit jusqu’à en faire une paille. Une résistance plus forte veut dire plus d’énergie perdue en chaleur.",
+      "Le phosphure de niobium appartient aux « semi-métaux topologiques ». Dans ces matériaux, les surfaces conduisent particulièrement bien, et les électrons y rebroussent difficilement chemin."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’expérience",
+     "paragraphes": [
+      "Les chercheurs ont fabriqué des rubans plats dont les plus petits mesurent 5 à 6 nanomètres de large et environ 1,5 nanomètre d’épaisseur. Un nanomètre est un millionième de millimètre.",
+      "Pour les plus minces, la résistivité, qui mesure à quel point un matériau freine le courant indépendamment de sa forme, baisse quand le ruban s’affine. Aux dimensions les plus petites, les rubans portent plus de courant que le cuivre.",
+      "Avec des rubans de 10 nanomètres d’épaisseur, en revanche, l’effet ne se produit pas : la résistivité monte quand ils rétrécissent."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une experte nuance",
+     "paragraphes": [
+      "Judy Cha, de l’université Cornell, qui n’a pas participé à l’étude, salue une avancée de fabrication mais discute l’interprétation.",
+      "Elle relève dans les données annexes que le matériau déposé sans une fine couche de niobium en dessous résiste beaucoup plus, et ne s’améliore pas en s’affinant. Le rôle exact de cette couche reste donc à comprendre.",
+      "Autrement dit, le résultat est mesuré, mais son explication n’est pas close."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pas encore dans vos puces",
+     "paragraphes": [
+      "« Nous n’avons pas tout de suite trouvé un meilleur cuivre », prévient en substance Eric Pop, qui a dirigé les travaux. Il s’agit d’un matériau candidat.",
+      "Il reste à vérifier qu’il s’intègre aux usines, qu’il dure dans le temps, et comprendre son comportement selon la température. D’autres semi-métaux pourraient aussi faire mieux.",
+      "Atout : des procédés courants dans l’industrie, et un effet à température ambiante. TSMC, premier fabricant mondial de puces, figure parmi les institutions associées."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Interconnexion",
+     "fil métallique qui relie les composants à l’intérieur d’une puce."
+    ],
+    [
+     "Résistivité",
+     "mesure de la difficulté qu’a le courant à traverser un matériau."
+    ],
+    [
+     "Nanomètre",
+     "un millionième de millimètre."
+    ],
+    [
+     "Semi-métal topologique",
+     "matériau dont la structure favorise la conduction à sa surface."
+    ]
+   ],
+   "note": "Étude parue dans Nature le 25 novembre, reprise ces jours-ci. Je n’ai pas lu l’article : je m’appuie sur les communiqués de Stanford, coauteur et partie intéressée, et sur Physics World. La phrase d’Eric Pop est traduite par mes soins. Les sources ne chiffrent pas le gain face au cuivre. Que TSMC soit le premier fabricant mondial vient de mes connaissances.",
+   "liens": [
+    {
+     "date": "2026-12-14",
+     "id": "a14",
+     "titre": "Puces « 1,4 nanomètre » : ce que TSMC promet pour 2028"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Stanford, des semi-métaux pour les fils des puces (en anglais)",
+     "url": "https://news.stanford.edu/stories/2026/11/energy-efficient-semimetals-copper-wires-computer-chips",
+     "date": "25 nov. 2026"
+    },
+    {
+     "titre": "EurekAlert, communiqué et référence de l’étude (en anglais)",
+     "url": "https://www.eurekalert.org/news-releases/1153461",
+     "date": "25 nov. 2026"
+    },
+    {
+     "titre": "Physics World, avec l’avis de Judy Cha (en anglais)",
+     "url": "https://physicsworld.com/a/semimetal-nanoribbons-become-better-electrical-conductors-as-they-get-thinner/",
+     "date": "3 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-nanofils.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Hitachi_HD61914_RAM_top_metal_die_shot.jpg",
+    "credit": "Seanriddle, CC BY-SA 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : la couche métallique supérieure d’une ancienne puce mémoire Hitachi, vue de près. Ce ne sont pas les rubans de l’étude.",
+    "alt": "Vue de dessus d’une puce électronique couverte de réseaux de fils réguliers"
+   }
+  },
+  {
+   "id": "europe",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "L’Europe veut pouvoir envoyer elle-même des astronautes dans l’espace",
+   "une": [
+    "Réunis à Rome le 15 décembre, les ministres des pays de l’Agence spatiale européenne ont donné le feu vert aux travaux préparatoires d’un transport d’équipage européen. Le vrai budget se décidera en 2028."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Toujours passagère",
+     "paragraphes": [
+      "L’Europe construit des fusées, des satellites et des morceaux de vaisseaux, mais elle n’a jamais lancé d’astronautes en orbite par ses propres moyens. Les siens voyagent avec des partenaires, surtout américains. Ces places s’obtiennent en général en échange de la contribution européenne au financement de la station.",
+      "Cet arrangement devient fragile. La Station spatiale internationale doit s’arrêter vers 2031, et les États-Unis ont réduit des projets communs.",
+      "L’ESA présente une plus grande autonomie comme un moyen de renforcer sa science, son industrie et sa liberté d’action."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "260 millions réorientés",
+     "barres": [
+      {
+       "label": "Préparer un transport d’équipage",
+       "min": 100,
+       "max": 100,
+       "ici": true
+      },
+      {
+       "label": "Robots vers la Lune",
+       "min": 100,
+       "max": 100
+      },
+      {
+       "label": "Modules pour les vaisseaux Artemis",
+       "min": 60,
+       "max": 60
+      }
+     ],
+     "legende": "En millions d’euros, décision du 15 décembre 2026, chiffres de l’ESA. Il s’agit de crédits existants réaffectés. La ligne des robots lunaires inclut la réutilisation d’un élément d’habitat de la station Gateway."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui est lancé",
+     "paragraphes": [
+      "Pour l’orbite basse, à quelques centaines de kilomètres, l’ESA va préparer un véhicule capable de transporter des personnes, avec la fusée Ariane 6 comme référence. Elle étudiera aussi une présence européenne après la station actuelle, peut-être un avant-poste habité par moments.",
+      "Vers la Lune, des missions robotiques doivent aboutir à deux vols jumeaux avec le Japon.",
+      "Vers Mars, la priorité reste le rover Rosalind Franklin, prévu au lancement en 2028.",
+      "Ariane 6 est le lanceur européen actuel, utilisé jusqu’ici sans équipage."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui n’est pas décidé",
+     "paragraphes": [
+      "La résolution n’approuve pas un programme complet. Selon l’estimation de l’ESA, se doter d’un vol habité coûterait environ 10 milliards d’euros sur dix ans.",
+      "Les grandes décisions sont attendues en novembre 2028, lors d’un conseil ministériel à Matera, en Italie. Un premier vol avec équipage pourrait venir d’ici 2036, au conditionnel.",
+      "Le pari est donc double : convaincre les États de payer, puis tenir un calendrier dans un domaine où les retards sont fréquents.",
+      "Les 260 millions votés à Rome ne sont pas de l’argent neuf : ils sont pris sur des crédits d’exploration déjà prévus, et paient surtout des préparatifs."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Sans rompre avec la NASA",
+     "paragraphes": [
+      "L’autonomie visée n’est pas un divorce. L’Europe continue de participer à Artemis, le programme américain de retour sur la Lune, et fournit le module de service du vaisseau Orion, qui lui apporte notamment propulsion et électricité.",
+      "Les 60 millions réservés aux modules 7 et 8 s’inscrivent dans un accord avec la NASA.",
+      "Un élément d’habitat prévu pour la station lunaire Gateway pourrait, lui, être réutilisé en orbite terrestre ou au sol lunaire.",
+      "Pour situer l’effort, les États ont engagé en novembre 2025 22,3 milliards d’euros pour l’ensemble des programmes spatiaux de l’agence, selon Reuters. Aschbacher voudrait plus que doubler l’investissement public spatial européen d’ici 2030."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "ESA",
+     "Agence spatiale européenne, organisation distincte de l’Union européenne."
+    ],
+    [
+     "Orbite basse",
+     "zone proche de la Terre où circulent la station spatiale et de nombreux satellites."
+    ],
+    [
+     "Module de service",
+     "partie d’un vaisseau qui contient moteur, réserves et alimentation électrique."
+    ]
+   ],
+   "citation": {
+    "fr": "« Aujourd’hui, l’Europe a pris une décision historique. »",
+    "vo": "Today, Europe has made a historic decision.",
+    "qui": "Josef Aschbacher, directeur général de l’ESA",
+    "contexte": "Communiqué de l’agence après le vote de Rome, le 15 décembre 2026."
+   },
+   "note": "L’ESA, qui a tout intérêt à présenter ce vote comme un tournant, est la source des montants. L’estimation de 10 milliards, l’échéance de 2036 et la date de fin de la station viennent de dépêches Reuters. La définition du module de service est générale, de ma part. Orbital Wire explique l’échange de places contre financement.",
+   "sources": [
+    {
+     "titre": "ESA, la décision de Rome (en anglais)",
+     "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+     "date": "15 déc. 2026"
+    },
+    {
+     "titre": "Reuters via Yahoo, le vote et son calendrier (en anglais)",
+     "url": "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html",
+     "date": "15 déc. 2026"
+    },
+    {
+     "titre": "Reuters via WHBL, l’investissement spatial européen (en anglais)",
+     "url": "https://whbl.com/2026/12/15/esa-chief-seeks-backing-for-independent-human-spaceflight/",
+     "date": "15 déc. 2026"
+    },
+    {
+     "titre": "Orbital Wire, la dépendance actuelle envers la NASA (en anglais)",
+     "url": "https://orbital-wire.com/space-policy-history/esa-member-states-canada-human-spaceflight-vote/",
+     "date": "9 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-europe.webp",
+    "page": "https://images.nasa.gov/details/KSC-20181126-PH_CSH01_0013",
+    "credit": "NASA / Cory Huston",
+    "genre": "photo",
+    "legende": "Le premier module de service européen d’Orion, en assemblage au centre Kennedy en 2018.",
+    "alt": "Un module spatial enveloppé de film argenté sur un support, dans un grand hall blanc"
+   }
+  },
+  {
+   "id": "pdcd",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Une maladie rare où les cellules manquent d’énergie reçoit son premier traitement autorisé",
+   "une": [
+    "Le 11 décembre, l’agence américaine du médicament, la FDA, a autorisé le Kindosys contre le déficit en pyruvate déshydrogénase, une maladie génétique grave de l’enfant."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une panne de carburant",
+     "paragraphes": [
+      "Nos cellules tirent leur énergie des mitochondries, de petites centrales internes. Pour y exploiter ce qui vient du sucre, il faut une grosse enzyme, le complexe pyruvate déshydrogénase.",
+      "Quand un gène de ce complexe est défectueux, l’énergie manque en permanence et de l’acide lactique s’accumule. La maladie apparaît en général chez le nourrisson ou le jeune enfant.",
+      "Elle peut causer retards de développement, faiblesse musculaire, convulsions et crises mortelles. Le laboratoire estime à environ 1 000 le nombre de patients connus aux États-Unis.",
+      "Selon la FDA, aucun traitement n’avait été autorisé contre elle jusqu’à ce jour."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Comment agit le produit",
+     "paragraphes": [
+      "La substance active, le dichloroacétate de sodium, bloque une protéine qui met le complexe au repos. L’idée est de faire travailler au mieux ce qu’il en reste, sans réparer le gène.",
+      "Le médicament est une solution à avaler, ou à donner par sonde d’alimentation. Un test génétique est demandé avant de commencer, car chacun élimine le produit à une vitesse différente, ce qui change la dose."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La preuve, et ses limites",
+     "paragraphes": [
+      "La FDA annonce une baisse d’environ 83 % du risque de décès sur trois ans et demi. Ce chiffre compare des patients traités, par ce produit ou d’autres formes de la même substance, à des patients non traités qui leur ressemblaient.",
+      "Ce n’est pas un tirage au sort. Des différences cachées entre les deux groupes peuvent peser, et la marge d’incertitude est large : de 25 à 96 %, selon le laboratoire.",
+      "Un essai contre placebo a bien été mené chez 34 enfants, mais il n’est présenté que comme un appui. Les textes que j’ai lus n’en donnent pas le résultat."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les risques",
+     "paragraphes": [
+      "Les effets indésirables les plus fréquents sont des infections respiratoires, des tremblements, des diarrhées, de la toux, une faiblesse musculaire, un nez qui coule et des éruptions cutanées.",
+      "Plus sérieux : des atteintes des nerfs des membres et une acidocétose, une acidification dangereuse du sang, ont été rapportées. Selon le laboratoire, ce second risque concerne les patients au régime cétogène, très pauvre en sucres. Des essais chez l’animal signalent aussi un risque pour le fœtus.",
+      "Le traitement demande donc un suivi médical."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un chemin sinueux",
+     "paragraphes": [
+      "La FDA avait refusé une première demande en septembre 2025. Plutôt que de lancer un nouvel essai, long et coûteux, le laboratoire Saol Therapeutics a réanalysé ses données de survie, à la demande de l’agence, puis a redéposé le dossier en juin 2026.",
+      "Saol prévoit une distribution à partir du printemps 2027. Le prix n’est pas annoncé, et l’autorisation ne vaut que pour les États-Unis.",
+      "Le cas illustre un dilemme des maladies très rares : attendre une preuve parfaite peut priver des enfants d’un traitement, s’en passer laisse des doutes."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Mitochondrie",
+     "compartiment de la cellule qui produit l’essentiel de son énergie."
+    ],
+    [
+     "Enzyme",
+     "protéine qui accélère une réaction chimique dans le corps."
+    ],
+    [
+     "Placebo",
+     "produit sans effet, donné à un groupe témoin pour comparer."
+    ],
+    [
+     "FDA",
+     "agence américaine qui autorise les médicaments."
+    ]
+   ],
+   "note": "Je n’ai pas lu d’article scientifique détaillant les analyses. La marge d’incertitude, l’effectif de l’essai et la prévalence viennent du communiqué de Saol, qui vend le produit ; le refus de 2025 vient d’un média spécialisé. Les réserves sur la comparaison et la phrase sur le dilemme sont les miennes.",
+   "sources": [
+    {
+     "titre": "FDA, communiqué d’autorisation (en anglais)",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+     "date": "11 déc. 2026"
+    },
+    {
+     "titre": "Saol Therapeutics, communiqué du laboratoire (en anglais)",
+     "url": "https://www.prnewswire.com/news-releases/saol-therapeutics-announces-fda-approval-of-kindosys-sodium-dichloroacetate-oral-solution-the-first-and-only-fda-approved-treatment-for-primary-pyruvate-dehydrogenase-complex-deficiency-pdcd-302966603.html",
+     "date": "14 déc. 2026"
+    },
+    {
+     "titre": "Healthcare MEA, le refus de 2025 et la nouvelle demande (en anglais)",
+     "url": "https://www.healthcaremea.com/2026/12/15/saol-therapeutics-wins-fda-approval-for-kindosys-after-regulatory-rejection/",
+     "date": "15 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-pdcd.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitochondria_-_TEM.jpg",
+    "credit": "Louisa Howard, domaine public",
+    "genre": "illustration",
+    "legende": "Illustration : une mitochondrie de poumon de mammifère au microscope électronique. Elle ne vient pas d’un patient.",
+    "alt": "Image en noir et blanc d’une mitochondrie allongée, traversée de replis parallèles"
+   }
+  },
+  {
+   "id": "parulines",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Ces oiseaux migrent plus tôt, mais ce n’est pas forcément qu’ils se sont adaptés",
+   "une": [
+    "Chez la paruline flamboyante, le départ de printemps depuis la Jamaïque a avancé d’environ cinq jours. Une étude l’explique en bonne partie par la disparition relative des oiseaux qui partaient tard."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une bonne nouvelle apparente",
+     "paragraphes": [
+      "Des oiseaux migrateurs partent ou reviennent plus tôt au printemps. Avec le réchauffement, les bourgeons et les insectes arrivent eux aussi plus tôt. On en déduit volontiers que les oiseaux suivent le rythme.",
+      "La paruline flamboyante est un petit passereau qui niche aux États-Unis et au Canada et passe l’hiver plus au sud, notamment dans les Caraïbes.",
+      "Bryant Dossman, alors à Georgetown et aujourd’hui à la station de recherche Audubon des Everglades, et Peter Marra, de l’université de Georgetown, l’ont suivie en Jamaïque.",
+      "Le calendrier compte : un oiseau trop tardif peut trouver les bons territoires occupés et le pic de nourriture passé."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Vingt-quatre ans de données",
+     "paragraphes": [
+      "Les données couvrent 1996 à 2019, dans une réserve jamaïcaine. L’équipe a combiné le suivi des oiseaux, des signatures chimiques de leurs plumes, qui indiquent la région où ils nichent, et des observations d’amateurs.",
+      "Premier constat : les départs de Jamaïque ont avancé d’environ cinq jours. Deuxième constat, plus étrange : en moyenne, les arrivées sur les lieux de reproduction, au nord, n’ont pas avancé.",
+      "Disposer d’un suivi aussi long sur un même site est précieux. C’est ce qui permet de distinguer un changement d’habitude chez les oiseaux d’un changement dans la population."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Le tri par la sécheresse",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "Moins d’eau",
+       "texte": "La sécheresse s’intensifie en Jamaïque et réduit la nourriture pendant l’hivernage."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Les lointains souffrent",
+       "texte": "Les oiseaux qui nichent le plus au nord partent tard, se hâtent sur un long trajet et survivent moins."
+      },
+      {
+       "picto": "ouvert",
+       "titre": "La moyenne glisse",
+       "texte": "Il reste davantage d’oiseaux du sud, qui partent tôt de nature. La date moyenne avance."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un effet de composition",
+     "paragraphes": [
+      "Imaginez une classe dont la taille moyenne monte parce que les plus petits sont partis. Personne n’a grandi.",
+      "Les chercheurs appellent cela un « filtrage démographique ». Selon un résumé de l’étude, environ 59 % de l’avance de 5,1 jours vient de ce changement dans la composition de la population, et non d’un changement de comportement.",
+      "Le reste peut avoir d’autres causes : l’étude ne dit pas que les oiseaux ne s’ajustent jamais.",
+      "Avec des chiffres inventés : si une moitié des oiseaux part le 1er mai et l’autre le 11, la moyenne tombe le 6. Si les tardifs deviennent deux fois moins nombreux que les précoces, elle tombe vers le 4, sans qu’aucun ait changé sa date."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi c’est important",
+     "paragraphes": [
+      "Si l’on lit un départ plus précoce comme une adaptation réussie, on peut rater le déclin de certaines populations. La moyenne rassure alors qu’une partie de l’espèce recule.",
+      "Marra juge probable que d’autres migrateurs soumis aux mêmes pressions soient concernés, mais cela reste à montrer.",
+      "La leçon vaut au-delà des oiseaux : avant de conclure qu’un groupe a changé, il faut vérifier qu’il est toujours composé des mêmes."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Passereau",
+     "membre d’un grand groupe d’oiseaux, souvent petits, aux organes vocaux développés."
+    ],
+    [
+     "Hivernage",
+     "période que les migrateurs passent loin de leur lieu de reproduction, pendant l’hiver."
+    ],
+    [
+     "Population",
+     "ensemble des individus d’une espèce qui vivent et se reproduisent dans une même zone."
+    ]
+   ],
+   "citation": {
+    "fr": "« Nous avons tendance à interpréter une migration plus précoce comme la preuve que les oiseaux s’adaptent. »",
+    "vo": "We tend to interpret earlier migration as evidence that birds are adapting.",
+    "qui": "Peter Marra, université de Georgetown",
+    "contexte": "Communiqué de son université, 2 décembre 2026."
+   },
+   "note": "Étude publiée dans Nature Climate Change ; je n’ai pas pu ouvrir l’article. La part de 59 % vient d’un résumé du site de vulgarisation Envirobites, non vérifiée dans la publication. L’image de la classe et la dernière phrase sont de moi. L’exemple avec des dates en mai est inventé, et la remarque sur les territoires est une explication générale de ma part.",
+   "sources": [
+    {
+     "titre": "Université de Georgetown, la migration des parulines (en anglais)",
+     "url": "https://www.georgetown.edu/news/bird-migration-climate-change-adaptation/",
+     "date": "2 déc. 2026"
+    },
+    {
+     "titre": "Envirobites, résumé de l’étude avec les chiffres (en anglais)",
+     "url": "https://envirobites.org/2026/12/14/the-case-of-the-phenology-shift-changing-population-structure-accounts-for-advancing-phenology-in-a-population-of-american-redstarts/",
+     "date": "14 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-16-parulines.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:American_redstart_in_JBWR_(24754).jpg",
+    "credit": "Rhododendrites, CC BY-SA 4.0",
+    "genre": "photo",
+    "legende": "Une paruline flamboyante mâle dans une réserve de New York. Elle ne fait pas partie de l’étude.",
+    "alt": "Petit oiseau noir à taches orange perché sur une branche"
+   }
+  },
+  {
+   "id": "interview",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Se faire interviewer par l’IA avant de lui demander un travail",
+   "une": [
+    "Quand on ne sait pas encore exactement ce qu’on veut, on peut demander à l’IA de poser les questions d’abord."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Exemple : vous voulez organiser un week-end pour six amis. « Fais-moi un programme » donne un résultat générique, parce que l’IA devine le budget, les goûts et les contraintes.",
+      "En lui demandant de vous interroger, vous découvrez les points auxquels vous n’aviez pas pensé. La documentation de Claude Code conseille ce geste pour préparer un cahier des charges ; la même formule s’écrit dans n’importe quel assistant."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "Je veux organiser un week-end pour six amis, mais je n’ai pas encore tout réfléchi. Interroge-moi, quelques questions à la fois, jusqu’à pouvoir écrire un cahier des charges. Ensuite, résume-le et attends mon accord avant de proposer un programme.",
+     "texte": "L’IA pose ses questions. Répondez, y compris « je ne sais pas », puis corrigez le résumé."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "L’IA peut poser trop de questions ou oublier la plus importante : ajoutez ce qui vous paraît manquer. Elle ne vérifie pas pour autant les prix ou les horaires qu’elle propose ensuite.",
+      "Pour une petite demande claire, ce détour est inutile. Aucun abonnement particulier n’est nécessaire pour taper cette phrase dans un assistant conversationnel. Claude Code, lui, demande en général un abonnement ou un compte Anthropic."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Cahier des charges",
+     "liste de ce que le résultat doit respecter, écrite avant de commencer."
+    ]
+   ],
+   "note": "La technique est documentée par Anthropic, dont le modèle Claude rédige cette veille ; l’exemple du week-end et son application à d’autres assistants sont de moi, sans essai.",
+   "sources": [
+    {
+     "titre": "Documentation Claude Code, bonnes pratiques (en anglais)",
+     "url": "https://code.claude.com/docs/en/best-practices",
+     "date": "consulté le 16 déc. 2026"
+    },
+    {
+     "titre": "Documentation Claude Code, présentation et accès (en anglais)",
+     "url": "https://code.claude.com/docs/en/overview",
+     "date": "consulté le 16 déc. 2026"
+    }
+   ]
+  }
+ ]
+}
