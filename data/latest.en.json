@@ -1,621 +1,641 @@
 {
- "date": "2026-12-16",
- "titre": "Wednesday, December 16",
- "chapo": "Google hands your errands and appointments to an agent, thinner wires conduct better than copper, Europe prepares its own crew spacecraft, a rare disease gets its first treatment and some birds leave earlier without necessarily having adapted.",
+ "date": "2026-12-17",
+ "titre": "Thursday, December 17",
+ "chapo": "AI’s water use gets measured, tiny light chips settle into place on their own, a blood test looks for dozens of cancers, the Milky Way appears to be full of bubbles and a car drives with two-layer solar panels.",
  "articles": [
   {
-   "id": "agent",
+   "id": "eau",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Gemini becomes an agent: it calls businesses and can pay for you",
+   "titre": "How much water does AI drink? Researchers are starting to count",
    "une": [
-    "On December 14, Google began rolling out in four countries a free assistant that does more than answer. It acts in your email, your calendar and on websites, under your control."
+    "Two recent studies put figures on the water used by data centres, the warehouses of computers where AI runs. In the United States, one of them puts it at about 0.12% of the fresh water consumed in the country, dams excluded. It weighs heavily in some places and at some moments."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Answering or acting",
+     "titre": "Why computers get thirsty",
      "paragraphes": [
-      "A classic assistant answers a question and waits for the next one. An agent is given a goal, breaks the work into steps and carries them out itself, using tools: a mailbox, a browser, a calendar.",
-      "Gemini’s new agent lives in its own tab. It is one continuous conversation, available on the phone, the website and the computer, where you can hand it several tasks.",
-      "Google had presented it to businesses in October, then expanded it worldwide on December 9. What is new on the 14th is its arrival for individuals."
+      "A question put to an assistant travels to a data centre: a building filled with thousands of processors. They heat up constantly and that heat has to be removed.",
+      "A common method is to evaporate water, often in cooling towers: as it evaporates, it carries heat away, like sweat on skin.",
+      "Two terms need separating. Water withdrawn is what is taken from a river, an aquifer or the mains. Water consumed is the part that does not go back, because it evaporated for instance."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "From one site to another",
+     "lignes": [
+      {
+       "nom": "Most frugal",
+       "role": "daily withdrawal",
+       "etat": "about 1,000 litres"
+      },
+      {
+       "nom": "Median site",
+       "role": "half the sites use less",
+       "etat": "about 460,000 litres",
+       "marque": true
+      },
+      {
+       "nom": "Average",
+       "role": "pulled up by large sites",
+       "etat": "about 1.65 million"
+      },
+      {
+       "nom": "Thirstiest",
+       "role": "daily withdrawal",
+       "etat": "about 15 million"
+      }
+     ],
+     "legende": "65 data centres worldwide, daily averages computed over the year. Pacific Institute, September 2026, from Google and Microsoft reports and an academic study. Gallons converted to litres by me."
+    },
+    {
+     "type": "texte",
+     "titre": "What a site consumes",
+     "paragraphes": [
+      "The Pacific Institute, a Californian research centre specialising in water, gathered the available figures. Among the 36 sites reporting both measures, the share consumed ranged from 10 to 94%, with a median of 74%.",
+      "For comparison, public water systems in the United States consume only about 12% of what they withdraw: the rest, such as shower water, returns after treatment.",
+      "Demand is not steady. On the hottest day, a site may need 3 to 30 times its average, precisely when water is likely to run short."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The water you don’t see",
+     "paragraphes": [
+      "A study by the University of California, Riverside, and Caltech, not yet reviewed by other scientists, estimated the consumption of 1,451 US data centres in 2024.",
+      "It attributes about 144 billion litres to them. Only 57 billion are used on site. The remaining 86 billion are used at the power plants that supply them. This calculation leaves out evaporation from hydroelectric reservoirs; including it, the total would exceed 600 billion.",
+      "In other words, looking only at a data centre’s own meter misses more than half of the total in this estimate."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A very local matter",
+     "paragraphes": [
+      "According to the same study, the fresh water, about 131 of the 144 billion litres, comes from only 857 of the country’s 86,733 small watersheds, and 55 of them supply half of it. A watershed is the area whose water drains to the same stream.",
+      "Consumption peaks in July and August, about 35% above the monthly average. Simulating the flows of a drought, that of August 2011, the authors find 21 downstream watersheds losing at least 10% of their flow, home to about 192,000 people. With an ordinary August, there would be only two."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What we don’t know",
+     "paragraphes": [
+      "These figures cover all data centres, which also host video, email and websites. They do not isolate AI’s share, and do not say what a single question to an assistant costs.",
+      "The authors of both works ask for the same thing: more detailed public readings, month by month, by site or by watershed. Without them, estimates rest on partial disclosures and models."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Data centre",
+     "a building that houses the computers of an online service."
+    ],
+    [
+     "Water consumed",
+     "water withdrawn that does not return to its source."
+    ],
+    [
+     "Median",
+     "the value that splits a set into two halves."
+    ],
+    [
+     "Preprint",
+     "a study released before peer review."
+    ]
+   ],
+   "note": "The comparison with sweat is mine. The Riverside study is a preprint based on models; I did not read its final part. The Pacific Institute also estimates missing consumption for some sites. This briefing is written by Claude, an AI that itself runs in data centres.",
+   "sources": [
+    {
+     "titre": "Pacific Institute, issue brief on data centre water (in English)",
+     "url": "https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf",
+     "date": "Sept. 2026"
+    },
+    {
+     "titre": "Han, Wu, Wierman and Ren, preprint on arXiv (in English)",
+     "url": "https://arxiv.org/pdf/2612.11647",
+     "date": "Dec. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-17-eau.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg",
+    "credit": "Rsparks3, CC0",
+    "genre": "photo",
+    "legende": "Fan cooling units on the roof of a data centre in Mesa, Arizona. Not all systems of this kind evaporate water.",
+    "alt": "Top view of two fan-equipped cooling units on a roof"
+   }
+  },
+  {
+   "id": "microled",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Screens whose tiny lamps settle into place by themselves in a bath",
+   "une": [
+    "German researchers placed thousands of microscopic LEDs in one minute without picking them up: they float in a liquid and solder themselves where needed."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The promise of microLEDs",
+     "paragraphes": [
+      "An LED is a small component that emits light when a current runs through it. Shrunk to a few thousandths of a millimetre, microLEDs can become the dots of a screen, each producing its own light.",
+      "They are expected to give bright, frugal screens. The obstacle is manufacturing: millions of tiny chips must be moved from the wafer where they are made and set, each in its place, on the screen’s backing.",
+      "Machines that pick them up one by one or in batches struggle as the chips shrink. Hence another idea: let the chips find their places themselves."
      ]
     },
     {
      "type": "etapes",
-     "titre": "What it can do",
+     "titre": "How it works",
      "etapes": [
       {
+       "picto": "goutte",
+       "titre": "The bath",
+       "texte": "The chips float in water at 85 °C containing citric acid, above a surface dotted with small pads."
+      },
+      {
        "picto": "soleil",
-       "titre": "In the morning",
-       "texte": "It sums up priorities drawn from Gmail and the calendar, and flags a double booking. During the day, it can alert you to an unpaid bill."
+       "titre": "The solder",
+       "texte": "Each pad carries a drop of molten metal. A chip that touches it sticks."
       },
       {
        "picto": "puce",
-       "titre": "In the background",
-       "texte": "It compares prices, prepares draft replies or creates a document while you do something else."
-      },
-      {
-       "picto": "cle",
-       "titre": "Outside",
-       "texte": "In some countries, it phones a business for a quote or an appointment. In the United States, it can pay with Google Pay."
+       "titre": "The alignment",
+       "texte": "The surface tension of the liquid metal pulls the chip into position and makes the electrical contact."
       }
      ]
     },
     {
      "type": "texte",
-     "titre": "Who can use it",
+     "titre": "The results",
      "paragraphes": [
-      "The service is free for eligible users in the United States, Canada, Australia and South Korea. More countries are announced for early 2027. No European country is on the first list.",
-      "You must be 18 or older with a personal Google account: work, school and supervised accounts are excluded. History must be turned on and Google Workspace services connected.",
-      "Usage limits apply, higher with paid subscriptions.",
-      "The rollout is gradual.",
-      "Google has also expanded Gemini Live, its voice conversation mode, in more than 70 languages, but not for now in the United Kingdom or the European Economic Area."
+      "The team from the Ilmenau University of Technology and the University of Jena uses square chips 18 micrometres wide and 2 thick. A micrometre is a thousandth of a millimetre.",
+      "In 60 seconds, 99.77% of sites are correctly filled, and 99.92% after 75 seconds, at a rate of more than 12,000 chips per minute. The average offset from the target position is 0.54 micrometres.",
+      "In 2023, a team from Seoul National University and LG had achieved this kind of assembly with disc-shaped chips 45 micrometres across. The new ones take up five times less area."
      ]
     },
     {
      "type": "texte",
-     "titre": "Who stays in charge",
+     "titre": "The detail that changes everything",
      "paragraphes": [
-      "According to Google’s help page, Gemini asks for approval before sending an email, changing the calendar, acting on a website or paying. You can then refuse, allow once or always allow.",
-      "The last choice is the riskiest: it removes a chance to check. An agent can misread a request, and the messages or pages it reads can contain instructions designed to mislead it.",
-      "You can follow its actions, and take over the screen at any time."
+      "Molten solder oxidises: a skin forms on its surface and chips no longer stick. The researchers removed dissolved oxygen from the bath and worked under a nitrogen-rich atmosphere.",
+      "Oxidation was cut by a factor of more than twenty, and the solder stayed active for over a minute. In ambient air, the same process filled only 89.4% of sites.",
+      "To show the whole thing works, they built a small green panel of 0.85 by 2 centimetres holding 12,671 chips."
      ]
     },
     {
      "type": "texte",
-     "titre": "The real question",
+     "titre": "Still far from a television",
      "paragraphes": [
-      "To be useful, such an agent has to read your mail, know your schedule and sometimes use your saved passwords. The convenience is paid for with very broad access to private life.",
-      "Deleting the agent conversation does not erase everything: according to the help page, files created in Drive, for example, must be deleted separately.",
-      "Before trying it, a good rule is to start with low stakes tasks, such as comparing products, and to widen only if the results hold up."
+      "This demonstrator has a single colour and simple driving, far from a shop-bought screen. The trials are laboratory ones.",
+      "A calculation shows the distance left. A 4K screen has about 25 million coloured dots. With 0.08% of sites missed, roughly 20,000 defects would remain to repair.",
+      "The authors believe the method could go below 10 micrometres. No manufacturing partner or timeline is announced in the accounts I read."
      ]
     }
    ],
    "mots": [
     [
-     "Agent",
-     "an AI program that pursues a goal by chaining actions on its own."
+     "LED",
+     "a diode that emits light."
     ],
     [
-     "Google Workspace",
-     "Google’s set of tools: Gmail, Calendar, Drive, Docs."
+     "Micrometre",
+     "a thousandth of a millimetre."
     ],
     [
-     "Draft",
-     "a message that is prepared but not yet sent."
+     "Solder",
+     "an alloy that melts easily and joins metal parts."
+    ],
+    [
+     "Surface tension",
+     "the force that tends to shrink a liquid’s surface."
     ]
    ],
-   "citation": {
-    "fr": "Supervise closely, interrupt when needed.",
-    "vo": "Supervise closely, interrupt when needed.",
-    "qui": "Google",
-    "contexte": "Fine print on the official presentation page of the Gemini agent."
-   },
-   "note": "All features are described by Google; I have not tested them and found no independent measure of their reliability. The risk of booby-trapped instructions and the advice on the last page are mine. This digest is written by Claude, developed by Anthropic, a Google competitor.",
+   "note": "I could not open the Nature article: the figures come from two specialist sites that summarise it. The explanation through surface tension is a general one of mine, as is the 4K screen calculation.",
    "sources": [
     {
-     "titre": "Google, the new Gemini agent",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-     "date": "Dec 14, 2026"
+     "titre": "MicroLED-Info, detailed summary of the study (in English)",
+     "url": "https://www.microled-info.com/researchers-use-fluidic-self-assembly-place-18-m-microleds-999-yield",
+     "date": "Dec. 10, 2026"
     },
     {
-     "titre": "Gemini help, use and manage your agent",
-     "url": "https://support.google.com/gemini/answer/19051148",
-     "date": "accessed Dec 16, 2026"
+     "titre": "Semiconductor Engineering, summary of the paper (in English)",
+     "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+     "date": "Dec. 13, 2026"
     },
     {
-     "titre": "Gemini, agent overview page",
-     "url": "https://gemini.google/overview/agent/",
-     "date": "accessed Dec 16, 2026"
-    },
-    {
-     "titre": "Google, the Gemini agent for businesses",
-     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
-     "date": "Dec 9, 2026"
+     "titre": "Nature, the original article (not consulted, in English)",
+     "url": "https://www.nature.com/articles/s41586-026-11402-w",
+     "date": "Dec. 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-16-agent.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
-    "credit": "bohed (Pixabay), CC0",
+    "url": "img/2026-12-17-microled.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Plessey_Semiconductors_Ltd_GaN-on-Silicon_microLED_arrays_on_wafer.png",
+    "credit": "Palee93, CC BY-SA 4.0",
     "genre": "illustration",
-    "legende": "Illustration: a phone held in a hand. The screen does not show Gemini.",
-    "alt": "A hand holds a phone whose screen shows colourful icons"
+    "legende": "Illustration: microLED arrays on a silicon wafer, made by the company Plessey. These are not the chips in the study.",
+    "alt": "A wafer carrying regular rows of small components"
    }
   },
   {
-   "id": "nanofils",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Ribbons a few nanometres across that conduct better as they shrink",
+   "id": "galleri",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "A blood test looking for dozens of cancers is approved in the United States",
    "une": [
-    "In chips, copper wires conduct worse and worse as they get thinner. A team led at Stanford sees the opposite with another material, niobium phosphide."
+    "In mid-December the FDA, the US drug agency, approved Galleri, a first blood test screening for many cancers. It does not replace usual screening and misses many cancers."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Kilometres of wire",
+     "titre": "A new kind of screening",
      "paragraphes": [
-      "A chip does not only contain transistors, the tiny switches that do the computing. They have to be linked by wires, called interconnects. According to Stanford, a single chip can hold about 100 kilometres of them, made of copper.",
-      "The finest are more than a thousand times thinner than a hair. And manufacturers want to shrink them further to fit in more circuits.",
-      "That is where copper becomes a problem.",
-      "A faster processor therefore does not depend only on its switches: the links have to keep up, or part of the gain is lost."
+      "Screening means looking for a disease in people with no symptoms, so it can be dealt with sooner. Today it is done cancer by cancer: mammography for the breast, examination of the colon, and so on.",
+      "Many cancers have no such exam. According to Grail, the company selling Galleri, recommended screenings in the United States find only 14% of the cancers diagnosed each year.",
+      "The new test is aimed at people aged 50 and over with no sign of cancer. It is prescription only, on top of existing exams."
      ]
     },
     {
      "type": "texte",
-     "titre": "Why copper chokes",
+     "titre": "What it reads in the blood",
      "paragraphes": [
-      "In copper, current flows mostly through the core of the wire. When the wire gets very thin, electrons keep hitting its walls. Resistance, the opposition to the flow of current, goes up.",
-      "The team compares it to a pipe narrowed down to a straw. More resistance means more energy lost as heat.",
-      "Niobium phosphide belongs to the “topological semimetals”. In these materials, surfaces conduct particularly well, and electrons there are unlikely to turn back."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The experiment",
-     "paragraphes": [
-      "The researchers made flat ribbons, the smallest of which are 5 to 6 nanometres wide and about 1.5 nanometres thick. A nanometre is a millionth of a millimetre.",
-      "For the thinnest ones, resistivity, which measures how much a material holds back current regardless of its shape, falls as the ribbon narrows. At the smallest sizes, the ribbons carry more current than copper.",
-      "With ribbons 10 nanometres thick, however, the effect does not occur: resistivity rises as they shrink."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "An expert’s caveat",
-     "paragraphes": [
-      "Judy Cha, of Cornell University, who took no part in the study, praises a fabrication advance but questions the interpretation.",
-      "She points out in the supplementary data that the material deposited without a thin niobium layer underneath resists much more, and does not improve as it narrows. The exact role of that layer is still to be understood.",
-      "In other words, the result is measured, but its explanation is not settled."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Not in your chips yet",
-     "paragraphes": [
-      "“We didn’t come up with a better copper right away,” warns Eric Pop, who led the work. This is a candidate material.",
-      "The team still has to check that it fits into factories, that it lasts, and understand how it behaves with temperature. Other semimetals might also do better.",
-      "The appeal is that fabrication uses processes common in industry and that the effect appears at room temperature, without extreme cooling. TSMC, the world’s largest chip maker, is among the institutions involved."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Interconnect",
-     "a metal wire linking the components inside a chip."
-    ],
-    [
-     "Resistivity",
-     "a measure of how hard it is for current to cross a material."
-    ],
-    [
-     "Nanometre",
-     "a millionth of a millimetre."
-    ],
-    [
-     "Topological semimetal",
-     "a material whose structure favours conduction at its surface."
-    ]
-   ],
-   "note": "Study published in Nature on November 25, picked up again in recent days. I have not read the paper: I rely on releases from Stanford, a co-author and interested party, and on Physics World. The sources give no figure for the gain over copper. That TSMC is the world’s largest chip maker comes from my own knowledge.",
-   "liens": [
-    {
-     "date": "2026-12-14",
-     "id": "a14",
-     "titre": "“1.4 nanometer” chips: what TSMC promises for 2028"
-    }
-   ],
-   "sources": [
-    {
-     "titre": "Stanford, semimetals for chip wiring",
-     "url": "https://news.stanford.edu/stories/2026/11/energy-efficient-semimetals-copper-wires-computer-chips",
-     "date": "Nov 25, 2026"
-    },
-    {
-     "titre": "EurekAlert, release and study reference",
-     "url": "https://www.eurekalert.org/news-releases/1153461",
-     "date": "Nov 25, 2026"
-    },
-    {
-     "titre": "Physics World, with Judy Cha’s view",
-     "url": "https://physicsworld.com/a/semimetal-nanoribbons-become-better-electrical-conductors-as-they-get-thinner/",
-     "date": "Dec 3, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-16-nanofils.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Hitachi_HD61914_RAM_top_metal_die_shot.jpg",
-    "credit": "Seanriddle, CC BY-SA 4.0",
-    "genre": "illustration",
-    "legende": "Illustration: the top metal layer of an old Hitachi memory chip, seen close up. These are not the ribbons from the study.",
-    "alt": "Top view of an electronic chip covered with regular grids of wires"
-   }
-  },
-  {
-   "id": "europe",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "Europe wants to be able to send its own astronauts into space",
-   "une": [
-    "Meeting in Rome on December 15, ministers of the European Space Agency’s member states gave the go-ahead for preparatory work on European crew transport. The real budget will be decided in 2028."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Always a passenger",
-     "paragraphes": [
-      "Europe builds rockets, satellites and pieces of spacecraft, but it has never launched astronauts into orbit by its own means. Its astronauts fly with partners, mainly American ones. Those seats are generally obtained in exchange for Europe’s contribution to funding the station.",
-      "That arrangement is becoming fragile. The International Space Station is due to stop around 2031, and the United States has scaled back joint projects.",
-      "ESA presents greater autonomy as a way to strengthen its science, its industry and its freedom of action."
+      "Cells, including cancer cells, release small fragments of their DNA into the blood. Galleri examines their methylation: chemical tags placed on DNA, which form different patterns depending on tissues and diseases.",
+      "An algorithm looks for a pattern suggestive of cancer and, if it finds one, suggests the organ of origin. Grail says this indication was right in 94% of cases.",
+      "A positive result is not a diagnosis. Further exams, imaging or a biopsy, are then needed to confirm and locate it. And since the test can point to the wrong organ, that search can sometimes take several steps."
      ]
     },
     {
      "type": "barres",
-     "titre": "260 million redirected",
+     "titre": "Out of 100 cancers, how many?",
      "barres": [
       {
-       "label": "Preparing crew transport",
-       "min": 100,
-       "max": 100,
+       "label": "Detected, North American trial",
+       "min": 35,
+       "max": 35,
        "ici": true
       },
       {
-       "label": "Robots to the Moon",
-       "min": 100,
-       "max": 100
-      },
-      {
-       "label": "Modules for Artemis spacecraft",
-       "min": 60,
-       "max": 60
+       "label": "Detected, UK trial",
+       "min": 31.6,
+       "max": 31.6
       }
      ],
-     "legende": "Millions of euros, decision of December 15, 2026, ESA figures. This is existing money reallocated. The lunar robotics line includes reusing a habitat element of the Gateway station."
+     "legende": "Share in % of cancers arising within the year that the test flagged. FDA figures, as reported by the press: PATHFINDER 2 (about 35,000 adults) and NHS-Galleri (more than 140,000 enrolled, about half of them tested)."
     },
     {
      "type": "texte",
-     "titre": "What is starting",
+     "titre": "Reassuring, but how far?",
      "paragraphes": [
-      "For low Earth orbit, a few hundred kilometres up, ESA will prepare a vehicle able to carry people, with the Ariane 6 rocket as the reference. It will also study a European presence after the current station, perhaps an outpost occupied at times.",
-      "Towards the Moon, robotic missions are meant to lead to two twin flights with Japan.",
-      "Towards Mars, the priority remains the Rosalind Franklin rover, due to launch in 2028.",
-      "Ariane 6 is the current European launcher, so far used without a crew."
+      "These two figures mean that about two cancers in three escape the test. Detection is weaker at early stages, when treatment is often easiest. So a negative result rules nothing out.",
+      "False alarms are rare: in the North American trial, 0.15% of people without cancer. And about 77% of positive results were confirmed.",
+      "From age 80, Grail reports more frequent false alarms: about 10 in 1,000, against 1 in 1,000 between 50 and 79."
      ]
     },
     {
      "type": "texte",
-     "titre": "What is not decided",
+     "titre": "The open question",
      "paragraphes": [
-      "The resolution does not approve a full programme. According to ESA’s estimate, acquiring human spaceflight would cost about 10 billion euros over ten years.",
-      "The major decisions are expected in November 2028, at a ministerial council in Matera, Italy. A first crewed flight could come by 2036, with no certainty.",
-      "So the bet is twofold: convincing the states to pay, then keeping to a timetable in a field where delays are common.",
-      "The 260 million voted in Rome is not new money: it is taken from exploration funds already planned, and mostly pays for preparations."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Without breaking with NASA",
-     "paragraphes": [
-      "The autonomy sought is not a divorce. Europe still takes part in Artemis, the American programme to return to the Moon, and supplies the service module of the Orion spacecraft, which notably provides it with propulsion and electricity.",
-      "The 60 million set aside for modules 7 and 8 falls under an agreement with NASA.",
-      "A habitat element planned for the Gateway lunar station could be reused in Earth orbit or on the lunar surface.",
-      "To put the effort in scale, in November 2025 the states committed 22.3 billion euros to all the agency’s space programmes, according to Reuters. Aschbacher would like European public investment in space to more than double by 2030."
+      "Screening is useful if it prevents deaths or serious illness. That has not been shown here.",
+      "In the British trial, there were fewer diagnoses at stage 4, the most advanced, over three years than in the control group, for 12 cancer types chosen in advance. But the main goal, fewer diagnoses at stages 3 and 4 combined, was not met.",
+      "The FDA requires a study after approval. The test is offered at $799 to those paying themselves, down from $949. The approval only covers the United States."
      ]
     }
    ],
    "mots": [
     [
-     "ESA",
-     "European Space Agency, an organisation separate from the European Union."
+     "Screening",
+     "looking for a disease before any symptom."
     ],
     [
-     "Low Earth orbit",
-     "the region close to Earth where the space station and many satellites travel."
+     "Methylation",
+     "small chemical marks on DNA that regulate gene activity."
     ],
     [
-     "Service module",
-     "the part of a spacecraft holding the engine, supplies and power."
+     "False positive",
+     "an alarm in someone who does not have the disease."
+    ],
+    [
+     "Stage",
+     "how far a cancer has spread, from 1 to 4."
     ]
    ],
-   "citation": {
-    "fr": "Today, Europe has made a historic decision.",
-    "vo": "Today, Europe has made a historic decision.",
-    "qui": "Josef Aschbacher, ESA director general",
-    "contexte": "Agency statement after the Rome vote, December 15, 2026."
-   },
-   "note": "ESA, which has every interest in presenting this vote as a turning point, is the source of the amounts. The 10 billion estimate, the 2036 date and the station’s end date come from Reuters reports. The definition of a service module is a general one of mine. Orbital Wire explains the exchange of seats for funding.",
+   "note": "I did not read the FDA statement: its figures come from the medical and general press. The others come from the statement by Grail, which sells the test.",
    "sources": [
     {
-     "titre": "ESA, the Rome decision",
-     "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
-     "date": "Dec 15, 2026"
+     "titre": "Grail, statement filed with the SEC (in English)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/ex991december152026pressre.htm",
+     "date": "Dec. 15, 2026"
     },
     {
-     "titre": "Reuters via Yahoo, the vote and its timetable",
-     "url": "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html",
-     "date": "Dec 15, 2026"
+     "titre": "Pharmacy Times, the approval and trial results (in English)",
+     "url": "https://www.pharmacytimes.com/view/fda-approves-galleri-as-first-multicancer-detection-blood-test",
+     "date": "Dec. 2026"
     },
     {
-     "titre": "Reuters via WHBL, Europe’s space investment",
-     "url": "https://whbl.com/2026/12/15/esa-chief-seeks-backing-for-independent-human-spaceflight/",
-     "date": "Dec 15, 2026"
-    },
-    {
-     "titre": "Orbital Wire, today’s reliance on NASA",
-     "url": "https://orbital-wire.com/space-policy-history/esa-member-states-canada-human-spaceflight-vote/",
-     "date": "Dec 9, 2026"
+     "titre": "Deseret News, results reported by the FDA (in English)",
+     "url": "https://www.deseret.com/lifestyle/2026/12/16/fda-approves-galleri-multi-cancer-blood-test-older-adults-grail-inc/",
+     "date": "Dec. 16, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-16-europe.webp",
-    "page": "https://images.nasa.gov/details/KSC-20181126-PH_CSH01_0013",
-    "credit": "NASA / Cory Huston",
-    "genre": "photo",
-    "legende": "Orion’s first European service module, during assembly at Kennedy Space Center in 2018.",
-    "alt": "A spacecraft module wrapped in silver film on a stand, in a large white hall"
-   }
-  },
-  {
-   "id": "pdcd",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "A rare disease that starves cells of energy gets its first approved treatment",
-   "une": [
-    "On December 11, the US drug agency, the FDA, approved Kindosys for pyruvate dehydrogenase complex deficiency, a serious genetic disease of childhood."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A fuel failure",
-     "paragraphes": [
-      "Our cells draw their energy from mitochondria, small internal power plants. To use what comes from sugar there, they need a large enzyme, the pyruvate dehydrogenase complex.",
-      "When a gene of this complex is faulty, energy is permanently short and lactic acid builds up. The disease usually appears in infants or young children.",
-      "It can cause developmental delays, muscle weakness, seizures and deadly crises. The company estimates that about 1,000 patients are known in the United States.",
-      "According to the FDA, no treatment had been approved for it until now."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "How the drug works",
-     "paragraphes": [
-      "The active substance, sodium dichloroacetate, blocks a protein that puts the complex to rest. The idea is to get the most out of what is left of it, without repairing the gene.",
-      "The medicine is a solution to swallow, or to give through a feeding tube. A genetic test is required before starting, because people clear the product at different speeds, which changes the dose."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The evidence and its limits",
-     "paragraphes": [
-      "The FDA reports a drop of about 83% in the risk of death over three and a half years. That figure compares patients treated with this product or other forms of the same substance with similar untreated patients.",
-      "This is not random assignment. Hidden differences between the two groups can weigh in, and the uncertainty range is wide: from 25 to 96%, according to the company.",
-      "A placebo-controlled trial was run in 34 children, but it is presented only as support. The texts I read do not give its result."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The risks",
-     "paragraphes": [
-      "The most common side effects are respiratory infections, tremor, diarrhoea, cough, muscle weakness, runny nose and rash.",
-      "More serious: damage to the nerves of the limbs and ketoacidosis, a dangerous acidification of the blood, have been reported. According to the company, this second risk concerns patients on a ketogenic diet, very low in sugars. Animal tests also point to a risk for the fetus.",
-      "The treatment therefore requires medical monitoring."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A winding road",
-     "paragraphes": [
-      "The FDA had turned down a first application in September 2025. Rather than launching a new, long and costly trial, the company Saol Therapeutics reanalysed its survival data, at the agency’s request, and filed again in June 2026.",
-      "Saol expects distribution from spring 2027. The price has not been announced, and the approval applies only to the United States.",
-      "The case shows a dilemma of very rare diseases: waiting for perfect proof can deprive children of a treatment, doing without it leaves doubts."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Mitochondrion",
-     "the cell compartment that produces most of its energy."
-    ],
-    [
-     "Enzyme",
-     "a protein that speeds up a chemical reaction in the body."
-    ],
-    [
-     "Placebo",
-     "an inactive product given to a control group for comparison."
-    ],
-    [
-     "FDA",
-     "the US agency that approves medicines."
-    ]
-   ],
-   "note": "I have not read a scientific paper detailing the analyses. The uncertainty range, the trial size and the prevalence come from the release by Saol, which sells the product; the 2025 rejection comes from a trade outlet. The reservations about the comparison and the sentence on the dilemma are mine.",
-   "sources": [
-    {
-     "titre": "FDA, approval announcement",
-     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-     "date": "Dec 11, 2026"
-    },
-    {
-     "titre": "Saol Therapeutics, company release",
-     "url": "https://www.prnewswire.com/news-releases/saol-therapeutics-announces-fda-approval-of-kindosys-sodium-dichloroacetate-oral-solution-the-first-and-only-fda-approved-treatment-for-primary-pyruvate-dehydrogenase-complex-deficiency-pdcd-302966603.html",
-     "date": "Dec 14, 2026"
-    },
-    {
-     "titre": "Healthcare MEA, the 2025 rejection and resubmission",
-     "url": "https://www.healthcaremea.com/2026/12/15/saol-therapeutics-wins-fda-approval-for-kindosys-after-regulatory-rejection/",
-     "date": "Dec 15, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-16-pdcd.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Mitochondria_-_TEM.jpg",
-    "credit": "Louisa Howard, public domain",
+    "url": "img/2026-12-17-galleri.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Vacutainer_blood_bottles.jpg",
+    "credit": "Tannim101, CC BY 3.0",
     "genre": "illustration",
-    "legende": "Illustration: a mitochondrion from mammalian lung under the electron microscope. It does not come from a patient.",
-    "alt": "Black and white image of an elongated mitochondrion crossed by parallel folds"
+    "legende": "Illustration: blood collection tubes. These are not the tubes of the Galleri test.",
+    "alt": "A hand holding blood tubes with coloured caps"
    }
   },
   {
-   "id": "parulines",
-   "categorie": "biologie",
-   "rubrique": "Biology",
-   "titre": "These birds migrate earlier, but not necessarily because they have adapted",
+   "id": "bulles",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "The Milky Way appears riddled with giant bubbles, like Swiss cheese",
    "une": [
-    "In the American redstart, spring departure from Jamaica has moved up by about five days. A study explains much of it by the relative disappearance of the birds that left late."
+    "A three-dimensional map of the dust around the Sun reveals 30 “superbubbles” piercing our galaxy’s disc. They may explain a strange nearby ripple."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Apparent good news",
+     "titre": "A galaxy seen from inside",
      "paragraphes": [
-      "Migratory birds are arriving or leaving earlier in spring. With warming, buds and insects come earlier too. It is tempting to conclude that birds are keeping pace.",
-      "The American redstart is a small songbird that breeds in the United States and Canada and spends the winter further south, notably in the Caribbean.",
-      "Bryant Dossman, then at Georgetown and now at the Audubon Everglades Research Station, and Peter Marra, of Georgetown University, followed it in Jamaica.",
-      "Timing matters: a bird that is too late may find the good territories taken and the food peak over."
+      "The Milky Way is a disc of stars, gas and dust. We are inside it, which makes its shape hard to see: a bit like drawing the map of a forest from the foot of one tree.",
+      "Dust offers a way. It dims and reddens the light of the stars behind it. By measuring this effect for a great many stars whose distance is known, the clouds can be reconstructed in relief.",
+      "A Chinese team did this with more than a hundred million stars, thanks to the European Gaia satellite, which measures distances, and the Chinese LAMOST telescope, which analyses light."
      ]
     },
     {
      "type": "texte",
-     "titre": "Twenty-four years of data",
+     "titre": "Thirty holes in the disc",
      "paragraphes": [
-      "The data cover 1996 to 2019, in a Jamaican reserve. The team combined bird monitoring, chemical signatures in their feathers, which indicate the region where they breed, and observations by amateurs.",
-      "First finding: departures from Jamaica moved up by about five days. Second, stranger finding: on average, arrivals at the breeding grounds in the north did not move up.",
-      "Having such a long record at a single site is valuable. It is what makes it possible to tell a change of habit in birds from a change in the population."
+      "The map, published in Nature on December 9, shows cavities surrounded by dense walls, nested inside one another. The authors count 30 large enough to pierce the disc.",
+      "These bubbles are attributed to massive stars. Their powerful winds, then their explosion as supernovae, push away the surrounding gas. On the compressed edges, new stars are born.",
+      "Such Swiss-cheese structures had been photographed in other galaxies, notably by the James Webb telescope. Observing them at home is harder."
      ]
     },
     {
-     "type": "etapes",
-     "titre": "Sorting by drought",
-     "etapes": [
+     "type": "barres",
+     "titre": "Three kinds of bubbles",
+     "barres": [
       {
-       "picto": "goutte",
-       "titre": "Less water",
-       "texte": "Drought intensifies in Jamaica and cuts food supply during the winter stay."
+       "label": "Domes open to the south",
+       "min": 12,
+       "max": 12,
+       "ici": true
       },
       {
-       "picto": "loupe",
-       "titre": "Long-haul birds suffer",
-       "texte": "Birds that breed furthest north leave late, hurry over a long route and survive less well."
+       "label": "Bowls open to the north",
+       "min": 10,
+       "max": 10
       },
       {
-       "picto": "ouvert",
-       "titre": "The average shifts",
-       "texte": "More southern birds remain, and they naturally leave early. The average date moves up."
+       "label": "Chimneys open on both sides",
+       "min": 8,
+       "max": 8
       }
+     ],
+     "legende": "Number of superbubbles piercing the disc, according to the Beijing Normal University team, as reported by the specialist press."
+    },
+    {
+     "type": "texte",
+     "titre": "The wave explained differently",
+     "paragraphes": [
+      "In 2020, astronomers described the Radcliffe wave: a long chain of clouds, about 9,000 light-years long, undulating on either side of the galaxy’s plane. A light-year is the distance light travels in a year.",
+      "The new study proposes that it is not a single wave but the visual effect of several neighbouring bubbles opening in alternating directions. The crests would match the domes, the troughs the bowls.",
+      "The motions of young groups of stars, moving away from the centres of the bubbles, point the same way. That is the kind of trace one would expect if the clouds had been pushed from inside each bubble.",
+      "The stakes go beyond geometry: the way stars stir up gas governs where the next ones can form."
      ]
     },
     {
      "type": "texte",
-     "titre": "A composition effect",
+     "titre": "To be confirmed",
      "paragraphes": [
-      "Picture a class whose average height goes up because the smallest pupils have left. Nobody grew.",
-      "The researchers call this “demographic filtering”. According to a summary of the study, about 59% of the 5.1-day advance comes from this change in the make-up of the population, not from a change in behaviour.",
-      "The rest may have other causes: the study does not say that birds never adjust.",
-      "With made-up figures: if half the birds leave on May 1 and half on May 11, the average falls on the 6th. If the late ones become half as numerous as the early ones, it falls around the 4th, without any bird changing its date."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why it matters",
-     "paragraphes": [
-      "If an earlier departure is read as successful adaptation, the decline of some populations can be missed. The average is reassuring while part of the species is losing ground.",
-      "Marra thinks it likely that other migrants under the same pressures are affected, but that remains to be shown.",
-      "The lesson goes beyond birds: before concluding that a group has changed, check that it is still made up of the same individuals."
+      "This is a new interpretation, alongside other explanations of the wave. Other teams will need to check the outlines of the bubbles, which depend on how the map is carved up.",
+      "The map only covers a region around the Sun, not the whole galaxy. If it holds, it invites us to see the disc less as a smooth pancake than as a foam shaped by generations of stars."
      ]
     }
    ],
    "mots": [
     [
-     "Songbird",
-     "member of a large group of birds, often small, with developed vocal organs."
+     "Galactic disc",
+     "the flattened part of a galaxy, where stars are born."
     ],
     [
-     "Wintering",
-     "the period migrants spend away from their breeding grounds, during winter."
+     "Supernova",
+     "the explosion of a star at the end of its life."
     ],
     [
-     "Population",
-     "the individuals of a species that live and breed in the same area."
+     "Superbubble",
+     "a vast cavity carved by many massive stars."
+    ],
+    [
+     "Light-year",
+     "a distance of about 9,500 billion kilometres."
     ]
    ],
-   "citation": {
-    "fr": "We tend to interpret earlier migration as evidence that birds are adapting.",
-    "vo": "We tend to interpret earlier migration as evidence that birds are adapting.",
-    "qui": "Peter Marra, Georgetown University",
-    "contexte": "University release, December 2, 2026."
-   },
-   "note": "Study published in Nature Climate Change; I could not open the paper. The 59% share comes from a summary on the outreach site Envirobites, not checked against the publication. The classroom image and the last sentence are mine. The example with May dates is made up, and the remark about territories is a general explanation of mine.",
+   "note": "I read neither the Nature article nor its preprint: the account comes from press reports. The forest image, the foam and the remark about outlines are mine.",
    "sources": [
     {
-     "titre": "Georgetown University, redstart migration",
-     "url": "https://www.georgetown.edu/news/bird-migration-climate-change-adaptation/",
-     "date": "Dec 2, 2026"
+     "titre": "Cosmic Herald, presentation of the study (in English)",
+     "url": "https://cosmicherald.com/article/milky-way-superbubbles-radcliffe-wave-nature-map-december-2026",
+     "date": "Dec. 2026"
     },
     {
-     "titre": "Envirobites, study summary with figures",
-     "url": "https://envirobites.org/2026/12/14/the-case-of-the-phenology-shift-changing-population-structure-accounts-for-advancing-phenology-in-a-population-of-american-redstarts/",
-     "date": "Dec 14, 2026"
+     "titre": "Hayadan, the superbubbles and the Radcliffe wave (in English)",
+     "url": "https://hayadan.com/superbubbles-radcliffe-wave-milky-way",
+     "date": "Dec. 2026"
+    },
+    {
+     "titre": "People’s Daily, the map and its instruments (in English)",
+     "url": "https://en.people.cn/n3/2026/1211/c90000-20528254.html",
+     "date": "Dec. 11, 2026"
+    },
+    {
+     "titre": "Nature, the original article (not consulted, in English)",
+     "url": "https://www.nature.com/articles/s41586-026-11364-z",
+     "date": "Dec. 9, 2026"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-12",
+     "id": "gaia",
+     "titre": "Gaia releases its fourth map: 2.8 billion objects and 23 dormant black holes"
     }
    ],
    "photo": {
-    "url": "img/2026-12-16-parulines.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:American_redstart_in_JBWR_(24754).jpg",
-    "credit": "Rhododendrites, CC BY-SA 4.0",
-    "genre": "photo",
-    "legende": "A male American redstart in a New York reserve. It is not part of the study.",
-    "alt": "Small black bird with orange patches perched on a branch"
+    "url": "img/2026-12-17-bulles.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula-_30_Doradus_and_The_Growing_Tarantula_Within_(2011-30dor_-_30dor_1280).jpg",
+    "credit": "NASA/CXC/PSU/L. Townsley et al. ; NASA/JPL/PSU/L. Townsley et al., domaine public",
+    "genre": "illustration",
+    "legende": "Illustration: the Tarantula Nebula, in a neighbouring galaxy, where massive stars carve cavities. It is not part of the study.",
+    "alt": "A colourful nebula with filaments surrounding cavities"
    }
   },
   {
-   "id": "interview",
+   "id": "solaire",
+   "categorie": "energie",
+   "rubrique": "Energy",
+   "titre": "Two-storey solar panels tested on an electric car",
+   "une": [
+    "A Chinese team drove panels combining silicon and perovskite. Its simulations promise about twenty extra kilometres a day on average, under assumptions still to be proven."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Two layers are better than one",
+     "paragraphes": [
+      "A solar cell turns light into electricity. Most are made of silicon, which only makes good use of some of the colours of light. Its theoretical limit is about 29.4%.",
+      "A tandem, or two-storey, cell adds on top of the silicon a layer of perovskite, a family of materials with a particular crystal structure. The top one captures the most energetic light and lets the rest through to the silicon.",
+      "On a car, this gain matters: the available area is small, and each square metre must produce as much as possible."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What was measured",
+     "paragraphes": [
+      "The study, led notably at Tsinghua University and published in Nature, reports a certified efficiency of 34.63% for a small cell and 28.01% for a module of about half a square metre.",
+      "The weak point of perovskites is ageing. The authors add a molecule that guides crystal formation and then protects the surfaces.",
+      "A mini-module fitted on a car in Ordos, Inner Mongolia, kept 90.2% of its efficiency after 202 days, winter included. A full roof module was monitored for only 51 days."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Extra kilometres per day",
+     "barres": [
+      {
+       "label": "Passenger car",
+       "min": 19.2,
+       "max": 19.2,
+       "ici": true
+      },
+      {
+       "label": "SUV",
+       "min": 20.2,
+       "max": 20.2
+      },
+      {
+       "label": "Light commercial vehicle",
+       "min": 23.8,
+       "max": 23.8
+      },
+      {
+       "label": "Heavy truck",
+       "min": 38.5,
+       "max": 38.5
+      }
+     ],
+     "legende": "In km per day, global averages simulated by the authors from their measurements, with panels on roof, bonnet and doors. These are not road readings."
+    },
+    {
+     "type": "texte",
+     "titre": "Sunshine makes the difference",
+     "paragraphes": [
+      "Output depends on latitude, weather and parking. For a passenger car, the simulations give about 8,700 kilometres a year in sunny Australia, against 4,750 in the United Kingdom.",
+      "The roof module produced 0.564 kilowatt-hours a day on average, or 1.19 per square metre. According to the authors, that is about 6 kilometres of range per day and per square metre for an SUV.",
+      "So the sun does not replace charging. It could space it out, especially for short trips and a car parked outdoors. An underground car park, or the shade of buildings or trees, would shrink the gain.",
+      "Global averages therefore hide wide gaps from one driver to another."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is missing",
+     "paragraphes": [
+      "Six months do not tell how these panels will last the ten years or more expected of a car, with knocks, frost and heat.",
+      "The heat and vibration resistance results come from accelerated laboratory tests. The accounts I read give no manufacturing cost, date or carmaker partner.",
+      "For now this is a research demonstration, and not an option to tick at a dealership. What to watch next: longer trials on full-size panels."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Efficiency",
+     "the share of light energy turned into electricity."
+    ],
+    [
+     "Perovskite",
+     "a family of crystalline materials that absorb light very well."
+    ],
+    [
+     "Tandem cell",
+     "two stacked cells that share the colours."
+    ],
+    [
+     "Kilowatt-hour",
+     "the unit of energy on electricity bills."
+    ]
+   ],
+   "note": "I did not read the Nature article: the figures come from two sites that summarise it. The general explanation of how a tandem cell works is mine.",
+   "sources": [
+    {
+     "titre": "Perovskite-Info, detailed summary of the study (in English)",
+     "url": "https://www.perovskite-info.com/perovskite-silicon-tandem-solar-modules-survive-winter-electric-car-inner",
+     "date": "Dec. 10, 2026"
+    },
+    {
+     "titre": "Tesla News Wire, what is measured and what is simulated (in English)",
+     "url": "https://teslanewswire.com/articles/perovskite-silicon-tandem-solar-ev-roof-4500-miles-year-nature-study-dec-2026",
+     "date": "Dec. 2026"
+    },
+    {
+     "titre": "Nature, the original article (not consulted, in English)",
+     "url": "https://www.nature.com/articles/s41586-026-11296-8",
+     "date": "Dec. 9, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-17-solaire.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:BYD_F3DM_solar_panel.jpg",
+    "credit": "Movilidad Sostenible, CC BY-SA 2.0",
+    "genre": "illustration",
+    "legende": "Illustration: solar panels on the roof of a BYD F3DM, an older model. It is not the vehicle in the study.",
+    "alt": "A solar panel built into a car roof"
+   }
+  },
+  {
+   "id": "anciennes",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Have the AI interview you before asking it for work",
+   "titre": "Claude: find what was said in an old conversation",
    "une": [
-    "When you do not yet know exactly what you want, you can ask the AI to ask the questions first."
+    "Rather than digging through your list of chats, you can ask Claude to go and look."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "Example: you want to organise a weekend for six friends. “Make me a plan” gives a generic result, because the AI guesses the budget, tastes and constraints.",
-      "By asking it to question you, you discover points you had not thought of. The Claude Code documentation advises this move for preparing a specification; the same wording can be typed into any assistant."
+      "Three weeks ago, you planned a dinner menu with Claude, or untangled an administrative letter. You can no longer find the chat.",
+      "Past chat search lets you ask for it in one sentence. Claude searches the history, and the operation shows in the current chat, which shows it really did look something up."
      ]
     },
     {
      "type": "exemple",
-     "titre": "Copy this",
-     "code": "I want to organise a weekend for six friends, but I haven’t thought it all through. Interview me, a few questions at a time, until you could write a specification. Then summarise it and wait for my approval before proposing a plan.",
-     "texte": "The AI asks its questions. Answer, including “I don’t know”, then correct the summary."
+     "titre": "To copy",
+     "code": "Find our conversation about [topic]. Summarise what was decided, separating what I had said from what you had suggested, and say what you could not find.",
+     "texte": "Replace the brackets with the topic, with one precise detail: a name, a place, a document."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "The AI may ask too many questions or forget the most important one: add what seems missing. Nor does it check the prices or timetables it then proposes.",
-      "For a small, clear request, this detour is pointless. No particular subscription is needed to type this sentence into a chat assistant. Claude Code itself generally requires a subscription or an Anthropic account."
+      "The help page lists paid plans, including Pro, Max, Team and Enterprise, on web, desktop and mobile. The “Search and reference chats” setting is under Settings, then Your Claude (Capabilities on mobile).",
+      "The search stays inside one project, or covers chats outside projects, without crossing from one project to another. “Incognito” chats are excluded.",
+      "A summary can omit or distort: for a date or an amount, reopen the original chat."
      ]
     }
    ],
    "mots": [
     [
-     "Specification",
-     "a list of what the result must meet, written before starting."
+     "Project",
+     "in Claude, a space that groups chats and documents."
     ]
    ],
-   "note": "The technique is documented by Anthropic, whose Claude model writes this digest; the weekend example and its use with other assistants are mine, untested.",
+   "note": "A feature of a product by Anthropic, whose Claude model writes this briefing. Other assistants offer comparable features, not checked here. The wording to copy is mine and I have not tried it.",
    "sources": [
     {
-     "titre": "Claude Code documentation, best practices",
-     "url": "https://code.claude.com/docs/en/best-practices",
-     "date": "accessed Dec 16, 2026"
-    },
-    {
-     "titre": "Claude Code documentation, overview and access",
-     "url": "https://code.claude.com/docs/en/overview",
-     "date": "accessed Dec 16, 2026"
+     "titre": "Claude help, chat search and memory (in English)",
+     "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+     "date": "accessed Dec. 17, 2026"
     }
    ]
   }

@@ -77,3 +77,9 @@
 2026-12-16 | sante | pdcd | Une maladie rare où les cellules manquent d’énergie reçoit son premier traitement autorisé
 2026-12-16 | biologie | parulines | Ces oiseaux migrent plus tôt, mais ce n’est pas forcément qu’ils se sont adaptés
 2026-12-16 | pratique | interview | Se faire interviewer par l’IA avant de lui demander un travail
+2026-12-17 | ia | eau | Combien d’eau boit l’IA ? Les chercheurs commencent à compter
+2026-12-17 | tech | microled | Des écrans dont les minuscules lampes se posent toutes seules dans un bain
+2026-12-17 | sante | galleri | Une prise de sang pour chercher des dizaines de cancers est autorisée aux États-Unis
+2026-12-17 | espace | bulles | La Voie lactée serait criblée de bulles géantes, comme un gruyère
+2026-12-17 | energie | solaire | Des panneaux solaires à deux étages testés sur une voiture électrique
+2026-12-17 | pratique | anciennes | Claude : retrouver ce qu’on s’est dit dans une ancienne conversation
