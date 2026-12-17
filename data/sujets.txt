@@ -83,3 +83,9 @@
 2026-12-17 | espace | bulles | La Voie lactée serait criblée de bulles géantes, comme un gruyère
 2026-12-17 | energie | solaire | Des panneaux solaires à deux étages testés sur une voiture électrique
 2026-12-17 | pratique | anciennes | Claude : retrouver ce qu’on s’est dit dans une ancienne conversation
+2026-12-18 | ia | emploi | L’IA et l’emploi : pas d’effet visible sur le chômage, les débutants restent une inconnue
+2026-12-18 | tech | titanium | Gemini Titanium : Google réserve à des défenseurs un modèle qui traque les failles
+2026-12-18 | espace | umpdla1 | UMP-DLA-1 : un gaz presque sans éléments lourds, vu un milliard d’années après le Big Bang
+2026-12-18 | sante | sactmt | Cancer du sein triple négatif : un anticorps chargé de chimiothérapie double le temps sans progression
+2026-12-18 | biologie | porticoccus | En Arctique, une bactérie semble se nourrir d’acétone et capter la lumière
+2026-12-18 | pratique | inconnu | Donner à l’IA le droit de répondre « je ne sais pas »

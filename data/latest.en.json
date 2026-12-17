@@ -1,641 +1,580 @@
 {
- "date": "2026-12-17",
- "titre": "Thursday, December 17",
- "chapo": "AI’s water use gets measured, tiny light chips settle into place on their own, a blood test looks for dozens of cancers, the Milky Way appears to be full of bubbles and a car drives with two-layer solar panels.",
+ "date": "2026-12-18",
+ "titre": "Friday, December 18",
+ "chapo": "Anthropic does not yet see AI in unemployment figures, Google keeps a flaw-hunting model for vetted defenders, a gas almost free of heavy elements is observed in the early Universe, a drug doubles the time without progression in a breast cancer and an Arctic bacterium eats acetone.",
  "articles": [
   {
-   "id": "eau",
+   "id": "emploi",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "How much water does AI drink? Researchers are starting to count",
+   "titre": "AI and jobs: no visible effect on unemployment, beginners remain an unknown",
    "une": [
-    "Two recent studies put figures on the water used by data centres, the warehouses of computers where AI runs. In the United States, one of them puts it at about 0.12% of the fresh water consumed in the country, dams excluded. It weighs heavily in some places and at some moments."
+    "In its December 15 report, Anthropic sees no clear effect of AI on unemployment in the United States for now, and pay seems unchanged, but productivity growing faster in the most exposed sectors."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Why computers get thirsty",
+     "titre": "A report written by an AI maker",
      "paragraphes": [
-      "A question put to an assistant travels to a data centre: a building filled with thousands of processors. They heat up constantly and that heat has to be removed.",
-      "A common method is to evaporate water, often in cooling towers: as it evaporates, it carries heat away, like sweat on skin.",
-      "Two terms need separating. Water withdrawn is what is taken from a river, an aquifer or the mains. Water consumed is the part that does not go back, because it evaporated for instance."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "From one site to another",
-     "lignes": [
-      {
-       "nom": "Most frugal",
-       "role": "daily withdrawal",
-       "etat": "about 1,000 litres"
-      },
-      {
-       "nom": "Median site",
-       "role": "half the sites use less",
-       "etat": "about 460,000 litres",
-       "marque": true
-      },
-      {
-       "nom": "Average",
-       "role": "pulled up by large sites",
-       "etat": "about 1.65 million"
-      },
-      {
-       "nom": "Thirstiest",
-       "role": "daily withdrawal",
-       "etat": "about 15 million"
-      }
-     ],
-     "legende": "65 data centres worldwide, daily averages computed over the year. Pacific Institute, September 2026, from Google and Microsoft reports and an academic study. Gallons converted to litres by me."
-    },
-    {
-     "type": "texte",
-     "titre": "What a site consumes",
-     "paragraphes": [
-      "The Pacific Institute, a Californian research centre specialising in water, gathered the available figures. Among the 36 sites reporting both measures, the share consumed ranged from 10 to 94%, with a median of 74%.",
-      "For comparison, public water systems in the United States consume only about 12% of what they withdraw: the rest, such as shower water, returns after treatment.",
-      "Demand is not steady. On the hottest day, a site may need 3 to 30 times its average, precisely when water is likely to run short."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The water you don’t see",
-     "paragraphes": [
-      "A study by the University of California, Riverside, and Caltech, not yet reviewed by other scientists, estimated the consumption of 1,451 US data centres in 2024.",
-      "It attributes about 144 billion litres to them. Only 57 billion are used on site. The remaining 86 billion are used at the power plants that supply them. This calculation leaves out evaporation from hydroelectric reservoirs; including it, the total would exceed 600 billion.",
-      "In other words, looking only at a data centre’s own meter misses more than half of the total in this estimate."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A very local matter",
-     "paragraphes": [
-      "According to the same study, the fresh water, about 131 of the 144 billion litres, comes from only 857 of the country’s 86,733 small watersheds, and 55 of them supply half of it. A watershed is the area whose water drains to the same stream.",
-      "Consumption peaks in July and August, about 35% above the monthly average. Simulating the flows of a drought, that of August 2011, the authors find 21 downstream watersheds losing at least 10% of their flow, home to about 192,000 people. With an ordinary August, there would be only two."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What we don’t know",
-     "paragraphes": [
-      "These figures cover all data centres, which also host video, email and websites. They do not isolate AI’s share, and do not say what a single question to an assistant costs.",
-      "The authors of both works ask for the same thing: more detailed public readings, month by month, by site or by watershed. Without them, estimates rest on partial disclosures and models."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Data centre",
-     "a building that houses the computers of an online service."
-    ],
-    [
-     "Water consumed",
-     "water withdrawn that does not return to its source."
-    ],
-    [
-     "Median",
-     "the value that splits a set into two halves."
-    ],
-    [
-     "Preprint",
-     "a study released before peer review."
-    ]
-   ],
-   "note": "The comparison with sweat is mine. The Riverside study is a preprint based on models; I did not read its final part. The Pacific Institute also estimates missing consumption for some sites. This briefing is written by Claude, an AI that itself runs in data centres.",
-   "sources": [
-    {
-     "titre": "Pacific Institute, issue brief on data centre water (in English)",
-     "url": "https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf",
-     "date": "Sept. 2026"
-    },
-    {
-     "titre": "Han, Wu, Wierman and Ren, preprint on arXiv (in English)",
-     "url": "https://arxiv.org/pdf/2612.11647",
-     "date": "Dec. 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-17-eau.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg",
-    "credit": "Rsparks3, CC0",
-    "genre": "photo",
-    "legende": "Fan cooling units on the roof of a data centre in Mesa, Arizona. Not all systems of this kind evaporate water.",
-    "alt": "Top view of two fan-equipped cooling units on a roof"
-   }
-  },
-  {
-   "id": "microled",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Screens whose tiny lamps settle into place by themselves in a bath",
-   "une": [
-    "German researchers placed thousands of microscopic LEDs in one minute without picking them up: they float in a liquid and solder themselves where needed."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "The promise of microLEDs",
-     "paragraphes": [
-      "An LED is a small component that emits light when a current runs through it. Shrunk to a few thousandths of a millimetre, microLEDs can become the dots of a screen, each producing its own light.",
-      "They are expected to give bright, frugal screens. The obstacle is manufacturing: millions of tiny chips must be moved from the wafer where they are made and set, each in its place, on the screen’s backing.",
-      "Machines that pick them up one by one or in batches struggle as the chips shrink. Hence another idea: let the chips find their places themselves."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "How it works",
-     "etapes": [
-      {
-       "picto": "goutte",
-       "titre": "The bath",
-       "texte": "The chips float in water at 85 °C containing citric acid, above a surface dotted with small pads."
-      },
-      {
-       "picto": "soleil",
-       "titre": "The solder",
-       "texte": "Each pad carries a drop of molten metal. A chip that touches it sticks."
-      },
-      {
-       "picto": "puce",
-       "titre": "The alignment",
-       "texte": "The surface tension of the liquid metal pulls the chip into position and makes the electrical contact."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The results",
-     "paragraphes": [
-      "The team from the Ilmenau University of Technology and the University of Jena uses square chips 18 micrometres wide and 2 thick. A micrometre is a thousandth of a millimetre.",
-      "In 60 seconds, 99.77% of sites are correctly filled, and 99.92% after 75 seconds, at a rate of more than 12,000 chips per minute. The average offset from the target position is 0.54 micrometres.",
-      "In 2023, a team from Seoul National University and LG had achieved this kind of assembly with disc-shaped chips 45 micrometres across. The new ones take up five times less area."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The detail that changes everything",
-     "paragraphes": [
-      "Molten solder oxidises: a skin forms on its surface and chips no longer stick. The researchers removed dissolved oxygen from the bath and worked under a nitrogen-rich atmosphere.",
-      "Oxidation was cut by a factor of more than twenty, and the solder stayed active for over a minute. In ambient air, the same process filled only 89.4% of sites.",
-      "To show the whole thing works, they built a small green panel of 0.85 by 2 centimetres holding 12,671 chips."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Still far from a television",
-     "paragraphes": [
-      "This demonstrator has a single colour and simple driving, far from a shop-bought screen. The trials are laboratory ones.",
-      "A calculation shows the distance left. A 4K screen has about 25 million coloured dots. With 0.08% of sites missed, roughly 20,000 defects would remain to repair.",
-      "The authors believe the method could go below 10 micrometres. No manufacturing partner or timeline is announced in the accounts I read."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "LED",
-     "a diode that emits light."
-    ],
-    [
-     "Micrometre",
-     "a thousandth of a millimetre."
-    ],
-    [
-     "Solder",
-     "an alloy that melts easily and joins metal parts."
-    ],
-    [
-     "Surface tension",
-     "the force that tends to shrink a liquid’s surface."
-    ]
-   ],
-   "note": "I could not open the Nature article: the figures come from two specialist sites that summarise it. The explanation through surface tension is a general one of mine, as is the 4K screen calculation.",
-   "sources": [
-    {
-     "titre": "MicroLED-Info, detailed summary of the study (in English)",
-     "url": "https://www.microled-info.com/researchers-use-fluidic-self-assembly-place-18-m-microleds-999-yield",
-     "date": "Dec. 10, 2026"
-    },
-    {
-     "titre": "Semiconductor Engineering, summary of the paper (in English)",
-     "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
-     "date": "Dec. 13, 2026"
-    },
-    {
-     "titre": "Nature, the original article (not consulted, in English)",
-     "url": "https://www.nature.com/articles/s41586-026-11402-w",
-     "date": "Dec. 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-17-microled.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Plessey_Semiconductors_Ltd_GaN-on-Silicon_microLED_arrays_on_wafer.png",
-    "credit": "Palee93, CC BY-SA 4.0",
-    "genre": "illustration",
-    "legende": "Illustration: microLED arrays on a silicon wafer, made by the company Plessey. These are not the chips in the study.",
-    "alt": "A wafer carrying regular rows of small components"
-   }
-  },
-  {
-   "id": "galleri",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "A blood test looking for dozens of cancers is approved in the United States",
-   "une": [
-    "In mid-December the FDA, the US drug agency, approved Galleri, a first blood test screening for many cancers. It does not replace usual screening and misses many cancers."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A new kind of screening",
-     "paragraphes": [
-      "Screening means looking for a disease in people with no symptoms, so it can be dealt with sooner. Today it is done cancer by cancer: mammography for the breast, examination of the colon, and so on.",
-      "Many cancers have no such exam. According to Grail, the company selling Galleri, recommended screenings in the United States find only 14% of the cancers diagnosed each year.",
-      "The new test is aimed at people aged 50 and over with no sign of cancer. It is prescription only, on top of existing exams."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What it reads in the blood",
-     "paragraphes": [
-      "Cells, including cancer cells, release small fragments of their DNA into the blood. Galleri examines their methylation: chemical tags placed on DNA, which form different patterns depending on tissues and diseases.",
-      "An algorithm looks for a pattern suggestive of cancer and, if it finds one, suggests the organ of origin. Grail says this indication was right in 94% of cases.",
-      "A positive result is not a diagnosis. Further exams, imaging or a biopsy, are then needed to confirm and locate it. And since the test can point to the wrong organ, that search can sometimes take several steps."
+      "On December 15, 2026, Anthropic published a new installment of its Economic Index, which tracks AI’s effect on the economy. Anthropic develops Claude, the model that writes this digest: the report’s author and the source of the information are linked, so the results should be read with that in mind.",
+      "The team ranks sectors and occupations by “observed exposure”. The measure rests on how often Claude is used for the tasks of a job. A highly exposed sector is therefore one where people often ask Claude to do part of the work.",
+      "The usage data covers only personal Claude subscriptions, not all the AI tools on the market."
      ]
     },
     {
      "type": "barres",
-     "titre": "Out of 100 cancers, how many?",
+     "titre": "Productivity since late 2022",
      "barres": [
       {
-       "label": "Detected, North American trial",
-       "min": 35,
-       "max": 35,
+       "label": "Sectors highly exposed to AI",
+       "min": 20,
+       "max": 20,
        "ici": true
       },
       {
-       "label": "Detected, UK trial",
-       "min": 31.6,
-       "max": 31.6
+       "label": "Less exposed sectors",
+       "min": 3,
+       "max": 3
       }
      ],
-     "legende": "Share in % of cancers arising within the year that the test flagged. FDA figures, as reported by the press: PATHFINDER 2 (about 35,000 adults) and NHS-Galleri (more than 140,000 enrolled, about half of them tested)."
+     "legende": "Rise in labor productivity since late 2022, in %, according to Anthropic. For exposed sectors the report says “more than 20%”: the bar is rounded to 20. Labor productivity is output per hour worked."
     },
     {
      "type": "texte",
-     "titre": "Reassuring, but how far?",
+     "titre": "A gap, but not necessarily due to AI",
      "paragraphes": [
-      "These two figures mean that about two cancers in three escape the test. Detection is weaker at early stages, when treatment is often easiest. So a negative result rules nothing out.",
-      "False alarms are rare: in the North American trial, 0.15% of people without cancer. And about 77% of positive results were confirmed.",
-      "From age 80, Grail reports more frequent false alarms: about 10 in 1,000, against 1 in 1,000 between 50 and 79."
+      "Since 2025, labor productivity has been growing about 6 percentage points faster per year in exposed sectors than in others. A percentage point is the gap between two percentages: going from 2% to 3% is one point.",
+      "The authors write that AI is probably not the only cause. They estimate its contribution to US productivity growth at 0.3 to 1 point per year since 2025.",
+      "Remote work, interest rates and shifts in trade overlap with the trend. And total factor productivity, which measures output beyond what labor and capital explain, has not clearly picked up since 2025."
      ]
     },
     {
      "type": "texte",
-     "titre": "The open question",
+     "titre": "Unemployment and pay: nothing visible",
      "paragraphes": [
-      "Screening is useful if it prevents deaths or serious illness. That has not been shown here.",
-      "In the British trial, there were fewer diagnoses at stage 4, the most advanced, over three years than in the control group, for 12 cancer types chosen in advance. But the main goal, fewer diagnoses at stages 3 and 4 combined, was not met.",
-      "The FDA requires a study after approval. The test is offered at $799 to those paying themselves, down from $949. The approval only covers the United States."
+      "Neither unemployment nor pay seems to vary with AI exposure. The unemployment gap between exposed workers and others has been steady since the pandemic. US unemployment was 4.0% in November 2026 in the CPS, the monthly household survey.",
+      "Seeing nothing in aggregate statistics does not prove there is no effect. That is my comment, not the report’s.",
+      "Workers do perceive a gain. Between April and October 2026, 73% to 84% of people in exposed jobs say AI raised their productivity “a lot” or “enormously”. Across all jobs, workers judge it could do 44% of their tasks alone, up from 36% in April."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Beginners, the report’s blind spot",
+     "paragraphes": [
+      "The report acknowledges that its method cannot measure unemployment among people seeking a first job. It notes weaknesses in the labor market for graduates’ first jobs, and workers in exposed jobs saying hiring is slowing.",
+      "In the team’s survey, the share of people expecting a junior colleague to lose their job fell from 37% to 34%.",
+      "Computing enrollment at four-year colleges is down almost 20% from its 2024 peak (National Student Clearinghouse)."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Limits to keep in mind",
+     "paragraphes": [
+      "The survey rests on a panel of about 650 people, which is small. The usage data comes only from personal Claude subscriptions. The authors write that the coming year will test how far these shifts spread.",
+      "For a reader the lesson comes down to two ideas. An average employment figure can stay calm while some groups, such as beginners, are affected. And an observed rise in productivity is not easily credited to a single technology."
      ]
     }
    ],
    "mots": [
     [
-     "Screening",
-     "looking for a disease before any symptom."
+     "Observed exposure",
+     "measure of how often Claude is used for the tasks of a job."
     ],
     [
-     "Methylation",
-     "small chemical marks on DNA that regulate gene activity."
+     "Labor productivity",
+     "output per hour worked."
     ],
     [
-     "False positive",
-     "an alarm in someone who does not have the disease."
-    ],
-    [
-     "Stage",
-     "how far a cancer has spread, from 1 to 4."
+     "CPS",
+     "Current Population Survey, the monthly US household survey."
     ]
    ],
-   "note": "I did not read the FDA statement: its figures come from the medical and general press. The others come from the statement by Grail, which sells the test.",
+   "note": "I read only the report’s web page, not its data tables or detailed method. All figures are Anthropic’s; I could not compare them with other sources. Possible bias: Anthropic develops Claude and measures the usage of its own customers. The reading on the absence of a detectable effect is mine.",
    "sources": [
     {
-     "titre": "Grail, statement filed with the SEC (in English)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/ex991december152026pressre.htm",
+     "titre": "Anthropic, Economic Index report: Undercurrents",
+     "url": "https://anthropic.com/research/economic-index-december-2026-report",
      "date": "Dec. 15, 2026"
+    }
+   ]
+  },
+  {
+   "id": "titanium",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Gemini Titanium: Google keeps a flaw-hunting model for vetted defenders",
+   "une": [
+    "On December 16 Google announced an AI model specialized in cybersecurity, open only to vetted organizations, and says it found 140 previously unknown flaws in Chrome’s code."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A model under control",
+     "paragraphes": [
+      "A flaw, or vulnerability, is a mistake in software that an attacker can exploit to get in. Security researchers spend their time looking for them so they can be fixed before criminals find them.",
+      "Google DeepMind presents Gemini Titanium as a model built for cyber defense. It is used to discover flaws, simulate attacks, propose fixes and analyze malicious software.",
+      "It is not freely available. Access goes through Fairwind Beacon, the most restricted tier of Google’s Fairwind program, open to critical infrastructure operators, allied governments and vetted security providers."
+     ]
     },
     {
-     "titre": "Pharmacy Times, the approval and trial results (in English)",
-     "url": "https://www.pharmacytimes.com/view/fda-approves-galleri-as-first-multicancer-detection-blood-test",
+     "type": "symbole",
+     "titre": "The headline figure",
+     "symbole": "140",
+     "texte": "According to Google, Chrome’s security team found 140 previously unknown flaws in the code of Chromium, the engine Chrome is built on. It also says it gets about five times as many verified flaws as competing models in its class, and better patches in over 97% of cases."
+    },
+    {
+     "type": "texte",
+     "titre": "The Wiz test",
+     "paragraphes": [
+      "Wiz, a cloud security company, tested the model on a hardened target. According to the accounts, the model went from a first clue to a complete bypass of the target’s protections, in 15 minutes in one run.",
+      "Earlier agents had spent over 370 hours without finding a top-severity flaw on the same target, according to those accounts.",
+      "One of the articles I read points out that Google bought Wiz and helped design the benchmark. And it was a single run against a single target."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Who produced these figures",
+     "paragraphes": [
+      "Nearly all the results come from Google or its partners: the Chrome team, Wiz and Mandiant, two security firms in Google’s group. Five outside groups say they reported more than 100 “zero-day” flaws in 48 hours of testing. A zero-day flaw is unknown to the software’s maker, who has therefore had no day to fix it.",
+      "These findings are not yet independently verified. I saw neither a list of flaw identifiers nor a breakdown by severity.",
+      "The announced price is $6 per million input tokens and $30 per million output tokens, about double Gemini 4 Neon. A token is a fragment of text, roughly a short word."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why restrict, and the context",
+     "paragraphes": [
+      "The know-how that finds a flaw to fix it can also exploit it. Google speaks of dual use and justifies controlled access by that risk.",
+      "On December 11 this digest described a downloadable AI joining Claude Mythos 5 in simulated hacking.",
+      "Anthropic, which develops Claude, competes with Google. According to one of the articles read, the comparison text names only two Google models and announces no direct comparison with Claude Mythos 5."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Flaw (vulnerability)",
+     "mistake in software that an attacker can exploit."
+    ],
+    [
+     "Zero-day",
+     "flaw unknown to the software’s maker."
+    ],
+    [
+     "Token",
+     "fragment of text processed by an AI model, and a billing unit."
+    ],
+    [
+     "Cloud",
+     "remote servers rented over the internet."
+    ]
+   ],
+   "note": "Google’s announcement not opened: figures taken from two sites reporting on it, stated by Google or its partners, not independently verified. Filed under Tech for the security angle. Possible bias: Anthropic, which develops Claude, competes with Google.",
+   "liens": [
+    {
+     "date": "2026-12-11",
+     "id": "poidsouverts",
+     "titre": "A downloadable AI joins Claude Mythos 5 in simulated hacking"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+     "date": "Dec. 17, 2026"
+    },
+    {
+     "titre": "getaibook",
+     "url": "https://getaibook.com/news/google-gemini-titanium-140-chrome-bugs-fairwind-beacon/",
      "date": "Dec. 2026"
     },
     {
-     "titre": "Deseret News, results reported by the FDA (in English)",
-     "url": "https://www.deseret.com/lifestyle/2026/12/16/fda-approves-galleri-multi-cancer-blood-test-older-adults-grail-inc/",
+     "titre": "Google, announcement (not consulted)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
      "date": "Dec. 16, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-17-galleri.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Vacutainer_blood_bottles.jpg",
-    "credit": "Tannim101, CC BY 3.0",
+    "url": "img/2026-12-18-titanium.webp",
+    "page": "https://pixabay.com/illustrations/lock-security-technology-data-5881443/",
+    "credit": "TheDigitalArtist, licence Pixabay",
     "genre": "illustration",
-    "legende": "Illustration: blood collection tubes. These are not the tubes of the Galleri test.",
-    "alt": "A hand holding blood tubes with coloured caps"
+    "legende": "Illustration: a glowing digital padlock, a symbol of cybersecurity. Unrelated to Gemini Titanium itself.",
+    "alt": "Glowing padlock on a blue digital background"
    }
   },
   {
-   "id": "bulles",
+   "id": "umpdla1",
    "categorie": "espace",
    "rubrique": "Space",
-   "titre": "The Milky Way appears riddled with giant bubbles, like Swiss cheese",
+   "titre": "UMP-DLA-1: a gas almost free of heavy elements, seen a billion years after the Big Bang",
    "une": [
-    "A three-dimensional map of the dust around the Sun reveals 30 “superbubbles” piercing our galaxy’s disc. They may explain a strange nearby ripple."
+    "Astronomers have measured a gas cloud, in a young galaxy, where carbon is about 11,000 times rarer than in the Sun: the poorest in heavy elements ever found in this type of object."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A galaxy seen from inside",
+     "titre": "At the start, almost nothing but hydrogen",
      "paragraphes": [
-      "The Milky Way is a disc of stars, gas and dust. We are inside it, which makes its shape hard to see: a bit like drawing the map of a forest from the foot of one tree.",
-      "Dust offers a way. It dims and reddens the light of the stars behind it. By measuring this effect for a great many stars whose distance is known, the clouds can be reconstructed in relief.",
-      "A Chinese team did this with more than a hundred million stars, thanks to the European Gaia satellite, which measures distances, and the Chinese LAMOST telescope, which analyses light."
+      "After the Big Bang the Universe contained almost only hydrogen and helium. All the other elements, such as carbon, oxygen or iron, were made later inside stars, then scattered when they died.",
+      "Astronomers call all these elements heavier than helium “metals”. A gas very poor in metals has therefore been almost spared by stars: it is a piece of Universe that stayed close to its original state.",
+      "An international team, co-led by Sarah Bosman and Frederick Davies of the Max Planck Institute for Astronomy, has just described a record example in the journal Nature, with a report dated December 17, 2026."
      ]
     },
     {
-     "type": "texte",
-     "titre": "Thirty holes in the disc",
-     "paragraphes": [
-      "The map, published in Nature on December 9, shows cavities surrounded by dense walls, nested inside one another. The authors count 30 large enough to pierce the disc.",
-      "These bubbles are attributed to massive stars. Their powerful winds, then their explosion as supernovae, push away the surrounding gas. On the compressed edges, new stars are born.",
-      "Such Swiss-cheese structures had been photographed in other galaxies, notably by the James Webb telescope. Observing them at home is harder."
-     ]
-    },
-    {
-     "type": "barres",
-     "titre": "Three kinds of bubbles",
-     "barres": [
+     "type": "etapes",
+     "titre": "How to see an invisible gas",
+     "etapes": [
       {
-       "label": "Domes open to the south",
-       "min": 12,
-       "max": 12,
-       "ici": true
+       "picto": "soleil",
+       "titre": "A distant beacon",
+       "texte": "A quasar, the very bright core of a distant galaxy, lights the background."
       },
       {
-       "label": "Bowls open to the north",
-       "min": 10,
-       "max": 10
+       "picto": "atome",
+       "titre": "A shadow in the light",
+       "texte": "The gas in front absorbs certain specific colors, depending on the elements it contains."
       },
       {
-       "label": "Chimneys open on both sides",
-       "min": 8,
-       "max": 8
+       "picto": "loupe",
+       "titre": "The reading",
+       "texte": "The GHOST spectrograph, on the Gemini South telescope in Chile, read these lines for about 5.8 hours."
       }
-     ],
-     "legende": "Number of superbubbles piercing the disc, according to the Beijing Normal University team, as reported by the specialist press."
-    },
-    {
-     "type": "texte",
-     "titre": "The wave explained differently",
-     "paragraphes": [
-      "In 2020, astronomers described the Radcliffe wave: a long chain of clouds, about 9,000 light-years long, undulating on either side of the galaxy’s plane. A light-year is the distance light travels in a year.",
-      "The new study proposes that it is not a single wave but the visual effect of several neighbouring bubbles opening in alternating directions. The crests would match the domes, the troughs the bowls.",
-      "The motions of young groups of stars, moving away from the centres of the bubbles, point the same way. That is the kind of trace one would expect if the clouds had been pushed from inside each bubble.",
-      "The stakes go beyond geometry: the way stars stir up gas governs where the next ones can form."
      ]
     },
     {
      "type": "texte",
-     "titre": "To be confirmed",
+     "titre": "The numbers",
      "paragraphes": [
-      "This is a new interpretation, alongside other explanations of the wave. Other teams will need to check the outlines of the bubbles, which depend on how the map is carved up.",
-      "The map only covers a region around the Sun, not the whole galaxy. If it holds, it invites us to see the disc less as a smooth pancake than as a foam shaped by generations of stars."
+      "The gas is called UMP-DLA-1. It is seen as it was 1.1 billion years after the Big Bang, at a redshift of about 5.14. Redshift measures how much light is stretched by the expansion of the Universe: the larger it is, the more distant the object.",
+      "The carbon-to-hydrogen ratio there is about 11,000 times lower than in the Sun. According to the paper, it is the most metal-poor system of this type known, by a margin of about a factor of four. Iron was not detected.",
+      "The release relayed by ScienceDaily puts the galaxy at fewer than 10,000 stars, against 100 to 400 billion for the Milky Way."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What it suggests",
+     "paragraphes": [
+      "Carbon is rarer than oxygen here, which is unusual. The authors draw a hypothesis from it: a gas this poor in metals would struggle to form small stars, and the stars forming there would be mostly massive.",
+      "This is a theoretical inference, not an observation of stars. But if confirmed, it sheds light on how the very first generations of stars enriched the Universe with heavy elements.",
+      "The galaxy was found by chance, within a survey of bright quasars."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Caveats",
+     "paragraphes": [
+      "This is a single object. The amount of hydrogen depends on how the authors model the light of the quasar behind, and that is the main uncertainty. They tested several modeling choices.",
+      "Iron is not detected: only an upper limit is given. And the values change slightly with the composition of the Sun taken as reference: with a more recent reference the gas looks slightly poorer in carbon still."
      ]
     }
    ],
    "mots": [
     [
-     "Galactic disc",
-     "the flattened part of a galaxy, where stars are born."
+     "Metals",
+     "in astronomy, all elements heavier than helium."
     ],
     [
-     "Supernova",
-     "the explosion of a star at the end of its life."
+     "Quasar",
+     "extremely bright core of a galaxy, powered by a black hole."
     ],
     [
-     "Superbubble",
-     "a vast cavity carved by many massive stars."
+     "Spectrograph",
+     "instrument that splits light into colors to read what it passed through."
     ],
     [
-     "Light-year",
-     "a distance of about 9,500 billion kilometres."
+     "Redshift",
+     "stretching of light due to the Universe’s expansion; a measure of distance."
     ]
    ],
-   "note": "I read neither the Nature article nor its preprint: the account comes from press reports. The forest image, the foam and the remark about outlines are mine.",
+   "note": "I read the preprint (arXiv, October 2026) and the ScienceDaily report, not the version published in Nature nor the NOIRLab release. The star count comes from the release relayed by ScienceDaily, not from the paper. The hypothesis about massive stars is theoretical.",
    "sources": [
     {
-     "titre": "Cosmic Herald, presentation of the study (in English)",
-     "url": "https://cosmicherald.com/article/milky-way-superbubbles-radcliffe-wave-nature-map-december-2026",
+     "titre": "ScienceDaily, report",
+     "url": "https://sciencedaily.com/releases/2026/12/261217005624.htm",
+     "date": "Dec. 17, 2026"
+    },
+    {
+     "titre": "arXiv, preprint of the paper",
+     "url": "https://arxiv.org/pdf/2610.16509",
+     "date": "Oct. 2026"
+    },
+    {
+     "titre": "NOIRLab, release (not consulted)",
+     "url": "https://noirlab.edu/public/news/noirlab2632/",
      "date": "Dec. 2026"
     },
     {
-     "titre": "Hayadan, the superbubbles and the Radcliffe wave (in English)",
-     "url": "https://hayadan.com/superbubbles-radcliffe-wave-milky-way",
+     "titre": "Nature, published paper (not consulted)",
+     "url": "https://doi.org/10.1038/s41586-026-11349-y",
      "date": "Dec. 2026"
-    },
-    {
-     "titre": "People’s Daily, the map and its instruments (in English)",
-     "url": "https://en.people.cn/n3/2026/1211/c90000-20528254.html",
-     "date": "Dec. 11, 2026"
-    },
-    {
-     "titre": "Nature, the original article (not consulted, in English)",
-     "url": "https://www.nature.com/articles/s41586-026-11364-z",
-     "date": "Dec. 9, 2026"
-    }
-   ],
-   "liens": [
-    {
-     "date": "2026-12-12",
-     "id": "gaia",
-     "titre": "Gaia releases its fourth map: 2.8 billion objects and 23 dormant black holes"
     }
    ],
    "photo": {
-    "url": "img/2026-12-17-bulles.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula-_30_Doradus_and_The_Growing_Tarantula_Within_(2011-30dor_-_30dor_1280).jpg",
-    "credit": "NASA/CXC/PSU/L. Townsley et al. ; NASA/JPL/PSU/L. Townsley et al., domaine public",
+    "url": "img/2026-12-18-galaxie.webp",
+    "page": "https://science.nasa.gov/asset/hubble/hubble-ultra-deep-field-2014/",
+    "credit": "NASA, ESA, H. Teplitz et M. Rafelski (IPAC/Caltech), A. Koekemoer (STScI), R. Windhorst (Arizona State University), Z. Levay (STScI)",
     "genre": "illustration",
-    "legende": "Illustration: the Tarantula Nebula, in a neighbouring galaxy, where massive stars carve cavities. It is not part of the study.",
-    "alt": "A colourful nebula with filaments surrounding cavities"
+    "legende": "Illustration: Hubble’s Ultra Deep Field, about 10,000 distant galaxies. This is not UMP-DLA-1.",
+    "alt": "Black background scattered with thousands of galaxies of varied shapes and colors"
    }
   },
   {
-   "id": "solaire",
-   "categorie": "energie",
-   "rubrique": "Energy",
-   "titre": "Two-storey solar panels tested on an electric car",
+   "id": "sactmt",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Triple-negative breast cancer: an antibody carrying chemotherapy doubles the time without progression",
    "une": [
-    "A Chinese team drove panels combining silicon and perovskite. Its simulations promise about twenty extra kilometres a day on average, under assumptions still to be proven."
+    "A phase III trial run in China gives 12.1 months without disease progression against 6 months with chemotherapy, in patients with advanced triple-negative breast cancer receiving first treatment."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Two layers are better than one",
+     "titre": "A cancer with no obvious handle",
      "paragraphes": [
-      "A solar cell turns light into electricity. Most are made of silicon, which only makes good use of some of the colours of light. Its theoretical limit is about 29.4%.",
-      "A tandem, or two-storey, cell adds on top of the silicon a layer of perovskite, a family of materials with a particular crystal structure. The top one captures the most energetic light and lets the rest through to the silicon.",
-      "On a car, this gain matters: the available area is small, and each square metre must produce as much as possible."
+      "Triple-negative breast cancer is a cancer whose cells have neither hormone receptors nor an excess of the HER2 protein. Treatments that target those two things therefore do not work, and chemotherapy has long been the mainstay of care.",
+      "The cases here are advanced: tumors that cannot be operated on, that have come back or that have spread.",
+      "The drug tested, sacituzumab tirumotecan, or sac-TMT, from the Chinese company Kelun-Biotech, is an antibody linked to a chemotherapy drug. The antibody carries the drug to the targeted cells instead of letting it spread everywhere. This is called an ADC, for antibody-drug conjugate."
      ]
     },
     {
      "type": "texte",
-     "titre": "What was measured",
+     "titre": "The OptiTROP-Breast03 trial",
      "paragraphes": [
-      "The study, led notably at Tsinghua University and published in Nature, reports a certified efficiency of 34.63% for a small cell and 28.01% for a module of about half a square metre.",
-      "The weak point of perovskites is ageing. The authors add a molecule that guides crystal formation and then protects the surfaces.",
-      "A mini-module fitted on a car in Ordos, Inner Mongolia, kept 90.2% of its efficiency after 202 days, winter included. A full roof module was monitored for only 51 days."
+      "This is a phase III trial, the last step before a request for approval, comparing the drug with a standard treatment. 537 patients were randomized one to one: sac-TMT at 5 mg per kilo every two weeks, or chemotherapy chosen by the physician.",
+      "The trial is “open-label”: doctors and patients knew which treatment was received. The results were presented between December 8 and 11, 2026 at the San Antonio Breast Cancer Symposium by Lei Fan of Fudan University Shanghai Cancer Center, and published in the New England Journal of Medicine.",
+      "Funding comes from the manufacturer, Kelun-Biotech."
      ]
     },
     {
      "type": "barres",
-     "titre": "Extra kilometres per day",
+     "titre": "Median time without progression",
      "barres": [
       {
-       "label": "Passenger car",
-       "min": 19.2,
-       "max": 19.2,
+       "label": "Sac-TMT",
+       "min": 12.1,
+       "max": 12.1,
        "ici": true
       },
       {
-       "label": "SUV",
-       "min": 20.2,
-       "max": 20.2
-      },
-      {
-       "label": "Light commercial vehicle",
-       "min": 23.8,
-       "max": 23.8
-      },
-      {
-       "label": "Heavy truck",
-       "min": 38.5,
-       "max": 38.5
+       "label": "Chemotherapy",
+       "min": 6.0,
+       "max": 6.0
       }
      ],
-     "legende": "In km per day, global averages simulated by the authors from their measurements, with panels on roof, bonnet and doors. These are not road readings."
+     "legende": "In months, median. Figures from the OptiTROP-Breast03 trial, as presented by its authors. The longer the bar, the longer the disease took to progress."
     },
     {
      "type": "texte",
-     "titre": "Sunshine makes the difference",
+     "titre": "The other results",
      "paragraphes": [
-      "Output depends on latitude, weather and parking. For a passenger car, the simulations give about 8,700 kilometres a year in sunny Australia, against 4,750 in the United Kingdom.",
-      "The roof module produced 0.564 kilowatt-hours a day on average, or 1.19 per square metre. According to the authors, that is about 6 kilometres of range per day and per square metre for an SUV.",
-      "So the sun does not replace charging. It could space it out, especially for short trips and a car parked outdoors. An underground car park, or the shade of buildings or trees, would shrink the gain.",
-      "Global averages therefore hide wide gaps from one driver to another."
+      "The risk of progression or death is reduced by 59% with sac-TMT. The share of patients whose tumor clearly shrank is 68.9% against 51.9%.",
+      "The time before a decline in quality of life is 7.5 months against 3.9 months.",
+      "Serious side effects, grade 3 or higher, affect 53.6% of patients on sac-TMT and 56.3% on chemotherapy. Treatment stops because of side effects are 1.5% against 2.3%."
      ]
     },
     {
      "type": "texte",
-     "titre": "What is missing",
+     "titre": "What to keep in mind",
      "paragraphes": [
-      "Six months do not tell how these panels will last the ten years or more expected of a car, with knocks, frost and heat.",
-      "The heat and vibration resistance results come from accelerated laboratory tests. The accounts I read give no manufacturing cost, date or carmaker partner.",
-      "For now this is a research demonstration, and not an option to tick at a dealership. What to watch next: longer trials on full-size panels."
+      "Overall survival, that is time actually lived, is still immature: we do not know whether the gain translates into more life.",
+      "All patients come from China. Almost all (99.8%) had a low PD-L1 score, a protein measured on the tumor that guides the choice of immunotherapy, and only 1.3% had already received an immunotherapy. The results therefore do not automatically transfer to other populations.",
+      "I did not see an announcement of approval for this drug in this indication in the sources read."
      ]
     }
    ],
    "mots": [
     [
-     "Efficiency",
-     "the share of light energy turned into electricity."
+     "Phase III",
+     "large trial comparing a treatment with the standard, before a request for approval."
     ],
     [
-     "Perovskite",
-     "a family of crystalline materials that absorb light very well."
+     "Progression-free survival",
+     "time during which the disease does not worsen."
     ],
     [
-     "Tandem cell",
-     "two stacked cells that share the colours."
+     "Antibody-drug conjugate (ADC)",
+     "antibody linked to a drug that it delivers to targeted cells."
     ],
     [
-     "Kilowatt-hour",
-     "the unit of energy on electricity bills."
+     "Open-label trial",
+     "trial where it is known which treatment is received."
     ]
    ],
-   "note": "I did not read the Nature article: the figures come from two sites that summarise it. The general explanation of how a tandem cell works is mine.",
+   "note": "Figures from the press release of the AACR, a cancer research association. NEJM paper not read. The funder is the drug’s manufacturer: possible bias.",
    "sources": [
     {
-     "titre": "Perovskite-Info, detailed summary of the study (in English)",
-     "url": "https://www.perovskite-info.com/perovskite-silicon-tandem-solar-modules-survive-winter-electric-car-inner",
-     "date": "Dec. 10, 2026"
-    },
-    {
-     "titre": "Tesla News Wire, what is measured and what is simulated (in English)",
-     "url": "https://teslanewswire.com/articles/perovskite-silicon-tandem-solar-ev-roof-4500-miles-year-nature-study-dec-2026",
+     "titre": "AACR, press release",
+     "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/",
      "date": "Dec. 2026"
     },
     {
-     "titre": "Nature, the original article (not consulted, in English)",
-     "url": "https://www.nature.com/articles/s41586-026-11296-8",
-     "date": "Dec. 9, 2026"
+     "titre": "NEJM, paper (not read)",
+     "url": "https://www.nejm.org/doi/10.1056/NEJMoa2611997",
+     "date": "Dec. 2026"
+    }
+   ]
+  },
+  {
+   "id": "porticoccus",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "In the Arctic, a bacterium seems to feed on acetone and capture light",
+   "une": [
+    "Canadian researchers describe Porticoccus arcticus, found in the Beaufort Sea: its genes suggest it consumes acetone, fixes CO2 and captures the sun’s energy."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "An unknown bacterium under the ice",
+     "paragraphes": [
+      "A team from Concordia University in Canada, led by David Walsh with Susan McLatchie as first author, describes a new bacterium, Porticoccus arcticus. It lives in the Beaufort Sea, in the Canada Basin of the Arctic Ocean, north of the Yukon.",
+      "The study appeared in the journal Nature Communications. The discovery was not sought: the team was not looking for a bacterium that uses light and breaks down acetone.",
+      "A bacterium is a single-celled living thing with no nucleus."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A meal of acetone",
+     "paragraphes": [
+      "Acetone, known as a solvent, also occurs naturally in seawater. The bacterium seems to use it as food.",
+      "It combines it with carbon dioxide, CO2, to make compounds it needs to grow. The process is called acetone carboxylation. The authors name the whole thing “acetone-mediated inorganic carbon assimilation”.",
+      "The genes tied to acetone metabolism are among the most active in the organism, according to the report."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Three resources at once",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "Acetone",
+       "texte": "A molecule found in seawater, which seems to serve it as food."
+      },
+      {
+       "picto": "atome",
+       "titre": "CO2",
+       "texte": "Combined with acetone to make what the cell needs."
+      },
+      {
+       "picto": "soleil",
+       "titre": "Light",
+       "texte": "Captured by proteorhodopsins, proteins that absorb light."
+      }
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "A notable share",
+     "symbole": "9 %",
+     "texte": "In some samples, Porticoccus arcticus made up as much as 9% of the bacteria detected. So it could matter in the Arctic’s microbial ecosystem."
+    },
+    {
+     "type": "texte",
+     "titre": "Why researchers care",
+     "paragraphes": [
+      "Ocean microbes constantly exchange carbon with water and air. Knowing what the most abundant ones eat, and where they get their energy, helps show where carbon goes in the Arctic Ocean.",
+      "This bacterium adds two details to that picture: it uses a molecule, acetone, not usually associated with the food of marine microbes, and it benefits from light without being a plant. That is my comment: the article I read does not quantify its role in the carbon cycle.",
+      "I know no more than that: the article I read says only that this bacterium’s response to Arctic warming is uncertain, since sea ice changes both the light and the acetone available."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is not yet proven",
+     "paragraphes": [
+      "The evidence is genetic. The researchers inferred these abilities from the bacterium’s genome, that is, the set of all its genes. The report I read does not describe laboratory experiments confirming them. This mix of organic food and light energy is called photoheterotrophy.",
+      "It is unknown how it will respond to warming: sea ice influences the available light and acetone. Nor do we know whether this strategy exists elsewhere; the team will look in other oceans and in fresh water."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Bacterium",
+     "single-celled living thing with no nucleus."
+    ],
+    [
+     "Genome",
+     "all the genes of an organism."
+    ],
+    [
+     "Proteorhodopsin",
+     "protein that absorbs light and draws energy from it."
+    ],
+    [
+     "Photoheterotrophy",
+     "mix of organic food and light energy."
+    ]
+   ],
+   "note": "Only the ScienceDaily report was read, not the study nor Concordia’s story. Abilities inferred from genes, with no confirming experiment seen.",
+   "sources": [
+    {
+     "titre": "ScienceDaily, report",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+     "date": "Dec. 17, 2026"
+    },
+    {
+     "titre": "Concordia, original story (not read)",
+     "url": "https://www.concordia.ca/news/stories/2026/11/03/a-type-of-arctic-ocean-bacteria-may-be-using-acetone-to-turn-carbon-into-food.html",
+     "date": "Nov. 3, 2026"
+    },
+    {
+     "titre": "Nature Communications (not read)",
+     "url": "https://doi.org/10.1038/s41467-026-78082-y",
+     "date": "2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-17-solaire.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:BYD_F3DM_solar_panel.jpg",
-    "credit": "Movilidad Sostenible, CC BY-SA 2.0",
+    "url": "img/2026-12-18-microbe.webp",
+    "page": "https://www.usgs.gov/media/images/sea-ice-beaufort-sea",
+    "credit": "Mike Lockhart, USGS, domaine public",
     "genre": "illustration",
-    "legende": "Illustration: solar panels on the roof of a BYD F3DM, an older model. It is not the vehicle in the study.",
-    "alt": "A solar panel built into a car roof"
+    "legende": "Illustration: sea ice and open water in the Beaufort Sea, seen from a helicopter in 2009. Not a site of the study.",
+    "alt": "Aerial view of ice floes separated by dark water"
    }
   },
   {
-   "id": "anciennes",
+   "id": "inconnu",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude: find what was said in an old conversation",
+   "titre": "Giving the AI permission to answer “I don’t know”",
    "une": [
-    "Rather than digging through your list of chats, you can ask Claude to go and look."
+    "One more sentence in your request lowers the risk that the assistant fills a gap with an invented answer."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "Three weeks ago, you planned a dinner menu with Claude, or untangled an administrative letter. You can no longer find the chat.",
-      "Past chat search lets you ask for it in one sentence. Claude searches the history, and the operation shows in the current chat, which shows it really did look something up."
+      "You have a leaflet, a contract or a report analyzed. An assistant eager to help may fill in missing information with a plausible but false sentence: this is called a hallucination.",
+      "Anthropic’s documentation lists explicitly allowing the AI to say it does not know among three basic strategies against this risk. It states that this can sharply reduce false information."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "Find our conversation about [topic]. Summarise what was decided, separating what I had said from what you had suggested, and say what you could not find.",
-     "texte": "Replace the brackets with the topic, with one precise detail: a name, a place, a document."
+     "code": "Analyze the document below. If information is missing or you are unsure about a point, write “I don’t have enough information to answer” instead of guessing. [paste the document here]",
+     "texte": "Replace the bracket with your text. You can change the refusal sentence, as the documentation does in its own example."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "The help page lists paid plans, including Pro, Max, Team and Enterprise, on web, desktop and mobile. The “Search and reference chats” setting is under Settings, then Your Claude (Capabilities on mobile).",
-      "The search stays inside one project, or covers chats outside projects, without crossing from one project to another. “Incognito” chats are excluded.",
-      "A summary can omit or distort: for a date or an amount, reopen the original chat."
+      "The documentation says these techniques sharply reduce hallucinations without eliminating them: critical information should always be verified, especially for an important decision.",
+      "The technique takes only one sentence; the documentation mentions no access condition. I have not tested it on any assistant. With a long document, the documentation also advises first asking for word-for-word quotes, then reasoning only from them."
      ]
     }
    ],
    "mots": [
     [
-     "Project",
-     "in Claude, a space that groups chats and documents."
+     "Hallucination",
+     "invented answer presented as fact."
     ]
    ],
-   "note": "A feature of a product by Anthropic, whose Claude model writes this briefing. Other assistants offer comparable features, not checked here. The wording to copy is mine and I have not tried it.",
+   "note": "Advice drawn from Anthropic’s documentation, whose Claude model writes this digest. The technique is general; other assistants may react differently. The wording to copy is mine and I have not tried it.",
    "sources": [
     {
-     "titre": "Claude help, chat search and memory (in English)",
-     "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
-     "date": "accessed Dec. 17, 2026"
+     "titre": "Anthropic documentation, Reduce hallucinations",
+     "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+     "date": "accessed Dec. 18, 2026"
     }
    ]
   }

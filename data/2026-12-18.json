@@ -1,0 +1,582 @@
+{
+ "date": "2026-12-18",
+ "titre": "Vendredi 18 décembre",
+ "chapo": "Anthropic ne voit pas encore l’IA dans les chiffres du chômage, Google réserve un modèle chasseur de failles à des défenseurs, un gaz presque vierge d’éléments lourds est observé aux débuts de l’Univers, un médicament double le temps sans progression d’un cancer du sein et une bactérie de l’Arctique mange de l’acétone.",
+ "articles": [
+  {
+   "id": "emploi",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "L’IA et l’emploi : pas d’effet visible sur le chômage, les débutants restent une inconnue",
+   "une": [
+    "Dans son rapport du 15 décembre, Anthropic ne voit pour l’instant aucun effet net de l’IA sur le chômage aux États-Unis, et les salaires semblent inchangés, mais une productivité qui progresse plus vite dans les secteurs les plus exposés."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un rapport écrit par un fabricant d’IA",
+     "paragraphes": [
+      "Le 15 décembre 2026, Anthropic a publié un nouveau volet de son Economic Index, qui suit l’effet de l’IA sur l’économie. Anthropic développe Claude, le modèle qui rédige cette veille : l’auteur du rapport et la source de l’information sont liés, et il faut lire les résultats avec cela en tête.",
+      "L’équipe classe les secteurs et les métiers selon leur « exposition observée ». Cette mesure repose sur la fréquence à laquelle Claude est utilisé pour les tâches d’un métier. Un secteur très exposé est donc un secteur où l’on demande souvent à Claude de faire une part du travail.",
+      "Les données d’usage ne couvrent que les abonnements personnels de Claude, pas l’ensemble des outils d’IA du marché."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Productivité depuis fin 2022",
+     "barres": [
+      {
+       "label": "Secteurs très exposés à l’IA",
+       "min": 20,
+       "max": 20,
+       "ici": true
+      },
+      {
+       "label": "Secteurs peu exposés",
+       "min": 3,
+       "max": 3
+      }
+     ],
+     "legende": "Hausse de la productivité du travail depuis fin 2022, en %, selon Anthropic. Pour les secteurs exposés, le rapport dit « plus de 20 % » : la barre est arrondie à 20. La productivité du travail est la production par heure travaillée."
+    },
+    {
+     "type": "texte",
+     "titre": "Un écart, mais pas forcément dû à l’IA",
+     "paragraphes": [
+      "Depuis 2025, la productivité du travail progresse environ 6 points de pourcentage de plus par an dans les secteurs exposés que dans les autres. Un point de pourcentage est l’écart entre deux pourcentages : passer de 2 % à 3 % fait un point.",
+      "Les auteurs écrivent que l’IA n’est probablement pas la seule cause. Ils estiment sa contribution à la croissance de la productivité américaine entre 0,3 et 1 point par an depuis 2025.",
+      "Le télétravail, les taux d’intérêt et les changements du commerce se mêlent à la tendance. Et la productivité globale des facteurs, qui mesure ce que l’on produit au-delà de ce qu’expliquent le travail et le capital, n’a pas clairement accéléré depuis 2025."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Chômage et salaires : rien de visible",
+     "paragraphes": [
+      "Ni le chômage ni les salaires ne semblent varier avec l’exposition à l’IA. L’écart de chômage entre travailleurs exposés et autres est stable depuis la pandémie. Le chômage américain était de 4,0 % en novembre 2026 dans le CPS, enquête mensuelle auprès des ménages.",
+      "Ne rien voir dans des statistiques d’ensemble ne prouve pas l’absence d’effet. C’est mon commentaire, pas celui du rapport.",
+      "Les travailleurs, eux, perçoivent un gain. Entre avril et octobre 2026, 73 % à 84 % des personnes en métier exposé disent que l’IA a augmenté leur productivité « beaucoup » ou « énormément ». Tous métiers confondus, les travailleurs jugent qu’elle pourrait faire seule 44 % de leurs tâches, contre 36 % en avril."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les débutants, angle mort du rapport",
+     "paragraphes": [
+      "Le rapport reconnaît que sa méthode ne peut pas mesurer le chômage de ceux qui cherchent un premier emploi. Il note des faiblesses du marché du travail pour les premiers emplois des diplômés, et des travailleurs de métiers exposés qui disent que les embauches ralentissent.",
+      "Dans l’enquête de l’équipe, la part des personnes qui s’attendent à ce qu’un collègue débutant perde son emploi est passée de 37 % à 34 %.",
+      "Les inscriptions en informatique dans les universités de quatre ans ont baissé de près de 20 % depuis 2024 (National Student Clearinghouse)."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les limites à garder en tête",
+     "paragraphes": [
+      "Le sondage repose sur un panel d’environ 650 personnes, ce qui est peu. Les données d’usage viennent des seuls abonnements personnels de Claude. Les auteurs écrivent que l’année qui vient mettra à l’épreuve l’ampleur de ces changements.",
+      "Pour un lecteur, la leçon tient en deux idées. Un chiffre moyen sur l’emploi peut rester calme pendant que certaines catégories, comme les débutants, sont touchées. Et une hausse de productivité observée ne se met pas facilement sur le compte d’une seule technologie."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Exposition observée",
+     "mesure de la fréquence à laquelle Claude est utilisé pour les tâches d’un métier."
+    ],
+    [
+     "Productivité du travail",
+     "production obtenue par heure travaillée."
+    ],
+    [
+     "CPS",
+     "Current Population Survey, enquête mensuelle américaine auprès des ménages."
+    ]
+   ],
+   "note": "Je n’ai lu que la page du rapport, pas ses tableaux de données ni sa méthode détaillée. Tous les chiffres sont ceux d’Anthropic ; je n’ai pas pu les comparer à d’autres sources. Biais possible : Anthropic développe Claude et mesure l’usage de ses propres clients. L’interprétation sur l’absence d’effet détectable est la mienne.",
+   "sources": [
+    {
+     "titre": "Anthropic, Economic Index report : Undercurrents (en anglais)",
+     "url": "https://anthropic.com/research/economic-index-december-2026-report",
+     "date": "15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "titanium",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Gemini Titanium : Google réserve à des défenseurs un modèle qui traque les failles",
+   "une": [
+    "Google a annoncé le 16 décembre un modèle d’IA spécialisé en cybersécurité, accessible à des organisations contrôlées, et dit qu’il a trouvé 140 failles inconnues dans le code de Chrome."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un modèle sous contrôle",
+     "paragraphes": [
+      "Une faille, ou vulnérabilité, est une erreur dans un logiciel qu’un attaquant peut exploiter pour s’y introduire. Les chercheurs en sécurité passent leur temps à les chercher pour les corriger avant les criminels.",
+      "Google DeepMind présente Gemini Titanium comme un modèle conçu pour la cyberdéfense. Il sert à découvrir des failles, à simuler des attaques, à proposer des correctifs et à analyser des logiciels malveillants.",
+      "Il n’est pas en vente libre. L’accès passe par Fairwind Beacon, le niveau le plus restreint du programme Fairwind de Google, ouvert à des exploitants d’infrastructures critiques, à des gouvernements alliés et à des prestataires de sécurité vérifiés."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "Le chiffre mis en avant",
+     "symbole": "140",
+     "texte": "Selon Google, l’équipe de sécurité de Chrome a trouvé 140 failles jusque-là inconnues dans le code de Chromium, le moteur sur lequel repose Chrome. Elle dit aussi obtenir environ cinq fois plus de failles vérifiées que des modèles concurrents de même catégorie, et de meilleurs correctifs dans plus de 97 % des cas."
+    },
+    {
+     "type": "texte",
+     "titre": "Le test de Wiz",
+     "paragraphes": [
+      "Wiz, une société de sécurité du cloud, a testé le modèle sur une cible durcie. Selon les comptes rendus, le modèle est passé d’un premier indice à un contournement complet des protections de la cible, en 15 minutes dans une exécution.",
+      "Des agents précédents avaient passé plus de 370 heures sans trouver de faille de gravité maximale sur la même cible, d’après ces comptes rendus.",
+      "Un des articles que j’ai lus précise que Google a acheté Wiz et a participé à la conception du test de référence. Et il s’agit d’une seule exécution contre une seule cible."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qui a produit ces chiffres",
+     "paragraphes": [
+      "Presque tous les résultats viennent de Google ou de ses partenaires : l’équipe de Chrome, Wiz et Mandiant, deux sociétés de sécurité du groupe Google. Cinq groupes extérieurs disent avoir signalé plus de 100 failles « zero-day » en 48 heures d’essai. Une faille zero-day est inconnue de l’éditeur du logiciel, qui n’a donc eu aucun jour pour la corriger.",
+      "Ces découvertes ne sont pas encore vérifiées de façon indépendante. Je n’ai vu ni liste d’identifiants de failles ni répartition par gravité.",
+      "Le prix annoncé est de 6 dollars par million de jetons en entrée et 30 en sortie, soit environ le double de Gemini 4 Neon. Un jeton est un fragment de texte, de l’ordre d’un petit mot."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi restreindre, et le contexte",
+     "paragraphes": [
+      "Le savoir-faire qui trouve une faille pour la corriger sert aussi à l’exploiter. Google parle de double usage et justifie l’accès contrôlé par ce risque.",
+      "Le 11 décembre, la veille décrivait une IA téléchargeable rejoignant Claude Mythos 5 en piratage simulé.",
+      "Anthropic, qui développe Claude, concurrence Google. D’après l’un des articles lus, le texte des comparaisons ne nomme que deux modèles de Google et n’annonce pas de comparaison directe avec Claude Mythos 5."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Faille (vulnérabilité)",
+     "erreur dans un logiciel qu’un attaquant peut exploiter."
+    ],
+    [
+     "Zero-day",
+     "faille inconnue de l’éditeur du logiciel."
+    ],
+    [
+     "Jeton",
+     "fragment de texte traité par un modèle d’IA, et unité de facturation."
+    ],
+    [
+     "Cloud",
+     "serveurs distants loués par internet."
+    ]
+   ],
+   "note": "Annonce de Google non ouverte : chiffres tirés de deux sites qui la reprennent, déclarés par Google ou ses partenaires, non vérifiés de façon indépendante. Classé en Tech pour l’angle sécurité. Biais possible : Anthropic, qui développe Claude, concurrence Google.",
+   "liens": [
+    {
+     "date": "2026-12-11",
+     "id": "poidsouverts",
+     "titre": "Une IA à télécharger rejoint Claude Mythos 5 en piratage simulé"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Help Net Security (anglais)",
+     "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+     "date": "17 déc. 2026"
+    },
+    {
+     "titre": "getaibook (anglais)",
+     "url": "https://getaibook.com/news/google-gemini-titanium-140-chrome-bugs-fairwind-beacon/",
+     "date": "déc. 2026"
+    },
+    {
+     "titre": "Google, annonce (non consultée)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "date": "16 déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-18-titanium.webp",
+    "page": "https://pixabay.com/illustrations/lock-security-technology-data-5881443/",
+    "credit": "TheDigitalArtist, licence Pixabay",
+    "genre": "illustration",
+    "legende": "Illustration : un cadenas numérique lumineux, symbole de cybersécurité. Rien à voir avec Gemini Titanium lui-même.",
+    "alt": "Cadenas lumineux sur fond numérique bleu"
+   }
+  },
+  {
+   "id": "umpdla1",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "UMP-DLA-1 : un gaz presque sans éléments lourds, vu un milliard d’années après le Big Bang",
+   "une": [
+    "Des astronomes ont mesuré un nuage de gaz, dans une jeune galaxie, où le carbone est environ 11 000 fois plus rare que dans le Soleil : le plus pauvre en éléments lourds jamais trouvé dans ce type d’objet."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Au départ, presque rien que de l’hydrogène",
+     "paragraphes": [
+      "Après le Big Bang, l’Univers ne contenait pratiquement que de l’hydrogène et de l’hélium. Tous les autres éléments, comme le carbone, l’oxygène ou le fer, ont été fabriqués plus tard à l’intérieur des étoiles, puis dispersés quand elles sont mortes.",
+      "Les astronomes appellent « métaux » tous ces éléments plus lourds que l’hélium. Un gaz très pauvre en métaux a donc été presque épargné par les étoiles : c’est un morceau d’Univers resté proche de l’état d’origine.",
+      "Une équipe internationale, codirigée par Sarah Bosman et Frederick Davies, de l’Institut Max Planck d’astronomie, vient d’en décrire un exemple record dans la revue Nature, avec un compte rendu daté du 17 décembre 2026."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Comment on voit un gaz invisible",
+     "etapes": [
+      {
+       "picto": "soleil",
+       "titre": "Un phare lointain",
+       "texte": "Un quasar, le cœur très brillant d’une galaxie lointaine, éclaire l’arrière-plan."
+      },
+      {
+       "picto": "atome",
+       "titre": "Une ombre dans la lumière",
+       "texte": "Le gaz placé devant absorbe certaines couleurs précises, selon les éléments qu’il contient."
+      },
+      {
+       "picto": "loupe",
+       "titre": "La lecture",
+       "texte": "Le spectrographe GHOST, sur le télescope Gemini Sud au Chili, a lu ces raies pendant environ 5,8 heures."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les chiffres",
+     "paragraphes": [
+      "Le gaz s’appelle UMP-DLA-1. Il est vu tel qu’il était 1,1 milliard d’années après le Big Bang, à un décalage vers le rouge d’environ 5,14. Le décalage vers le rouge mesure l’étirement de la lumière par l’expansion de l’Univers : plus il est grand, plus l’objet est lointain.",
+      "Le rapport carbone sur hydrogène y est environ 11 000 fois plus faible que dans le Soleil. D’après l’article, c’est le système de ce type le plus pauvre en métaux connu, avec une marge d’environ un facteur quatre. Le fer n’a pas été détecté.",
+      "Le communiqué relayé par ScienceDaily estime la galaxie à moins de 10 000 étoiles, contre 100 à 400 milliards pour la Voie lactée."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que cela suggère",
+     "paragraphes": [
+      "Le carbone est ici plus rare que l’oxygène, ce qui est inhabituel. Les auteurs en tirent une hypothèse : un gaz aussi pauvre en métaux aurait du mal à former de petites étoiles, et les étoiles qui s’y forment seraient surtout massives.",
+      "C’est une déduction théorique, pas une observation d’étoiles. Mais si elle se confirme, elle éclaire la façon dont les toutes premières générations d’étoiles ont enrichi l’Univers en éléments lourds.",
+      "La galaxie a été trouvée par hasard, au sein d’un relevé de quasars brillants."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Précautions",
+     "paragraphes": [
+      "Il s’agit d’un seul objet. La quantité d’hydrogène dépend de la façon dont les auteurs modélisent la lumière du quasar derrière, et c’est la principale incertitude. Ils ont testé plusieurs choix de calcul.",
+      "Le fer n’est pas détecté : seule une limite supérieure est donnée. Et les valeurs changent un peu selon la composition du Soleil prise pour référence : avec une référence plus récente, le gaz paraît encore un peu plus pauvre en carbone."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Métaux",
+     "en astronomie, tous les éléments plus lourds que l’hélium."
+    ],
+    [
+     "Quasar",
+     "noyau extrêmement lumineux d’une galaxie, alimenté par un trou noir."
+    ],
+    [
+     "Spectrographe",
+     "instrument qui sépare la lumière en couleurs pour lire ce qu’elle a traversé."
+    ],
+    [
+     "Décalage vers le rouge",
+     "étirement de la lumière lié à l’expansion de l’Univers ; mesure de la distance."
+    ]
+   ],
+   "note": "J’ai lu la version préliminaire de l’article (arXiv, octobre 2026) et le compte rendu de ScienceDaily, pas la version publiée dans Nature ni le communiqué de NOIRLab. Le nombre d’étoiles vient du communiqué relayé par ScienceDaily, pas de l’article. L’hypothèse sur les étoiles massives est théorique.",
+   "sources": [
+    {
+     "titre": "ScienceDaily, compte rendu (en anglais)",
+     "url": "https://sciencedaily.com/releases/2026/12/261217005624.htm",
+     "date": "17 déc. 2026"
+    },
+    {
+     "titre": "arXiv, version préliminaire de l’article (en anglais)",
+     "url": "https://arxiv.org/pdf/2610.16509",
+     "date": "oct. 2026"
+    },
+    {
+     "titre": "NOIRLab, communiqué (non consulté, en anglais)",
+     "url": "https://noirlab.edu/public/news/noirlab2632/",
+     "date": "déc. 2026"
+    },
+    {
+     "titre": "Nature, article publié (non consulté, en anglais)",
+     "url": "https://doi.org/10.1038/s41586-026-11349-y",
+     "date": "déc. 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-18-galaxie.webp",
+    "page": "https://science.nasa.gov/asset/hubble/hubble-ultra-deep-field-2014/",
+    "credit": "NASA, ESA, H. Teplitz et M. Rafelski (IPAC/Caltech), A. Koekemoer (STScI), R. Windhorst (Arizona State University), Z. Levay (STScI)",
+    "genre": "illustration",
+    "legende": "Illustration : le champ ultra-profond de Hubble, environ 10 000 galaxies lointaines. Ce n’est pas UMP-DLA-1.",
+    "alt": "Fond noir parsemé de milliers de galaxies de formes et de couleurs variées"
+   }
+  },
+  {
+   "id": "sactmt",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Cancer du sein triple négatif : un anticorps chargé de chimiothérapie double le temps sans progression",
+   "une": [
+    "Un essai de phase III mené en Chine donne 12,1 mois sans progression de la maladie contre 6 mois avec la chimiothérapie, chez des patientes atteintes d’un cancer du sein triple négatif avancé, au premier traitement."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un cancer sans prise évidente",
+     "paragraphes": [
+      "Le cancer du sein dit triple négatif est un cancer dont les cellules n’ont ni récepteurs hormonaux ni excès de la protéine HER2. Les traitements qui ciblent ces deux éléments n’agissent donc pas, et la chimiothérapie a longtemps été le pilier de la prise en charge.",
+      "Ici, il s’agit de cas avancés : tumeurs qui ne peuvent pas être opérées, qui sont revenues ou qui ont donné des métastases.",
+      "Le médicament testé, le sacituzumab tirumotecan, ou sac-TMT, de la société chinoise Kelun-Biotech, est un anticorps relié à une chimiothérapie. L’anticorps conduit le médicament jusqu’aux cellules visées, au lieu de le laisser se répandre partout. On parle d’ADC, pour conjugué anticorps-médicament."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’essai OptiTROP-Breast03",
+     "paragraphes": [
+      "C’est un essai de phase III, la dernière étape avant une demande d’autorisation, qui compare le médicament à un traitement de référence. 537 patientes ont été tirées au sort, une sur deux : sac-TMT à 5 mg par kilo toutes les deux semaines, ou chimiothérapie au choix du médecin.",
+      "L’essai est « ouvert » : médecins et patientes savaient quel traitement était reçu. Les résultats ont été présentés le 8 au 11 décembre 2026 au symposium de San Antonio sur le cancer du sein par Lei Fan, du centre de cancérologie de l’université Fudan à Shanghai, et publiés dans le New England Journal of Medicine.",
+      "Le financement vient du fabricant, Kelun-Biotech."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Temps médian sans progression",
+     "barres": [
+      {
+       "label": "Sac-TMT",
+       "min": 12.1,
+       "max": 12.1,
+       "ici": true
+      },
+      {
+       "label": "Chimiothérapie",
+       "min": 6.0,
+       "max": 6.0
+      }
+     ],
+     "legende": "En mois, médiane. Chiffres de l’essai OptiTROP-Breast03, présentés par ses auteurs. Plus la barre est longue, plus la maladie a mis de temps à progresser."
+    },
+    {
+     "type": "texte",
+     "titre": "Les autres résultats",
+     "paragraphes": [
+      "Le risque de progression ou de décès est réduit de 59 % avec le sac-TMT. La proportion de patientes dont la tumeur a nettement rétréci est de 68,9 % contre 51,9 %.",
+      "Le délai avant une dégradation de la qualité de vie est de 7,5 mois contre 3,9 mois.",
+      "Les effets indésirables graves, de grade 3 ou plus, touchent 53,6 % des patientes sous sac-TMT et 56,3 % sous chimiothérapie. Les arrêts du traitement pour effets indésirables sont de 1,5 % contre 2,3 %."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’il faut garder en tête",
+     "paragraphes": [
+      "La survie globale, soit le temps réellement vécu, est encore immature : on ignore si le gain se traduit par plus de vie.",
+      "Toutes les patientes viennent de Chine. Presque toutes (99,8 %) avaient un score bas de PD-L1, une protéine mesurée sur la tumeur qui oriente le choix d’une immunothérapie, et seules 1,3 % avaient déjà reçu une immunothérapie. Les résultats ne se transposent donc pas automatiquement à d’autres populations.",
+      "Je n’ai pas vu d’annonce d’autorisation de ce médicament pour cette indication dans les sources lues."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Phase III",
+     "grand essai comparant un traitement à la référence, avant demande d’autorisation."
+    ],
+    [
+     "Survie sans progression",
+     "durée pendant laquelle la maladie ne s’aggrave pas."
+    ],
+    [
+     "Anticorps-médicament (ADC)",
+     "anticorps relié à un médicament qu’il livre aux cellules visées."
+    ],
+    [
+     "Essai ouvert",
+     "essai où l’on sait quel traitement est reçu."
+    ]
+   ],
+   "note": "Chiffres du communiqué de l’AACR, une association de cancérologie. Publication du NEJM non lue. Le financeur est le fabricant du médicament : biais possible.",
+   "sources": [
+    {
+     "titre": "AACR, communiqué (anglais)",
+     "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/",
+     "date": "déc. 2026"
+    },
+    {
+     "titre": "NEJM, publication (non lue)",
+     "url": "https://www.nejm.org/doi/10.1056/NEJMoa2611997",
+     "date": "déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "porticoccus",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "En Arctique, une bactérie semble se nourrir d’acétone et capter la lumière",
+   "une": [
+    "Des chercheurs canadiens décrivent Porticoccus arcticus, trouvée en mer de Beaufort : ses gènes suggèrent qu’elle consomme de l’acétone, fixe du CO2 et capte l’énergie du soleil."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une bactérie inconnue sous la glace",
+     "paragraphes": [
+      "Une équipe de l’université Concordia, au Canada, dirigée par David Walsh, avec Susan McLatchie comme première autrice, décrit une bactérie nouvelle, Porticoccus arcticus. Elle vit dans la mer de Beaufort, dans le bassin canadien de l’océan Arctique, au nord du Yukon.",
+      "L’étude est parue dans la revue Nature Communications. La découverte n’était pas recherchée : l’équipe ne cherchait pas de bactérie qui utilise la lumière et dégrade l’acétone.",
+      "Une bactérie est un être vivant d’une seule cellule, sans noyau."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un repas d’acétone",
+     "paragraphes": [
+      "L’acétone, connue comme solvant, existe aussi naturellement dans l’eau de mer. La bactérie semble s’en servir comme nourriture.",
+      "Elle la combine avec du dioxyde de carbone, le CO2, pour fabriquer des composés dont elle a besoin pour grandir. Le procédé s’appelle la carboxylation de l’acétone. Les auteurs nomment l’ensemble « assimilation de carbone inorganique médiée par l’acétone ».",
+      "Les gènes liés au métabolisme de l’acétone figurent parmi les plus actifs de l’organisme, d’après le compte rendu."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Trois ressources à la fois",
+     "etapes": [
+      {
+       "picto": "goutte",
+       "titre": "L’acétone",
+       "texte": "Une molécule présente dans l’eau de mer, qui semble lui servir de nourriture."
+      },
+      {
+       "picto": "atome",
+       "titre": "Le CO2",
+       "texte": "Combiné à l’acétone pour fabriquer ce dont la cellule a besoin."
+      },
+      {
+       "picto": "soleil",
+       "titre": "La lumière",
+       "texte": "Captée par des protéorhodopsines, des protéines qui absorbent la lumière."
+      }
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "Une part notable",
+     "symbole": "9 %",
+     "texte": "Dans certains échantillons, Porticoccus arcticus représentait jusqu’à 9 % des bactéries détectées. Elle pourrait donc compter dans l’écosystème microbien de l’Arctique."
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi cela intéresse les chercheurs",
+     "paragraphes": [
+      "Les microbes de l’océan échangent en permanence du carbone avec l’eau et l’air. Savoir ce que mangent les plus abondants, et d’où ils tirent leur énergie, aide à comprendre où va le carbone dans l’océan Arctique.",
+      "Cette bactérie ajoute deux détails à ce tableau : elle utilise une molécule, l’acétone, que l’on n’associe pas d’habitude à la nourriture des microbes marins, et elle profite de la lumière sans être une plante. C’est mon commentaire : l’article lu ne chiffre pas son rôle dans le cycle du carbone.",
+      "Je n’en sais pas davantage : l’article lu dit seulement que la réaction de cette bactérie au réchauffement de l’Arctique est incertaine, car la banquise change la lumière comme l’acétone disponibles."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui n’est pas encore prouvé",
+     "paragraphes": [
+      "Les preuves sont génétiques. Les chercheurs ont déduit ces capacités du génome de la bactérie, c’est-à-dire de l’ensemble de ses gènes. Le compte rendu que j’ai lu ne décrit pas d’expériences en laboratoire qui les confirment. Cette combinaison de nourriture organique et d’énergie lumineuse s’appelle la photohétérotrophie.",
+      "On ignore comment elle réagira au réchauffement : la banquise influence la lumière et l’acétone disponibles. On ne sait pas non plus si cette stratégie existe ailleurs ; l’équipe la cherchera dans d’autres océans et en eau douce."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Bactérie",
+     "être vivant d’une seule cellule, sans noyau."
+    ],
+    [
+     "Génome",
+     "ensemble des gènes d’un organisme."
+    ],
+    [
+     "Protéorhodopsine",
+     "protéine qui absorbe la lumière et en tire de l’énergie."
+    ],
+    [
+     "Photohétérotrophie",
+     "mélange de nourriture organique et d’énergie lumineuse."
+    ]
+   ],
+   "note": "Seul le compte rendu de ScienceDaily est lu, pas l’étude ni le texte de Concordia. Capacités déduites des gènes, sans expérience vue qui les confirme.",
+   "sources": [
+    {
+     "titre": "ScienceDaily, compte rendu (en anglais)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+     "date": "17 déc. 2026"
+    },
+    {
+     "titre": "Concordia, texte d’origine (non lu)",
+     "url": "https://www.concordia.ca/news/stories/2026/11/03/a-type-of-arctic-ocean-bacteria-may-be-using-acetone-to-turn-carbon-into-food.html",
+     "date": "3 nov. 2026"
+    },
+    {
+     "titre": "Nature Communications (non lue)",
+     "url": "https://doi.org/10.1038/s41467-026-78082-y",
+     "date": "2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-18-microbe.webp",
+    "page": "https://www.usgs.gov/media/images/sea-ice-beaufort-sea",
+    "credit": "Mike Lockhart, USGS, domaine public",
+    "genre": "illustration",
+    "legende": "Illustration : glace de mer et eau libre en mer de Beaufort, vues d’hélicoptère en 2009. Ce n’est pas un site de l’étude.",
+    "alt": "Vue aérienne de plaques de glace séparées par de l’eau sombre"
+   }
+  },
+  {
+   "id": "inconnu",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Donner à l’IA le droit de répondre « je ne sais pas »",
+   "une": [
+    "Une phrase de plus dans votre demande réduit le risque que l’assistant comble un trou par une réponse inventée."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Vous faites analyser une notice, un contrat ou un rapport. Un assistant qui veut vous aider peut remplir une information manquante par une phrase plausible, mais fausse : on parle d’hallucination.",
+      "La documentation d’Anthropic range parmi trois stratégies de base contre ce risque le fait d’autoriser explicitement l’IA à dire qu’elle ne sait pas. Elle précise que cela peut réduire fortement les fausses informations."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "Analyse le document ci-dessous. Si une information manque ou si tu n’es pas sûr d’un point, écris « Je n’ai pas assez d’information pour répondre » au lieu de deviner. [colle ici le document]",
+     "texte": "Remplacez le crochet par votre texte. Vous pouvez changer la phrase de refus, comme le fait la documentation dans son propre exemple."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "La documentation indique que ces techniques réduisent nettement les hallucinations sans les supprimer : les informations critiques doivent toujours être vérifiées, surtout pour une décision importante.",
+      "La technique ne demande qu’une phrase ; la documentation ne mentionne aucune condition d’accès. Je ne l’ai testée sur aucun assistant. Avec un long document, la documentation conseille aussi de demander d’abord des citations mot pour mot, puis de ne raisonner que sur elles."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Hallucination",
+     "réponse inventée, présentée comme un fait."
+    ]
+   ],
+   "note": "Conseil tiré de la documentation d’Anthropic, dont le modèle Claude rédige cette veille. La technique est générale ; d’autres assistants peuvent réagir autrement. La formule à recopier est de moi et je ne l’ai pas essayée.",
+   "sources": [
+    {
+     "titre": "Documentation Anthropic, Reduce hallucinations (en anglais)",
+     "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+     "date": "consulté le 18 déc. 2026"
+    }
+   ]
+  }
+ ]
+}
