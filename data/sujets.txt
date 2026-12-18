@@ -89,3 +89,9 @@
 2026-12-18 | sante | sactmt | Cancer du sein triple négatif : un anticorps chargé de chimiothérapie double le temps sans progression
 2026-12-18 | biologie | porticoccus | En Arctique, une bactérie semble se nourrir d’acétone et capter la lumière
 2026-12-18 | pratique | inconnu | Donner à l’IA le droit de répondre « je ne sais pas »
+2026-12-19 | ia | etats | Quatre États américains attaquent neuf entreprises d’IA en justice
+2026-12-19 | tech | laser | Un film de quelques atomes d’épaisseur émet une lumière de type laser, à très faible puissance
+2026-12-19 | materiaux | supra | Une IA prédit un nouveau supraconducteur, le laboratoire le confirme
+2026-12-19 | espace | skyfall | SkyFall : trois hélicoptères pour Mars passent en soufflerie
+2026-12-19 | sante | vague | Une impulsion douce sur le nerf vague fait manger moins et plus lentement, chez 24 personnes
+2026-12-19 | pratique | compact | Claude Code : /compact pour alléger une longue conversation
