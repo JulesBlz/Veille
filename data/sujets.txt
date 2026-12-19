@@ -95,3 +95,9 @@
 2026-12-19 | espace | skyfall | SkyFall : trois hélicoptères pour Mars passent en soufflerie
 2026-12-19 | sante | vague | Une impulsion douce sur le nerf vague fait manger moins et plus lentement, chez 24 personnes
 2026-12-19 | pratique | compact | Claude Code : /compact pour alléger une longue conversation
+2026-12-20 | ia | ftc | Gemini et les enfants : Google paiera 1 milliard de dollars pour régler une plainte de la FTC
+2026-12-20 | tech | terahertz | Une puce supraconductrice émet des ondes térahertz avec moins d’un volt
+2026-12-20 | espace | grb | Deux sursauts gamma à un mois d’écart : une seule explosion vue deux fois ?
+2026-12-20 | sante | melanome | Mélanome : un vaccin ARN sur mesure, ajouté à l’immunothérapie, réduit les récidives
+2026-12-20 | climat | pida | Himalaya : un lac glaciaire gelé s’est en partie vidé en plein hiver
+2026-12-20 | pratique | positif | Dire à l’IA ce qu’il faut faire plutôt que ce qu’il faut éviter

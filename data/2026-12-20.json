@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-20",
+ "titre": "Dimanche 20 décembre",
+ "chapo": "Google paiera 1 milliard de dollars dans un accord avec la FTC sur Gemini et les enfants, une puce supraconductrice émet des ondes térahertz à moins d’un volt, deux sursauts gamma pourraient être une seule explosion vue deux fois, un vaccin ARN sur mesure réduit les récidives du mélanome et un lac glaciaire gelé de l’Himalaya se vide en partie en plein hiver.",
+ "articles": [
+  {
+   "id": "ftc",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Gemini et les enfants : Google paiera 1 milliard de dollars pour régler une plainte de la FTC",
+   "une": [
+    "Le 16 décembre, la FTC, l’autorité américaine de protection des consommateurs, a annoncé que Google paiera 1 milliard de dollars. Elle l’accuse d’avoir activé Gemini par défaut pour des enfants de moins de 13 ans sans réel accord des parents. L’accord doit encore être approuvé par un juge."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un accord record, pas encore validé",
+     "paragraphes": [
+      "Le 16 décembre 2026, la Federal Trade Commission (FTC), l’autorité américaine de protection des consommateurs, a annoncé que Google paiera 1 milliard de dollars pour régler des accusations liées à Gemini, son assistant d’IA. Selon la FTC, c’est la plus forte pénalité jamais obtenue pour une violation de la règle COPPA, qui encadre la collecte de données sur les enfants de moins de 13 ans en ligne.",
+      "L’accord prend la forme d’une « ordonnance convenue » : Google et la FTC se sont entendues sur le texte, déposé devant un tribunal fédéral de Californie du Nord. Il ne prend force de loi que lorsqu’un juge l’approuve et le signe. Les deux commissaires de la FTC ont voté pour."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que la FTC reproche à Google",
+     "paragraphes": [
+      "Selon la FTC, Google a activé par défaut Gemini et un mode IA de sa recherche pour des enfants de moins de 13 ans, sans prévenir correctement parents et écoles ni obtenir leur accord. En avril 2025, l’avis aux parents aurait relégué la mention de Gemini derrière des boutons « afficher plus », sans dire clairement que Gemini serait activé par défaut.",
+      "En mai 2025, Google aurait donné aux enfants la version de Gemini des adolescents, sans protection en plus, malgré des alertes de ses employés. Des tests internes auraient montré qu’elle pouvait donner des informations sur le vapotage et les rapports sexuels. Selon la FTC, parents et écoles ne peuvent pas désactiver le mode IA de la recherche.",
+      "Ce sont des accusations de la FTC, pas des faits jugés."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que Google devra faire",
+     "paragraphes": [
+      "L’ordonnance proposée oblige Google à offrir aux moins de 13 ans une version de la recherche sans modes de conversation avec une IA. Les parents et les écoles auront une commande pour choisir la « recherche Web », sans hausse de prix ni représailles. Les parents pourront aussi activer ou désactiver Gemini.",
+      "Google devra supprimer les données personnelles collectées auprès d’enfants via Gemini, sauf si les parents ont accepté qu’elles soient conservées ou si l’école gère la suppression. Il lui est interdit de présenter de façon trompeuse jusqu’où ses services d’IA sont conçus pour les enfants, et il devra mettre en place un programme de conformité à COPPA."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Un montant jamais atteint",
+     "lignes": [
+      {"nom": "1 milliard $", "role": "Google, accord annoncé par la FTC le 16 décembre 2026", "marque": true, "etat": "annoncé"},
+      {"nom": "400 millions $", "role": "TikTok, août 2026, selon Fortune", "etat": "précédent"},
+      {"nom": "170 millions $", "role": "YouTube (Google), 2019, selon Fortune", "etat": "précédent"}
+     ],
+     "legende": "Sommes de règlements liés à la protection des données des enfants, en dollars. Le montant de Google vient de la FTC ; ceux de TikTok et de YouTube viennent de Fortune. Selon Fortune, les familles ne recevront aucun paiement."
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que dit Google",
+     "paragraphes": [
+      "Fortune cite Chris Phillips, vice-président de Google chargé de l’éducation. Dans un message de blog publié le 16 décembre, il écrit que les responsables d’écoles primaires et secondaires pourront choisir une version de la recherche sans « AI Overviews », sans mode IA et sans Lens. Les parents pourront faire de même à la maison avec Family Link, l’outil de contrôle parental de Google. Pour les écoles, cette option arrive « dans les prochains mois ».",
+      "Fortune écrit que Google a commencé à proposer Gemini aux enfants dont le compte est supervisé par un parent via Family Link en mai 2025."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Deux procédures distinctes",
+     "paragraphes": [
+      "Le même jour, quatre États américains ont assigné neuf entreprises d’IA, dont Google, en justice. Leur plainte invoque notamment COPPA. C’est une autre procédure, déposée par des États et non par la FTC.",
+      "Fortune mentionne aussi une action collective de parents de huit États, déposée le 1er décembre au Texas contre les fonctions d’IA de Google à l’école. Elle est également séparée de l’accord avec la FTC."
+     ]
+    }
+   ],
+   "mots": [
+    ["FTC", "Federal Trade Commission, l’autorité américaine chargée de protéger les consommateurs et de surveiller la concurrence."],
+    ["COPPA", "règle fédérale américaine qui encadre la collecte de données sur les enfants de moins de 13 ans en ligne."],
+    ["Ordonnance convenue", "décision de justice dont le texte a été négocié par les deux parties ; elle devient contraignante quand un juge la signe."],
+    ["Mode IA", "fonction du moteur de recherche de Google qui répond par une conversation avec une IA plutôt que par une liste de liens."],
+    ["Family Link", "outil de contrôle parental de Google, qui permet de superviser le compte d’un enfant."]
+   ],
+   "liens": [
+    {"date": "2026-12-19", "id": "etats", "titre": "Quatre États américains attaquent neuf entreprises d’IA en justice"}
+   ],
+   "note": "J’ai lu le communiqué de la FTC du 16 décembre et l’article de Fortune du même jour. Je n’ai pas ouvert l’ordonnance elle-même ni le message de blog de Google, cité par Fortune ; je n’ai pas lu de réaction de Google à l’accusation. Les faits reprochés sont des allégations. Les montants de TikTok et de YouTube viennent de Fortune seul. Google est un concurrent d’Anthropic, qui développe Claude, rédacteur de cette veille : ce rapprochement peut jouer sur mon regard. La définition de COPPA et celle d’une ordonnance convenue sont des rappels généraux. Le dépôt de plainte des quatre États et sa mention de COPPA viennent de l’édition du 19 décembre de cette veille (source : NPR), que je n’ai pas relue ici.",
+   "sources": [
+    {"titre": "FTC, communiqué : Google paiera un record de 1 milliard de dollars (en anglais)", "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law", "date": "16 déc. 2026"},
+    {"titre": "Fortune : ce que dit l’accord de 1 milliard entre Google et la FTC (en anglais)", "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/", "date": "16 déc. 2026"}
+   ]
+  },
+  {
+   "id": "terahertz",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Une puce supraconductrice émet des ondes térahertz avec moins d’un volt",
+   "une": [
+    "L’Université de Glasgow présente une puce en supraconducteur qui produit des ondes térahertz, réglables électriquement entre 470 et 520 gigahertz, sous 0,6 à 0,8 volt. L’équipe dit qu’elle fonctionnait encore plus de 11 ans après sa fabrication."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une source d’ondes sur une puce",
+     "paragraphes": [
+      "Le 9 décembre 2026, l’Université de Glasgow a présenté une puce qui produit des ondes térahertz grâce à un supraconducteur. Les ondes térahertz sont un rayonnement situé entre les micro-ondes et l’infrarouge. Les supraconducteurs sont des matériaux qui conduisent le courant sans résistance, en général à très basse température.",
+      "Le travail, dirigé par le professeur Kaveh Delfanazari, est paru dans la revue Advanced Quantum Technologies. Il implique aussi des chercheurs d’universités d’Écosse, du Japon et des États-Unis, que le communiqué ne nomme pas."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Comment la puce fonctionne",
+     "paragraphes": [
+      "La puce est taillée dans un supraconducteur dit « à haute température », le BSCCO. Elle contient des centaines de jonctions Josephson : des sandwiches de quelques nanomètres où deux supraconducteurs sont séparés par une couche mince.",
+      "Ces jonctions travaillent ensemble pour émettre en continu un rayonnement « cohérent ». Cela veut dire que les crêtes des ondes sont synchronisées, comme les voix d’un chœur qui chantent la même note. La fréquence se règle avec la tension électrique appliquée."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les chiffres annoncés",
+     "lignes": [
+      {"nom": "60 µm", "role": "largeur environ de l’émetteur, de forme pentagonale", "etat": "annoncé"},
+      {"nom": "470 à 520 GHz", "role": "plage de fréquences réglable électriquement", "marque": true, "etat": "annoncé"},
+      {"nom": "0,6 à 0,8 V", "role": "tension appliquée pour faire fonctionner la puce", "marque": true, "etat": "annoncé"},
+      {"nom": "11 ans", "role": "durée pendant laquelle la puce fonctionnait encore pleinement après sa fabrication (plus de)", "etat": "annoncé"}
+     ],
+     "legende": "Chiffres de l’Université de Glasgow (communiqué du 9 décembre 2026), non vérifiés de façon indépendante. 1 GHz = un milliard de cycles par seconde ; 1 µm = un millionième de mètre."
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi cela intéresse",
+     "paragraphes": [
+      "L’université titre que cette puce pourrait ouvrir la voie à de nouvelles technologies térahertz, quantiques et de communication. Sa principale originalité, d’après le communiqué, est de produire l’onde directement sur la puce, sous moins d’un volt, avec une fréquence réglable électriquement.",
+      "Selon mon interprétation, c’est un avantage pour un appareil compact : une source d’ondes qui tient sur une puce et se commande par la tension est plus simple à intégrer qu’un montage encombrant. Le communiqué ne le formule pas ainsi."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui n’est pas montré",
+     "paragraphes": [
+      "Le communiqué n’indique ni la puissance émise, ni le rendement, ni la comparaison avec les sources térahertz existantes. Les usages restent des possibilités : l’université écrit que la puce « pourrait » aider et pourrait surmonter des obstacles à l’adoption.",
+      "L’équipe dit que la puce pourrait fonctionner en s’approchant de niveaux de flux de lumière utiles pour les applications quantiques, sans dire qu’elle les atteint. Le professeur Delfanazari écrit qu’avec des perfectionnements futurs, la puce pourrait ouvrir de nouvelles possibilités pour les systèmes quantiques térahertz. La température à laquelle la puce doit être refroidie n’est pas donnée dans ma source."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Une puce qui a duré",
+     "paragraphes": [
+      "Selon l’université, la puce fonctionnait encore pleinement plus de 11 ans après sa fabrication. Si cela se confirme dans l’article, cela suggère un matériau stable dans le temps, ce qui compte pour un composant destiné à être utilisé en dehors d’un laboratoire.",
+      "Ce chiffre ne dit pas combien de temps la puce a réellement été utilisée, ni dans quelles conditions elle a été conservée. Je ne l’ai vu que dans le communiqué."
+     ]
+    }
+   ],
+   "mots": [
+    ["Térahertz", "rayonnement dont la fréquence se compte en milliers de milliards de cycles par seconde, entre les micro-ondes et l’infrarouge."],
+    ["Supraconducteur", "matériau qui conduit le courant électrique sans résistance, en général une fois refroidi."],
+    ["Jonction Josephson", "assemblage de deux supraconducteurs séparés par une couche très mince, capable de produire des oscillations électriques."],
+    ["Cohérent", "se dit d’ondes dont les oscillations sont synchronisées."],
+    ["Gigahertz (GHz)", "un milliard de cycles par seconde. 470 GHz valent 0,47 THz."]
+   ],
+   "citation": {
+    "fr": "« Notre dispositif génère un rayonnement térahertz cohérent directement sur la puce, avec une tension inférieure au volt. »",
+    "vo": "Our device generates coherent terahertz radiation directly on-chip at sub-volt operation",
+    "qui": "Kaveh Delfanazari, Université de Glasgow",
+    "contexte": "Cité dans le communiqué de l’université du 9 décembre 2026."
+   },
+   "note": "Je n’ai lu que le communiqué de l’Université de Glasgow, pas l’article scientifique : les chiffres sont ceux de l’université et ne sont pas vérifiés. Le communiqué ne nomme pas les coauteurs et ne détaille pas l’article, que je n’ai pas lu. Les définitions du térahertz et du supraconducteur, ainsi que l’explication du mot « cohérent », sont des rappels généraux. Le paragraphe sur l’intérêt d’une source compacte est mon interprétation. Le communiqué n’est pas neutre : il présente le travail de l’université.",
+   "sources": [
+    {"titre": "Université de Glasgow : une puce supraconductrice pourrait ouvrir de nouvelles technologies térahertz (en anglais)", "url": "https://www.gla.ac.uk/news/headline_1309708_en.html", "date": "9 déc. 2026"}
+   ]
+  },
+  {
+   "id": "grb",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Deux sursauts gamma à un mois d’écart : une seule explosion vue deux fois ?",
+   "une": [
+    "Deux sursauts de rayons gamma, détectés le 15 novembre et le 14 décembre 2025 dans une direction presque identique, pourraient être une seule explosion dédoublée par la gravité d’une galaxie. L’idée vient d’un astronome amateur. Elle n’est pas confirmée."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une même explosion, vue deux fois ?",
+     "paragraphes": [
+      "La page « Image astronomique du jour » de la NASA du 18 décembre 2026 pose une question : deux sursauts de rayons gamma détectés à un mois d’intervalle seraient-ils en réalité un seul sursaut, vu deux fois ? Un sursaut gamma est un flash très bref de rayons gamma, la lumière la plus énergétique, produit par une explosion lointaine.",
+      "L’idée vient de Cameron Buccellato, un amateur qui a repéré la paire, selon la NASA. La page précise que la vérification indépendante est en cours. Pour l’instant, c’est donc une hypothèse."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les deux sursauts",
+     "lignes": [
+      {"nom": "GRB 251115A", "role": "détecté le 15 novembre 2025 à 03 h 20 (temps universel), par Fermi", "etat": "mesure"},
+      {"nom": "GRB 251214B", "role": "détecté le 14 décembre 2025 à 09 h 02 (temps universel), par Fermi et Swift", "etat": "mesure"},
+      {"nom": "29,2 jours", "role": "écart entre les deux détections, dans une direction presque identique", "marque": true, "etat": "mesure"}
+     ],
+     "legende": "Heures de déclenchement du détecteur GBM de Fermi, selon la page skydex.org de l’auteur de l’hypothèse. D’après la NASA, les deux sursauts viennent presque du même point du ciel et ont presque le même profil de variations de luminosité."
+    },
+    {
+     "type": "texte",
+     "titre": "Comment la gravité dédouble une lumière",
+     "paragraphes": [
+      "Une galaxie massive placée entre nous et une explosion lointaine courbe la lumière de celle-ci, comme le ferait une lentille. On parle de lentille gravitationnelle. La lumière peut alors arriver par plusieurs chemins, de longueurs différentes, et former plusieurs images du même événement avec un décalage dans le temps. Cette explication est un rappel général.",
+      "Ici, l’auteur propose une galaxie elliptique rouge située à environ 0,55 seconde d’arc de GRB 251214B, avec un décalage vers le rouge photométrique de 0,70 (±0,07), c’est-à-dire une distance estimée d’après sa couleur. Aucune mesure précise de distance, dite spectroscopique, n’existe encore pour la galaxie ni pour le sursaut."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les arguments de l’auteur",
+     "paragraphes": [
+      "Buccellato calcule que la probabilité d’une simple coïncidence est très faible : 6,9 sigma avec toutes ses données, soit environ une chance sur 250 milliards, et 5,5 sigma dans une version plus prudente (4,8 avec les seules données du détecteur Fermi GBM). Un « sigma » mesure à quel point un résultat s’écarte du hasard : plus il est grand, moins le hasard explique le résultat.",
+      "Il avance aussi que le premier sursaut serait environ 2,6 fois plus lumineux que le second, avec un rapport compatible avec une valeur constante entre 8 et 320 keV. Ces calculs sont les siens : ils n’ont pas été vérifiés de façon indépendante, et la page est une analyse communautaire, pas un article publié."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’en disent d’autres",
+     "paragraphes": [
+      "Sur la même page, Ricardo Pinho a mené un contrôle indépendant à partir des seules données en rayons gamma. Il trouve environ 3,6 sigma (de 2,5 à 3,6 selon les variantes) : un argument qui soutient « faiblement » la lentille, sans la confirmer.",
+      "Alessandro Sonnenfeld a testé des modèles de lentille : le plus simple prédit un écart de luminosité plus modeste que celui mesuré, ce qu’une micro-lentille pourrait expliquer, écrit-il. Aucune de ces analyses ne remplace une observation décisive."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui permettrait de trancher",
+     "paragraphes": [
+      "La page skydex recommande de mesurer la distance de la galaxie-lentille avec un instrument comme NIRSpec, sur le télescope spatial James-Webb, et de chercher par imagerie la galaxie d’origine du sursaut avec Hubble ou James-Webb.",
+      "En physique, on exige souvent 5 sigma pour parler de découverte : un résultat à 3,6 sigma, comme celui du contrôle indépendant, reste dans la zone de l’indice. C’est un repère général, pas un propos de la source."
+     ]
+    }
+   ],
+   "mots": [
+    ["Sursaut gamma (GRB)", "flash très bref de rayons gamma, produit par une explosion lointaine ; le nom indique l’année, le mois et le jour de détection."],
+    ["Lentille gravitationnelle", "masse qui courbe la lumière passant près d’elle et peut en former plusieurs images."],
+    ["Sigma", "unité de mesure de l’écart à la coïncidence : plus la valeur est grande, plus le hasard seul explique mal le résultat."],
+    ["Décalage vers le rouge", "étirement de la lumière d’un objet lointain, qui sert à estimer sa distance ; « photométrique » veut dire estimé d’après la couleur, « spectroscopique » mesuré précisément."],
+    ["Seconde d’arc", "unité d’angle : 1/3 600 de degré."]
+   ],
+   "note": "J’ai lu la page de la NASA du 18 décembre et la page skydex.org de l’auteur de l’hypothèse, un texte publié par la communauté, pas un article relu par des pairs. Tous les chiffres de signification et de luminosité sont de lui ou de ses commentateurs sur cette page ; je ne les ai pas vérifiés. La NASA évoque aussi, selon un résumé que je n’ai pas pu lire mot à mot, un rôle de l’IA dans la découverte : je ne l’affirme pas. Je n’ai pas lu d’articles de recherche indépendants. Les définitions et le repère des 5 sigma sont des rappels généraux. L’image de couverture est une illustration.",
+   "sources": [
+    {"titre": "NASA, image astronomique du jour : paire candidate de sursauts gamma lentillés (en anglais)", "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/", "date": "18 déc. 2026"},
+    {"titre": "skydex.org : candidat à une paire de sursauts gamma lentillés, analyse communautaire (en anglais)", "url": "https://skydex.org/grb-251115a-251214b-lensed", "date": "12 déc. 2026"}
+   ],
+   "photo": {
+    "url": "img/2026-12-20-lentille.webp",
+    "page": "https://science.nasa.gov/asset/hubble/a-gallery-of-einstein-rings",
+    "credit": "NASA, ESA et équipe SLACS (A. Bolton, S. Burles, L. Koopmans, T. Treu, L. Moustakas) ; conditions d’usage de la NASA, pas de licence précisée sur la page",
+    "genre": "illustration",
+    "legende": "Illustration : huit anneaux d’Einstein vus par Hubble, des galaxies lointaines dont la lumière est courbée par la gravité d’une galaxie au premier plan. Ce ne sont pas les sursauts GRB 251115A et 251214B.",
+    "alt": "Huit petits cadres montrant chacun une galaxie rougeâtre entourée d’un anneau ou d’arcs bleus"
+   }
+  },
+  {
+   "id": "melanome",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Mélanome : un vaccin ARN sur mesure, ajouté à l’immunothérapie, réduit les récidives",
+   "une": [
+    "Dans un essai de phase 3 sur plus de 1 100 patients opérés d’un mélanome à haut risque, l’ajout d’un vaccin à ARN fabriqué pour chacun a réduit le risque de récidive. À 24 mois, 82,2 % des patients traités n’avaient pas rechuté, contre 70,0 %."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un essai sur des mélanomes opérés",
+     "paragraphes": [
+      "Les résultats de l’essai INTerpath-001, de phase 3, ont été présentés au congrès européen d’oncologie ESMO le 24 octobre 2026, puis publiés dans le New England Journal of Medicine. Un essai de phase 3 est la dernière étape avant une demande d’autorisation : il compare un traitement à un autre sur de nombreux patients.",
+      "Il porte sur des personnes opérées d’un mélanome de stade IIB à IV, un cancer de la peau à haut risque de récidive, qui n’avaient reçu aucun traitement par voie générale. L’objectif : éviter que la maladie revienne après l’opération."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un vaccin fabriqué pour chaque patient",
+     "paragraphes": [
+      "Le traitement testé, l’intismeran autogene (aussi appelé V940), est un vaccin à ARN messager personnalisé. On analyse la tumeur du patient pour repérer des néoantigènes, des fragments de protéines anormaux propres à ses cellules cancéreuses. L’ARN fabriqué apprend ensuite au système immunitaire à les reconnaître.",
+      "Chez 91 % des patients, jusqu’à 34 néoantigènes ont été identifiés. Le délai médian avant la première dose a été de 64 jours, et la fabrication a réussi dans plus de 99 % des cas."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Comment l’essai était construit",
+     "paragraphes": [
+      "757 patients ont reçu le vaccin (1 mg dans le muscle toutes les 3 semaines, neuf doses) avec le pembrolizumab, une immunothérapie qui réveille les défenses contre le cancer. 380 ont reçu un placebo avec le pembrolizumab. Les patients ont été répartis au hasard, deux pour un, soit 1 137 au total.",
+      "Au premier bilan intermédiaire, le suivi médian était de 24,6 mois."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Sans rechute à deux ans",
+     "lignes": [
+      {"nom": "82,2 %", "role": "sans récidive à 24 mois, avec le vaccin", "marque": true, "etat": "mesuré"},
+      {"nom": "70,0 %", "role": "sans récidive à 24 mois, avec le placebo", "etat": "mesuré"},
+      {"nom": "88,5 %", "role": "sans métastase à distance à 24 mois, avec le vaccin", "marque": true, "etat": "mesuré"},
+      {"nom": "80,2 %", "role": "sans métastase à distance à 24 mois, avec le placebo", "etat": "mesuré"}
+     ],
+     "legende": "Premier bilan intermédiaire, suivi médian de 24,6 mois. Chiffres présentés à l’ESMO, d’après le compte rendu de The ASCO Post. Dans les deux groupes, les patients recevaient aussi du pembrolizumab."
+    },
+    {
+     "type": "texte",
+     "titre": "Lire les rapports de risque",
+     "paragraphes": [
+      "Pour la survie sans récidive, le rapport de risque est de 0,58 (intervalle de confiance à 95 % : 0,45 à 0,75). Cela signifie, en gros, que le risque de récidive à un moment donné est environ 42 % plus faible avec le vaccin. Pour les métastases à distance, il est de 0,62 (0,45 à 0,85).",
+      "L’effet est apparu après environ six mois : avant, le rapport était de 0,99, et après, de 0,42. Dans cette analyse, la présentatrice attribue le délai au temps nécessaire pour démarrer le vaccin et déclencher la réponse immunitaire."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Effets indésirables et limites",
+     "paragraphes": [
+      "Des effets liés au traitement, de tout niveau, ont touché 95,8 % des patients avec le vaccin et 90,0 % avec le placebo. Les arrêts de traitement : 14,0 % contre 8,7 %. Les effets graves étaient comparables. Avec le vaccin, on a vu plus de fièvre et de douleur ou rougeur au point d’injection.",
+      "La survie globale n’est pas encore mûre. La discutante, IngeMarie Svane, a rappelé que les immunothérapies après chirurgie ont été approuvées sur la survie sans récidive, et que des registres suédois et danois n’ont pas montré de gain de survie propre au mélanome. Elle note aussi qu’aucun marqueur ne prédit qui profite du vaccin. Financement : Merck et Moderna."
+     ]
+    }
+   ],
+   "mots": [
+    ["Mélanome", "cancer de la peau qui se développe à partir des cellules pigmentaires."],
+    ["Traitement adjuvant", "traitement donné après la chirurgie pour réduire le risque que le cancer revienne."],
+    ["Néoantigène", "fragment de protéine anormal, propre aux cellules d’une tumeur, que le système immunitaire peut reconnaître."],
+    ["Rapport de risque", "chiffre qui compare le risque de deux groupes : 1 veut dire aucun écart, moins de 1 un risque plus faible."],
+    ["Survie sans récidive", "durée pendant laquelle un patient n’a ni rechute ni décès."]
+   ],
+   "citation": {
+    "fr": "« … fixe une nouvelle référence pour le traitement adjuvant du mélanome. »",
+    "vo": "sets a new benchmark for adjuvant treatment in melanoma",
+    "qui": "Georgina Long, qui a présenté l’étude à l’ESMO",
+    "contexte": "Elle parle de l’essai INTerpath-001. Citée par The ASCO Post le 10 décembre 2026. Elle déclare des liens avec plusieurs entreprises pharmaceutiques."
+   },
+   "note": "Je n’ai pas pu ouvrir l’article du New England Journal of Medicine : tous les chiffres viennent du compte rendu de The ASCO Post, qui rapporte la présentation à l’ESMO. L’essai est financé par Merck et Moderna, qui fabriquent le traitement. Je n’ai pas vérifié si une autorisation a été demandée ou accordée. Le total de 1 137 patients est ma propre addition. J’ai retenu le stade IIB à IV, qui figure dans le compte rendu et dans le titre de l’article du NEJM. Les définitions sont des rappels généraux.",
+   "sources": [
+    {"titre": "The ASCO Post : un traitement ARN individualisé contre le mélanome réduit récidives et métastases (en anglais)", "url": "https://ascopost.com/articles/2026/12-december/mrna-based-individualized-neoantigen-therapy-for-melanoma-benefits-recurrence-distant-metastasis-free-survival/", "date": "10 déc. 2026"},
+    {"titre": "New England Journal of Medicine : intismeran autogene plus pembrolizumab dans le mélanome opéré, stade IIB à IV (non consulté, en anglais)", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2609762", "date": "décembre 2026"}
+   ]
+  },
+  {
+   "id": "pida",
+   "categorie": "climat",
+   "rubrique": "Climat",
+   "titre": "Himalaya : un lac glaciaire gelé s’est en partie vidé en plein hiver",
+   "une": [
+    "Le 16 décembre 2024, deux éboulements sont tombés sur un lac glaciaire gelé de l’Himalaya central. Ils ont brisé la glace, provoqué une vague et une crue qui a parcouru environ 140 km. Une étude publiée le 18 décembre 2026 y voit un risque de crues hivernales."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Une crue de lac en décembre",
+     "paragraphes": [
+      "Une étude parue le 18 décembre 2026 dans The Cryosphere, une revue de glaciologie, décrit une crue survenue le 16 décembre 2024 au lac Pida, un lac gelé au pied d’un glacier, dans l’Himalaya central. Ses auteurs travaillent notamment à l’Institut des dangers et de l’environnement de montagne de l’Académie chinoise des sciences, à Chengdu.",
+      "On parle de crue de vidange de lac glaciaire (GLOF en anglais) quand un lac retenu par un glacier ou un amas de roches se vide brutalement. On les associait surtout à l’été, quand la glace fond. Celle-ci s’est produite en hiver."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui s’est passé",
+     "paragraphes": [
+      "Deux éboulements, venus des flancs de la vallée, ont fait tomber environ 4,29 millions de mètres cubes de roche, dont à peu près 2,86 millions dans le lac. Ils ont brisé une glace d’environ 35 cm d’épaisseur et provoqué ce que les auteurs appellent un « tsunami de glace ». Le lac s’est en partie vidé, et une crue brutale a parcouru environ 140 km en aval.",
+      "L’équipe a reconstitué l’événement à partir d’images de satellites Sentinel-2 et PlanetScope, de photos et de relevés de drones, et d’une inspection sur place le 17 décembre 2024 par une équipe locale, avec des photos et vidéos d’habitants."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les ordres de grandeur",
+     "lignes": [
+      {"nom": "4,29 Mm³", "role": "volume total des deux éboulements", "marque": true, "etat": "estimé"},
+      {"nom": "2,86 Mm³", "role": "part tombée dans le lac", "etat": "estimé"},
+      {"nom": "35 cm", "role": "épaisseur de glace brisée, environ", "etat": "estimé"},
+      {"nom": "8 à 10 m", "role": "amplitude de la vague, environ", "etat": "estimé"},
+      {"nom": "140 km", "role": "distance parcourue par la crue en aval, environ", "marque": true, "etat": "estimé"}
+     ],
+     "legende": "Mm³ = million de mètres cubes. Chiffres de l’étude publiée dans The Cryosphere (Liu et al., 2026). Volumes estimés par drone, avec une incertitude d’environ 0,05 million de m³ ; les autres valeurs sont approximatives."
+    },
+    {
+     "type": "texte",
+     "titre": "La glace a-t-elle freiné la vague ?",
+     "paragraphes": [
+      "La vague atteignait environ 8 à 10 m d’amplitude, alors que le sommet du barrage naturel qui retient le lac, une moraine, se trouvait 13 à 15 m au-dessus de l’eau. Le barrage n’a donc pas été submergé, et une partie seulement de l’eau s’est écoulée. Les auteurs avancent que la glace a absorbé une partie de l’énergie des vagues.",
+      "C’est une estimation grossière, tirée de l’écart entre la hauteur des vagues et celle du barrage, pas le résultat d’une simulation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que les auteurs en concluent",
+     "paragraphes": [
+      "Les auteurs soutiennent que ces crues peuvent survenir en toute saison. Ils pensent que les épisodes d’hiver pourraient devenir plus fréquents à mesure que les versants se fragilisent après le recul des glaciers, un phénomène dit paraglaciaire. L’état de la glace du lac devrait donc entrer dans l’évaluation des risques et dans les systèmes d’alerte.",
+      "Ils soupçonnent que des chocs de température ont déclenché les éboulements, sans que ce soit confirmé."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les limites de l’étude",
+     "paragraphes": [
+      "C’est un cas unique : l’idée que ces crues deviendront plus fréquentes est une projection, pas une tendance démontrée. L’épaisseur de la glace n’a été mesurée que près de la moraine et de l’exutoire. Pour les volumes, les auteurs ont supposé que les deux tiers de la roche tombaient dans le lac, et les deux relevés de drone datent de 2024 et 2025.",
+      "Selon l’article, aucun dégât aux bâtiments ou aux routes n’a été signalé ; les effets en aval sont décrits d’après des images satellites et des témoignages, avec peu de mesures au sol."
+     ]
+    }
+   ],
+   "mots": [
+    ["Lac proglaciaire", "lac formé à l’avant d’un glacier, souvent retenu par un amas de roches."],
+    ["Moraine", "amas de roches et de gravats déposé par un glacier, qui sert parfois de barrage naturel."],
+    ["GLOF", "crue de vidange de lac glaciaire : un lac retenu par un glacier ou une moraine se vide brutalement."],
+    ["Paraglaciaire", "se dit de la période qui suit le recul d’un glacier, quand les versants libérés deviennent instables."],
+    ["Revanche", "hauteur entre le niveau du lac et le sommet du barrage qui le retient."]
+   ],
+   "note": "J’ai lu le texte de cette « brève communication » dans The Cryosphere, une forme d’article courte : un seul événement, étudié par une seule équipe. Je n’ai pas lu d’autre source ni les données. L’estimation de la glace qui freine les vagues vient de l’article et reste approximative. Les définitions, dont celle de « paraglaciaire », sont des rappels généraux, comme l’idée que ces crues étaient surtout associées à l’été. L’image de couverture est une illustration : elle montre un autre lac.",
+   "sources": [
+    {"titre": "The Cryosphere : une crue hivernale déclenchée par un éboulement depuis un lac glaciaire gelé de l’Himalaya central (en anglais)", "url": "https://tc.copernicus.org/articles/20/7741/2026/tc-20-7741-2026.pdf", "date": "18 déc. 2026"}
+   ],
+   "photo": {
+    "url": "img/2026-12-20-lac.webp",
+    "page": "https://science.nasa.gov/earth/earth-observatory/imja-tsho-nepal-46405/",
+    "credit": "NASA Earth Observatory, image de Jesse Allen, données EO-1 ALI (conditions d’usage de la NASA ; pas de licence précisée sur la page)",
+    "genre": "illustration",
+    "legende": "Illustration : le lac glaciaire Imja Tsho, au Népal, alimenté par la fonte d’un glacier, vu par un satellite de la NASA en 2010. Ce n’est pas le lac Pida.",
+    "alt": "Vue satellite d’un lac gris-vert au pied d’un glacier couvert de débris, entouré de montagnes enneigées"
+   }
+  },
+  {
+   "id": "positif",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Dire à l’IA ce qu’il faut faire plutôt que ce qu’il faut éviter",
+   "une": [
+    "Pour obtenir un format précis, la documentation de Claude conseille de formuler la consigne en positif : décrire la réponse voulue plutôt que celle qu’on ne veut pas."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Imaginez que vous demandiez un texte à l’IA en ajoutant « pas de listes à puces » : rien ne garantit que la réponse n’arrive pas en listes. Une consigne négative décrit ce qu’on ne veut pas sans dire ce qu’on veut.",
+      "La documentation d’Anthropic sur les bonnes pratiques de rédaction des demandes recommande, pour guider le format d’une réponse, de dire à Claude quoi faire plutôt que quoi ne pas faire. Son exemple : au lieu de « Do not use markdown in your response », écrire « Your response should be composed of smoothly flowing prose paragraphs » (des paragraphes de prose qui s’enchaînent)."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "Au lieu de : « Ne fais pas de listes à puces. »\nÉcris : « Réponds en paragraphes qui s’enchaînent, comme dans un courrier, avec une idée par paragraphe. »",
+     "texte": "Ajoutez la seconde formule à votre demande, par exemple : « Résume ce compte rendu pour mon équipe. Réponds en paragraphes qui s’enchaînent, comme dans un courrier, avec une idée par paragraphe. » Cet exemple en français est de moi : la documentation donne le sien en anglais, et je ne l’ai pas essayé."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "Le conseil figure dans une documentation consacrée à Claude. Je n’ai pas vérifié s’il vaut pour d’autres assistants. Il ne garantit pas le résultat ; si le format n’est pas respecté, précisez la forme voulue (ce conseil est le mien, pas celui de la documentation). La même page recommande aussi d’adapter le style de la demande à celui de la réponse attendue.",
+      "Je n’ai pas vérifié ce que permet chaque offre ni chaque version de Claude : la page ne l’indique pas dans la section que j’ai lue."
+     ]
+    }
+   ],
+   "mots": [
+    ["Consigne négative", "instruction qui dit ce qu’il ne faut pas faire (« pas de listes »)."],
+    ["Consigne positive", "instruction qui décrit le résultat voulu (« réponds en paragraphes »)."]
+   ],
+   "note": "Fiche sur un produit Anthropic, dont le modèle Claude rédige cette veille. J’ai lu la page « Prompting best practices » de la documentation de Claude le 20 décembre (section « Control the format of responses »). L’exemple en français et les phrases d’explication sur les listes et la précision de la forme sont de moi, et n’ont pas été essayés. Je n’ai pas lu de documentation sur d’autres outils.",
+   "sources": [
+    {"titre": "Documentation Claude, Prompting best practices (en anglais)", "url": "https://platform.claude.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices", "date": "consultée le 20 déc. 2026"}
+   ]
+  }
+ ]
+}

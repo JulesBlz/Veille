@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-20",
+ "titre": "Sunday, December 20",
+ "chapo": "Google will pay $1 billion in a deal with the FTC over Gemini and children, a superconducting chip emits terahertz waves on under a volt, two gamma-ray bursts may be one explosion seen twice, a custom mRNA vaccine cuts melanoma recurrences, and a frozen glacial lake in the Himalaya partly drains in midwinter.",
+ "articles": [
+  {
+   "id": "ftc",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "Gemini and children: Google will pay $1 billion to settle an FTC case",
+   "une": [
+    "On December 16, the FTC, the US consumer protection agency, announced that Google will pay $1 billion. It accuses Google of switching Gemini on by default for children under 13 without real parental consent. A judge still has to approve the deal."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A record deal, not yet approved",
+     "paragraphes": [
+      "On December 16, 2026, the Federal Trade Commission (FTC), the US consumer protection agency, announced that Google will pay $1 billion to settle allegations about Gemini, its AI assistant. According to the FTC, it is the largest penalty ever obtained for a violation of the COPPA Rule, which governs how data on children under 13 is collected online.",
+      "The deal takes the form of a “stipulated order”: Google and the FTC agreed on the text, which was filed in a federal court in Northern California. It becomes binding only when a judge approves and signs it. The FTC’s two commissioners voted in favor."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the FTC accuses Google of",
+     "paragraphes": [
+      "According to the FTC, Google switched on Gemini by default, along with an AI mode in its search engine, for children under 13, without properly notifying parents and schools or getting their consent. In April 2025, the notice sent to parents allegedly buried the mention of Gemini behind “show more” buttons, without clearly saying Gemini would be on by default.",
+      "In May 2025, Google allegedly gave children the teen version of Gemini with no extra safeguards, despite warnings from its own employees. Internal tests allegedly showed it could give information on vaping and sexual encounters. According to the FTC, parents and schools cannot turn off the search AI mode.",
+      "These are the FTC’s allegations, not findings of a court."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What Google will have to do",
+     "paragraphes": [
+      "The proposed order requires Google to offer under-13s a version of Search without AI chatbot modes. Parents and schools will get a control to choose “web search,” with no price increase or retaliation. Parents will also be able to turn Gemini on or off.",
+      "Google must delete personal information collected from children through Gemini, unless parents agreed to keep it or the school manages deletion. It may not misrepresent how far its AI services are designed for children, and it must set up a COPPA compliance program."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "An unprecedented amount",
+     "lignes": [
+      {"nom": "$1 billion", "role": "Google, deal announced by the FTC on December 16, 2026", "marque": true, "etat": "announced"},
+      {"nom": "$400 million", "role": "TikTok, August 2026, according to Fortune", "etat": "previous"},
+      {"nom": "$170 million", "role": "YouTube (Google), 2019, according to Fortune", "etat": "previous"}
+     ],
+     "legende": "Settlement sums tied to children’s data protection, in US dollars. Google’s figure comes from the FTC; TikTok’s and YouTube’s come from Fortune. According to Fortune, families will receive no payment."
+    },
+    {
+     "type": "texte",
+     "titre": "What Google says",
+     "paragraphes": [
+      "Fortune quotes Chris Phillips, Google’s vice president in charge of education. In a blog post published on December 16, he writes that K-12 school administrators will be able to choose a version of Search without AI Overviews, AI Mode and Lens. Parents will be able to do the same at home through Family Link, Google’s parental control tool. For schools, the option arrives “in the coming months.”",
+      "Fortune writes that Google began offering Gemini to children whose accounts are supervised by a parent through Family Link in May 2025."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two separate cases",
+     "paragraphes": [
+      "The same day, four US states sued nine AI companies, Google among them. Their complaint cites COPPA, among other claims. It is a different case, brought by states rather than the FTC.",
+      "Fortune also mentions a class action by parents in eight states, filed on December 1 in Texas against Google’s AI features in schools. It too is separate from the FTC deal."
+     ]
+    }
+   ],
+   "mots": [
+    ["FTC", "the Federal Trade Commission, the US agency in charge of protecting consumers and policing competition."],
+    ["COPPA", "a US federal rule governing how data about children under 13 is collected online."],
+    ["Stipulated order", "a court order whose text was negotiated by both sides; it becomes binding once a judge signs it."],
+    ["AI Mode", "a feature of Google Search that answers through a conversation with an AI rather than a list of links."],
+    ["Family Link", "Google’s parental control tool, which lets a parent supervise a child’s account."]
+   ],
+   "liens": [
+    {"date": "2026-12-19", "id": "etats", "titre": "Four US states take nine AI companies to court"}
+   ],
+   "note": "I read the FTC’s December 16 press release and Fortune’s article of the same day. I did not open the order itself or Google’s blog post, which Fortune quotes, and I read no response from Google to the allegations. The facts alleged are allegations. The TikTok and YouTube amounts come from Fortune alone. Google is a competitor of Anthropic, which develops Claude, the writer of this digest: that may color my view. The definition of COPPA and the explanation of a stipulated order are general background. The four states’ complaint and its mention of COPPA come from this digest’s December 19 edition (source: NPR), which I did not re-read here.",
+   "sources": [
+    {"titre": "FTC, press release: Google will pay a record $1 billion", "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law", "date": "Dec 16, 2026"},
+    {"titre": "Fortune: what the $1 billion Google-FTC settlement says", "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/", "date": "Dec 16, 2026"}
+   ]
+  },
+  {
+   "id": "terahertz",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "A superconducting chip emits terahertz waves on less than one volt",
+   "une": [
+    "The University of Glasgow presents a superconducting chip that produces terahertz waves, electrically tunable between 470 and 520 gigahertz, on 0.6 to 0.8 volts. The team says it was still working more than 11 years after it was made."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A wave source on a chip",
+     "paragraphes": [
+      "On December 9, 2026, the University of Glasgow presented a chip that produces terahertz waves using a superconductor. Terahertz waves are radiation lying between microwaves and infrared. Superconductors are materials that carry current with no resistance, generally at very low temperatures.",
+      "The work, led by Professor Kaveh Delfanazari, appeared in the journal Advanced Quantum Technologies. It also involves researchers from universities in Scotland, Japan and the United States, whom the release does not name."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How the chip works",
+     "paragraphes": [
+      "The chip is made of a “high-temperature” superconductor, BSCCO. It contains hundreds of Josephson junctions: sandwiches a few nanometers thick in which two superconductors are separated by a thin layer.",
+      "These junctions work together to emit continuous “coherent” radiation. That means the crests of the waves are synchronized, like the voices of a choir singing the same note. The frequency is set by the applied electric voltage."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The announced figures",
+     "lignes": [
+      {"nom": "60 µm", "role": "approximate width of the pentagon-shaped emitter", "etat": "announced"},
+      {"nom": "470 to 520 GHz", "role": "frequency range, electrically tunable", "marque": true, "etat": "announced"},
+      {"nom": "0.6 to 0.8 V", "role": "voltage applied to run the chip", "marque": true, "etat": "announced"},
+      {"nom": "11 years", "role": "time the chip was still fully working after fabrication (more than)", "etat": "announced"}
+     ],
+     "legende": "Figures from the University of Glasgow (release of December 9, 2026), not independently verified. 1 GHz = one billion cycles per second; 1 µm = one millionth of a meter."
+    },
+    {
+     "type": "texte",
+     "titre": "Why it matters",
+     "paragraphes": [
+      "The university headlines that the chip could open the way to new terahertz, quantum and communications technologies. Its main novelty, according to the release, is producing the wave directly on the chip, on under one volt, with an electrically tunable frequency.",
+      "In my reading, this is an advantage for a compact device: a wave source that fits on a chip and is controlled by voltage is simpler to integrate than a bulky setup. The release does not put it that way."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is not shown",
+     "paragraphes": [
+      "The release gives no output power, no efficiency, and no comparison with existing terahertz sources. The uses remain possibilities: the university writes that the chip “could” help and may overcome barriers to adoption.",
+      "The team says the chip could operate approaching photon-flux levels useful for quantum applications, without saying it reaches them. Professor Delfanazari writes that with future refinements the chip could open new possibilities for quantum terahertz systems. The temperature to which the chip must be cooled is not given in my source."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A chip that lasted",
+     "paragraphes": [
+      "According to the university, the chip was still fully working more than 11 years after it was made. If the paper confirms it, that suggests a material stable over time, which matters for a component meant to leave the lab.",
+      "That figure does not say how long the chip was actually used, or under what conditions it was stored. I saw it only in the release."
+     ]
+    }
+   ],
+   "mots": [
+    ["Terahertz", "radiation whose frequency is counted in trillions of cycles per second, between microwaves and infrared."],
+    ["Superconductor", "a material that carries electric current with no resistance, generally once cooled."],
+    ["Josephson junction", "two superconductors separated by a very thin layer, able to produce electrical oscillations."],
+    ["Coherent", "said of waves whose oscillations are synchronized."],
+    ["Gigahertz (GHz)", "one billion cycles per second. 470 GHz equals 0.47 THz."]
+   ],
+   "citation": {
+    "fr": "Our device generates coherent terahertz radiation directly on-chip at sub-volt operation",
+    "vo": "Our device generates coherent terahertz radiation directly on-chip at sub-volt operation",
+    "qui": "Kaveh Delfanazari, University of Glasgow",
+    "contexte": "Quoted in the university’s release of December 9, 2026."
+   },
+   "note": "I read only the University of Glasgow release, not the scientific paper: the figures are the university’s and are not verified. The release does not name the co-authors or detail the paper, which I did not read. The definitions of terahertz and superconductor, and the explanation of “coherent,” are general background. The paragraph on the value of a compact source is my interpretation. The release is not neutral: it presents the university’s own work.",
+   "sources": [
+    {"titre": "University of Glasgow: a superconducting chip could unlock new terahertz technologies", "url": "https://www.gla.ac.uk/news/headline_1309708_en.html", "date": "Dec 9, 2026"}
+   ]
+  },
+  {
+   "id": "grb",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Two gamma-ray bursts a month apart: one explosion seen twice?",
+   "une": [
+    "Two gamma-ray bursts, detected on November 15 and December 14, 2025 in a nearly identical direction, might be a single explosion split in two by a galaxy’s gravity. The idea comes from an amateur astronomer. It is not confirmed."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "One explosion, seen twice?",
+     "paragraphes": [
+      "NASA’s Astronomy Picture of the Day page of December 18, 2026 asks a question: could two gamma-ray bursts detected a month apart really be a single burst, seen twice? A gamma-ray burst is a very brief flash of gamma rays, the most energetic light, produced by a distant explosion.",
+      "The idea comes from Cameron Buccellato, an amateur who spotted the pair, according to NASA. The page says independent checking is under way. For now it is a hypothesis."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The two bursts",
+     "lignes": [
+      {"nom": "GRB 251115A", "role": "detected November 15, 2025 at 03:20 (universal time), by Fermi", "etat": "measured"},
+      {"nom": "GRB 251214B", "role": "detected December 14, 2025 at 09:02 (universal time), by Fermi and Swift", "etat": "measured"},
+      {"nom": "29.2 days", "role": "gap between the two detections, in a nearly identical direction", "marque": true, "etat": "measured"}
+     ],
+     "legende": "Trigger times of Fermi’s GBM detector, according to the skydex.org page by the author of the hypothesis. According to NASA, the two bursts come from nearly the same spot in the sky and have nearly the same pattern of brightness variations."
+    },
+    {
+     "type": "texte",
+     "titre": "How gravity doubles a light",
+     "paragraphes": [
+      "A massive galaxy sitting between us and a distant explosion bends the explosion’s light, as a lens would. This is called gravitational lensing. The light can then arrive along several paths of different lengths and form several images of the same event, with a delay between them. This explanation is general background.",
+      "Here, the author proposes a red elliptical galaxy about 0.55 arcsecond from GRB 251214B, with a photometric redshift of 0.70 (±0.07), meaning a distance estimated from its color. No precise, so-called spectroscopic distance measurement exists yet for the galaxy or the burst."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The author’s arguments",
+     "paragraphes": [
+      "Buccellato calculates that the probability of a mere coincidence is very small: 6.9 sigma with all his data, about one chance in 250 billion, and 5.5 sigma in a more cautious version (4.8 using only the Fermi GBM detector’s data). A “sigma” measures how far a result departs from chance: the larger it is, the less chance explains the result.",
+      "He also argues that the first burst would be about 2.6 times brighter than the second, with a ratio consistent with a constant value between 8 and 320 keV. These calculations are his own: they have not been independently checked, and the page is a community analysis, not a published paper."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What others say",
+     "paragraphes": [
+      "On the same page, Ricardo Pinho ran an independent check using gamma-ray data alone. He finds about 3.6 sigma (2.5 to 3.6 depending on the variant): an argument that “weakly” supports the lens without confirming it.",
+      "Alessandro Sonnenfeld tested lens models: the simplest predicts a more modest brightness gap than the one measured, which a microlens could explain, he writes. None of these analyses replaces a decisive observation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What would settle it",
+     "paragraphes": [
+      "The skydex page recommends measuring the distance of the lens galaxy with an instrument such as NIRSpec on the James Webb Space Telescope, and searching by imaging for the burst’s home galaxy with Hubble or James Webb.",
+      "In physics, 5 sigma is often required to speak of a discovery: a result of 3.6 sigma, like the independent check, remains in the zone of a hint. This is a general benchmark, not a statement from the source."
+     ]
+    }
+   ],
+   "mots": [
+    ["Gamma-ray burst (GRB)", "a very brief flash of gamma rays produced by a distant explosion; the name encodes the year, month and day of detection."],
+    ["Gravitational lens", "a mass that bends the light passing near it and can form several images of it."],
+    ["Sigma", "a unit measuring how far a result departs from coincidence: the larger the value, the less chance alone explains the result."],
+    ["Redshift", "the stretching of light from a distant object, used to estimate its distance; “photometric” means estimated from color, “spectroscopic” precisely measured."],
+    ["Arcsecond", "a unit of angle: 1/3,600 of a degree."]
+   ],
+   "note": "I read NASA’s December 18 page and the skydex.org page by the author of the hypothesis, a community-posted text, not a peer-reviewed paper. All the significance and brightness figures are his or his commenters’ on that page; I have not verified them. NASA’s page also reportedly mentions a role for AI in the discovery, in a summary I could not read word for word: I do not assert it. I read no independent research papers. The definitions and the 5-sigma benchmark are general background. The cover image is an illustration.",
+   "sources": [
+    {"titre": "NASA, Astronomy Picture of the Day: candidate lensed gamma-ray burst pair", "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/", "date": "Dec 18, 2026"},
+    {"titre": "skydex.org: candidate lensed gamma-ray burst pair, community analysis", "url": "https://skydex.org/grb-251115a-251214b-lensed", "date": "Dec 12, 2026"}
+   ],
+   "photo": {
+    "url": "img/2026-12-20-lentille.webp",
+    "page": "https://science.nasa.gov/asset/hubble/a-gallery-of-einstein-rings",
+    "credit": "NASA, ESA and the SLACS Survey team (A. Bolton, S. Burles, L. Koopmans, T. Treu, L. Moustakas); NASA usage terms, no license stated on the page",
+    "genre": "illustration",
+    "legende": "Illustration: eight Einstein rings seen by Hubble, distant galaxies whose light is bent by the gravity of a foreground galaxy. These are not the bursts GRB 251115A and 251214B.",
+    "alt": "Eight small frames, each showing a reddish galaxy surrounded by a blue ring or arcs"
+   }
+  },
+  {
+   "id": "melanome",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Melanoma: a custom mRNA vaccine added to immunotherapy cuts recurrences",
+   "une": [
+    "In a phase 3 trial of more than 1,100 patients operated on for high-risk melanoma, adding an mRNA vaccine made for each person reduced the risk of recurrence. At 24 months, 82.2% of treated patients had not relapsed, against 70.0%."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A trial in operated melanomas",
+     "paragraphes": [
+      "The results of the phase 3 trial INTerpath-001 were presented at the European oncology congress ESMO on October 24, 2026, then published in the New England Journal of Medicine. A phase 3 trial is the last step before a marketing application: it compares one treatment with another in many patients.",
+      "It covers people operated on for stage IIB to IV melanoma, a skin cancer at high risk of recurrence, who had received no systemic treatment. The goal: to keep the disease from coming back after surgery."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A vaccine made for each patient",
+     "paragraphes": [
+      "The treatment tested, intismeran autogene (also called V940), is a personalized messenger RNA vaccine. The patient’s tumor is analyzed to find neoantigens, abnormal protein fragments specific to their cancer cells. The manufactured RNA then teaches the immune system to recognize them.",
+      "In 91% of patients, up to 34 neoantigens were identified. The median time to the first dose was 64 days, and manufacturing succeeded in more than 99% of cases."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How the trial was built",
+     "paragraphes": [
+      "757 patients received the vaccine (1 mg into the muscle every 3 weeks, nine doses) with pembrolizumab, an immunotherapy that rouses the body’s defenses against cancer. 380 received a placebo with pembrolizumab. Patients were assigned at random, two to one, 1,137 in all.",
+      "At the first interim analysis, median follow-up was 24.6 months."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Free of relapse at two years",
+     "lignes": [
+      {"nom": "82.2%", "role": "recurrence-free at 24 months, with the vaccine", "marque": true, "etat": "measured"},
+      {"nom": "70.0%", "role": "recurrence-free at 24 months, with the placebo", "etat": "measured"},
+      {"nom": "88.5%", "role": "free of distant metastasis at 24 months, with the vaccine", "marque": true, "etat": "measured"},
+      {"nom": "80.2%", "role": "free of distant metastasis at 24 months, with the placebo", "etat": "measured"}
+     ],
+     "legende": "First interim analysis, median follow-up of 24.6 months. Figures presented at ESMO, as reported by The ASCO Post. In both groups, patients also received pembrolizumab."
+    },
+    {
+     "type": "texte",
+     "titre": "Reading the hazard ratios",
+     "paragraphes": [
+      "For recurrence-free survival, the hazard ratio is 0.58 (95% confidence interval: 0.45 to 0.75). Roughly, that means the risk of recurrence at any given moment is about 42% lower with the vaccine. For distant metastases, it is 0.62 (0.45 to 0.85).",
+      "The effect appeared after about six months: before that the ratio was 0.99, and after, 0.42. In this analysis, the presenter attributes the delay to the time needed to start the vaccine and trigger the immune response."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Side effects and limits",
+     "paragraphes": [
+      "Treatment-related effects of any grade affected 95.8% of patients with the vaccine and 90.0% with the placebo. Treatment discontinuations: 14.0% against 8.7%. Serious effects were comparable. With the vaccine there was more fever and pain or redness at the injection site.",
+      "Overall survival is not yet mature. The discussant, IngeMarie Svane, recalled that immunotherapies after surgery were approved on recurrence-free survival, and that Swedish and Danish registries did not show a melanoma-specific survival gain. She also notes that no marker predicts who benefits from the vaccine. Funding: Merck and Moderna."
+     ]
+    }
+   ],
+   "mots": [
+    ["Melanoma", "a skin cancer that develops from pigment-producing cells."],
+    ["Adjuvant treatment", "treatment given after surgery to lower the risk that the cancer comes back."],
+    ["Neoantigen", "an abnormal protein fragment, specific to a tumor’s cells, that the immune system can recognize."],
+    ["Hazard ratio", "a number comparing the risk in two groups: 1 means no difference, below 1 a lower risk."],
+    ["Recurrence-free survival", "the time during which a patient has neither relapse nor death."]
+   ],
+   "citation": {
+    "fr": "sets a new benchmark for adjuvant treatment in melanoma",
+    "vo": "sets a new benchmark for adjuvant treatment in melanoma",
+    "qui": "Georgina Long, who presented the study at ESMO",
+    "contexte": "She is speaking of the INTerpath-001 trial. Quoted by The ASCO Post on December 10, 2026. She discloses ties to several pharmaceutical companies."
+   },
+   "note": "I could not open the New England Journal of Medicine article: all figures come from The ASCO Post’s account of the ESMO presentation. The trial is funded by Merck and Moderna, which make the treatment. I did not check whether an approval has been requested or granted. The total of 1,137 patients is my own addition. I kept stage IIB to IV, which appears in the report and in the NEJM article’s title. The definitions are general background.",
+   "sources": [
+    {"titre": "The ASCO Post: individualized mRNA therapy for melanoma improves recurrence- and metastasis-free survival", "url": "https://ascopost.com/articles/2026/12-december/mrna-based-individualized-neoantigen-therapy-for-melanoma-benefits-recurrence-distant-metastasis-free-survival/", "date": "Dec 10, 2026"},
+    {"titre": "New England Journal of Medicine: intismeran autogene plus pembrolizumab in resected stage IIB to IV melanoma (not consulted)", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2609762", "date": "December 2026"}
+   ]
+  },
+  {
+   "id": "pida",
+   "categorie": "climat",
+   "rubrique": "Climate",
+   "titre": "Himalaya: a frozen glacial lake partly drained in midwinter",
+   "une": [
+    "On December 16, 2024, two rockfalls hit a frozen glacial lake in the central Himalaya. They broke the ice and set off a wave and a flood that traveled about 140 km. A study published on December 18, 2026 sees a risk of winter floods."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A lake flood in December",
+     "paragraphes": [
+      "A study published on December 18, 2026 in The Cryosphere, a glaciology journal, describes a flood on December 16, 2024 at Pida Lake, a frozen lake at the foot of a glacier in the central Himalaya. Its authors work notably at the Institute of Mountain Hazards and Environment of the Chinese Academy of Sciences, in Chengdu.",
+      "A glacial lake outburst flood (GLOF) happens when a lake held back by a glacier or a pile of rocks suddenly empties. They were mostly associated with summer, when ice melts. This one happened in winter."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What happened",
+     "paragraphes": [
+      "Two rockfalls from the valley sides dropped about 4.29 million cubic meters of rock, roughly 2.86 million of it into the lake. They broke ice about 35 cm thick and set off what the authors call an “ice tsunami.” The lake partly drained, and a flash flood traveled about 140 km downstream.",
+      "The team reconstructed the event from Sentinel-2 and PlanetScope satellite images, drone photos and surveys, and an on-site inspection on December 17, 2024 by a local team, with photos and videos from villagers."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Orders of magnitude",
+     "lignes": [
+      {"nom": "4.29 Mm³", "role": "total volume of the two rockfalls", "marque": true, "etat": "estimated"},
+      {"nom": "2.86 Mm³", "role": "part that fell into the lake", "etat": "estimated"},
+      {"nom": "35 cm", "role": "thickness of ice broken, approximately", "etat": "estimated"},
+      {"nom": "8 to 10 m", "role": "amplitude of the wave, approximately", "etat": "estimated"},
+      {"nom": "140 km", "role": "distance the flood traveled downstream, approximately", "marque": true, "etat": "estimated"}
+     ],
+     "legende": "Mm³ = million cubic meters. Figures from the study published in The Cryosphere (Liu et al., 2026). Volumes estimated by drone, with an uncertainty of about 0.05 million m³; the other values are approximate."
+    },
+    {
+     "type": "texte",
+     "titre": "Did the ice slow the wave?",
+     "paragraphes": [
+      "The wave had an amplitude of about 8 to 10 m, while the crest of the natural dam holding the lake, a moraine, stood 13 to 15 m above the water. The dam was therefore not overtopped, and only part of the water drained. The authors argue that the ice absorbed part of the waves’ energy.",
+      "It is a rough estimate, drawn from the gap between wave height and dam height, not the result of a simulation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the authors conclude",
+     "paragraphes": [
+      "The authors argue that these floods can happen in any season. They think winter events could become more frequent as slopes weaken after glaciers retreat, a phenomenon called paraglacial. The state of a lake’s ice should therefore be included in risk assessments and warning systems.",
+      "They suspect that temperature shocks set off the rockfalls, which is not confirmed."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The study’s limits",
+     "paragraphes": [
+      "It is a single case: the idea that these floods will become more frequent is a projection, not a demonstrated trend. Ice thickness was measured only near the moraine and the outlet. For volumes, the authors assumed two thirds of the rock fell into the lake, and the two drone surveys date from 2024 and 2025.",
+      "According to the paper, no damage to buildings or roads was reported; downstream effects are described from satellite images and eyewitness accounts, with few measurements on the ground."
+     ]
+    }
+   ],
+   "mots": [
+    ["Proglacial lake", "a lake formed in front of a glacier, often held back by a pile of rocks."],
+    ["Moraine", "a pile of rocks and debris left by a glacier, which sometimes acts as a natural dam."],
+    ["GLOF", "glacial lake outburst flood: a lake held back by a glacier or moraine suddenly empties."],
+    ["Paraglacial", "describes the period after a glacier retreats, when the freed slopes become unstable."],
+    ["Freeboard", "the height between the lake level and the top of the dam holding it."]
+   ],
+   "note": "I read the text of this “brief communication” in The Cryosphere, a short article format: a single event, studied by a single team. I read no other source and not the data. The estimate of the ice slowing the waves comes from the article and remains approximate. The definitions, including “paraglacial,” are general background, as is the idea that these floods were mostly associated with summer. The cover image is an illustration: it shows another lake.",
+   "sources": [
+    {"titre": "The Cryosphere: a landslide-induced winter outburst from a frozen glacial lake in the Central Himalaya", "url": "https://tc.copernicus.org/articles/20/7741/2026/tc-20-7741-2026.pdf", "date": "Dec 18, 2026"}
+   ],
+   "photo": {
+    "url": "img/2026-12-20-lac.webp",
+    "page": "https://science.nasa.gov/earth/earth-observatory/imja-tsho-nepal-46405/",
+    "credit": "NASA Earth Observatory, image by Jesse Allen, EO-1 ALI data (NASA usage terms; no license stated on the page)",
+    "genre": "illustration",
+    "legende": "Illustration: the glacial lake Imja Tsho in Nepal, fed by glacier meltwater, seen by a NASA satellite in 2010. This is not Pida Lake.",
+    "alt": "Satellite view of a gray-green lake at the foot of a debris-covered glacier, surrounded by snowy mountains"
+   }
+  },
+  {
+   "id": "positif",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Tell the AI what to do rather than what to avoid",
+   "une": [
+    "To get a precise format, Claude’s documentation advises phrasing the instruction positively: describe the response you want rather than the one you don’t."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "Imagine you ask the AI for a text and add “no bullet points”: nothing guarantees the answer won’t come back as lists. A negative instruction says what you don’t want without saying what you do.",
+      "Anthropic’s documentation on prompting best practices recommends, to steer a response’s format, telling Claude what to do rather than what not to do. Its example: instead of “Do not use markdown in your response,” write “Your response should be composed of smoothly flowing prose paragraphs.”"
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "Instead of: “Don’t use bullet points.”\nWrite: “Answer in flowing paragraphs, as in a letter, with one idea per paragraph.”",
+     "texte": "Add the second phrase to your request, for example: “Summarize this report for my team. Answer in flowing paragraphs, as in a letter, with one idea per paragraph.” This example is mine: the documentation gives its own, and I have not tried mine."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and access",
+     "paragraphes": [
+      "The tip appears in documentation devoted to Claude. I have not checked whether it holds for other assistants. It does not guarantee the result; if the format is not followed, spell out the wanted form (that advice is mine, not the documentation’s). The same page also recommends matching the style of the request to the style of the wanted answer.",
+      "I have not checked what each plan or version of Claude allows: the page does not say in the section I read."
+     ]
+    }
+   ],
+   "mots": [
+    ["Negative instruction", "an instruction that says what not to do (“no lists”)."],
+    ["Positive instruction", "an instruction that describes the wanted result (“answer in paragraphs”)."]
+   ],
+   "note": "A card about an Anthropic product, whose Claude model writes this digest. I read the “Prompting best practices” page of Claude’s documentation on December 20 (section “Control the format of responses”). The example and the explanatory sentences on lists and on spelling out the form are mine, and were not tried. I read no documentation on other tools.",
+   "sources": [
+    {"titre": "Claude documentation, Prompting best practices", "url": "https://platform.claude.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices", "date": "consulted Dec 20, 2026"}
+   ]
+  }
+ ]
+}
