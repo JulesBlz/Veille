@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-21",
+  "resume": {
+   "fr": "Anthropic publie un catalogue de pistes de biologie trouvées par des agents Claude, un détecteur de lumière en germanium vise les liaisons optiques des centres de calcul, un antibiotique tiré d’un champ canadien attaque la tuberculose par une cible inédite, un atlas détaille le câblage de 25 000 neurones de souris et une étude conclut qu’un courant atlantique affaibli ne refroidirait pas la majeure partie de l’Europe.",
+   "en": "Anthropic publishes a catalog of biology leads found by Claude agents, a germanium light detector aims at the optical links of computing centers, an antibiotic from a Canadian field attacks tuberculosis through a new target, an atlas details the wiring of 25,000 mouse neurons, and a study concludes that a weaker Atlantic current would not cool most of Europe."
+  }
+ },
+ {
   "date": "2026-12-20",
   "resume": {
    "fr": "Google paiera 1 milliard de dollars dans un accord avec la FTC sur Gemini et les enfants, une puce supraconductrice émet des ondes térahertz à moins d’un volt, deux sursauts gamma pourraient être une seule explosion vue deux fois, un vaccin ARN sur mesure réduit les récidives du mélanome et un lac glaciaire gelé de l’Himalaya se vide en partie en plein hiver.",
