@@ -107,3 +107,9 @@
 2026-12-21 | biologie | cerveau | Un atlas des connexions du cerveau de la souris, avec 25 000 neurones reconstitués un à un
 2026-12-21 | climat | amoc | Un grand courant atlantique affaibli ne refroidirait pas la majeure partie de l’Europe, selon une étude
 2026-12-21 | pratique | reprise | Claude Code : nommer une session pour la reprendre plus tard
+2026-12-22 | ia | gptada | GPT-Ada : OpenAI réserve à des partenaires choisis son nouveau modèle
+2026-12-22 | tech | govee | Govee : une clé secrète trop facile à deviner aurait permis de piloter des millions d’objets connectés
+2026-12-22 | biologie | willard | Willard, un Triceratops adulte de plus de 8 mètres, décrit dans une nouvelle étude
+2026-12-22 | climat | records | Des records de chaleur prévisibles un an à l’avance dans certaines régions tropicales, selon une étude
+2026-12-22 | energie | stockage | Stockage par batteries aux États-Unis : deux rapports, deux chiffres pour le troisième trimestre
+2026-12-22 | pratique | role | Donner un rôle à l’IA en une phrase

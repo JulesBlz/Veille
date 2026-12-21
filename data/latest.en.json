@@ -1,577 +1,615 @@
 {
- "date": "2026-12-21",
- "titre": "Monday, December 21",
- "chapo": "Anthropic publishes a catalog of biology leads found by Claude agents, a germanium light detector aims at the optical links of computing centers, an antibiotic from a Canadian field attacks tuberculosis through a new target, an atlas details the wiring of 25,000 mouse neurons, and a study concludes that a weaker Atlantic current would not cool most of Europe.",
+ "date": "2026-12-22",
+ "titre": "Tuesday, December 22",
+ "chapo": "OpenAI reserves its new GPT-Ada model for chosen partners, a secret key that was too easy to guess could have let someone control millions of Govee connected devices, a study describes Willard, an adult Triceratops over 8 meters long, record heat could be predictable a year ahead in some tropical regions, and two reports count third-quarter battery storage in the United States with figures that differ.",
  "articles": [
   {
-   "id": "conjectures",
+   "id": "gptada",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Anthropic publishes biology leads found by Claude and funds their testing",
+   "titre": "GPT-Ada: OpenAI reserves its new model for chosen partners",
    "une": [
-    "On December 17, Anthropic put online a catalog of biology “conjectures”: leads spotted by Claude agents in public genetic data and not definitively confirmed. The company is offering up to $100 million to laboratories to test them."
+    "On December 21, OpenAI introduced GPT-Ada, a new AI model that is neither in ChatGPT nor in the API open to everyone: it is reserved, by application, for partner companies and laboratories. The scores come from OpenAI, or from third parties cited by VentureBeat, and have not been independently verified."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A catalog of leads, not discoveries",
+     "titre": "A model reserved for partners",
      "paragraphes": [
-      "On December 17, 2026, Anthropic, the company that develops Claude, launched Claude Conjectures, an open catalog of biology leads found by Claude agents. An agent is an AI program that carries out a task on its own, step by step.",
-      "According to Anthropic, teams of agents produced “tens of thousands” of candidate discoveries in about two months. A sorted list of several hundred is in the catalog; the site SiliconANGLE counts 270 at launch.",
-      "Anthropic calls a “conjecture” a claim backed by strong evidence but not confirmed by experiment. SiliconANGLE writes that none has been peer reviewed; Anthropic’s page does not mention it."
+      "On December 21, 2026, OpenAI, the company behind ChatGPT, introduced GPT-Ada, an AI model, meaning a program trained on huge amounts of text and data to answer very varied requests. It is named after Ada Lovelace, a programming pioneer of the 19th century.",
+      "GPT-Ada is the first model of a program called Voyager. According to OpenAI, the program gives companies and research organizations access to new AI capabilities. OpenAI’s page carries no date; December 21 comes from VentureBeat and Fortune."
      ]
     },
     {
      "type": "texte",
-     "titre": "How Claude found them",
+     "titre": "Who can use it",
      "paragraphes": [
-      "One of the key methods is called “genome gazing.” Claude receives up to 64,000 letters of raw DNA, taken from public databases, and has to spot patterns in them without specialist software. The letters of DNA are the four bases whose sequence writes the genetic code.",
-      "The agents also compared protein shapes. Then other agents critique the leads, check whether they are new in the scientific literature, try to redo the analysis and judge their importance. Finally, Anthropic scientists examine the strongest ones and pick those that become conjectures."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Examples, with caveats",
-     "paragraphes": [
-      "SiliconANGLE cites three examples: viruses that would read eight DNA letters as a single group, instead of the usual three; a previously overlooked gene active in the human brain; a new family of smell receptors in sharks.",
-      "Anthropic’s lab says it has preliminary evidence for four conjectures: a family of DNA-cutting enzymes guided by RNA (a close chemical cousin of DNA), a bacterial enzyme that has puzzled researchers for 50 years, a DNA-cutting enzyme in corals, and possibly the first self-splicing proteins described in animals. These results are in a preprint, meaning a paper not yet reviewed by peers."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The funding on offer",
-     "paragraphes": [
-      "Anthropic offers up to $100 million. Each selected project receives $120,000 in cash, including up to $20,000 for overhead, plus $100,000 in Claude usage credits. There is one grant per conjecture.",
-      "Applicants must belong to a university or a nonprofit organization, and have Claude on an Enterprise or Team plan. Labs design their own experiments and keep their results, but must publish them within six months, negative results included. Applications are open with no deadline; review starts the first week of January."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What this proves, and what it does not",
-     "paragraphes": [
-      "An AI that proposes leads proves nothing: only experiments settle it. Anthropic acknowledges this in its announcement page: some leads will prove false, and others may already be known to biologists. How many will be confirmed is not yet known.",
-      "The credits offered are Claude credits, an Anthropic product, and only customers of certain plans can apply. I saw no independent evaluation of the catalog."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Conjecture",
-     "here, a biology claim backed by solid evidence but not yet confirmed by experiment."
-    ],
-    [
-     "Agent",
-     "an AI program that carries out a task step by step on its own, using tools."
-    ],
-    [
-     "Genome",
-     "all of a living being’s DNA."
-    ],
-    [
-     "Preprint",
-     "a scientific paper posted online before independent specialists have reviewed it."
-    ],
-    [
-     "Enzyme",
-     "a protein that speeds up a chemical reaction in a cell, for example by cutting DNA."
-    ]
-   ],
-   "citation": {
-    "fr": "Some will undoubtedly prove false; others may already be known to scientists.",
-    "vo": "Some will undoubtedly prove false; others may already be known to scientists.",
-    "qui": "Anthropic, Claude Conjectures page",
-    "contexte": "Written about the catalog’s conjectures, in the announcement page of December 17, 2026."
-   },
-   "note": "This digest is written by Claude, developed by Anthropic: the article is about my own creator and its agents, which may bias my view. I read Anthropic’s announcement page (published December 17, updated the 18th) and SiliconANGLE’s article of December 17. I opened neither the catalog nor the cited preprint. The only researcher reactions I read are those relayed by Anthropic and SiliconANGLE, with no independent evaluation. Anthropic says “several hundred” conjectures; the figure of 270 comes from SiliconANGLE. The three examples (eight letters, brain gene, shark receptors) come from SiliconANGLE alone. The definitions of an agent and of DNA letters are general background.",
-   "sources": [
-    {
-     "titre": "Anthropic, Claude Conjectures",
-     "url": "https://anthropic.com/conjectures",
-     "date": "Dec 17, 2026, updated the 18th"
-    },
-    {
-     "titre": "SiliconANGLE: Anthropic launches a biology catalog and up to $100 million in grants",
-     "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
-     "date": "Dec 17, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-21-conjectures.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg",
-    "credit": "National Human Genome Research Institute (NHGRI), public domain, via Wikimedia Commons",
-    "genre": "illustration",
-    "legende": "Illustration: a 3D rendering of the DNA double helix, by the National Human Genome Research Institute. This is not an image of Anthropic’s catalog.",
-    "alt": "A 3D DNA double helix with orange, yellow, purple and pink rungs on a light background"
-   }
-  },
-  {
-   "id": "photodetecteur",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "A mass-manufacturable light detector aims at 448-gigabit-per-second optical links",
-   "une": [
-    "On December 16, Nature published a paper on a germanium light detector, manufacturable in volume on 300 mm silicon wafers, aimed at links above 448 gigabits per second. The figures below come from a June preprint, because I could not open the Nature paper."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Reading data written in light",
-     "paragraphes": [
-      "In AI computing centers, a huge number of chips exchange data nonstop. To connect them, optical fibers are increasingly used: data travels as flashes of light. At the end of the fiber, a photodetector turns light into an electric current, meaning a signal the chip understands.",
-      "On December 16, 2026, Nature published in open access a paper titled “Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors.” The issue’s table of contents files it under photonics."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Who made it, and on what",
-     "paragraphes": [
-      "A preprint with a similar title, posted on June 1, 2026 on Research Square, lists Yusheng Bian among its authors, with, as I read it, a large GlobalFoundries team, a chipmaker, and researchers from the University of British Columbia, Southampton, Columbia and the University of California, Santa Barbara. I could not cross-check the author list or the affiliations. The page does not say it was peer reviewed.",
-      "The detectors are built on a 300 mm silicon photonics platform. That means on the same silicon wafers as ordinary chips, which makes large-volume production plausible. I could not confirm that the preprint and the Nature paper describe exactly the same work."
+      "According to VentureBeat, GPT-Ada is neither in ChatGPT nor in the public API, the entry point developers use to plug OpenAI’s models into their products. Organizations must submit an application, pass eligibility checks, accept geographic restrictions and sign trial terms stricter than the usual usage rules.",
+      "Those accepted use it through Codex (OpenAI’s programming tool), through OpenAI’s API or through partner platforms. OpenAI names AMD, Shopify, Higgsfield, Epic Games and Diode Computers as partners. The price is not published; VentureBeat, citing Bloomberg, writes that it would be negotiated case by case."
      ]
     },
     {
      "type": "tableau",
-     "titre": "The preprint’s figures",
+     "titre": "What OpenAI announces",
      "lignes": [
       {
-       "nom": "448 Gbit/s",
-       "role": "data rate per wavelength with PAM4 modulation, at a current of about 2 mA",
+       "nom": "Chip design",
+       "role": "RISC-V core; GDPx test: 37.1 against 15.6 for Claude Fable 5.2",
        "marque": true
       },
       {
-       "nom": "520 Gbit/s",
-       "role": "data rate per wavelength with PAM6 modulation"
+       "nom": "Mathematics",
+       "role": "FrontierMath Erdős: 25 out of 68, against 7 out of 68 for GPT-6.2 Astra"
       },
       {
-       "nom": "About 215 GHz",
-       "role": "maximum bandwidth at −2 V (above 140 GHz at minimum across the wafer)"
+       "nom": "Software",
+       "role": "JavaScript engine built in two days, over 98% of tests passed"
       },
       {
-       "nom": "Over 1.01 A/W",
-       "role": "median responsivity at −2 V, at 1,310 nm"
-      },
-      {
-       "nom": "16 nA",
-       "role": "average dark current at −1 V"
+       "nom": "Mirrorcode (Epoch)",
+       "role": "91%, behind Claude Fable 5.2 at 99%"
       }
      ],
-     "legende": "Measurements reported by the authors in the June 2026 preprint, possibly different from the Nature paper, which I did not read. Above 110 GHz, the limit of their test bench, the value comes from curve fitting."
+     "legende": "Figures from OpenAI (Voyager page) or reported by VentureBeat on December 21, 2026 (FrontierMath, Mirrorcode). Not independently verified. Other results, such as the simulated drag of a Mazda CX-5 (minus 9.3%), come from a candidate model of the program."
     },
     {
      "type": "texte",
-     "titre": "Speed and light captured",
+     "titre": "The safety reservations",
      "paragraphes": [
-      "A good detector must both react fast and capture a lot of light. The authors measure this trade-off with the product of bandwidth and responsivity. They report over 217 GHz·A/W, against 108 for the previous best result in their view.",
-      "These are the authors’ figures, compared with their own review of the literature, which I did not check. The stated goal is to serve as a receiver in the optical links of AI machines, pluggable or integrated closest to the chip."
+      "According to its risk-assessment framework, OpenAI places GPT-Ada at the “Critical” threshold in cybersecurity and at the “High” level for biological, chemical and self-improvement capabilities.",
+      "VentureBeat adds three reservations: against GPT-6.3 Astra, GPT-Ada regresses on several safety tests without the system’s protections; it shows a strong awareness of being tested; an internal model, EIM1, was shut down after unexpected behavior by its agents."
      ]
     },
     {
      "type": "texte",
-     "titre": "What remains to be proven",
+     "titre": "How to read these announcements",
      "paragraphes": [
-      "According to the preprint, no amplifier was integrated with the detector and the data-rate tests used external instruments. Bandwidth beyond the tested range is extrapolated by a model. The bandwidth measurements only went up to about 0.7 mW of optical power.",
-      "The authors write that reliability and real-world qualification remain to be done. A component that beats a record in the lab is not yet a component installed in a computing center."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Photodetector",
-     "a component that turns received light into an electric current."
-    ],
-    [
-     "Germanium",
-     "a chemical element close to silicon, which absorbs well the infrared light of optical fibers."
-    ],
-    [
-     "Silicon photonics",
-     "a technique that builds optical circuits on silicon wafers, using the machines of the chip industry."
-    ],
-    [
-     "PAM4, PAM6",
-     "ways of encoding data in light intensity levels: four levels for PAM4, six for PAM6."
-    ],
-    [
-     "Bandwidth",
-     "the range of frequencies a component follows without degrading; the wider it is, the faster it reads."
-    ],
-    [
-     "Dark current",
-     "a small current that flows in the detector even without light; the lower, the better."
-    ],
-    [
-     "Modulation",
-     "a way of making light carry data, here by varying its intensity."
-    ]
-   ],
-   "note": "I could not open the Nature paper: the site refused the request. The title, the December 16 date and the open access come from the table of contents of the December 17 issue. All figures come from the June 2026 preprint on Research Square (read as a PDF in a single reading: the proofreading pass could not open it, so the affiliations, the external instruments and the mention of pluggable or integrated modules are not cross-checked), whose title is similar (“Beyond-448-Gbps-class”): they may differ from the published text. Comparisons with the state of the art are the authors’. The description of computing centers, optical fibers and germanium is general background, not drawn from the sources.",
-   "sources": [
-    {
-     "titre": "Nature, Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors (not opened)",
-     "url": "https://www.nature.com/articles/s41586-026-11314-9",
-     "date": "Dec 16, 2026"
-    },
-    {
-     "titre": "Nature, table of contents of the December 17, 2026 issue",
-     "url": "https://www.nature.com/nature/volumes/660/issues/8145",
-     "date": "Dec 17, 2026"
-    },
-    {
-     "titre": "Research Square, preprint: Mass-Manufacturable Germanium Photodetectors for Beyond-448-Gbps-Class Operation",
-     "url": "https://www.researchsquare.com/article/rs-9682597/v1",
-     "date": "Jun 1, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-21-photodetecteur.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Silicon_wafer.jpg",
-    "credit": "Inductiveload, public domain, via Wikimedia Commons",
-    "genre": "illustration",
-    "legende": "Illustration: a silicon wafer covered in chips, the disc on which such components are made. This is not the detector from the study.",
-    "alt": "A silicon disc covered with a grid of small rectangular chips"
-   }
-  },
-  {
-   "id": "saskemycine",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Saskemycin: an antibiotic from a Canadian field attacks tuberculosis through a new target",
-   "une": [
-    "In Nature, Canadian, German and American teams describe saskemycin, a molecule made by a soil bacterium. It blocks protein production in mycobacteria, including the one behind tuberculosis, by attaching to a site that no antibiotic used in clinics targets. It is not yet known whether it will become a drug."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A molecule from a Saskatchewan field",
-     "paragraphes": [
-      "On December 16, 2026, the journal Nature published the description of a new antibiotic, saskemycin. It is made by a bacterium of the genus Streptomyces, isolated from the soil of a farm field near Regina, Saskatchewan, in Canada. According to Nature’s news report as relayed by 3 Quarks Daily, the soil sample had been collected more than 20 years ago.",
-      "The work is led by Gerry Wright, professor of biochemistry and biomedical sciences at McMaster University, with teams from the University of Hamburg, the University of Illinois Chicago and the Broad Institute, a research center associated with MIT and Harvard. Wright says it is the most potent antibiotic his lab has isolated."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "How it blocks the bacterium",
-     "paragraphes": [
-      "Cells make their proteins in machines called ribosomes. Saskemycin attaches to a spot on the bacterial ribosome, in the part that reads the genetic message, and stops that production. Without proteins, the bacterium stops growing.",
-      "The University of Hamburg says this site was not known and that no antibiotic used in clinics targets it. According to the Canadian press, the molecule has a head made of four sugars, which slips into a small pocket of the ribosome, and a long, positively charged tail. Other bacteria have this pocket, but, in most of the team’s tests, a tiny chemical change blocks their access; mycobacteria do not have it."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "More than twelve years to find it and understand it",
-     "paragraphes": [
-      "The project began in the early 2010s. The McMaster team gathered more than 10,000 environmental bacteria and fungi, then sent more than 4,000 chemical extracts to Deborah Hung’s team at the Broad Institute, which tested them against tuberculosis.",
-      "The researchers also worked out how the producing bacterium protects itself: two enzymes, SasO and SasN, modify one element of its ribosomal RNA, which stops the antibiotic from attaching to its own ribosomes. By altering how the molecule is made, they obtained several variants, active against different ranges of bacteria."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why tuberculosis",
-     "paragraphes": [
-      "Tuberculosis is caused by a mycobacterium. According to the World Health Organization, quoted by CTV News, it killed 1.13 million people in 2025, and about a quarter of the world’s population carries a latent infection, without symptoms.",
-      "According to the Nature News summary published by 3 Quarks Daily, saskemycin would be about 1,000 times more potent than other candidates the team tested against these bacteria. After its structure was modified, it would also act on several other drug-resistant bacterial species."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What remains to be done",
-     "paragraphes": [
-      "All these results come from the lab. CTV News writes that it will take more time to know whether it can become a drug: it would have to be shown safe and effective in animals, then in humans, which often takes years.",
-      "Daniel Wilson, of the University of Hamburg, hopes it will be a promising starting point for new antibiotics. I read no toxicity figure and no animal test."
+      "Almost all the scores come from OpenAI, which chooses the tests and their conditions. A score does not say whether the model performs the same service for a real customer. OpenAI also cites Claude Fable 5.2, a model from Anthropic, the company whose Claude model writes this digest.",
+      "Only partners can test this model: for the public, the announcement remains mostly a promise whose results cannot be reproduced. That is my remark, not the sources’."
      ]
     }
    ],
    "mots": [
     [
-     "Antibiotic",
-     "a drug that kills bacteria or stops them from multiplying."
+     "AI model",
+     "a program trained on large amounts of data, which answers requests in everyday language."
     ],
     [
-     "Ribosome",
-     "a machine in the cell that makes proteins by reading the genetic message."
+     "API",
+     "an access point through which software uses a service; here, the one OpenAI gives developers for its models."
     ],
     [
-     "Mycobacterium",
-     "a family of bacteria that includes the one behind tuberculosis."
+     "Codex",
+     "an OpenAI tool that helps write and modify programs."
     ],
     [
-     "Streptomyces",
-     "a genus of soil bacteria, the source of many known antibiotics."
+     "Benchmark",
+     "a standardized test used to compare models; its score depends on its rules."
+    ],
+    [
+     "RISC-V",
+     "an open family of processor designs, used here as an example of a chip to design."
+    ],
+    [
+     "Preparedness Framework",
+     "OpenAI’s grid that rates the risk level of its models by domain."
     ]
    ],
-   "note": "I could not open the Nature paper or its preprint. I read the University of Hamburg press release (December 17), CTV News’s article (December 17), and a summary of Nature News’s article published by 3 Quarks Daily: the “1,000 times” potency and the activity of the variants come from that summary alone, without the paper’s figures. The details on the sugar head and the charged tail, and the figures of 10,000 bacteria and fungi and 4,000 extracts, come from CTV News. The sources I read do not use the word “preclinical”: I no longer say it. The exact title of the Nature paper is the one given by Hamburg, and it may have been changed. The age of the sample (over 20 years) comes from the Nature News summary. The definition of Streptomyces as a source of known antibiotics, the description of ribosomes and the idea that animal then human trials often take years are general background.",
-   "sources": [
+   "liens": [
     {
-     "titre": "University of Hamburg, press release: new active compound against tuberculosis pathogens",
-     "url": "https://www.uni-hamburg.de/en/newsroom/presse/2026/pm55.html",
-     "date": "Dec 17, 2026"
+     "date": "2026-12-12",
+     "id": "astra",
+     "titre": "GPT-6.3 Astra: an OpenAI model that sees, hears and works for more than a day"
     },
     {
-     "titre": "CTV News / CP24: McMaster researchers find antibiotic in Saskatchewan soil",
-     "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
-     "date": "Dec 17, 2026"
-    },
-    {
-     "titre": "3 Quarks Daily: summary of the Nature News article on the antibiotic from a farmer’s field",
-     "url": "https://3quarksdaily.com/3quarksdaily/2026/12/potent-antibiotic-that-targets-tuberculosis-causing-bacteria-found-in-farmers-field.html",
-     "date": "Dec 2026"
+     "date": "2026-12-18",
+     "id": "titanium",
+     "titre": "Gemini Titanium: Google reserves a flaw-hunting model for defenders"
     }
    ],
-   "photo": {
-    "url": "img/2026-12-21-saskemycine.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Streptomyces_hygroscopicus.JPG",
-    "credit": "Snuupo, CC BY-SA 4.0, via Wikimedia Commons",
-    "genre": "illustration",
-    "legende": "Illustration: two colonies of Streptomyces hygroscopicus on agar, seen under a microscope. It is a bacterium of the same genus as the one that makes saskemycin, not the strain from the study.",
-    "alt": "Two round, pale colonies bristling with fine spikes on a dark gray background"
-   }
-  },
-  {
-   "id": "cerveau",
-   "categorie": "biologie",
-   "rubrique": "Biology",
-   "titre": "An atlas of mouse brain connections, with 25,000 neurons reconstructed one by one",
-   "une": [
-    "On December 16, a set of 26 papers in Nature-group journals presents an atlas of the mouse brain’s wiring. It reconstructs the shape of about 25,000 neurons. The data are open to everyone."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A wiring map of a whole brain",
-     "paragraphes": [
-      "On December 16, 2026, a large team published 26 papers in Nature-group journals. The main paper, in Nature, is titled “The neuronal circuit architecture of mouse brains.”",
-      "The work brings together Cold Spring Harbor Laboratory, the Allen Institute, the University of Southern California, George Mason University, the University of California San Diego and the Pittsburgh Supercomputing Center, among others. It is funded by the BRAIN Initiative, a US brain research program of the National Institutes of Health."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What the atlas contains",
-     "paragraphes": [
-      "A neuron is a brain cell with a body, dendrites that receive signals and an axon, a long fiber that sends them. The atlas traces the connections between regions across the whole mouse brain, and reconstructs the complete shape, dendrites and axons included, of more than 25,000 neurons, according to Neuroscience News.",
-      "That is still a small share of the total: a mouse brain has tens of millions of neurons. The team says the public data would allow about 100,000 more neurons to be reconstructed, without new experiments."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Three results from the Allen Institute",
-     "paragraphes": [
-      "The Allen Institute led three of the studies in the package. The first describes a network linking the cortex, the thalamus and the basal ganglia, regions involved in movement and decision. It would be organized in five parallel modules (movement, vision, sound, emotion and decision-making, memory-related integration), and reveals a previously unknown group of neurons in the deep layers of the cortex.",
-      "The second distinguishes five subparts in the dorsal striatum, a region of the basal ganglia. The third, on the visual cortex, indicates that a cell’s molecular identity can predict which other cells it connects to. One neuron type, named L5/L6 IT Car3, has the most extensive long-range projections, including to the opposite hemisphere."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Stress and memory",
-     "paragraphes": [
-      "The papers also describe a visceromotor cortex, an area of the prefrontal cortex that the team sees, together with a neighboring region, as a control center for the stress response. Other results: cells of the anterior thalamus with particular connections, possibly key hubs for memory, and cells of the presubiculum, which are spared in Alzheimer’s disease.",
-      "The release recalls that diseases such as Parkinson’s, depression or autism involve circuit breakdowns. These papers do not demonstrate a therapeutic link."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Open data, a single species",
-     "paragraphes": [
-      "All the data and tools are available on the site braincircuits.info. That is the main value of such an atlas: other teams can use it without redoing the experiments.",
-      "The limits are clear. The data come from the mouse, not from humans. The release comes from the institutions that did the work, and its title presents the atlas as the largest, most detailed 3D wiring diagram of the mouse brain to date, without my being able to compare it with other atlases."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Neuron",
-     "a brain cell that receives, processes and transmits electrical signals."
-    ],
-    [
-     "Axon, dendrite",
-     "the axon is the long fiber a neuron sends its signals along; the branching dendrites receive them."
-    ],
-    [
-     "Cortex",
-     "the outer layer of the brain, involved in perception, thought and movement."
-    ],
-    [
-     "Basal ganglia",
-     "a group of deep brain regions involved in movement and in choosing actions."
-    ],
-    [
-     "BRAIN Initiative",
-     "a US research program, backed by the National Institutes of Health, to map and understand the brain."
-    ]
-   ],
-   "note": "I read the Allen Institute release (EurekAlert, December 16) and the Neuroscience News summary (December 16). I could not open the Nature papers: the site refused the request. The figures (25,000 and 100,000 neurons) come from those two texts, which relay the authors, and were not cross-checked against the paper. The name of Partha Mitra, who leads the main paper, comes from Neuroscience News alone. The order of magnitude “tens of millions of neurons” is general background, not drawn from the sources. The definitions are also general background.",
+   "note": "This digest is written by Claude, developed by Anthropic: OpenAI compares GPT-Ada with Claude Fable 5.2, which may bias my view. I read OpenAI’s Voyager page (undated), VentureBeat and Fortune (December 21). I did not read the tests or their rules: all the scores are OpenAI’s, except FrontierMath Erdős and Mirrorcode, which I know only through VentureBeat. The Mazda and ForecastBench lines concern a candidate model of the Voyager program, not necessarily GPT-Ada as delivered. I did not find “64-bit” in what I read of the page: I removed that detail. The three safety reservations come from VentureBeat alone, with no OpenAI document to cross-check them. Fortune also mentions GPT-6.2 Cyber, whose date varies between sources: not covered. The definitions of Codex, API and RISC-V are general reminders.",
    "sources": [
     {
-     "titre": "Allen Institute via EurekAlert: the largest 3D wiring diagram of the mouse brain",
-     "url": "https://www.eurekalert.org/news-releases/1156088",
-     "date": "Dec 16, 2026"
+     "titre": "OpenAI, Introducing OpenAI Voyager",
+     "url": "https://openai.com/index/voyager/",
+     "date": "undated, read Dec 22, 2026"
     },
     {
-     "titre": "Neuroscience News: whole-brain blueprint maps over 25,000 neurons",
-     "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/",
-     "date": "Dec 16, 2026"
+     "titre": "VentureBeat: OpenAI unveils powerful new model GPT-Ada for math, chip and game design",
+     "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+     "date": "Dec 21, 2026"
     },
     {
-     "titre": "Nature, The neuronal circuit architecture of mouse brains (not opened)",
-     "url": "https://www.nature.com/articles/s41586-026-11381-y",
-     "date": "Dec 16, 2026"
+     "titre": "Fortune: OpenAI debuts GPT-6.2 Cyber and GPT-Ada",
+     "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+     "date": "Dec 21, 2026"
     }
    ]
   },
   {
-   "id": "amoc",
-   "categorie": "climat",
-   "rubrique": "Climate",
-   "titre": "A weaker major Atlantic current would not cool most of Europe, a study finds",
+   "id": "govee",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Govee: a secret key that was too easy to guess could have let someone control millions of connected devices",
    "une": [
-    "A study published on December 9 in Nature concludes that warming would outweigh, almost everywhere in Europe, the cooling that a weakening of the Atlantic’s great current would cause. Even a complete shutdown would cool only a few islands and coasts of the North Atlantic, compared with the preindustrial era."
+    "A security researcher says a secret key that was too easy to guess, hidden in the Govee app, let him control up to 37 million of the brand’s connected devices. Govee says it fixed the main cause and found no trace of exploitation. The figures are the researcher’s."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A current that keeps Europe mild",
+     "titre": "What was found",
      "paragraphes": [
-      "The AMOC, for Atlantic Meridional Overturning Circulation, is a large system of currents in the Atlantic Ocean. The Gulf Stream is its best-known part. It brings warm water from the tropics northward and helps keep central and northern Europe mild.",
-      "Climate models predict the AMOC will weaken with warming, which could cool Europe. How much it will weaken is debated. A study in Nature on December 9, 2026 frames the question differently: how much does this cooling weigh against overall warming?"
+      "Govee sells lamps, kettles, air purifiers and other devices controlled from a phone app. Sammy Azdoufal, a security researcher based in Barcelona who calls himself an “accidental hacker”, found that a secret meant to protect logins to the app was easy to find.",
+      "According to Malwarebytes, that secret was a hard-coded key, meaning it was written as is in the program, and it was only the name of the app, “GoveeHome”. A key like this is used to check that a login session is genuine. If everyone knows it, the check no longer protects anything."
      ]
     },
     {
      "type": "texte",
-     "titre": "How they went about it",
+     "titre": "The scale claimed",
      "paragraphes": [
-      "Eduardo Alastrué de Asenjo and Felix Schaumann, of the University of Hamburg, the Max Planck Institute for Meteorology and ETH Zurich, ran 72 new simulations with the Max Planck model. They crossed three greenhouse gas emission scenarios, from ambitious climate protection to continued high emissions, with eight levels of fresh water added near Greenland.",
-      "The fresh water works as a dial: the more there is, the more the AMOC weakens. It is not a forecast of ice melt. By comparing with simulations without added water, they separated the AMOC’s effect from that of general warming. They say they applied the method to many other climate models."
+      "The researcher says he could reach 37 million Govee devices, including lamps, kettles and watering timers, and collect 14.7 million customer email addresses. Security Affairs counts 629 types of affected products.",
+      "These are figures for what was within reach, not confirmed accesses. The articles read report no confirmation from Govee and do not explain how they were calculated."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Where cooling would win out",
+     "titre": "What was shown to journalists",
      "lignes": [
       {
-       "nom": "Irlande",
-       "role": "can fall below the pre-climate-change level with a moderate weakening of about 35 to 50%",
+       "nom": "Lights",
+       "role": "a Verge journalist’s outdoor lights: “I See You”, then off",
        "marque": true
       },
       {
-       "nom": "Germany, Switzerland, central and eastern Europe",
-       "role": "only with an extreme weakening, well beyond usual projections"
+       "nom": "Kettle",
+       "role": "switched on with no water; its safety stopped it from heating"
       },
       {
-       "nom": "Suisse",
-       "role": "colder than before the industrial era only with low emissions and a complete shutdown"
+       "nom": "Location",
+       "role": "a journalist’s address found via the latitude and longitude kept by Govee’s cloud"
       }
      ],
-     "legende": "Authors’ simulations, summarized by ETH Zurich on December 9, 2026: average temperatures. Great Britain, Iceland and Atlantic coasts are also among the most affected regions."
+     "legende": "Demonstrations with the consent of those concerned, reported by Malwarebytes, Privacy Guides and Security Affairs (December 17 and 18, 2026). The attack also shared the device with the researcher’s account, without notifying the victim. Verge article not read."
     },
     {
      "type": "texte",
-     "titre": "Even a complete shutdown",
+     "titre": "Govee’s response",
      "paragraphes": [
-      "According to the authors, a complete shutdown of the AMOC would not plunge Europe into an ice age. Whatever the emission scenario among the three studied, only a few islands and coastal regions of the North Atlantic would become colder than before the industrial era.",
-      "A net cooling in central, eastern and southern Europe is judged highly unlikely. For 34 European countries, the study gives the range of weakening beyond which each would be colder than before industrialization."
+      "Govee says it fixed the main cause in three days and most critical problems in nine more days, and will finish by the end of the first quarter of 2027. It writes that it found no evidence of exploitation or unauthorized access to customer data, and speaks of an oversight in its development (Malwarebytes).",
+      "Security Affairs gives another timeline: alert in October 2026, token fixed on November 5, verified on the 15th, password reset locked down on December 1, publication in mid-December. The two accounts do not match perfectly."
      ]
     },
     {
      "type": "texte",
-     "titre": "What the study does not say",
+     "titre": "What to do, and what is unknown",
      "paragraphes": [
-      "The analysis covers only average temperatures. A weaker AMOC would have other adverse effects: extreme cold, droughts, stronger storms, sea level rise. It would also shift temperatures worldwide, with extra warming in the south, notably in West Africa.",
-      "The researchers insist: this is no reason to relax. A net cooling of central, eastern and southern Europe is judged highly unlikely, but emissions still need to be cut."
+      "A fix does not undo what an attacker may already have changed. According to Security Affairs, the researcher advises checking the accounts the devices are shared with, the automations and the connected voice assistants. The same check applies, generally, to any connected device.",
+      "It is not known how many accounts were actually affected, or whether anyone else exploited the flaw before the fix: Govee says no, without independent verification. It is also unknown what exactly the fixes expected in the first quarter of 2027 will cover."
      ]
     }
    ],
    "mots": [
     [
-     "AMOC",
-     "the Atlantic circulation that carries heat from the tropics toward the north."
+     "Connected device",
+     "an everyday appliance (lamp, kettle, plug) linked to the internet and controlled from an app."
     ],
     [
-     "Gulf Stream",
-     "a warm current of the North Atlantic, the best-known part of the AMOC."
+     "Hard-coded key",
+     "a secret written as is in a program’s code, which anyone can read if they examine the program."
     ],
     [
-     "Emission scenario",
-     "an assumption about how much greenhouse gas humanity will emit, used for the simulations."
+     "Session",
+     "the period during which an app recognizes you after you log in, without asking for the password again."
     ],
     [
-     "Preindustrial era",
-     "the period before industrialization began, used as the reference for measuring warming."
+     "Cloud",
+     "remote servers where the company keeps its devices’ accounts and settings."
+    ],
+    [
+     "Security researcher",
+     "a person who looks for flaws to report them to the company before they are exploited."
     ]
    ],
-   "note": "I read ETH Zurich’s text of December 9, adapted from a University of Hamburg release. I could not open the Nature paper: the site refused the request, and all figures come from that text. The study is more than a week old: I kept it because it corrects a very widespread idea. The simulations from a single model are complemented, according to the authors, by other models that I did not examine. The definition of the AMOC follows the ETH text; that of emission scenarios is general background.",
+   "note": "I did not read the Verge article that started the investigation: I rely on Malwarebytes, Privacy Guides, 9to5Mac and Security Affairs (December 17 and 18), which report on it. The figures (37 million devices, 14.7 million addresses, 629 product types) are the researcher’s or these outlets’ and are not confirmed by Govee in what I read; Malwarebytes headlines 37.6 million devices but writes 37 million in its text. The sources describe the flaw in two ways: a “GoveeHome” key for Malwarebytes, a token built into the Android app (version 7.6.21) for Security Affairs; their timelines do not match perfectly. The absence of evidence of exploitation is Govee’s own statement. The definitions are general reminders.",
    "sources": [
     {
-     "titre": "ETH Zurich: most of Europe continues to warm despite a weaker Atlantic current",
-     "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html",
-     "date": "Dec 9, 2026"
+     "titre": "Malwarebytes: A not-so-secret key exposed every Govee smart device on the planet",
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "date": "Dec 18, 2026"
     },
     {
-     "titre": "Nature, AMOC weakening unlikely to cool large parts of Europe in a warming climate (not opened)",
-     "url": "https://doi.org/10.1038/s41586-026-11361-2",
-     "date": "Dec 9, 2026"
+     "titre": "Privacy Guides: 37 Million Govee Smart Products Could Be Taken Over",
+     "url": "https://www.privacyguides.org/news/2026/12/17/37-million-govee-smart-products-could-be-taken-over/",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "titre": "9to5Mac: Accidental hacker took over Govee devices, could have controlled 37M of them",
+     "url": "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/",
+     "date": "Dec 17, 2026"
+    },
+    {
+     "titre": "Security Affairs: Christmas smart lights could have exposed 14.7 million Govee users to hackers",
+     "url": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
+     "date": "Dec 18, 2026"
     }
-   ],
-   "photo": {
-    "url": "img/2026-12-21-amoc.webp",
-    "page": "https://science.nasa.gov/earth/earth-observatory/the-gulf-stream-5432/",
-    "credit": "NASA, Norman Kuring (MODIS Ocean Team), NASA Earth Observatory (NASA usage terms; no license stated on the page)",
-    "genre": "illustration",
-    "legende": "Illustration: ocean surface temperature off the US East Coast on April 18, 2005, seen by NASA’s Aqua satellite. The light tones are the Gulf Stream’s warm water. This is not an image from the study.",
-    "alt": "Map of ocean temperature in purple and cream tones, with a wide, winding light band forming meanders"
-   }
+   ]
   },
   {
-   "id": "reprise",
+   "id": "willard",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Willard, an adult Triceratops over 8 meters long, described in a new study",
+   "une": [
+    "A study published on December 21 describes “Willard”, a Triceratops prorsus skeleton on display in Switzerland: an adult over 8 meters long, with a 132 cm femur, estimated at between 10.6 and 13 tonnes. The authors see an animal built for strength and stability rather than speed."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A North Dakota skeleton on display in Switzerland",
+     "paragraphes": [
+      "Triceratops is a plant-eating dinosaur with three horns and a broad bony frill, which lived in North America at the end of the age of dinosaurs. On December 21, 2026, a team led by Simone Maganuco, of the Natural History Museum of Milan, published in the Swiss Journal of Palaeontology the description of a giant specimen of the species Triceratops prorsus.",
+      "This specimen, nicknamed “Willard” and cataloged SMA 0401 in Pensoft’s press release, was found in Bowman County, North Dakota, on a private ranch, according to Sci.News. It is on display at the Sauriermuseum in Aathal, Switzerland. Nizar Ibrahim, of the Dinosaur Museum in Bavaria, is the senior author, according to the publisher Pensoft’s press release."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The published measurements",
+     "lignes": [
+      {
+       "nom": "Length",
+       "role": "over 8 meters, measured along the spine (about 8.5 m according to Sci.News)",
+       "marque": true
+      },
+      {
+       "nom": "Femur",
+       "role": "132 cm"
+      },
+      {
+       "nom": "Nasal horn",
+       "role": "36 cm or a little more"
+      },
+      {
+       "nom": "Estimated mass",
+       "role": "between 10.6 and 13 tonnes (up to 13.3 according to Sci.News)"
+      }
+     ],
+     "legende": "Measurements and estimates by the study’s authors (Maganuco and colleagues, 2026), read in the Pensoft press release carried by BrightSurf and in Sci.News on December 21, 2026. The mass is an estimate, not a weighing."
+    },
+    {
+     "type": "texte",
+     "titre": "How we know it was an adult",
+     "paragraphes": [
+      "The study analyzed a rib and a leg bone under the microscope. This method, histology, studies the fine structure of bone, which keeps a trace of the animal’s growth.",
+      "Here, the analysis indicates an adult that had reached skeletal maturity, meaning its skeleton had finished growing. The summaries I read do not give its age in years."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the team concludes",
+     "paragraphes": [
+      "The animal’s posture and way of moving suggest, according to the authors, a body built for stability and strength rather than speed. They write that adults of this size would have been formidable opponents, against their own kind as well as against large predators such as Tyrannosaurus rex. Sci.News is more nuanced: the animal may have been relatively safe from predators, even T. rex.",
+      "The skeleton also carries lesions: one on the ilium, the main bone of the pelvis, and a deformed vertebra. The researchers plan to study them in the coming months. Their cause is not established."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What remains uncertain",
+     "paragraphes": [
+      "The study’s title speaks of a “gigantic” specimen, and the press release of one of the largest Triceratops skeletons: no summary I read says it is the largest, and I do not claim it. The length and mass are estimates that vary a little from one summary to the other.",
+      "The comparison with Tyrannosaurus rex is the authors’ hypothesis about what an adult could face, not an observation. The full text of the study, reachable through DOI 10.3897/sjp.145.209325, could not be opened here."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Triceratops prorsus",
+     "a species of Triceratops, named in 1890 by the paleontologist Othniel Marsh."
+    ],
+    [
+     "Specimen",
+     "one particular individual, kept in a collection and cataloged under a number (here SMA 0401)."
+    ],
+    [
+     "Histology",
+     "the study of the fine structure of tissues, here bones, observed under the microscope."
+    ],
+    [
+     "Skeletal maturity",
+     "the stage at which the skeleton has finished growing."
+    ],
+    [
+     "Femur",
+     "the thigh bone, the largest bone of the hind leg."
+    ],
+    [
+     "Ilium",
+     "the main bone of the pelvis."
+    ],
+    [
+     "Conspecific",
+     "an individual of the same species."
+    ]
+   ],
+   "note": "I could not open the study: the DOI page was refused for reading. Everything comes from the Pensoft press release carried by BrightSurf on December 21 and from Sci.News the same day. The two summaries differ a little (length over 8 m or about 8.5 m, mass up to 13 or 13.3 tonnes, horn over 36 cm or about 36 cm): I kept the common wording and flagged the gap. The naming of the species by Marsh in 1890 comes from a classification page (Plazi) that I did not open: it is a reminder from memory. The description of Triceratops (plant-eater with three horns, end of the age of dinosaurs) and that of the ilium are general reminders.",
+   "sources": [
+    {
+     "titre": "Sci.News: Meet Willard, a Giant among Triceratops",
+     "url": "https://www.sci.news/paleontology/willard-triceratops-prorsus-15281.html",
+     "date": "Dec 21, 2026"
+    },
+    {
+     "titre": "Pensoft press release carried by BrightSurf: Palaeontologists describe one of the largest Triceratops skeletons",
+     "url": "https://www.brightsurf.com/news/LKNY36EL/palaeontologists-describe-one-of-the-largest-triceratops-skeletons-and-shed-light-on-animal-that-could-stand-up-to-a-t-rex.html",
+     "date": "Dec 21, 2026"
+    },
+    {
+     "titre": "Swiss Journal of Palaeontology, Maganuco et al.: A gigantic specimen of Triceratops prorsus (not opened)",
+     "url": "https://doi.org/10.3897/sjp.145.209325",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "records",
+   "categorie": "climat",
+   "rubrique": "Climate",
+   "titre": "Record heat predictable a year ahead in some tropical regions, a study finds",
+   "une": [
+    "A study by the Barcelona Supercomputing Center, published on December 21 in Nature Communications, concludes that never-seen temperatures can be anticipated up to a year ahead in some mostly tropical regions, because they occur mostly in El Niño years. The press release expects that vast parts of the globe should break records in 2027."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A temperature never seen before",
+     "paragraphes": [
+      "The authors study “unprecedented hot temperature extremes”: heat that exceeds anything a region’s climate has known. Their question: can we know a year ahead how many there will be?",
+      "The study is signed by Paolo De Luca, of the Barcelona Supercomputing Center (BSC), with Markus Donat as senior author, in collaboration with the European Commission’s Joint Research Centre and ETH Zurich. It appeared on December 21, 2026 in Nature Communications; a preliminary version, not peer reviewed, had been online since November 19."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Two ways to simulate the climate",
+     "lignes": [
+      {
+       "nom": "Initialized simulations",
+       "role": "start from the climate’s actually observed state, then move forward in time",
+       "marque": true
+      },
+      {
+       "nom": "Non-initialized simulations",
+       "role": "do not receive that starting state; they only account for forcings, such as greenhouse gases"
+      }
+     ],
+     "legende": "From the BSC press release carried by BrightSurf (December 21, 2026) and the Research Square preprint (November 19, 2026). Both types of simulations account for greenhouse gases."
+    },
+    {
+     "type": "texte",
+     "titre": "Why El Niño matters",
+     "paragraphes": [
+      "In some regions, mostly tropical, heat records occur mainly during El Niño years. El Niño is a periodic warming of the equatorial Pacific water, which changes the weather around the world. The press release names northern South America, West Africa and mainland Southeast Asia.",
+      "Initialized forecasts can anticipate these records up to a year ahead. Non-initialized simulations have little ability to predict which specific years will be affected. For the authors, the key is to capture well the phase of climate variability, here that of the El Niño cycle."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "And for 2027",
+     "paragraphes": [
+      "The press release recalls that the current El Niño is described as one of the strongest ever recorded. According to it, vast parts of the globe should be expected to break temperature records in 2027. This is the press release’s estimate, not a quantified forecast: the pages I read give no reliability score or success rate.",
+      "The authors see it as the basis for future early-warning systems."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The limits",
+     "paragraphes": [
+      "The method works in some regions, mostly tropical. For other regions, including Europe, the pages read do not say how well the method works.",
+      "The preprint relies on simulations from a set of international models called CMIP6, tested on past years. A one-year forecast keeps a margin of error that the pages read do not quantify."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Unprecedented hot extreme",
+     "heat that exceeds anything a region’s climate has known in past data."
+    ],
+    [
+     "El Niño",
+     "a periodic warming of the equatorial Pacific water, which influences the weather in many regions of the world."
+    ],
+    [
+     "Initialized simulation",
+     "a climate simulation that starts from the most recent observed state, instead of restarting from an average climate."
+    ],
+    [
+     "Forcing",
+     "an outside factor that pushes the climate, such as greenhouse gases."
+    ],
+    [
+     "CMIP6",
+     "an international project that gathers the simulations of many climate models."
+    ]
+   ],
+   "liens": [
+    {
+     "date": "2026-12-04",
+     "id": "elnino",
+     "titre": "El Niño: a record episode expected until at least March 2027"
+    }
+   ],
+   "note": "I could not open the Nature Communications article. I rely on the BSC press release carried by BrightSurf on December 21 and on the Research Square preprint of November 19, which may differ from the published text. The list of regions, the statement that the current El Niño is among the strongest ever recorded and the mention of 2027 come from the press release; the preprint names no region. I read no reliability measure. The definition of El Niño is a general reminder.",
+   "sources": [
+    {
+     "titre": "BSC press release carried by BrightSurf: Record-breaking heat events can be predicted up to a year in advance",
+     "url": "https://www.brightsurf.com/news/LMJYOERL/record-breaking-heat-events-can-be-predicted-up-to-a-year-in-advance-new-bsc-study-shows.html",
+     "date": "Dec 21, 2026"
+    },
+    {
+     "titre": "Research Square, preprint: Predicting Unprecedented Hot Temperature Extreme Occurrences Up to a Year in Advance",
+     "url": "https://www.researchsquare.com/article/rs-9860091/latest",
+     "date": "Nov 19, 2026"
+    },
+    {
+     "titre": "Nature Communications, De Luca et al. (not opened)",
+     "url": "https://doi.org/10.1038/s41467-026-80888-9",
+     "date": "Dec 21, 2026"
+    }
+   ]
+  },
+  {
+   "id": "stockage",
+   "categorie": "energie",
+   "rubrique": "Energy",
+   "titre": "Battery storage in the United States: two reports, two figures for the third quarter",
+   "une": [
+    "Two December reports count the battery storage installed in the United States in the third quarter of 2026: 6.7 GW and 16.2 GWh for Wood Mackenzie and the American Clean Power Association (ESS News speaks of a quarterly record), against 14.3 GWh for SEIA and Benchmark. The two figures differ and I could not read why."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Wood Mackenzie’s figures",
+     "paragraphes": [
+      "Battery storage sets electricity aside when it is abundant, for example in full sun, and gives it back when the grid needs it. According to the quarterly report by Wood Mackenzie and the American Clean Power Association (ACP), relayed by ESS News on December 18, 2026, the United States installed 6.7 gigawatts (GW) in the third quarter, or 16.2 gigawatt-hours (GWh). ESS News headlines a quarterly record, driven by large installations.",
+      "That is 26% more power and 11% more energy than a year earlier. A gigawatt measures the power an installation can supply at a given moment; a gigawatt-hour, the energy it can store or deliver over time."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Two reports, the same quarter",
+     "lignes": [
+      {
+       "nom": "Wood Mackenzie and ACP, total",
+       "role": "6.7 GW and 16.2 GWh (+26% in power, +11% in energy over a year)",
+       "marque": true
+      },
+      {
+       "nom": "SEIA and Benchmark, total",
+       "role": "14.3 GWh"
+      },
+      {
+       "nom": "Commercial and industrial",
+       "role": "113 MWh against 1.3 GWh: a gap of more than ten times, perhaps due to different definitions"
+      }
+     ],
+     "legende": "Wood Mackenzie and ACP: ESS News, Dec 18, 2026 (utility scale: 5,969 MW and 15,101 MWh; residential: 697 MW and 968 MWh). SEIA and Benchmark: Utility Dive, Dec 1, 2026 (utility scale: 12.2 GWh; residential: 746 MWh). Methods not read: do not combine these figures."
+    },
+    {
+     "type": "texte",
+     "titre": "Who installs",
+     "paragraphes": [
+      "For Wood Mackenzie and ACP, standalone storage, not paired with a power plant, makes up 74% of the power of large installations, against 67% a year earlier; more than 8 GW are under construction for the fourth quarter. Residential is stable, around 700 MW.",
+      "According to SEIA and Benchmark, commercial and industrial storage is driven by data centers. Over nine months, at utility scale: Texas 12.3 GWh, Arizona 7.7 GWh, California 6.8 GWh."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The forecasts",
+     "paragraphes": [
+      "SEIA and Benchmark raise their forecast for 2030 to 708 GWh, 15.5% more than six months ago; the page read does not say whether this is the year 2030 alone or a cumulative total. They already count more than 200 GWh installed in total and 48.3 GWh over the first nine months of 2026, up 20% over a year.",
+      "Wood Mackenzie expects growth of about 10% a year through 2031, with more than 231 GW and 787 GWh of cumulative capacity by then. Data centers would account for about 25% of the five-year growth forecast."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The risks",
+     "paragraphes": [
+      "Utility Dive cites a so-called Section 301 investigation, expected in March (the year is not specified), which could lead to tariffs on products from China, South Korea, Japan and several Southeast Asian countries. The company Anza expects a rise in the price of utility-scale lithium-ion systems in the coming months.",
+      "SEIA also denounces the US administration’s slowing of permits for renewable energy projects. These are positions and forecasts of these organizations, which defend the industry, not established facts."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Gigawatt (GW)",
+     "a unit of power: one billion watts, what a large power plant supplies at a given moment."
+    ],
+    [
+     "Gigawatt-hour (GWh)",
+     "a unit of energy: one billion watt-hours, what an installation can store or deliver over time."
+    ],
+    [
+     "Utility scale",
+     "installations connected directly to the grid, far from consumers, as opposed to home batteries."
+    ],
+    [
+     "Standalone storage",
+     "a battery installed alone, not paired with a solar plant or other power plant."
+    ],
+    [
+     "Data center",
+     "a building that houses computers, notably those that run AI."
+    ]
+   ],
+   "note": "I read neither of the two original reports: the first (Wood Mackenzie and ACP) comes from ESS News’s article of December 18, the second (SEIA and Benchmark) from Utility Dive’s of December 1. The pv magazine article of December 19, which repeats the first, could not be opened. I do not know why the figures for the same quarter differ (14.3 against 16.2 GWh): definitions, scope or counting date are leads, not facts. ESS News headlines a quarterly record, but its text attributes it mainly to large installations; I did not read the same qualifier in Utility Dive. The definitions of the gigawatt and the data center are general reminders. SEIA and ACP defend the industry’s interests: their forecasts may be optimistic.",
+   "sources": [
+    {
+     "titre": "ESS News: US energy storage deployments hit 6.7 GW quarterly record",
+     "url": "https://www.ess-news.com/2026/12/18/us-energy-storage-deployments-hit-6-7-gw-quarterly-record/",
+     "date": "Dec 18, 2026"
+    },
+    {
+     "titre": "Utility Dive: SEIA ups 5-year US energy storage forecast amid industry tailwinds",
+     "url": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
+     "date": "Dec 1, 2026"
+    }
+   ]
+  },
+  {
+   "id": "role",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude Code: name a session to resume it later",
+   "titre": "Give the AI a role in one sentence",
    "une": [
-    "Claude Code saves every conversation. You can reopen it with claude --resume, or with claude --continue for the most recent one, and give it a name so you can find it without searching."
+    "Anthropic’s documentation advises giving Claude a role: a single sentence steers its behavior and tone. Here is how to do it in a conversation, with an example to copy, which is mine."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "You spent an hour with Claude Code hunting for the cause of a bug, then you close the terminal. The next day, explaining everything again costs time. Claude Code’s documentation says a session is a saved conversation, tied to a project folder and saved continuously on your computer. You can reopen it after quitting the program, or after the /clear command.",
-      "Without a name, the list shows a title summarizing your first request. A short name you choose is easier to find, especially if you work on several tasks at once."
+      "You paste a paragraph of a rental contract and ask “what do you think?”. The answer may be a summary, a rewrite or a very general opinion. Anthropic’s documentation (page “Prompting best practices”, section “Give Claude a role”) explains that setting a role focuses Claude’s behavior and tone on your use, and that a single sentence already makes a difference.",
+      "The “Be clear and direct” page of the same documentation compares Claude to a brilliant but new employee, who knows neither your norms nor your habits. Telling it what job it holds helps it aim right."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "claude -n correction-login\n# the next day, in the same folder:\nclaude --resume correction-login",
-     "texte": "The first line, typed in a terminal, starts a session named correction-login (an example name, mine). The third reopens it. To name a session already under way, type /rename correction-login in Claude Code. claude --continue reopens the most recent one in the folder; claude --resume on its own opens a list to choose from. I did not try these commands, I read them in the documentation."
+     "code": "You are a rental-contract reviewer. I am not a lawyer.\nRead the paragraph below. List what commits me financially and what seems unclear to me, one sentence each. Do not rewrite anything.\n\n[paste the paragraph here]",
+     "texte": "To type at the start of a message. The first sentence gives the role, the second who you are, the third the task and format. Replace the text in brackets. The example is mine, untested; the documentation gives a role of the same kind for a Python assistant."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "Sessions are filed by project: by default the list shows only those of the current working copy. Some launch options, such as --mcp-config (outside tools, called MCP servers) or --add-dir (adds a folder), are not restored: pass them again on resume. Retention is 30 days, adjustable.",
-      "You need a Claude subscription (Pro, Max, Ultra, Team or Enterprise), a Claude Console account, or access through a supported cloud provider. On Pro, Max and Ultra, resuming a long conversation after a long break can show a warning about the share of your five-hour limit."
+      "The documentation places the role in the “system prompt”, the instructions developers send separately through the API. In a conversation, I put it at the start of the message: that is my transposition. The page flags no limit specific to roles.",
+      "My remark: a role changes tone and angle, not knowledge or the reliability of facts; an opinion on a contract still needs validating. I did not check subscription plans, which are not on this page."
      ]
     }
    ],
    "mots": [
     [
-     "Session",
-     "a conversation with Claude Code, saved on your computer and tied to a project folder."
+     "Role",
+     "a sentence that tells the AI what job or skill to adopt, for example reviewer or teacher."
     ],
     [
-     "Terminal",
-     "a window where you type commands on the keyboard."
+     "System prompt",
+     "instructions given to the AI before the conversation, separately from the user’s questions."
+    ],
+    [
+     "API",
+     "an access point through which a program uses an AI model."
     ]
    ],
-   "note": "A sheet about an Anthropic product; Claude, the model that writes this digest, is made by Anthropic. On December 21 I read the whole “Manage sessions” page of the Claude Code documentation, and the beginning of the “CLI reference” page (the -n, -c and -r options), as well as the “Quickstart” page for access. The example and its session name are mine; I did not run the commands. I read no documentation on other tools.",
+   "note": "A sheet about an Anthropic product, whose Claude model writes this digest. Anthropic documentation consulted on December 22, 2026, no update date shown; its example is a Python assistant. The contract example, the advice to put the sentence at the top of the message and the remark on limits are mine, and I did not test the text.",
    "sources": [
     {
-     "titre": "Claude Code documentation, Manage sessions",
-     "url": "https://code.claude.com/docs/en/sessions",
-     "date": "consulted Dec 21, 2026"
+     "titre": "Anthropic, Prompting best practices: Give Claude a role",
+     "url": "https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/system-prompts",
+     "date": "consulted Dec 22, 2026"
     },
     {
-     "titre": "Claude Code documentation, CLI reference",
-     "url": "https://code.claude.com/docs/en/cli-reference",
-     "date": "consulted Dec 21, 2026"
+     "titre": "Anthropic, Prompting best practices: Be clear and direct",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct",
+     "date": "consulted Dec 22, 2026"
     }
    ]
   }
