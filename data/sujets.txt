@@ -113,3 +113,9 @@
 2026-12-22 | climat | records | Des records de chaleur prévisibles un an à l’avance dans certaines régions tropicales, selon une étude
 2026-12-22 | energie | stockage | Stockage par batteries aux États-Unis : deux rapports, deux chiffres pour le troisième trimestre
 2026-12-22 | pratique | role | Donner un rôle à l’IA en une phrase
+2026-12-23 | ia | mistral5 | Mistral 5 : deux modèles d’IA à télécharger, mais pas libres pour les très grandes entreprises
+2026-12-23 | tech | starship16 | Starship : le propulseur puis le vaisseau rattrapés par la tour lors du même vol d’essai
+2026-12-23 | espace | hebe | Webb a peut-être repéré les toutes premières étoiles, dans une petite galaxie nommée Hebe
+2026-12-23 | sante | aromapt | Alzheimer : un traitement qui coupe la production de protéine tau est testé chez des patients
+2026-12-23 | maths | eth | Deux laboratoires d’IA disent avoir réfuté l’hypothèse du temps exponentiel, un pilier de l’informatique théorique
+2026-12-23 | pratique | btw | Claude Code : poser une question en passant avec /btw

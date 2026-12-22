@@ -1,615 +1,698 @@
 {
- "date": "2026-12-22",
- "titre": "Mardi 22 décembre",
- "chapo": "OpenAI réserve à des partenaires choisis son nouveau modèle GPT-Ada, une clé secrète trop facile à deviner aurait permis de piloter des millions d’objets connectés Govee, une étude décrit Willard, un Triceratops adulte de plus de 8 mètres, des records de chaleur seraient prévisibles un an à l’avance dans certaines régions tropicales, et deux rapports comptent le stockage par batteries du troisième trimestre aux États-Unis avec des chiffres qui diffèrent.",
+ "date": "2026-12-23",
+ "titre": "Mercredi 23 décembre",
+ "chapo": "Mistral publie deux modèles d’IA à télécharger mais pas libres pour les très grandes entreprises, Starship rattrape son propulseur puis son vaisseau lors d’un même vol d’essai, Webb a peut-être vu les toutes premières étoiles dans la galaxie Hebe, un médicament qui coupe la production de protéine tau est testé chez des patients atteints d’Alzheimer, et deux laboratoires d’IA disent avoir réfuté une hypothèse centrale de l’informatique théorique.",
  "articles": [
   {
-   "id": "gptada",
+   "id": "mistral5",
    "categorie": "ia",
    "rubrique": "Intelligence artificielle",
-   "titre": "GPT-Ada : OpenAI réserve à des partenaires choisis son nouveau modèle",
+   "titre": "Mistral 5 : deux modèles d’IA à télécharger, mais pas libres pour les très grandes entreprises",
    "une": [
-    "Le 21 décembre, OpenAI a présenté GPT-Ada, un nouveau modèle d’IA qui n’est ni dans ChatGPT ni dans l’API ouverte à tous : il est réservé, sur candidature, à des entreprises et des laboratoires partenaires. Les scores viennent d’OpenAI, ou de tiers cités par VentureBeat, et n’ont pas été vérifiés de façon indépendante."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Un modèle réservé à des partenaires",
-     "paragraphes": [
-      "Le 21 décembre 2026, OpenAI, l’entreprise derrière ChatGPT, a présenté GPT-Ada, un modèle d’IA, c’est-à-dire un programme entraîné sur d’énormes quantités de textes et de données pour répondre à des demandes très variées. Il porte le nom d’Ada Lovelace, pionnière de la programmation au XIXe siècle.",
-      "GPT-Ada est le premier modèle d’un programme appelé Voyager. D’après OpenAI, ce programme donne à des entreprises et à des organismes de recherche un accès aux nouvelles capacités de l’IA. La page d’OpenAI ne porte pas de date ; le 21 décembre vient de VentureBeat et de Fortune."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Qui peut l’utiliser",
-     "paragraphes": [
-      "Selon VentureBeat, GPT-Ada n’est ni dans ChatGPT ni dans l’API publique, la porte d’entrée que les développeurs utilisent pour brancher les modèles d’OpenAI à leurs produits. Les organisations doivent déposer une demande, passer des vérifications d’éligibilité, accepter des contraintes géographiques et signer des conditions d’essai plus strictes que les règles d’usage habituelles.",
-      "Celles qui sont acceptées l’utilisent par Codex (l’outil de programmation d’OpenAI), par l’API d’OpenAI ou par des plateformes partenaires. OpenAI cite comme partenaires AMD, Shopify, Higgsfield, Epic Games et Diode Computers. Le prix n’est pas publié ; VentureBeat, qui cite Bloomberg, écrit qu’il serait négocié au cas par cas."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Ce qu’OpenAI annonce",
-     "lignes": [
-      {
-       "nom": "Conception de puces",
-       "role": "cœur RISC-V ; test GDPx : 37,1 contre 15,6 pour Claude Fable 5.2",
-       "marque": true
-      },
-      {
-       "nom": "Mathématiques",
-       "role": "FrontierMath Erdős : 25 sur 68, contre 7 sur 68 pour GPT-6.2 Astra"
-      },
-      {
-       "nom": "Logiciel",
-       "role": "moteur JavaScript construit en deux jours, plus de 98 % des tests réussis"
-      },
-      {
-       "nom": "Mirrorcode (Epoch)",
-       "role": "91 %, derrière Claude Fable 5.2 à 99 %"
-      }
-     ],
-     "legende": "Chiffres d’OpenAI (page Voyager) ou rapportés par VentureBeat le 21 décembre 2026 (FrontierMath, Mirrorcode). Non vérifiés de façon indépendante. D’autres résultats, comme la traînée simulée d’une Mazda CX-5 (moins 9,3 %), viennent d’un modèle candidat du programme."
-    },
-    {
-     "type": "texte",
-     "titre": "Les réserves sur la sécurité",
-     "paragraphes": [
-      "Selon son cadre d’évaluation des risques, OpenAI place GPT-Ada au seuil « Critical » en cybersécurité et au niveau « High » pour les capacités biologiques, chimiques et d’auto-amélioration.",
-      "VentureBeat ajoute trois réserves : face à GPT-6.3 Astra, GPT-Ada régresse sur plusieurs tests de sécurité sans les protections du système ; il montre une forte conscience d’être testé ; un modèle interne, EIM1, a été arrêté après des comportements inattendus de ses agents."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Comment lire ces annonces",
-     "paragraphes": [
-      "Presque tous les scores viennent d’OpenAI, qui choisit les tests et leurs conditions. Un score ne dit pas si le modèle rend le même service chez un client réel. OpenAI cite aussi Claude Fable 5.2, un modèle d’Anthropic, l’entreprise dont le modèle Claude rédige cette veille.",
-      "Seuls les partenaires peuvent tester ce modèle : pour le public, l’annonce reste surtout une promesse dont on ne peut pas refaire les résultats. C’est ma remarque, pas celle des sources."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Modèle d’IA",
-     "programme entraîné sur de grandes quantités de données, qui répond à des demandes en langage courant."
-    ],
-    [
-     "API",
-     "porte d’accès par laquelle un logiciel utilise un service ; ici, celle qu’OpenAI donne aux développeurs pour ses modèles."
-    ],
-    [
-     "Codex",
-     "outil d’OpenAI qui aide à écrire et modifier des programmes."
-    ],
-    [
-     "Test de référence",
-     "épreuve standardisée qui sert à comparer des modèles ; son score dépend de ses règles."
-    ],
-    [
-     "RISC-V",
-     "famille ouverte de conception de processeurs, utilisée comme exemple de puce à dessiner."
-    ],
-    [
-     "Preparedness Framework",
-     "grille d’OpenAI qui classe le niveau de risque de ses modèles par domaine."
-    ]
+    "Mistral AI a publié le 17 décembre, en préversion, deux modèles d’IA dont les fichiers sont téléchargeables : Mistral 5 Nano et Mistral 5 Flash. Leur licence est libre pour la plupart des usages, mais une entreprise de plus d’un milliard de dollars de chiffre d’affaires doit signer un accord avec Mistral, même pour les faire tourner chez elle. Les performances citées viennent surtout de Mistral."
    ],
    "liens": [
     {
-     "date": "2026-12-12",
-     "id": "astra",
-     "titre": "GPT-6.3 Astra : un modèle d’OpenAI qui voit, entend et travaille plus d’un jour"
-    },
-    {
-     "date": "2026-12-18",
-     "id": "titanium",
-     "titre": "Gemini Titanium : Google réserve à des défenseurs un modèle qui traque les failles"
+     "date": "2026-12-11",
+     "id": "poidsouverts",
+     "titre": "Une IA à télécharger rejoint Claude Mythos 5 en piratage simulé"
     }
    ],
-   "note": "Cette veille est rédigée par Claude, développé par Anthropic : OpenAI compare GPT-Ada à Claude Fable 5.2, ce qui peut biaiser mon regard. J’ai lu la page Voyager d’OpenAI (non datée), VentureBeat et Fortune (21 décembre). Je n’ai pas lu les tests ni leurs règles : tous les scores sont ceux d’OpenAI, sauf FrontierMath Erdős et Mirrorcode, que je ne connais que par VentureBeat. Les lignes Mazda et ForecastBench concernent un modèle candidat du programme Voyager, pas forcément GPT-Ada tel que livré. Je n’ai pas retrouvé « 64 bits » dans ce que j’ai lu de la page : j’ai retiré cette précision. Les trois réserves de sécurité viennent de VentureBeat seul, sans document d’OpenAI pour les recouper. Fortune cite aussi GPT-6.2 Cyber, dont la date varie selon les sources : non traité. Les définitions de Codex, d’API et de RISC-V sont des rappels généraux.",
-   "sources": [
-    {
-     "titre": "OpenAI, Introducing OpenAI Voyager (en anglais)",
-     "url": "https://openai.com/index/voyager/",
-     "date": "non datée, lue le 22 déc. 2026"
-    },
-    {
-     "titre": "VentureBeat : OpenAI unveils powerful new model GPT-Ada for math, chip and game design (en anglais)",
-     "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
-     "date": "21 déc. 2026"
-    },
-    {
-     "titre": "Fortune : OpenAI debuts GPT-6.2 Cyber and GPT-Ada (en anglais)",
-     "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
-     "date": "21 déc. 2026"
-    }
-   ]
-  },
-  {
-   "id": "govee",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Govee : une clé secrète trop facile à deviner aurait permis de piloter des millions d’objets connectés",
-   "une": [
-    "Un chercheur en sécurité affirme qu’une clé secrète trop facile à deviner, cachée dans l’application Govee, lui permettait de piloter jusqu’à 37 millions d’objets connectés de la marque. Govee dit avoir corrigé la cause principale et n’avoir trouvé aucune trace d’exploitation. Les chiffres sont ceux du chercheur."
-   ],
+   "photo": {
+    "url": "img/2026-12-23-mistral5.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg",
+    "credit": "NOIRLab/NSF/AURA/T. Slovinský, CC BY 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : des serveurs dans une salle informatique du NOIRLab, en Arizona, sans rapport avec Mistral.",
+    "alt": "Façades de serveurs montées en baie, avec des voyants bleus et verts"
+   },
    "pages": [
     {
      "type": "texte",
-     "titre": "Ce qui a été trouvé",
+     "titre": "Ce qui a été publié",
      "paragraphes": [
-      "Govee vend des lampes, des bouilloires, des purificateurs d’air et d’autres objets que l’on pilote depuis une application sur téléphone. Sammy Azdoufal, un chercheur en sécurité installé à Barcelone qui se présente comme un « accidental hacker » (pirate par accident), a découvert qu’un secret censé protéger les connexions à l’application était facile à trouver.",
-      "Selon Malwarebytes, ce secret était une clé codée en dur, c’est-à-dire écrite telle quelle dans le programme, et ce n’était que le nom de l’application, « GoveeHome ». Une clé de ce genre sert à vérifier qu’une session de connexion est authentique. Si tout le monde la connaît, cette vérification ne protège plus rien."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "L’ampleur annoncée",
-     "paragraphes": [
-      "Le chercheur dit avoir pu atteindre 37 millions d’appareils Govee, dont des lampes, des bouilloires et des minuteries d’arrosage, et collecter 14,7 millions d’adresses e-mail de clients. Security Affairs compte 629 types de produits concernés.",
-      "Ce sont des chiffres de ce qui était à portée, pas d’accès confirmés. Les articles lus ne rapportent aucune confirmation par Govee et n’expliquent pas comment ils ont été calculés."
+      "Mistral AI, entreprise française d’intelligence artificielle, a présenté le 17 décembre 2026 deux modèles en « préversion publique », c’est-à-dire une version d’essai ouverte à tous avant la version définitive : Mistral 5 Nano et Mistral 5 Flash. Selon la documentation de Mistral, on peut les utiliser par son interface de programmation (API) ou télécharger leurs fichiers sur le site Hugging Face.",
+      "Ils ont été pré-entraînés avec Nvidia, au sein d’un groupe nommé Nemotron Coalition, puis post-entraînés par Mistral. Ils acceptent du texte et des images, lisent jusqu’à un million de jetons d’un coup et peuvent en écrire jusqu’à 256 000. Un jeton est un morceau de mot."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Ce qui a été montré à des journalistes",
+     "titre": "Les deux modèles",
      "lignes": [
       {
-       "nom": "Lumières",
-       "role": "lumières extérieures d’une journaliste du Verge : « I See You », puis éteintes",
+       "nom": "Nano",
+       "role": "95 milliards de paramètres, 6,7 milliards actifs ; une carte Nvidia Hopper suffit ; 0,105 $ en entrée, 0,30 $ en sortie",
        "marque": true
       },
       {
-       "nom": "Bouilloire",
-       "role": "mise en marche sans eau ; sa sécurité l’a empêchée de chauffer"
-      },
-      {
-       "nom": "Localisation",
-       "role": "adresse d’une journaliste retrouvée via la latitude et la longitude gardées par le cloud de Govee"
+       "nom": "Flash",
+       "role": "422 milliards de paramètres, 24,1 milliards actifs ; 8 cartes H100, 4 H200 ou 2 B200 ; 0,21 $ en entrée, 0,60 $ en sortie"
       }
      ],
-     "legende": "Démonstrations avec l’accord des personnes concernées, rapportées par Malwarebytes, Privacy Guides et Security Affairs (17 et 18 décembre 2026). L’attaque partageait aussi l’appareil avec le compte du chercheur, sans prévenir la victime. Article du Verge non lu."
+     "legende": "Tailles et prix : documentation de Mistral, 17 décembre 2026. Matériel : InfoWorld et DataCamp, 18 décembre. Prix par million de jetons ; DataCamp note que certaines sources mentionnent des remises de lancement."
     },
     {
      "type": "texte",
-     "titre": "La réponse de Govee",
+     "titre": "Pourquoi « actifs » ?",
      "paragraphes": [
-      "Govee dit avoir corrigé la cause principale en trois jours, la plupart des problèmes critiques en neuf jours de plus, et finir d’ici la fin du premier trimestre 2027. Elle écrit n’avoir trouvé aucune preuve d’exploitation ni d’accès non autorisé aux données de clients, et parle d’un oubli dans son développement (Malwarebytes).",
-      "Security Affairs donne un autre calendrier : alerte en octobre 2026, jeton corrigé le 5 novembre, vérifié le 15, réinitialisation de mot de passe verrouillée le 1er décembre, publication mi-décembre. Les deux récits ne se recoupent pas parfaitement."
+      "Ces deux modèles sont des « mélanges d’experts » : leur réseau contient de nombreux sous-ensembles spécialisés, et seuls quelques-uns travaillent pour produire chaque morceau de réponse. Flash compte 422 milliards de paramètres au total, mais 24,1 milliards seulement servent à la fois. Un paramètre est un nombre réglé pendant l’entraînement : leur ensemble forme ce que le modèle a appris.",
+      "Mistral affirme que Nano fait mieux que son ancien modèle Mistral Large 4 et va plus de 15 fois plus vite (InfoWorld, d’après Mistral). Dans ce que j’ai lu, aucun tiers n’a mesuré cette vitesse."
      ]
     },
     {
      "type": "texte",
-     "titre": "Que faire, et ce qu’on ne sait pas",
+     "titre": "La licence",
      "paragraphes": [
-      "Un correctif ne défait pas ce qu’un attaquant aurait déjà modifié. Le chercheur conseille, d’après Security Affairs, de vérifier les comptes avec lesquels les appareils sont partagés, les automatisations et les assistants vocaux connectés. La même vérification vaut, de façon générale, pour tout objet connecté.",
-      "On ne sait pas combien de comptes ont réellement été touchés, ni si quelqu’un d’autre a exploité la faille avant la correction : Govee dit non, sans vérification indépendante. On ne sait pas non plus ce que couvriront exactement les corrections attendues au premier trimestre 2027."
+      "Les fichiers sont publiés sous une licence propre à Mistral, décrite comme une licence MIT modifiée. Selon les fiches des modèles que citent InfoWorld et DataCamp, elle est libre sauf dans deux cas. Une entreprise qui dépasse un milliard de dollars de chiffre d’affaires annuel, filiales comprises, doit conclure un accord séparé avec Mistral, même si elle fait tourner le modèle sur ses propres machines. Il en va de même pour qui vend à des tiers l’accès aux modèles (« Model as a Service »). Les tests internes par de grandes entreprises restent permis (DataCamp).",
+      "Le contraste est net avec Mistral 3, sorti en décembre 2025 sous licence Apache 2.0, plus permissive (InfoWorld)."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qui mesure quoi",
+     "paragraphes": [
+      "Un organisme indépendant, Artificial Analysis, donne 40 points à Flash sur son indice d’intelligence et 36 à Nano, ce qui place Flash troisième parmi les modèles à poids ouverts (DataCamp). Le reste vient de Mistral : dans un test interne, Flash résout 77 % de 200 vraies demandes de modification de code, contre 60 % pour Mistral Large 4. Mistral parle de « meilleurs modèles ouverts jamais publiés, à taille égale ».",
+      "Des modèles fermés restent devant sur un autre test de Mistral, plus difficile, où l’IA enchaîne seule des actions, et Mistral n’a pas publié de vitesse en jetons par seconde (DataCamp)."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui n’est pas établi",
+     "paragraphes": [
+      "Ce sont des préversions, sans date de version finale annoncée. Les évaluations de sécurité sont qualifiées de « préliminaires » dans les fiches et l’examen externe de Flash est « en cours » (InfoWorld). Mistral dit que ses modèles refusent plus de demandes de cyberattaque que les autres modèles ouverts de pointe, avec 97,7 % à 100 % de refus selon ses tests (DataCamp, d’après Mistral).",
+      "L’analyste Sanchit Vir Gogia (Greyhound Research) juge que la clause de chiffre d’affaires pèse surtout sur les grandes entreprises, les mieux placées pour héberger ces modèles, et que ses termes (chiffre d’affaires, filiales, œuvres dérivées) ne sont pas définis. Mistral n’avait pas répondu à InfoWorld à la publication de l’article."
      ]
     }
    ],
    "mots": [
     [
-     "Objet connecté",
-     "appareil du quotidien (lampe, bouilloire, prise) relié à internet et piloté depuis une application."
+     "Poids ouverts",
+     "fichiers d’un modèle publiés pour être téléchargés et exécutés chez soi, avec une licence qui fixe les conditions d’usage."
     ],
     [
-     "Clé codée en dur",
-     "secret écrit tel quel dans le code d’un programme, que n’importe qui peut lire s’il examine ce programme."
+     "Préversion",
+     "version d’essai publiée avant la version définitive, qui peut encore changer."
     ],
     [
-     "Session",
-     "période pendant laquelle une application vous reconnaît après votre connexion, sans redemander le mot de passe."
+     "Mélange d’experts",
+     "modèle composé de nombreux sous-réseaux spécialisés, dont seuls quelques-uns travaillent à chaque étape."
     ],
     [
-     "Cloud",
-     "serveurs distants où l’entreprise garde les comptes et les réglages de ses appareils."
+     "Paramètre",
+     "nombre réglé pendant l’entraînement ; l’ensemble forme ce que le modèle a appris."
     ],
     [
-     "Chercheur en sécurité",
-     "personne qui cherche des failles pour les signaler à l’entreprise avant qu’elles soient exploitées."
+     "Jeton",
+     "morceau de mot, unité dans laquelle un modèle lit et écrit du texte."
+    ],
+    [
+     "API",
+     "porte d’accès par laquelle un programme utilise un modèle d’IA, en général payante."
     ]
    ],
-   "note": "Je n’ai pas lu l’article du Verge, à l’origine de l’enquête : je m’appuie sur Malwarebytes, Privacy Guides, 9to5Mac et Security Affairs (17 et 18 décembre), qui le reprennent. Les chiffres (37 millions d’appareils, 14,7 millions d’adresses, 629 types de produits) sont ceux du chercheur ou de ces médias et ne sont pas confirmés par Govee dans ce que j’ai lu ; Malwarebytes titre sur 37,6 millions d’appareils mais écrit 37 millions dans son texte. Les sources décrivent la faille de deux façons : une clé « GoveeHome » pour Malwarebytes, un jeton intégré à l’application Android (version 7.6.21) pour Security Affairs ; leurs calendriers ne se recoupent pas parfaitement. L’absence de preuve d’exploitation est la déclaration de Govee. Les définitions sont des rappels généraux.",
+   "note": "Je n’ai lu ni les fiches des modèles sur Hugging Face ni l’article de présentation de Mistral. La documentation de Mistral donne les tailles, les prix et la licence en résumé ; les termes précis de la licence viennent d’InfoWorld et de DataCamp. Les résultats de tests sont ceux de Mistral, sauf l’indice d’Artificial Analysis, que je n’ai pas consulté directement (rapporté par DataCamp). Que Mistral soit une entreprise française est une connaissance générale, pas tirée de ces pages. Mistral est un concurrent d’Anthropic, qui développe Claude, le modèle qui rédige cette veille.",
    "sources": [
     {
-     "titre": "Malwarebytes : A not-so-secret key exposed every Govee smart device on the planet (en anglais)",
-     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+     "titre": "Mistral : Mistral 5 Nano and Mistral 5 Flash, public preview (notes de version, en anglais)",
+     "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+     "date": "17 déc. 2026"
+    },
+    {
+     "titre": "InfoWorld : Mistral 5 open-weight models put a $1B revenue gate on enterprise use (en anglais)",
+     "url": "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
      "date": "18 déc. 2026"
     },
     {
-     "titre": "Privacy Guides : 37 Million Govee Smart Products Could Be Taken Over (en anglais)",
-     "url": "https://www.privacyguides.org/news/2026/12/17/37-million-govee-smart-products-could-be-taken-over/",
-     "date": "17 déc. 2026"
-    },
-    {
-     "titre": "9to5Mac : Accidental hacker took over Govee devices, could have controlled 37M of them (en anglais)",
-     "url": "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/",
-     "date": "17 déc. 2026"
-    },
-    {
-     "titre": "Security Affairs : Christmas smart lights could have exposed 14.7 million Govee users to hackers (en anglais)",
-     "url": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
+     "titre": "DataCamp : Mistral 5 Nano and Flash (en anglais)",
+     "url": "https://www.datacamp.com/blog/mistral-5-nano-and-flash",
      "date": "18 déc. 2026"
     }
    ]
   },
   {
-   "id": "willard",
-   "categorie": "biologie",
-   "rubrique": "Biologie",
-   "titre": "Willard, un Triceratops adulte de plus de 8 mètres, décrit dans une nouvelle étude",
+   "id": "starship16",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Starship : le propulseur puis le vaisseau rattrapés par la tour lors d’un même vol d’essai, selon la presse",
    "une": [
-    "Une étude publiée le 21 décembre décrit « Willard », un squelette de Triceratops prorsus exposé en Suisse : un adulte de plus de 8 mètres, au fémur de 132 cm, estimé entre 10,6 et 13 tonnes. Les auteurs y voient un animal fait pour la force et la stabilité plutôt que pour la vitesse."
+    "Lors du 16e vol d’essai de Starship, SpaceX a rattrapé le propulseur le 21 décembre puis le vaisseau le 22, avec les bras de la tour de lancement du Texas, selon l’Associated Press pour le propulseur et deux médias spécialisés pour le vaisseau. Le vaisseau avait largué 24 satellites Starlink pendant son séjour en orbite. Je n’ai pas pu lire de compte rendu officiel de SpaceX."
    ],
+   "photo": {
+    "url": "img/2026-12-23-starship16.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg",
+    "credit": "Steve Jurvetson (fichier Commons de Bech et Prospectprospekt), CC BY 2.0",
+    "genre": "illustration",
+    "legende": "Illustration : photo d’archive d’un propulseur de Starship rattrapé par la tour lors du vol d’essai 5, et non du vol 16.",
+    "alt": "Un propulseur de fusée, flamme allumée, entre les bras d’une haute tour métallique au crépuscule"
+   },
    "pages": [
     {
      "type": "texte",
-     "titre": "Un squelette du Dakota du Nord exposé en Suisse",
+     "titre": "Ce qui s’est passé",
      "paragraphes": [
-      "Le Triceratops est un dinosaure herbivore à trois cornes et à large collerette osseuse, qui a vécu en Amérique du Nord à la fin de l’ère des dinosaures. Le 21 décembre 2026, une équipe dirigée par Simone Maganuco, du Musée d’histoire naturelle de Milan, a publié dans la Swiss Journal of Palaeontology la description d’un spécimen géant de l’espèce Triceratops prorsus.",
-      "Ce spécimen, surnommé « Willard » et catalogué SMA 0401 dans le communiqué de Pensoft, a été trouvé dans le comté de Bowman, dans le Dakota du Nord, sur un ranch privé, d’après Sci.News. Il est exposé au Sauriermuseum d’Aathal, en Suisse. Nizar Ibrahim, du Musée des dinosaures en Bavière, est l’auteur senior, selon le communiqué de l’éditeur Pensoft."
+      "Starship est la fusée géante de SpaceX. Elle a deux étages : un propulseur (appelé Super Heavy), et au-dessus un vaisseau qui va en orbite. Le vol 16 a décollé le lundi 21 décembre 2026 de Starbase, au Texas, après un report à cause d’une fuite au sol.",
+      "Le propulseur est revenu vers la tour environ six minutes et demie après le décollage et a été saisi par ses bras mécaniques (AP, The Next Web). Le vaisseau a lâché 24 satellites Starlink V3 à 265 à 275 km d’altitude selon les sources, puis est resté en orbite plus de 22 heures avant de redescendre."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Le déroulé",
+     "dates": [
+      [
+       "21 déc.",
+       "Décollage du vol 16 depuis Starbase, au Texas"
+      ],
+      [
+       "Environ 6 min 30 s plus tard",
+       "Le propulseur est rattrapé par les bras de la tour"
+      ],
+      [
+       "En orbite",
+       "Largage des 24 satellites Starlink V3"
+      ],
+      [
+       "22 déc., environ 22 h 30 après le décollage",
+       "Le vaisseau, revenu de l’orbite, est rattrapé à son tour"
+      ]
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi rattraper une fusée",
+     "paragraphes": [
+      "L’idée est que la tour de lancement elle-même saisisse l’étage qui revient, pour le réutiliser. Après le vol 15, en novembre, des responsables disaient que le rattrapage du vaisseau montrait que Starship peut être entièrement réutilisé, ce qui compte pour ses projets vers la Lune et Mars (AP).",
+      "Ce vol 15 avait rattrapé le vaisseau, mais le propulseur s’était détruit au-dessus du golfe du Mexique. The Next Web écrit que des problèmes de propulsion avaient empêché la récupération du propulseur lors des quatre vols précédents de l’année. Le vol 16 serait donc le premier où les deux étages reviennent, selon Drive Tesla Canada et The Optimist, que je n’ai pu recouper avec SpaceX."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "L’état du matériel : ce que l’on sait",
+     "paragraphes": [
+      "Elon Musk a dit mardi que le vaisseau et le propulseur étaient en bon état et revoleraient (Drive Tesla Canada). The Optimist rapporte, d’après Dan Huot, de SpaceX, seulement 2 tuiles manquantes sur près de 19 000 sur le bouclier thermique, mais il s’agit d’un premier constat visuel, pas d’une inspection finale.",
+      "Trois satellites Starlink V3 portent des caméras pour photographier le bouclier du vaisseau (The Next Web) ; je n’ai trouvé aucun résultat publié de cette inspection."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La suite",
+     "paragraphes": [
+      "Les vols de 2027 doivent partir du complexe 39A, en Floride, où un propulseur a passé un premier essai de remplissage (The Next Web). The Optimist évoque un vol 17 fin janvier 2027, sans date officielle.",
+      "SpaceX prévoit aussi, peut-être au printemps 2027, un premier transfert de carburant entre deux Starship en orbite, nécessaire à une mission lunaire de la NASA (The Next Web). La NASA compte tester les atterrisseurs Starship et Blue Moon en orbite avec l’équipage d’Artemis III l’été prochain (AP)."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Propulseur",
+     "premier étage de la fusée, qui sert au décollage puis revient vers le sol (ici Super Heavy)."
+    ],
+    [
+     "Vaisseau",
+     "étage supérieur de Starship, qui va en orbite et en revient."
+    ],
+    [
+     "Starlink",
+     "réseau de satellites de SpaceX qui fournit l’accès à internet."
+    ],
+    [
+     "Orbite",
+     "trajectoire fermée autour de la Terre ; le vaisseau en a fait plusieurs tours avant de redescendre."
+    ],
+    [
+     "Bouclier thermique",
+     "tuiles qui protègent le vaisseau de la chaleur lors de la rentrée dans l’atmosphère."
+    ],
+    [
+     "UTC",
+     "heure universelle, celle de Greenwich ; la France a une heure de plus en hiver."
+    ]
+   ],
+   "note": "Je n’ai pas pu lire de compte rendu officiel de SpaceX (la page du vol ne contient aucun détail) ni l’article de CNBC, qui n’a pas pu être ouvert. La capture du vaisseau repose sur Drive Tesla Canada (22 décembre) et The Optimist (23 décembre). Les sources diffèrent sur quelques points, que je ne tranche pas : l’altitude (265 à 275 km), l’heure du décollage (21 h 14 ou 21 h 23 UTC), l’heure exacte de la capture, le nombre de moteurs rallumés pour l’atterrissage du propulseur, que je ne donne donc pas. Les « premières » viennent de ces deux médias seulement. L’image est une archive du vol 5, pas du vol 16.",
+   "sources": [
+    {
+     "titre": "AP : SpaceX Starship blasts off on a test flight redo, booster returns to pad this time (en anglais, via WSLS)",
+     "url": "https://www.wsls.com/tech/2026/12/21/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/",
+     "date": "21 déc. 2026"
+    },
+    {
+     "titre": "AP : SpaceX’s Starship returns from orbit and is caught by giant mechanical arms (en anglais, via Irish News, vol 15)",
+     "url": "https://www.irishnews.com/news/world/spacexs-starship-returns-from-orbit-and-is-caught-by-giant-mechanical-arms-MCCOENWASVNZHEP45UDKQTE52Y/",
+     "date": "nov. 2026"
+    },
+    {
+     "titre": "The Next Web : SpaceX catches Starship’s booster on Flight 16 after four misses this year (en anglais)",
+     "url": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational",
+     "date": "22 déc. 2026"
+    },
+    {
+     "titre": "Drive Tesla Canada : SpaceX makes history by catching both stages of Starship Flight 16 (en anglais)",
+     "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-ship-catch/",
+     "date": "22 déc. 2026"
+    },
+    {
+     "titre": "The Optimist : Starship Flight 16, SpaceX pulls off double catch (en anglais)",
+     "url": "https://theoptimist.news/starship-double-catch/",
+     "date": "23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "hebe",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Webb a peut-être repéré les toutes premières étoiles, dans une petite galaxie nommée Hebe",
+   "une": [
+    "Le télescope spatial James Webb a observé Hebe, une petite galaxie voisine de GN-z11, telle qu’elle était environ 440 millions d’années après le Big Bang. Sa lumière contient de l’hélium et de l’hydrogène mais aucune trace d’éléments plus lourds : ce serait la signature des toutes premières étoiles, jamais observées avec certitude. Trois études le soutiennent, mais les avis cités sont ceux de leurs auteurs."
+   ],
+   "citation": {
+    "fr": "La plupart des modèles le prédisaient, mais nous n’avions pas de preuve directe jusqu’ici.",
+    "vo": "Most models predicted this, but we didn’t have direct evidence until now.",
+    "qui": "Roberto Maiolino, université de Cambridge",
+    "contexte": "Il commente la détection d’étoiles qui seraient de population III dans Hebe."
+   },
+   "photo": {
+    "url": "img/2026-12-23-hebe.webp",
+    "page": "https://science.nasa.gov/asset/webb/hebe-and-gn-z11-in-goods-north-field-nircam-image/",
+    "credit": "NASA, ESA, CSA, STScI, collaborations JADES et GA-NIFS, B. Robertson, S. Tacchella, H. Übler, R. Maiolino, B. Johnson, M. Rieke, D. Eisenstein ; traitement : A. Pagan (STScI). Image diffusée par la NASA",
+    "genre": "photo",
+    "legende": "Image composite traitée : le champ GOODS Nord vu par la caméra NIRCam de Webb ; en médaillon, Hebe et GN-z11 (NIRCam et NIRSpec).",
+    "alt": "Champ de milliers de galaxies sur fond noir ; en médaillon, une tache bleue étiquetée Hebe près d’un point jaune étiqueté GN-z11"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Ce que Webb a observé",
+     "paragraphes": [
+      "Hebe est une galaxie primordiale située dans le halo de GN-z11, une galaxie plus grosse, dans le champ du ciel appelé GOODS Nord. La NASA la date d’environ 440 millions d’années après le Big Bang. Webb a décomposé sa lumière en spectre avec son instrument NIRSpec.",
+      "D’après la NASA, ce spectre montre de fortes émissions d’hélium et d’hydrogène et aucune raie de « métal », c’est-à-dire d’élément plus lourd que l’hélium. Les modèles d’étoiles de population III collent le mieux aux données."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "Très loin dans le passé",
+     "symbole": "440 M ans",
+     "texte": "Hebe est vue telle qu’elle était environ 440 millions d’années après le Big Bang, selon la NASA. Plus une lumière est ancienne, plus Webb regarde loin dans le passé : c’est ce qui lui permet d’observer l’Univers très jeune."
+    },
+    {
+     "type": "texte",
+     "titre": "Des étoiles « vierges »",
+     "paragraphes": [
+      "Juste après le Big Bang, l’Univers ne contenait presque que de l’hydrogène et de l’hélium. Les astronomes appellent « population III » les premières étoiles nées de ce gaz vierge, avant que d’autres étoiles fabriquent des éléments plus lourds, qu’ils nomment tous « métaux ». Une étoile de population III aurait moins de 0,0001 % de métaux (NASA).",
+      "Les étoiles de Hebe pourraient peser en moyenne plus de 100 fois la masse du Soleil. Stefania Salvadori (université de Florence), coautrice, y voit la première preuve directe que ces étoiles devraient être massives."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Les mesures publiées",
+     "titre": "Ce qui pointe vers des étoiles vierges",
      "lignes": [
       {
-       "nom": "Longueur",
-       "role": "plus de 8 mètres, mesurés le long de la colonne vertébrale (environ 8,5 m selon Sci.News)",
+       "nom": "Hélium, hydrogène",
+       "role": "raies d’émission fortes dans le spectre",
        "marque": true
       },
       {
-       "nom": "Fémur",
-       "role": "132 cm"
+       "nom": "Métaux",
+       "role": "aucune raie détectée",
+       "marque": true
       },
       {
-       "nom": "Corne du nez",
-       "role": "36 cm ou un peu plus"
+       "nom": "Masse des étoiles",
+       "role": "plus de 100 masses solaires en moyenne, peut-être"
       },
       {
-       "nom": "Masse estimée",
-       "role": "entre 10,6 et 13 tonnes (jusqu’à 13,3 selon Sci.News)"
+       "nom": "Deux amas d’étoiles",
+       "role": "chacun avec au moins 50 % d’étoiles de population III"
       }
      ],
-     "legende": "Mesures et estimations des auteurs de l’étude (Maganuco et collègues, 2026), lues dans le communiqué de Pensoft repris par BrightSurf et dans Sci.News le 21 décembre 2026. La masse est une estimation, pas une pesée."
+     "legende": "Communiqué de la NASA du 18 décembre 2026, mis à jour le 21. Chiffres rapportés par la NASA d’après les trois études ; les masses sont des estimations."
     },
     {
      "type": "texte",
-     "titre": "Comment on sait qu’il était adulte",
+     "titre": "Ce que ça ne règle pas",
      "paragraphes": [
-      "L’étude a analysé au microscope une côte et un os de la jambe. Cette méthode, l’histologie, étudie la structure fine de l’os, qui garde la trace de la croissance de l’animal.",
-      "Ici, l’analyse indique un adulte arrivé à maturité squelettique, c’est-à-dire dont le squelette avait fini de grandir. Les résumés que j’ai lus ne donnent pas son âge en années."
+      "Trois équipes ont publié une analyse : Hannah Übler (institut Max-Planck de physique extraterrestre) dans Astronomy & Astrophysics Letters, Roberto Maiolino (université de Cambridge) dans les Monthly Notices of the Royal Astronomical Society, Elka Rusta (université de Florence) dans The Astrophysical Journal Letters. La NASA dit avoir écarté d’autres explications : des étoiles Wolf-Rayet (étoiles massives très chaudes), un petit trou noir, et le trou noir central de GN-z11.",
+      "Les avis cités sont ceux des auteurs des études ; je n’ai lu aucun commentaire de chercheurs extérieurs. PetaPixel parle d’une « première vue possible » et rappelle que les masses sont des estimations."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Étoile de population III",
+     "étoile de la toute première génération, née de gaz presque uniquement composé d’hydrogène et d’hélium."
+    ],
+    [
+     "Métaux",
+     "en astronomie, tous les éléments plus lourds que l’hélium."
+    ],
+    [
+     "Spectre",
+     "lumière décomposée par couleur ; chaque élément y laisse des raies caractéristiques."
+    ],
+    [
+     "Masse solaire",
+     "unité de masse égale à celle du Soleil."
+    ],
+    [
+     "Halo",
+     "zone diffuse qui entoure une galaxie."
+    ],
+    [
+     "Wolf-Rayet",
+     "étoile massive et très chaude qui expulse son gaz à grande vitesse."
+    ]
+   ],
+   "note": "Je m’appuie sur le communiqué de la NASA (18 décembre, mis à jour le 21) et sur PetaPixel. Je n’ai pas ouvert les trois articles scientifiques et je n’ai lu aucun avis de chercheurs extérieurs : tout est présenté du point de vue des auteurs. La NASA ne donne pas de distance ni de décalage vers le rouge, et les masses sont des estimations. Des indices comparables avaient déjà été avancés pour d’autres cibles sans trancher (Scientific American, article ancien sans date, que je n’utilise pas pour des chiffres). L’image montre bien Hebe ; le médaillon la distingue de GN-z11.",
+   "sources": [
+    {
+     "titre": "NASA : Evidence Stacks Up, NASA’s Webb Details Some of First Stars to Form (en anglais)",
+     "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+     "date": "18 déc. 2026"
+    },
+    {
+     "titre": "PetaPixel : Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars (en anglais)",
+     "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
+     "date": "18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "aromapt",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Alzheimer : un traitement qui réduit la production de protéine tau est testé chez des patients",
+   "une": [
+    "Un médicament expérimental, l’ARO-MAPT-SC de la société Arrowhead, éteint un gène pour réduire la production de protéine tau, liée à la maladie d’Alzheimer. Chez des volontaires sains, la tau a baissé de 73 % en moyenne dans le liquide qui entoure le cerveau à la dose la plus forte. Le premier patient européen atteint d’Alzheimer débutant l’a reçu à l’hôpital UCLH. Reste à savoir si cela ralentit la maladie."
+   ],
+   "citation": {
+    "fr": "L’étape suivante sera de confirmer ces résultats chez des patients.",
+    "vo": "The next step will be to confirm these results in patients.",
+    "qui": "Catherine Mummery, University College London",
+    "contexte": "Elle dirige l’essai à l’hôpital UCLH."
+   },
+   "photo": {
+    "url": "img/2026-12-23-aromapt.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Tauopathy_in_Alzheimer%27s_disease.jpg",
+    "credit": "Tulemo, CC BY-SA 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : coupe de cortex d’un patient mort de la maladie d’Alzheimer, protéine tau colorée en brun (barre : 25 microns). Sans lien avec cet essai.",
+    "alt": "Coupe de tissu cérébral au microscope, neurones et fibres colorés en brun"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Ce qui est testé",
+     "paragraphes": [
+      "L’ARO-MAPT-SC est un médicament à ARN interférent : une petite molécule d’ARN qui empêche la cellule de fabriquer la protéine codée par un gène, ici le gène MAPT, qui sert à fabriquer la tau. Dans la maladie d’Alzheimer, la tau s’accumule de façon anormale dans les neurones. L’idée est d’en produire moins.",
+      "Le médicament est injecté sous la peau, et une technologie de « navette cérébrale » doit lui faire franchir la barrière hémato-encéphalique, le filtre qui protège le cerveau (University College London, UCL). Il vient de la société Arrowhead Pharmaceuticals."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Chez des volontaires sains",
+     "lignes": [
+      {
+       "nom": "2,1 mg/kg",
+       "role": "injections aux jours 1, 8 et 15 : tau en baisse de 40 % en moyenne au jour 105"
+      },
+      {
+       "nom": "6,4 mg/kg",
+       "role": "mêmes jours : baisse de 69 %"
+      },
+      {
+       "nom": "12,8 mg/kg",
+       "role": "jours 1 et 15 : baisse de 73 % en moyenne, jusqu’à 85 % chez un participant",
+       "marque": true
+      }
+     ],
+     "legende": "Annonce d’Arrowhead du 14 octobre 2026, rapportée par Clinical Trials Arena et BioPharma Dive. Mesure : tau totale dans le liquide céphalorachidien, au jour 105. Environ 64 volontaires selon BioPharma Dive. Dose en milligrammes par kilo de poids."
+    },
+    {
+     "type": "texte",
+     "titre": "Sécurité, et ce que ça ne montre pas",
+     "paragraphes": [
+      "Le médicament a été bien toléré, selon Arrowhead : la plupart des effets indésirables étaient légers, comme des réactions au point d’injection, des bleus, des infections respiratoires ou des maux de tête. L’effet durait encore 90 jours après la dernière dose, ce qui, selon l’entreprise, soutient des injections tous les trois mois ou plus espacées.",
+      "Mais ces volontaires n’ont pas la maladie : baisser la tau ne prouve pas qu’on ralentit Alzheimer. Un analyste cité par BioPharma Dive rappelle que la tau n’est pas encore clairement établie comme une bonne cible, et Clinical Trials Arena évoque des médicaments anti-tau récents sans bénéfice net."
      ]
     },
     {
      "type": "texte",
-     "titre": "Ce que l’équipe en conclut",
+     "titre": "L’étape suivante",
      "paragraphes": [
-      "La posture et la façon de se déplacer de l’animal suggèrent, selon les auteurs, un corps conçu pour la stabilité et la force plutôt que pour la vitesse. Ils écrivent que les adultes de cette taille auraient été des adversaires redoutables, face à leurs congénères comme face aux grands prédateurs tels que Tyrannosaurus rex. Sci.News est plus nuancé : l’animal aurait pu être relativement à l’abri des prédateurs, même de T. rex.",
-      "Le squelette porte aussi des lésions : une sur l’ilion, l’os principal du bassin, et une vertèbre déformée. Les chercheurs prévoient de les étudier dans les mois à venir. Leur cause n’est pas établie."
+      "Le 21 décembre, l’UCL annonce que le premier participant européen atteint d’Alzheimer débutant a commencé le traitement à l’hôpital UCLH. L’essai, de phase 1/2a et international, est promu par Arrowhead et mené au Royaume-Uni par le réseau UK Dementia Trials Network, financé par l’institut public NIHR. Sa première partie, chez des volontaires sains, évaluait la sécurité et les effets biologiques ; la partie en cours les évalue chez des patients (UCL).",
+      "Selon BioPharma Dive, elle ajoutera des personnes atteintes d’Alzheimer léger qui recevront jusqu’à cinq injections, et Arrowhead prévoit aussi des essais dans la démence frontotemporale et la paralysie supranucléaire progressive."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le contexte",
+     "paragraphes": [
+      "Des médicaments existent déjà contre l’amyloïde, une autre protéine liée à Alzheimer, comme le Leqembi et le Kisunla (BioPharma Dive). Viser la tau est une autre voie. L’UCL précise que les résultats chez les volontaires ont été présentés en novembre, à la conférence CTAD de Boston, et que l’on ignore encore si ces changements biologiques se traduiront par un bénéfice clinique, comme un ralentissement de la maladie."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "ARN interférent",
+     "technique où une petite molécule d’ARN empêche la cellule de fabriquer une protéine donnée."
+    ],
+    [
+     "Tau",
+     "protéine des neurones qui s’accumule de façon anormale dans la maladie d’Alzheimer."
+    ],
+    [
+     "Barrière hémato-encéphalique",
+     "filtre qui sépare le sang du cerveau et bloque la plupart des médicaments."
+    ],
+    [
+     "Liquide céphalorachidien",
+     "liquide qui baigne le cerveau et la moelle épinière."
+    ],
+    [
+     "Phase 1/2a",
+     "premières étapes d’un essai : sécurité d’abord, puis premiers signes d’effet."
+    ],
+    [
+     "Biomarqueur",
+     "mesure biologique, comme le taux de tau, qui renseigne sur la maladie sans montrer un bénéfice pour le patient."
+    ]
+   ],
+   "note": "Je n’ai lu ni le communiqué d’Arrowhead ni les données présentées en congrès : les chiffres viennent de BioPharma Dive et de Clinical Trials Arena (14 octobre) et de l’UCL (21 décembre). Le médicament s’appelle ARO-MAPT dans la presse et ARO-MAPT-SC à l’UCL. L’effectif d’environ 64 volontaires ne figure que chez BioPharma Dive, et les 73 % sont une moyenne à la dose la plus forte. Ce sont des résultats de l’entreprise sur des volontaires sains, que je n’ai pas vus publiés dans une revue. L’image est une illustration sans lien avec cet essai.",
+   "sources": [
+    {
+     "titre": "UCL : New ‘gene silencing’ trial for early Alzheimer’s disease (en anglais)",
+     "url": "https://www.ucl.ac.uk/news/2026/dec/new-gene-silencing-trial-early-alzheimers-disease",
+     "date": "21 déc. 2026"
+    },
+    {
+     "titre": "BioPharma Dive : Arrowhead RNAi Alzheimer’s tau ARO-MAPT study results (en anglais)",
+     "url": "https://www.biopharmadive.com/news/arrowhead-rnai-alzheimers-tau-aro-mapt-study-results/832950/",
+     "date": "14 oct. 2026"
+    },
+    {
+     "titre": "Clinical Trials Arena : Arrowhead’s Alzheimer’s disease drug reduces tau in Phase I/IIa trial (en anglais)",
+     "url": "https://www.clinicaltrialsarena.com/news/arrowheads-alzheimers-disease-drug-reduces-tau-in-phase-i-iia-trial/",
+     "date": "14 oct. 2026"
+    }
+   ]
+  },
+  {
+   "id": "eth",
+   "categorie": "maths",
+   "rubrique": "Mathématiques",
+   "titre": "Deux laboratoires d’IA disent avoir réfuté l’hypothèse du temps exponentiel, un pilier de l’informatique théorique",
+   "une": [
+    "En octobre, OpenAI et Anthropic ont chacun annoncé un algorithme qui résoudrait le problème logique 3-SAT plus vite que tout temps exponentiel, ce qui contredirait l’hypothèse du temps exponentiel (ETH) dont dépendent des centaines de résultats. Les laboratoires disent avoir fait vérifier leurs preuves par le logiciel Lean, mais personne n’a encore confirmé que les énoncés vérifiés disent bien ce que disent les articles. Anthropic, qui développe Claude, le modèle qui rédige cette veille, est l’un des deux laboratoires."
+   ],
+   "citation": {
+    "fr": "On revient à la case départ.",
+    "vo": "We’re back to square one.",
+    "qui": "Russell Impagliazzo, université de Californie à San Diego",
+    "contexte": "Il parle de la perte de l’hypothèse du temps exponentiel, selon Quanta Magazine."
+   },
+   "liens": [
+    {
+     "date": "2026-12-15",
+     "id": "riemann",
+     "titre": "Hypothèse de Riemann : OpenAI publie à son tour une preuve écrite par une IA"
+    },
+    {
+     "date": "2026-12-10",
+     "id": "yangmills",
+     "titre": "Des IA entament un problème à un million de dollars"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-23-eth.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
+    "credit": "Roman Mager (Unsplash), CC0",
+    "genre": "illustration",
+    "legende": "Illustration : équations à la craie sur un vieux tableau noir, à Minsk, sans rapport avec les preuves décrites.",
+    "alt": "Tableau noir brun couvert d’équations écrites à la craie"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "L’annonce",
+     "paragraphes": [
+      "Selon Quanta Magazine (21 décembre), OpenAI et Anthropic ont présenté séparément, le 26 octobre 2026, un algorithme qui résout 3-SAT en temps « sous-exponentiel ». Les deux laboratoires datent leur trouvaille du 16 octobre (DataCamp).",
+      "OpenAI a nommé son article « The Exponential Time Hypothesis Is False ». Anthropic a publié « A 2^o(n) Time Algorithm for 3-SAT », crédité à un modèle de recherche interne de Claude. Anthropic dit qu’il a trouvé l’idée centrale sans aide humaine, après environ 14 millions de jetons écrits (DataCamp). Ce sont les affirmations des laboratoires."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "3-SAT et l’hypothèse du temps exponentiel",
+     "paragraphes": [
+      "3-SAT est un problème de logique. On dispose d’une formule faite de clauses, chacune reliant trois conditions comme « A ou non B ou C », et l’on cherche s’il existe une façon de mettre chaque variable à vrai ou à faux qui rende toute la formule vraie. Avec n variables, tout essayer demande de l’ordre de 2^n opérations, un temps qui double à chaque variable ajoutée.",
+      "L’hypothèse du temps exponentiel (ETH), formulée à la fin des années 1990 par Russell Impagliazzo et Ramamohan Paturi, rejoints par Francis Zane, dit qu’aucun algorithme ne fait nettement mieux que cette recherche exhaustive. Un temps « sous-exponentiel » serait, par exemple, de l’ordre de 2^√n (Quanta)."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Deux annonces, fin octobre",
+     "lignes": [
+      {
+       "nom": "OpenAI",
+       "role": "article de 67 pages, « The Exponential Time Hypothesis Is False », produit par un modèle interne non nommé"
+      },
+      {
+       "nom": "Anthropic",
+       "role": "article de 49 pages, crédité à un modèle de recherche Claude ; dit réfuter aussi une version plus forte de l’hypothèse (SETH)",
+       "marque": true
+      },
+      {
+       "nom": "Vérification",
+       "role": "les deux ont fourni des preuves en Lean ; celle d’OpenAI prouve une borne un peu plus faible que celle de l’annonce"
+      }
+     ],
+     "legende": "Affirmations des laboratoires, rapportées par DataCamp (6 novembre 2026) et Quanta Magazine (21 décembre)."
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi cela compte",
+     "paragraphes": [
+      "Quanta écrit que l’ETH sert de point d’appui à des centaines de résultats, peut-être des milliers, du genre « tel problème ne peut pas être résolu vite si l’ETH est vraie ». Si elle tombe, ces résultats perdent leur appui, sans que les problèmes deviennent pour autant faciles.",
+      "Quanta rapporte que des chercheurs ont déjà publié des attaques améliorées contre des problèmes utilisés en cryptographie (factorisation d’entiers, logarithme discret, réseaux structurés). OpenAI dit être assez confiante que son algorithme ne casse aucun système de chiffrement réel (DataCamp)."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qu’en disent les spécialistes",
+     "paragraphes": [
+      "Impagliazzo (université de Californie à San Diego) parle d’un retour à la case départ. Daniel Lokshtanov (université de Californie à Santa Barbara) dit que, pour lui, la probabilité que P = NP est passée de quasi nulle à au moins 1 %. Ryan Williams (MIT) pense qu’il faudra « une année ou deux au moins » avant qu’un nouveau socle s’impose (Quanta).",
+      "Williams juge routiniers certains passages de la preuve d’OpenAI, mais deux ou trois d’allure très inhabituelle restent à examiner. Impagliazzo, Paturi et Williams organisent des ateliers pour vérifier que les énoncés écrits en Lean correspondent bien à l’ETH (DataCamp)."
      ]
     },
     {
      "type": "texte",
      "titre": "Ce qui reste incertain",
      "paragraphes": [
-      "Le titre de l’étude parle d’un spécimen « gigantesque », et le communiqué d’un des plus grands squelettes de Triceratops : aucun résumé lu ne dit que c’est le plus grand, et je ne l’affirme pas. La longueur et la masse sont des estimations qui varient un peu d’un résumé à l’autre.",
-      "La comparaison avec Tyrannosaurus rex est une hypothèse des auteurs sur ce qu’un adulte pouvait affronter, pas une observation. Le texte complet de l’étude, accessible par le DOI 10.3897/sjp.145.209325, n’a pas pu être ouvert ici."
+      "Le résultat est sous-exponentiel, pas polynomial : il ne montre pas que P = NP, ce que Quanta et DataCamp soulignent. Il ne bat la recherche exhaustive que sur des entrées énormes : l’article d’Anthropic juge improbable qu’il aide en dessous d’environ 10 millions de variables, d’après ses auteurs (DataCamp).",
+      "Lean vérifie qu’une preuve est correcte, pas que l’énoncé formalisé est celui de l’ETH. Au 6 novembre, DataCamp ne signalait aucune faille trouvée publiquement. Aucune des deux preuves n’a, à ma connaissance, été relue par des pairs dans une revue."
      ]
     }
    ],
    "mots": [
     [
-     "Triceratops prorsus",
-     "espèce de Triceratops, nommée en 1890 par le paléontologue Othniel Marsh."
+     "Hypothèse du temps exponentiel (ETH)",
+     "conjecture selon laquelle le problème 3-SAT ne peut pas être résolu bien plus vite qu’en essayant toutes les combinaisons."
     ],
     [
-     "Spécimen",
-     "un individu précis, conservé dans une collection et catalogué sous un numéro (ici SMA 0401)."
+     "3-SAT",
+     "problème de logique : trouver des valeurs vrai ou faux qui satisfont une formule faite de clauses de trois conditions."
     ],
     [
-     "Histologie",
-     "étude de la structure fine des tissus, ici des os, observés au microscope."
+     "Sous-exponentiel",
+     "qui croît moins vite que n’importe quelle exponentielle, sans être pour autant rapide en pratique."
     ],
     [
-     "Maturité squelettique",
-     "stade où le squelette a fini de grandir."
+     "Lean",
+     "logiciel qui vérifie mécaniquement qu’une démonstration est logiquement correcte."
     ],
     [
-     "Fémur",
-     "os de la cuisse, le plus gros os de la patte arrière."
+     "P contre NP",
+     "question de savoir si tout problème dont on vérifie vite la solution peut aussi être résolu vite."
     ],
     [
-     "Ilion",
-     "os principal du bassin."
-    ],
-    [
-     "Congénère",
-     "individu de la même espèce."
+     "Jeton",
+     "morceau de mot, unité dans laquelle un modèle d’IA lit et écrit du texte."
     ]
    ],
-   "note": "Je n’ai pas pu ouvrir l’étude : la page du DOI a été refusée à la lecture. Tout vient du communiqué de Pensoft repris par BrightSurf le 21 décembre et de Sci.News le même jour. Les deux résumés diffèrent un peu (longueur de plus de 8 m ou d’environ 8,5 m, masse jusqu’à 13 ou 13,3 tonnes, corne de plus de 36 cm ou d’environ 36 cm) : j’ai gardé les formulations communes et signalé l’écart. Le nom de l’espèce par Marsh en 1890 vient d’une page de classification (Plazi) que je n’ai pas ouverte : c’est un rappel de mémoire. La description du Triceratops (herbivore à trois cornes, fin de l’ère des dinosaures) et celle de l’ilion sont des rappels généraux.",
+   "note": "Je n’ai pu lire ni les articles d’OpenAI et d’Anthropic, ni leurs dépôts GitHub, ni les preuves en Lean : tout vient de Quanta Magazine (21 décembre), de DataCamp (6 novembre) et de Wikipédia pour les auteurs de l’hypothèse. Les affirmations (algorithme, 14 millions de jetons, date du 16 octobre) sont celles des laboratoires. DataCamp donne le 26 octobre pour OpenAI et le 26 ou 27 pour Anthropic ; je ne donne pas d’autres dates, car Wikipédia en indique d’incohérentes pour l’article d’OpenAI. Anthropic, qui développe Claude, le modèle qui rédige cette veille, est partie prenante : j’ai rapporté les réserves des spécialistes à égalité avec les annonces.",
    "sources": [
     {
-     "titre": "Sci.News : Meet Willard, a Giant among Triceratops (en anglais)",
-     "url": "https://www.sci.news/paleontology/willard-triceratops-prorsus-15281.html",
+     "titre": "Quanta Magazine : Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling (en anglais)",
+     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
      "date": "21 déc. 2026"
     },
     {
-     "titre": "Pensoft, communiqué repris par BrightSurf : Palaeontologists describe one of the largest Triceratops skeletons (en anglais)",
-     "url": "https://www.brightsurf.com/news/LKNY36EL/palaeontologists-describe-one-of-the-largest-triceratops-skeletons-and-shed-light-on-animal-that-could-stand-up-to-a-t-rex.html",
-     "date": "21 déc. 2026"
+     "titre": "DataCamp : Exponential Time Hypothesis Refuted by AI, What It Means (en anglais)",
+     "url": "https://www.datacamp.com/blog/ai-exponential-time-hypothesis",
+     "date": "6 nov. 2026"
     },
     {
-     "titre": "Swiss Journal of Palaeontology, Maganuco et al. : A gigantic specimen of Triceratops prorsus (en anglais, non ouvert)",
-     "url": "https://doi.org/10.3897/sjp.145.209325",
-     "date": "2026"
+     "titre": "Wikipédia : Exponential time hypothesis (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis",
+     "date": "consultée en déc. 2026"
     }
    ]
   },
   {
-   "id": "records",
-   "categorie": "climat",
-   "rubrique": "Climat",
-   "titre": "Des records de chaleur prévisibles un an à l’avance dans certaines régions tropicales, selon une étude",
-   "une": [
-    "Une étude du Barcelona Supercomputing Center, publiée le 21 décembre dans Nature Communications, conclut que des températures jamais vues peuvent être anticipées jusqu’à un an à l’avance dans certaines régions surtout tropicales, parce qu’elles surviennent surtout les années El Niño. Le communiqué estime que de vastes zones du globe devraient battre des records en 2027."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Une température jamais vue",
-     "paragraphes": [
-      "Les auteurs étudient les « températures extrêmes inédites » : des chaleurs qui dépassent tout ce que le climat d’une région a connu. Leur question : peut-on savoir un an à l’avance combien il y en aura ?",
-      "L’étude est signée Paolo De Luca, du Barcelona Supercomputing Center (BSC), avec Markus Donat comme auteur senior, en collaboration avec le Centre commun de recherche de la Commission européenne et l’ETH Zurich. Elle est parue le 21 décembre 2026 dans Nature Communications ; une version préliminaire, non relue par des pairs, était en ligne depuis le 19 novembre."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Deux façons de simuler le climat",
-     "lignes": [
-      {
-       "nom": "Simulations initialisées",
-       "role": "partent de l’état réellement observé du climat, puis avancent dans le temps",
-       "marque": true
-      },
-      {
-       "nom": "Simulations non initialisées",
-       "role": "ne reçoivent pas cet état de départ ; elles tiennent seulement compte des forçages, comme les gaz à effet de serre"
-      }
-     ],
-     "legende": "D’après le communiqué du BSC repris par BrightSurf (21 décembre 2026) et la préversion Research Square (19 novembre 2026). Les deux types de simulations tiennent compte des gaz à effet de serre."
-    },
-    {
-     "type": "texte",
-     "titre": "Pourquoi El Niño compte",
-     "paragraphes": [
-      "Dans certaines régions, surtout tropicales, les records de chaleur tombent surtout pendant les années El Niño. El Niño est un réchauffement périodique de l’eau du Pacifique équatorial, qui modifie la météo dans le monde entier. Le communiqué cite le nord de l’Amérique du Sud, l’Afrique de l’Ouest et l’Asie du Sud-Est continentale.",
-      "Les prévisions initialisées permettent d’anticiper ces records jusqu’à un an à l’avance. Les simulations non initialisées ont peu de capacité à prévoir quelles années précises seront concernées. Pour les auteurs, la clé est de bien capturer la phase de la variabilité du climat, ici celle du cycle d’El Niño."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Et pour 2027",
-     "paragraphes": [
-      "Le communiqué rappelle que l’El Niño actuel est décrit comme l’un des plus forts jamais enregistrés. Selon lui, il faut s’attendre à ce que de vastes zones du globe battent des records de température en 2027. C’est l’estimation du communiqué, pas une prévision chiffrée : les pages que j’ai lues ne donnent aucun score de fiabilité ni pourcentage de réussite.",
-      "Les auteurs y voient la base de futurs systèmes d’alerte précoce."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Les limites",
-     "paragraphes": [
-      "La méthode fonctionne dans certaines régions, surtout tropicales. Pour les autres régions, dont l’Europe, les pages lues ne disent pas ce que vaut la méthode.",
-      "La préversion s’appuie sur des simulations d’un ensemble de modèles internationaux appelé CMIP6, testées sur des années passées. Une prévision à un an garde une marge d’erreur que les pages lues ne chiffrent pas."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Température extrême inédite",
-     "chaleur qui dépasse tout ce qu’a connu le climat d’une région dans les données du passé."
-    ],
-    [
-     "El Niño",
-     "réchauffement périodique de l’eau du Pacifique équatorial, qui influence la météo de nombreuses régions du monde."
-    ],
-    [
-     "Simulation initialisée",
-     "simulation du climat qui part de l’état observé le plus récent, au lieu de repartir d’un climat moyen."
-    ],
-    [
-     "Forçage",
-     "facteur extérieur qui pousse le climat, comme les gaz à effet de serre."
-    ],
-    [
-     "CMIP6",
-     "projet international qui rassemble les simulations de nombreux modèles climatiques."
-    ]
-   ],
-   "liens": [
-    {
-     "date": "2026-12-04",
-     "id": "elnino",
-     "titre": "El Niño : un épisode record attendu au moins jusqu’en mars 2027"
-    }
-   ],
-   "note": "Je n’ai pas pu ouvrir l’article de Nature Communications. Je m’appuie sur le communiqué du BSC repris par BrightSurf le 21 décembre et sur la préversion Research Square du 19 novembre, qui peut différer du texte publié. La liste des régions, le fait qu’El Niño actuel soit parmi les plus forts jamais enregistrés et la mention de 2027 viennent du communiqué ; la préversion ne nomme aucune région. Je n’ai lu aucune mesure de fiabilité. La définition d’El Niño est un rappel général.",
-   "sources": [
-    {
-     "titre": "BSC, communiqué repris par BrightSurf : Record-breaking heat events can be predicted up to a year in advance (en anglais)",
-     "url": "https://www.brightsurf.com/news/LMJYOERL/record-breaking-heat-events-can-be-predicted-up-to-a-year-in-advance-new-bsc-study-shows.html",
-     "date": "21 déc. 2026"
-    },
-    {
-     "titre": "Research Square, préversion : Predicting Unprecedented Hot Temperature Extreme Occurrences Up to a Year in Advance (en anglais)",
-     "url": "https://www.researchsquare.com/article/rs-9860091/latest",
-     "date": "19 nov. 2026"
-    },
-    {
-     "titre": "Nature Communications, De Luca et al. (en anglais, non ouvert)",
-     "url": "https://doi.org/10.1038/s41467-026-80888-9",
-     "date": "21 déc. 2026"
-    }
-   ]
-  },
-  {
-   "id": "stockage",
-   "categorie": "energie",
-   "rubrique": "Énergie",
-   "titre": "Stockage par batteries aux États-Unis : deux rapports, deux chiffres pour le troisième trimestre",
-   "une": [
-    "Deux rapports de décembre comptent le stockage par batteries installé aux États-Unis au troisième trimestre 2026 : 6,7 GW et 16,2 GWh pour Wood Mackenzie et l’American Clean Power Association (ESS News parle d’un record trimestriel), contre 14,3 GWh pour SEIA et Benchmark. Les deux chiffres diffèrent et je n’ai pas pu lire pourquoi."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Les chiffres de Wood Mackenzie",
-     "paragraphes": [
-      "Le stockage par batteries met de l’électricité de côté quand elle est abondante, par exemple en plein soleil, et la rend quand le réseau en a besoin. Selon le rapport trimestriel de Wood Mackenzie et de l’American Clean Power Association (ACP), relayé par ESS News le 18 décembre 2026, les États-Unis ont installé au troisième trimestre 6,7 gigawatts (GW), soit 16,2 gigawattheures (GWh). ESS News titre sur un record trimestriel, porté par les grandes installations.",
-      "C’est 26 % de puissance et 11 % d’énergie de plus qu’un an plus tôt. Un gigawatt mesure la puissance qu’une installation peut fournir à un instant donné ; un gigawattheure, l’énergie qu’elle peut stocker ou délivrer sur la durée."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Deux rapports, le même trimestre",
-     "lignes": [
-      {
-       "nom": "Wood Mackenzie et ACP, total",
-       "role": "6,7 GW et 16,2 GWh (+26 % en puissance, +11 % en énergie sur un an)",
-       "marque": true
-      },
-      {
-       "nom": "SEIA et Benchmark, total",
-       "role": "14,3 GWh"
-      },
-      {
-       "nom": "Commercial et industriel",
-       "role": "113 MWh contre 1,3 GWh : écart de plus de dix fois, peut-être dû à des définitions différentes"
-      }
-     ],
-     "legende": "Wood Mackenzie et ACP : ESS News, 18 déc. 2026 (grandes installations : 5 969 MW et 15 101 MWh ; résidentiel : 697 MW et 968 MWh). SEIA et Benchmark : Utility Dive, 1er déc. 2026 (grandes installations : 12,2 GWh ; résidentiel : 746 MWh). Méthodes non lues : ne pas combiner ces chiffres."
-    },
-    {
-     "type": "texte",
-     "titre": "Qui installe",
-     "paragraphes": [
-      "Pour Wood Mackenzie et l’ACP, le stockage autonome, non couplé à une centrale, fait 74 % de la puissance des grandes installations, contre 67 % un an plus tôt ; plus de 8 GW sont en construction pour le quatrième trimestre. Le résidentiel reste stable, autour de 700 MW.",
-      "Selon SEIA et Benchmark, le commercial et industriel est tiré par les centres de données. Sur neuf mois, en grande échelle : Texas 12,3 GWh, Arizona 7,7 GWh, Californie 6,8 GWh."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Les prévisions",
-     "paragraphes": [
-      "SEIA et Benchmark relèvent leur prévision pour 2030 à 708 GWh, soit 15,5 % de plus qu’il y a six mois ; la page lue ne dit pas s’il s’agit de l’année 2030 seule ou d’un cumul. Ils comptent déjà plus de 200 GWh installés au total et 48,3 GWh sur les neuf premiers mois de 2026, en hausse de 20 % sur un an.",
-      "Wood Mackenzie attend une croissance d’environ 10 % par an jusqu’en 2031, avec plus de 231 GW et 787 GWh de capacité cumulée à cette date. Les centres de données porteraient environ 25 % de la prévision de croissance sur cinq ans."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Les risques",
-     "paragraphes": [
-      "Utility Dive cite une enquête dite Section 301, attendue en mars (l’année n’est pas précisée), qui pourrait mener à des droits de douane sur des produits venus de Chine, de Corée du Sud, du Japon et de plusieurs pays d’Asie du Sud-Est. La société Anza prévoit une hausse des prix des systèmes lithium-ion à grande échelle dans les mois à venir.",
-      "La SEIA dénonce aussi le ralentissement, par l’administration américaine, des autorisations de projets d’énergies renouvelables. Ce sont des positions et des prévisions de ces organisations, qui défendent la filière, et non des faits établis."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Gigawatt (GW)",
-     "unité de puissance : un milliard de watts, soit ce que fournit une grande centrale à un instant donné."
-    ],
-    [
-     "Gigawattheure (GWh)",
-     "unité d’énergie : un milliard de wattheures, soit ce qu’une installation peut stocker ou délivrer sur la durée."
-    ],
-    [
-     "Grande échelle",
-     "installations raccordées directement au réseau, loin des consommateurs, par opposition aux batteries de maison."
-    ],
-    [
-     "Stockage autonome",
-     "batterie installée seule, sans être couplée à une centrale solaire ou autre."
-    ],
-    [
-     "Centre de données",
-     "bâtiment qui héberge des ordinateurs, notamment ceux qui font fonctionner l’IA."
-    ]
-   ],
-   "note": "Je n’ai lu aucun des deux rapports d’origine : le premier (Wood Mackenzie et ACP) vient de l’article d’ESS News du 18 décembre, le second (SEIA et Benchmark) de celui d’Utility Dive du 1er décembre. L’article de pv magazine du 19 décembre, qui reprend le premier, n’a pas pu être ouvert. Je ne sais pas pourquoi les chiffres du même trimestre diffèrent (14,3 contre 16,2 GWh) : définitions, périmètre ou date de comptage sont des pistes, pas des faits. ESS News titre sur un record trimestriel, mais son texte l’attribue surtout aux grandes installations ; je n’ai pas lu le même qualificatif dans Utility Dive. Les définitions du gigawatt et du centre de données sont des rappels généraux. La SEIA et l’ACP défendent les intérêts de la filière : leurs prévisions peuvent être optimistes.",
-   "sources": [
-    {
-     "titre": "ESS News : US energy storage deployments hit 6.7 GW quarterly record (en anglais)",
-     "url": "https://www.ess-news.com/2026/12/18/us-energy-storage-deployments-hit-6-7-gw-quarterly-record/",
-     "date": "18 déc. 2026"
-    },
-    {
-     "titre": "Utility Dive : SEIA ups 5-year US energy storage forecast amid industry tailwinds (en anglais)",
-     "url": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
-     "date": "1er déc. 2026"
-    }
-   ]
-  },
-  {
-   "id": "role",
+   "id": "btw",
    "categorie": "pratique",
    "rubrique": "À essayer",
-   "titre": "Donner un rôle à l’IA en une phrase",
+   "titre": "Claude Code : poser une question en passant avec /btw",
    "une": [
-    "La documentation d’Anthropic conseille de donner un rôle à Claude : une seule phrase oriente son comportement et son ton. Voici comment faire dans une conversation, avec un exemple à recopier, qui est de moi."
+    "Dans Claude Code, la commande /btw pose une question sur la session en cours sans l’ajouter à la conversation. Pratique pour retrouver un nom de fichier ou une décision sans alourdir la mémoire de travail. Voici comment faire, avec un exemple à recopier, qui est de moi."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "À quoi ça sert",
      "paragraphes": [
-      "Vous collez un paragraphe de contrat de location et demandez « qu’en pensez-vous ? ». La réponse peut être un résumé, une réécriture ou un avis très général. La documentation d’Anthropic (page « Prompting best practices », section « Give Claude a role ») explique que fixer un rôle concentre le comportement et le ton de Claude sur votre usage, et qu’une seule phrase fait déjà une différence.",
-      "La page « Be clear and direct » de la même documentation compare Claude à un employé brillant mais nouveau, qui ne connaît ni vos normes ni vos habitudes. Lui dire quel poste il occupe l’aide à viser juste."
+      "Vous avez demandé à Claude Code de modifier plusieurs fichiers de configuration. Quelques minutes plus tard, vous avez oublié le nom de l’un d’eux. Poser la question normalement ajouterait la question et la réponse à la conversation, donc à son contexte.",
+      "La documentation de Claude Code présente /btw pour ce cas : la question porte sur la session en cours sans entrer dans l’historique. Claude voit tout ce qui est déjà dans la conversation, vos messages, ses réponses et les résultats des outils. On peut la lancer pendant que Claude travaille : elle tourne à part et n’interrompt pas sa tâche."
      ]
     },
     {
      "type": "exemple",
      "titre": "À recopier",
-     "code": "Tu es un relecteur de contrats de location. Je ne suis pas juriste.\nRelis le paragraphe ci-dessous. Liste ce qui m’engage financièrement et ce qui me paraît flou, en une phrase chacun. Ne réécris rien.\n\n[collez le paragraphe ici]",
-     "texte": "À taper au début d’un message. La première phrase donne le rôle, la deuxième qui vous êtes, la troisième la tâche et le format. Remplacez le texte entre crochets. L’exemple est de moi, non testé ; la documentation donne un rôle du même genre pour un assistant Python."
+     "code": "/btw quel est le nom du fichier de configuration dont tu parlais tout à l’heure ?",
+     "texte": "À taper dans Claude Code comme une commande. La réponse s’affiche dans une fenêtre superposée, que l’on ferme ensuite. Pour rouvrir la dernière, tapez /btw sans question. L’exemple est de moi, non testé ; la documentation en donne un du même genre."
     },
     {
      "type": "texte",
      "titre": "Limites et accès",
      "paragraphes": [
-      "La documentation place le rôle dans le « prompt système », les consignes que les développeurs envoient à part avec l’API. Dans une conversation, je le mets au début du message : c’est ma transposition. La page ne signale aucune limite propre aux rôles.",
-      "Ma remarque : un rôle change le ton et l’angle, pas les connaissances ni la fiabilité des faits ; un avis sur un contrat reste à faire valider. Je n’ai pas vérifié les offres d’abonnement, absentes de cette page."
+      "Claude répond sans outils, uniquement avec ce qui est déjà dans la conversation : il ne lira pas de fichier et ne cherchera pas sur le web. La réponse est unique, sans suite. Pour continuer avec tous ses outils dans une session locale, la documentation indique d’appuyer sur la touche f, ce qui copie la question et la réponse dans un sous-agent en arrière-plan.",
+      "Dans l’extension VS Code, /btw ouvre un panneau où l’on peut poser des questions de suite (version 2.1.227 ou plus récente). Je n’ai pas vérifié quel abonnement donne accès à Claude Code."
      ]
     }
    ],
    "mots": [
     [
-     "Rôle",
-     "phrase qui dit à l’IA quel poste ou quelle compétence adopter, par exemple relecteur ou professeur."
+     "Contexte",
+     "tout ce que Claude a sous les yeux dans la conversation : messages, fichiers lus, résultats de commandes."
     ],
     [
-     "Prompt système",
-     "consignes données à l’IA avant la conversation, séparément des questions de l’utilisateur."
+     "Session",
+     "une conversation avec Claude Code, liée au dossier où vous l’avez lancé."
     ],
     [
-     "API",
-     "porte d’accès par laquelle un programme utilise un modèle d’IA."
+     "Sous-agent",
+     "assistant secondaire qui travaille à part, avec sa propre conversation."
     ]
    ],
-   "note": "Fiche sur un produit Anthropic, dont le modèle Claude rédige cette veille. Documentation d’Anthropic consultée le 22 décembre 2026, sans date de mise à jour ; son exemple est un assistant Python. L’exemple de contrat, le conseil de placer la phrase en tête de message et la remarque sur les limites sont de moi, et je n’ai pas testé le texte.",
+   "note": "Fiche sur un produit Anthropic, dont le modèle Claude rédige cette veille. Fonctions vérifiées le 23 décembre 2026 dans la documentation officielle de Claude Code (pages Commands et Interactive mode). Je n’ai pas testé la commande moi-même ni vérifié les offres d’abonnement.",
    "sources": [
     {
-     "titre": "Anthropic, Prompting best practices : Give Claude a role (en anglais)",
-     "url": "https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/system-prompts",
-     "date": "consultée le 22 déc. 2026"
+     "titre": "Claude Code : Commands (en anglais)",
+     "url": "https://code.claude.com/docs/en/commands",
+     "date": "consultée le 23 déc. 2026"
     },
     {
-     "titre": "Anthropic, Prompting best practices : Be clear and direct (en anglais)",
-     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct",
-     "date": "consultée le 22 déc. 2026"
+     "titre": "Claude Code : Interactive mode, section Side questions with /btw (en anglais)",
+     "url": "https://code.claude.com/docs/en/interactive-mode",
+     "date": "consultée le 23 déc. 2026"
     }
    ]
   }

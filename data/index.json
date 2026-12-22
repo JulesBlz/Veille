@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-23",
+  "resume": {
+   "fr": "Mistral publie deux modèles d’IA à télécharger mais pas libres pour les très grandes entreprises, Starship rattrape son propulseur puis son vaisseau lors d’un même vol d’essai, Webb a peut-être vu les toutes premières étoiles dans la galaxie Hebe, un médicament qui coupe la production de protéine tau est testé chez des patients atteints d’Alzheimer, et deux laboratoires d’IA disent avoir réfuté une hypothèse centrale de l’informatique théorique.",
+   "en": "Mistral releases two AI models you can download but that are not free for the very largest companies, Starship catches its booster and then its ship on the same test flight, Webb may have seen the very first stars in the galaxy Hebe, a drug that cuts production of the tau protein is being tested in Alzheimer’s patients, and two AI labs say they have refuted a central hypothesis of theoretical computer science."
+  }
+ },
+ {
   "date": "2026-12-22",
   "resume": {
    "fr": "OpenAI réserve à des partenaires choisis son nouveau modèle GPT-Ada, une clé secrète trop facile à deviner aurait permis de piloter des millions d’objets connectés Govee, une étude décrit Willard, un Triceratops adulte de plus de 8 mètres, des records de chaleur seraient prévisibles un an à l’avance dans certaines régions tropicales, et deux rapports comptent le stockage par batteries du troisième trimestre aux États-Unis avec des chiffres qui diffèrent.",
