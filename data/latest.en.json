@@ -1,698 +1,706 @@
 {
- "date": "2026-12-23",
- "titre": "Wednesday 23 December",
- "chapo": "Mistral releases two AI models you can download but that are not free for the very largest companies, Starship catches its booster and then its ship on the same test flight, Webb may have seen the very first stars in the galaxy Hebe, a drug that cuts production of the tau protein is being tested in Alzheimer’s patients, and two AI labs say they have refuted a central hypothesis of theoretical computer science.",
+ "date": "2026-12-24",
+ "titre": "Thursday 24 December",
+ "chapo": "Anthropic tests a 14-day wait before a new model can speed up AI research, NASA sends single photons between an aircraft and the ground, the instrument that will read Titan’s ground is mounted on the Dragonfly helicopter, a first targeted treatment is approved for severe Sjögren’s disease but misses in another disease, and two marine worms show largely conserved chromosomes over 450 million years.",
  "articles": [
   {
-   "id": "mistral5",
+   "id": "delai",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Mistral 5: two AI models you can download, but not free for the very largest companies",
+   "titre": "Anthropic tests a 14-day wait before a new model can speed up AI research",
    "une": [
-    "On 17 December Mistral AI released two AI models as a preview, with downloadable files: Mistral 5 Nano and Mistral 5 Flash. The licence is free for most uses, but a company with more than a billion dollars in revenue must sign an agreement with Mistral, even to run them in-house. The performance figures come mostly from Mistral."
+    "On 21 December Anthropic published the results of a trial: for 14 days, its new model, called Model 8, could be used for safety work but not to improve AI capabilities. According to the company, the share of compute used for that second use fell to about 0.3%, against about 12% for the previous model. These measurements are Anthropic’s own. Anthropic develops Claude, the model that writes this digest."
    ],
    "liens": [
     {
-     "date": "2026-12-11",
-     "id": "poidsouverts",
-     "titre": "A downloadable AI matches Claude Mythos 5 at simulated hacking"
+     "date": "2026-12-14",
+     "id": "risque",
+     "titre": "Anthropic rates the risk of its AIs slipping out of control as higher"
     }
    ],
-   "photo": {
-    "url": "img/2026-12-23-mistral5.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg",
-    "credit": "NOIRLab/NSF/AURA/T. Slovinský, CC BY 4.0",
-    "genre": "illustration",
-    "legende": "Illustration: servers in a computer room at NOIRLab, in Arizona, unrelated to Mistral.",
-    "alt": "Server fronts mounted in a rack, with blue and green indicator lights"
-   },
    "pages": [
     {
      "type": "texte",
-     "titre": "What was released",
+     "titre": "The idea",
      "paragraphes": [
-      "Mistral AI, a French artificial intelligence company, presented two models on 17 December 2026 as a “public preview”, meaning a trial version open to everyone before the final release: Mistral 5 Nano and Mistral 5 Flash. According to Mistral’s documentation, you can use them through its programming interface (API) or download their files from the Hugging Face site.",
-      "They were pre-trained with Nvidia, within a group called the Nemotron Coalition, then post-trained by Mistral. They accept text and images, read up to a million tokens at once and can write up to 256,000. A token is a piece of a word."
+      "Anthropic increasingly uses its own AIs to write code and do research. In a text published in June 2026 and updated since, the company says that in May 2026 more than 80% of the code merged into its codebase was written by Claude. It calls “recursive self-improvement” the stage where an AI would design its own successor on its own, and says it is not there yet.",
+      "Announced on 30 November, the waiting period is a simple rule: for 14 days, a new frontier model can be used for safety work but not for capabilities research. The aim is to keep humans in the loop while AI speeds up its own development."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The test on Model 8",
+     "paragraphes": [
+      "Model 8 finished training on 3 December. The 14 days are counted from that date, and the internal rule applied from 4 December. Early tests judged it overall no more capable than Model 7, the previous model, but somewhat better at machine-learning research and notably better at writing compute kernels.",
+      "Given that uncertainty, Anthropic chose restraint. Later tests suggested that Model 8 did advance the state of the art in some areas after all."
      ]
     },
     {
      "type": "tableau",
-     "titre": "The two models",
+     "titre": "What was blocked, what stayed allowed",
      "lignes": [
       {
-       "nom": "Nano",
-       "role": "95 billion parameters, 6.7 billion active; one Nvidia Hopper card is enough; $0.105 in, $0.30 out",
+       "nom": "Blocked",
+       "role": "research to multiply compute efficiency; work to speed up training; building or hardening reinforcement-learning environments and capabilities datasets; directing other models to do that work",
        "marque": true
       },
       {
-       "nom": "Flash",
-       "role": "422 billion parameters, 24.1 billion active; 8 H100 cards, 4 H200 or 2 B200; $0.21 in, $0.60 out"
+       "nom": "Allowed",
+       "role": "safety, products, evaluating Model 8, maths and science"
+      },
+      {
+       "nom": "Gray area",
+       "role": "fixing reward hacks, code review, interpretability, each with limits"
       }
      ],
-     "legende": "Sizes and prices: Mistral documentation, 17 December 2026. Hardware: InfoWorld and DataCamp, 18 December. Prices per million tokens; DataCamp notes that some sources mention launch discounts."
+     "legende": "Anthropic’s internal policy, as summarised in its 21 December 2026 announcement."
+    },
+    {
+     "type": "barres",
+     "titre": "Share of compute used for capabilities research, in %",
+     "barres": [
+      {
+       "label": "Model 7, first 14 days",
+       "min": 12,
+       "max": 12
+      },
+      {
+       "label": "Model 8, with the waiting period",
+       "min": 0.3,
+       "max": 0.3,
+       "ici": true
+      }
+     ],
+     "legende": "Anthropic’s measurement: an AI agent classified a random sample of transcripts and research jobs. Approximate values; 95% confidence intervals: 0.1 to 1.1% for Model 8, 11 to 14% for Model 7. That is roughly 98% less."
     },
     {
      "type": "texte",
-     "titre": "Why “active”?",
+     "titre": "Enforcing the rule",
      "paragraphes": [
-      "Both models are “mixtures of experts”: their network contains many specialised sub-networks, and only a few of them work to produce each piece of an answer. Flash has 422 billion parameters in total, but only 24.1 billion are used at a time. A parameter is a number tuned during training; together they make up what the model has learned.",
-      "Mistral says Nano does better than its older model Mistral Large 4 and runs more than 15 times faster (InfoWorld, citing Mistral). In what I read, no third party measured that speed."
+      "The rule relied first on staff compliance: employees had to attest before using Model 8 in key internal tools. AI agents and automated monitoring served as a second check. A small team answered questions, over 95% within 24 hours, and ruled on unclear cases.",
+      "Violations found were generally minor and unintentional, such as gaps in the initial rule or ongoing work that had been moved. The measurement leaves out tools outside the main AI R&D platform, restricted-access projects outside AI R&D, and compute for evaluation and training, which stayed allowed."
      ]
     },
     {
      "type": "texte",
-     "titre": "The licence",
+     "titre": "The limits, according to Anthropic",
      "paragraphes": [
-      "The files are released under a licence specific to Mistral, described as a modified MIT licence. According to the model cards cited by InfoWorld and DataCamp, it is free except in two cases. A company above one billion dollars of annual revenue, subsidiaries included, must sign a separate agreement with Mistral, even if it runs the model on its own machines. The same goes for anyone who sells third parties access to the models (“Model as a Service”). Internal testing by large companies remains allowed (DataCamp).",
-      "The contrast is sharp with Mistral 3, released in December 2025 under the more permissive Apache 2.0 licence (InfoWorld)."
+      "Anthropic calls it a small test: one model, 14 days, rules written and interpreted by the company itself. Some gray areas took a lot of deliberation, and the approach does not stop someone determined to get around it. Maths and science results could feed later training, and the company could not reliably keep them out, so it lifted that restriction after the waiting period.",
+      "Next steps: location-based rules, attempts to get around the policy by internal researchers, and possibly stricter or longer waits."
      ]
     },
     {
      "type": "texte",
-     "titre": "Who measured what",
+     "titre": "Another view, second-hand",
      "paragraphes": [
-      "An independent body, Artificial Analysis, gives Flash 40 points on its intelligence index and Nano 36, which ranks Flash third among open-weight models (DataCamp). The rest comes from Mistral: in an internal test, Flash solves 77% of 200 real code-change requests, against 60% for Mistral Large 4. Mistral calls them the “best open models ever released, pound for pound”.",
-      "Closed models remain ahead on another, harder Mistral test, where the AI chains actions on its own, and Mistral has not published speeds in tokens per second (DataCamp)."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What is not established",
-     "paragraphes": [
-      "These are previews, with no final release date announced. The safety evaluations are described as “preliminary” in the model cards and external review of Flash is “ongoing” (InfoWorld). Mistral says its models refuse more cyberattack requests than other leading open models, with 97.7% to 100% refusals in its tests (DataCamp, citing Mistral).",
-      "Analyst Sanchit Vir Gogia (Greyhound Research) argues the revenue clause weighs mostly on large companies, the best placed to host these models, and that its terms (revenue, affiliates, derivative works) are undefined. Mistral had not replied to InfoWorld when the article was published."
+      "According to the site ultrathink.ai, the independent organisation METR published an assessment of Anthropic’s agent control systems on 22 December, after working inside the company from 8 October to 11 December. It reportedly describes many simple ways to get around monitoring. Of 861 realistic attack trajectories injected into the monitoring, blocking filters reportedly stopped 15%.",
+      "METR assessed control, meaning what agents could do without being stopped, not whether they would want to. I could not open METR’s report: these points come from that summary."
      ]
     }
    ],
    "mots": [
     [
-     "Open weights",
-     "a model’s files released to be downloaded and run at home, under a licence that sets the conditions of use."
+     "Recursive self-improvement",
+     "stage at which an AI would design and develop its own successor with no human help."
     ],
     [
-     "Preview",
-     "a trial version released before the final one, which may still change."
+     "Compute kernel",
+     "small program optimised to run fast on an AI chip."
     ],
     [
-     "Mixture of experts",
-     "a model made of many specialised sub-networks, only a few of which work at each step."
+     "Reinforcement learning",
+     "training in which a model is rewarded when it succeeds at a task, in a simulated “environment”."
     ],
     [
-     "Parameter",
-     "a number tuned during training; together they form what the model has learned."
-    ],
-    [
-     "Token",
-     "a piece of a word, the unit in which a model reads and writes text."
-    ],
-    [
-     "API",
-     "the doorway through which a program uses an AI model, usually paid."
+     "95% confidence interval",
+     "range in which the true value probably lies; the narrower it is, the more precise the measurement."
     ]
    ],
-   "note": "I did not read the model cards on Hugging Face or Mistral’s launch post. Mistral’s documentation gives sizes, prices and the licence in summary; the precise licence terms come from InfoWorld and DataCamp. Test results are Mistral’s, except the Artificial Analysis index, which I did not consult directly (reported by DataCamp). That Mistral is a French company is general knowledge, not taken from these pages. Mistral is a competitor of Anthropic, which develops Claude, the model that writes this digest.",
+   "note": "I read only Anthropic’s 21 December announcement and its June text. All test figures are Anthropic’s, with no independent measurement. The METR passage comes from a second-hand summary: I did not open its report. Two definitions are mine. This digest is written by Claude, developed by Anthropic: possible bias.",
    "sources": [
     {
-     "titre": "Mistral: Mistral 5 Nano and Mistral 5 Flash, public preview (release notes)",
-     "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
-     "date": "17 Dec 2026"
-    },
-    {
-     "titre": "InfoWorld: Mistral 5 open-weight models put a $1B revenue gate on enterprise use",
-     "url": "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
-     "date": "18 Dec 2026"
-    },
-    {
-     "titre": "DataCamp: Mistral 5 Nano and Flash",
-     "url": "https://www.datacamp.com/blog/mistral-5-nano-and-flash",
-     "date": "18 Dec 2026"
-    }
-   ]
-  },
-  {
-   "id": "starship16",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Starship: the booster, then the ship, caught by the tower on one test flight, according to the press",
-   "une": [
-    "On Starship’s 16th test flight, SpaceX caught the booster on 21 December and then the ship on 22 December with the arms of its Texas launch tower, according to the Associated Press for the booster and two specialist outlets for the ship. The ship had released 24 Starlink satellites while in orbit. I could not read an official SpaceX account."
-   ],
-   "photo": {
-    "url": "img/2026-12-23-starship16.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg",
-    "credit": "Steve Jurvetson (Commons file by Bech and Prospectprospekt), CC BY 2.0",
-    "genre": "illustration",
-    "legende": "Illustration: archive photo of a Starship booster being caught by the tower on test flight 5, not flight 16.",
-    "alt": "A rocket booster, engine flame lit, between the arms of a tall metal tower at dusk"
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "What happened",
-     "paragraphes": [
-      "Starship is SpaceX’s giant rocket. It has two stages: a booster (called Super Heavy) and, above it, a ship that goes into orbit. Flight 16 lifted off on Monday 21 December 2026 from Starbase, Texas, after a delay caused by a ground leak.",
-      "The booster returned toward the tower about six and a half minutes after liftoff and was grabbed by its mechanical arms (AP, The Next Web). The ship released 24 Starlink V3 satellites at 265 to 275 km altitude depending on the source, then stayed in orbit more than 22 hours before coming back down."
-     ]
-    },
-    {
-     "type": "reperes",
-     "titre": "How it unfolded",
-     "dates": [
-      [
-       "21 Dec",
-       "Flight 16 lifts off from Starbase, Texas"
-      ],
-      [
-       "About 6 min 30 s later",
-       "The booster is caught by the tower arms"
-      ],
-      [
-       "In orbit",
-       "The 24 Starlink V3 satellites are released"
-      ],
-      [
-       "22 Dec, about 22 h 30 after liftoff",
-       "The ship, back from orbit, is caught in turn"
-      ]
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why catch a rocket",
-     "paragraphes": [
-      "The idea is for the launch tower itself to grab the stage that comes back, so it can be reused. After flight 15 in November, officials said catching the ship showed Starship can be fully reused, which matters for its Moon and Mars plans (AP).",
-      "That flight 15 caught the ship, but the booster destroyed itself over the Gulf of Mexico. The Next Web writes that propulsion problems had prevented recovering the booster on the previous four flights of the year. Flight 16 would therefore be the first where both stages return, according to Drive Tesla Canada and The Optimist, which I could not cross-check with SpaceX."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "State of the hardware: what is known",
-     "paragraphes": [
-      "Elon Musk said on Tuesday that the ship and booster were in good shape and would fly again (Drive Tesla Canada). The Optimist reports, citing SpaceX’s Dan Huot, only 2 tiles missing out of nearly 19,000 on the heat shield, but that is a first visual check, not a final inspection.",
-      "Three Starlink V3 satellites carry cameras to photograph the ship’s heat shield (The Next Web); I found no published result of that inspection."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What comes next",
-     "paragraphes": [
-      "2027 flights are due to leave from Complex 39A in Florida, where a booster has passed a first fuelling test (The Next Web). The Optimist mentions a flight 17 in late January 2027, with no official date.",
-      "SpaceX also plans, perhaps in spring 2027, a first fuel transfer between two Starships in orbit, needed for a NASA Moon mission (The Next Web). NASA plans to test the Starship and Blue Moon landers in orbit with the Artemis III crew next summer (AP)."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Booster",
-     "the rocket’s first stage, which provides liftoff and then returns to the ground (here Super Heavy)."
-    ],
-    [
-     "Ship",
-     "Starship’s upper stage, which goes into orbit and comes back."
-    ],
-    [
-     "Starlink",
-     "SpaceX’s satellite network that provides internet access."
-    ],
-    [
-     "Orbit",
-     "a closed path around the Earth; the ship made several laps before coming down."
-    ],
-    [
-     "Heat shield",
-     "tiles that protect the ship from heat during re-entry into the atmosphere."
-    ],
-    [
-     "UTC",
-     "universal time, that of Greenwich; France is one hour ahead in winter."
-    ]
-   ],
-   "note": "I could not read an official SpaceX account (the flight page has no details) nor the CNBC article, which could not be opened. The ship catch rests on Drive Tesla Canada (22 December) and The Optimist (23 December). The sources differ on a few points, which I do not settle: the altitude (265 to 275 km), the liftoff time (21:14 or 21:23 UTC), the exact time of the catch, and the number of engines relit for the booster landing, which I therefore do not give. The “firsts” come from those two outlets only. The image is an archive of flight 5, not flight 16.",
-   "sources": [
-    {
-     "titre": "AP: SpaceX Starship blasts off on a test flight redo, booster returns to pad this time (via WSLS)",
-     "url": "https://www.wsls.com/tech/2026/12/21/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/",
+     "titre": "Anthropic: Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
      "date": "21 Dec 2026"
     },
     {
-     "titre": "AP: SpaceX’s Starship returns from orbit and is caught by giant mechanical arms (via Irish News, flight 15)",
-     "url": "https://www.irishnews.com/news/world/spacexs-starship-returns-from-orbit-and-is-caught-by-giant-mechanical-arms-MCCOENWASVNZHEP45UDKQTE52Y/",
-     "date": "Nov 2026"
+     "titre": "Anthropic: When AI builds itself",
+     "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+     "date": "4 Jun 2026, updated"
     },
     {
-     "titre": "The Next Web: SpaceX catches Starship’s booster on Flight 16 after four misses this year",
-     "url": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational",
-     "date": "22 Dec 2026"
-    },
-    {
-     "titre": "Drive Tesla Canada: SpaceX makes history by catching both stages of Starship Flight 16",
-     "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-ship-catch/",
-     "date": "22 Dec 2026"
-    },
-    {
-     "titre": "The Optimist: Starship Flight 16, SpaceX pulls off double catch",
-     "url": "https://theoptimist.news/starship-double-catch/",
+     "titre": "ultrathink.ai: METR and Anthropic’s monitoring (second-hand)",
+     "url": "https://ultrathink.ai/news/metr-anthropic-control-assessment-model-8-pilot",
      "date": "23 Dec 2026"
     }
    ]
   },
   {
-   "id": "hebe",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "Webb may have spotted the very first stars, in a small galaxy named Hebe",
+   "id": "quantvol",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "NASA sends single particles of light between an aircraft and the ground, a first for US quantum research",
    "une": [
-    "The James Webb Space Telescope observed Hebe, a small galaxy next to GN-z11, as it was about 440 million years after the Big Bang. Its light contains helium and hydrogen but no trace of heavier elements: that would be the signature of the very first stars, never surely observed before. Three studies support it, but the opinions quoted are those of their authors."
+    "In October 2026 NASA sent photons one at a time between a small aircraft and a ground station in Cleveland. It presents the test as a first for US research on quantum communications. Distance, number of photons and any encryption key are not given. Two more flight campaigns are planned."
    ],
-   "citation": {
-    "fr": "Most models predicted this, but we didn’t have direct evidence until now.",
-    "vo": "Most models predicted this, but we didn’t have direct evidence until now.",
-    "qui": "Roberto Maiolino, University of Cambridge",
-    "contexte": "He is commenting on the detection of what would be Population III stars in Hebe."
-   },
    "photo": {
-    "url": "img/2026-12-23-hebe.webp",
-    "page": "https://science.nasa.gov/asset/webb/hebe-and-gn-z11-in-goods-north-field-nircam-image/",
-    "credit": "NASA, ESA, CSA, STScI, JADES and GA-NIFS collaborations, B. Robertson, S. Tacchella, H. Übler, R. Maiolino, B. Johnson, M. Rieke, D. Eisenstein; processing: A. Pagan (STScI). Image released by NASA",
-    "genre": "photo",
-    "legende": "Processed composite image: the GOODS North field seen by Webb’s NIRCam camera; inset, Hebe and GN-z11 (NIRCam and NIRSpec).",
-    "alt": "A field of thousands of galaxies on a black background; inset, a blue blob labelled Hebe next to a yellow dot labelled GN-z11"
+    "url": "img/2026-12-24-quantum.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Glenn_Research_Center_at_Lewis_Field_-_GPN-2000-002008.jpg",
+    "credit": "NASA, public domain",
+    "genre": "illustration",
+    "legende": "Illustration: aerial view of NASA’s Glenn Research Center in Cleveland, taken in 2000. It shows neither the aircraft nor the ground station.",
+    "alt": "Aerial view of a large research centre with hangars and runways, next to an airport"
    },
    "pages": [
     {
      "type": "texte",
-     "titre": "What Webb observed",
+     "titre": "What NASA did",
      "paragraphes": [
-      "Hebe is a primordial galaxy located in the halo of GN-z11, a bigger galaxy, in the patch of sky called GOODS North. NASA dates it to about 440 million years after the Big Bang. Webb split its light into a spectrum with its NIRSpec instrument.",
-      "According to NASA, that spectrum shows strong helium and hydrogen emission and no “metal” line, meaning no element heavier than helium. Models of Population III stars fit the data best."
+      "On 18 December NASA described a quantum communication test between an aircraft and the ground. The aircraft is a Pilatus PC-12, a small NASA propeller plane fitted with a laser communication system. The ground station is a rooftop telescope system at the Aerospace Communications Facility of the Glenn center in Cleveland, Ohio, which keeps the aircraft in its line of sight.",
+      "According to The Defense Post, the flights took place in October 2026, and the first of three planned campaigns ended in December. Individual particles of light, photons, travelled between the aircraft and the ground: NASA sees it as a first for US research on quantum communications."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why send photons one at a time",
+     "paragraphes": [
+      "In quantum communication, information is carried by the state of a photon. Such a state cannot be copied, and measuring it disturbs it. A spy intercepting the light would therefore leave a trace, which promises links more secure than today’s. NASA’s page says this in general terms and gives no test data.",
+      "Keeping such a fine beam pointed at a moving aircraft is a difficulty I explain here in general terms: NASA does not detail it."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "The three flight campaigns",
+     "etapes": [
+      {
+       "picto": "fusee",
+       "titre": "1. A quantum signal, aircraft to ground",
+       "texte": "Done in 2026: show that a quantum signal can travel between the aircraft and the ground."
+      },
+      {
+       "picto": "atome",
+       "titre": "2. Distribute entanglement",
+       "texte": "Planned: create an entanglement link between distant places. Entanglement ties two particles together, so their measurements stay linked even at a distance."
+      },
+      {
+       "picto": "loupe",
+       "titre": "3. Join networks",
+       "texte": "Planned: entanglement swapping, used to join separate networks."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is still unknown",
+     "paragraphes": [
+      "The pages I read give neither the link distance, nor the number of photons, nor the rate, and do not say whether an encryption key was produced. The test’s lead engineer, John Lekki, says it went close to what was expected.",
+      "A commentary published on 12 November by RedState makes the same point about the key and the distance, based on a 4 November announcement from the Glenn center. It places the flight on 21 October."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Who is working on it",
+     "paragraphes": [
+      "The Glenn center handles hardware and flight-ready engineering. The Ames center provides quantum computing and data analysis. The Armstrong center, at Edwards, California, runs the PC-12 flight tests. Other government agencies, industry and universities also take part.",
+      "After the two campaigns to come, NASA will have tested a signal, an entanglement link and the joining of networks. No date is given for the next flights."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Photon",
+     "smallest grain of light; here, the carrier of quantum information."
+    ],
+    [
+     "Quantum communication",
+     "transmission of information encoded in the state of particles such as photons."
+    ],
+    [
+     "Entanglement",
+     "link between two particles such that their measurements stay correlated, even far apart."
+    ],
+    [
+     "Entanglement swapping",
+     "technique that links two pairs of entangled particles, to join separate networks."
+    ],
+    [
+     "Encryption key",
+     "secret string of numbers used to lock and unlock a message."
+    ]
+   ],
+   "note": "I read only NASA’s 18 December page, a 19 December Defense Post report and a RedState commentary: none gives technical details (distance, photons, rate, key), so I give none. The explanations of photons and entanglement are general knowledge, not drawn from these pages. The RedState commentary is an opinion source, cited only for the flight date.",
+   "sources": [
+    {
+     "titre": "NASA: NASA Takes Quantum Communications to Skies",
+     "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "date": "18 Dec 2026"
+    },
+    {
+     "titre": "The Defense Post: NASA links plane and ground with single light particles",
+     "url": "https://thedefensepost.com/2026/12/19/nasa-links-plane-and-ground-with-single-light-particles-in-us-quantum-first/",
+     "date": "19 Dec 2026"
+    },
+    {
+     "titre": "RedState: NASA’s quantum flight was a US first, but did it produce an encryption key? (commentary)",
+     "url": "https://redstate.com/ben-smith/2026/11/12/nasas-quantum-flight-was-a-us-first-but-did-it-produce-an-encryption-key-n2209323",
+     "date": "12 Nov 2026"
+    }
+   ]
+  },
+  {
+   "id": "dragonfly",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Dragonfly: the instrument that will read Titan’s ground is mounted on the helicopter",
+   "une": [
+    "On 18 December NASA and the APL laboratory announced that the DraGNS instrument, a gamma-ray and neutron spectrometer, is mounted on Dragonfly, the helicopter that will explore Titan, a moon of Saturn. It will read the composition of the ground at each landing. Launch is planned for July 2028, arrival for late 2034."
+   ],
+   "photo": {
+    "url": "img/2026-12-24-dragonfly.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Dragonfly_Concept_Art_2024.webp",
+    "credit": "Steve Gribben/NASA/Johns Hopkins APL, public domain",
+    "genre": "illustration",
+    "legende": "Illustration: artist’s concept of Dragonfly flying over a dune landscape on Titan, made in 2024.",
+    "alt": "A metallic craft with four pairs of rotors flying above orange dunes"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A helicopter for Titan",
+     "paragraphes": [
+      "Titan is Saturn’s largest moon. Dragonfly is a rotorcraft, a craft with rotors that takes off and lands, being assembled at APL, the Johns Hopkins University Applied Physics Laboratory in Maryland. It is the fourth mission of NASA’s New Frontiers program, and Elizabeth Turtle of APL is its principal investigator.",
+      "Launch is planned for July 2028, arrival in late 2034. There, the temperature is about −179 °C. The NASA and APL pages give neither the size nor the mass of the craft, so I do not state them."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What DraGNS measures",
+     "paragraphes": [
+      "DraGNS measures the chemical composition of the surface. Its gamma-ray sensor is mounted on a landing skid, exposed to the atmosphere, and characterises the ground at each landing. Its neutron detector sits inside, where it is less cold, and measures the neutrons reflected by the ground. A data processing unit completes the set.",
+      "These measurements help assess the surface and pick the best sites for finer chemical analysis. Jack Wilson, the instrument scientist at APL, gives an example: it can measure the depth of a layer of water ice lying just below the surface."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "The principle, in three steps",
+     "etapes": [
+      {
+       "picto": "atome",
+       "titre": "Neutrons brought along",
+       "texte": "Titan’s thick atmosphere blocks cosmic rays. The instrument therefore carries its own neutron source, called FIRE: shielded americium-beryllium, which emits neutrons as it decays."
+      },
+      {
+       "picto": "loupe",
+       "titre": "An answer from the ground",
+       "texte": "The neutrons hit the ground, which produces gamma rays and reflected neutrons."
+      },
+      {
+       "picto": "puce",
+       "titre": "A reading at each landing",
+       "texte": "The two sensors measure what comes back, and the processing unit prepares the data."
+      }
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The instrument’s parts",
+     "lignes": [
+      {
+       "nom": "Gamma-ray spectrometer",
+       "role": "on a landing skid, exposed to the atmosphere; integrated with the craft in late November 2026, at APL",
+       "marque": true
+      },
+      {
+       "nom": "Neutron spectrometer",
+       "role": "inside the craft, where it is less cold"
+      },
+      {
+       "nom": "Processing unit",
+       "role": "prepares data from both sensors"
+      },
+      {
+       "nom": "FIRE source",
+       "role": "neutron source, installation planned for spring 2027"
+      }
+     ],
+     "legende": "NASA and APL, 18 December 2026. A NASA photo dates the installation work to 20 November."
+    },
+    {
+     "type": "texte",
+     "titre": "A sensor cooled by Titan",
+     "paragraphes": [
+      "The gamma-ray sensor is cooled passively by Titan’s cold, with no refrigeration machine. NASA says this reduces the size, mass and power use of the instrument. Morgan Burks of Lawrence Livermore National Laboratory, who led the sensor’s development, explains that Titan is cold enough for DraGNS to be chilled simply by convection.",
+      "DraGNS is a collaboration between APL and Lawrence Livermore National Laboratory. David Lawrence is its science lead."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "The announced schedule",
+     "dates": [
+      [
+       "Late Nov 2026",
+       "DraGNS is integrated with the craft, at APL (a NASA photo dates the installation work to 20 November)"
+      ],
+      [
+       "Spring 2027",
+       "FIRE neutron source installation planned"
+      ],
+      [
+       "July 2028",
+       "Launch planned"
+      ],
+      [
+       "Late 2034",
+       "Arrival at Titan planned"
+      ]
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Rotorcraft",
+     "craft that flies with rotors, like a helicopter."
+    ],
+    [
+     "Spectrometer",
+     "instrument that measures the energy of radiation or particles to infer where they come from."
+    ],
+    [
+     "Gamma rays",
+     "very energetic radiation, emitted when atomic nuclei are excited, here by neutrons."
+    ],
+    [
+     "Neutron",
+     "particle with no electric charge, found in atomic nuclei."
+    ],
+    [
+     "New Frontiers",
+     "NASA program of science missions."
+    ]
+   ],
+   "note": "Based on NASA’s page and APL’s release, both dated 18 December, which agree. Neither gives the size, mass or power source of the craft, the list of elements measured, or a numerical measurement depth: I give none. The definitions of “rotorcraft”, “spectrometer” and “gamma rays” are mine. The image is an artist’s concept.",
+   "sources": [
+    {
+     "titre": "NASA: NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+     "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+     "date": "18 Dec 2026"
+    },
+    {
+     "titre": "Johns Hopkins APL: release on the delivery of DraGNS",
+     "url": "https://www.jhuapl.edu/news/news-releases/261218-dragonfly-dragns-delivered",
+     "date": "18 Dec 2026"
+    }
+   ]
+  },
+  {
+   "id": "ianalumab",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Ianalumab: a first targeted treatment approved for severe Sjögren’s, then a miss in immune thrombocytopenia",
+   "une": [
+    "Announced on 15 December, the approval by the US Food and Drug Administration (FDA) of Khondaya (ianalumab, Novartis) makes it the first targeted treatment for the severe form of Sjögren’s disease, an autoimmune disease. On 21 December Novartis announced that the same drug had missed its primary goal in a phase III trial against another autoimmune disease, immune thrombocytopenia, in newly diagnosed patients."
+   ],
+   "photo": {
+    "url": "img/2026-12-24-ianalumab.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Antibody_IgG1_surface.png",
+    "credit": "Tokenzero, CC BY-SA 4.0",
+    "genre": "illustration",
+    "legende": "Illustration: structure of an IgG1-type antibody, showing the molecule’s surface. It is not ianalumab.",
+    "alt": "Surface model of a Y-shaped antibody molecule, in green, pink, blue and yellow"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Two announcements in one week",
+     "paragraphes": [
+      "Ianalumab is a monoclonal antibody, a lab-made protein designed to hit a specific target. It binds the receptor of a molecule called BAFF, which depletes B cells, white blood cells that make antibodies, and blocks their activation and survival. In autoimmune diseases, where the immune system attacks the body, these cells play a central role.",
+      "Novartis is studying it in several such diseases. This week it won an approval in one and suffered a setback in another."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Sjögren’s disease",
+     "paragraphes": [
+      "According to Fierce Pharma, Sjögren’s disease is the second most common autoimmune rheumatic disease, with more than half a million people diagnosed in the United States. In this disease, the immune system attacks in particular the glands that produce tears and saliva, causing dry eyes and mouth, often with fatigue and joint pain.",
+      "The drug received the FDA’s “breakthrough therapy” designation in January 2026, which speeds up review."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The two phase III trials in Sjögren’s",
+     "lignes": [
+      {
+       "nom": "NEPTUNUS-1",
+       "role": "275 patients; 300 mg under the skin each month versus placebo; difference from placebo at 48 weeks: 1.3 ESSDAI points",
+       "marque": true
+      },
+      {
+       "nom": "NEPTUNUS-2",
+       "role": "504 patients; monthly, every three months or placebo; difference from placebo: 1 point"
+      },
+      {
+       "nom": "Severe cases, pooled",
+       "role": "baseline ESSDAI above 13; difference from placebo: 2.8 points"
+      }
+     ],
+     "legende": "Trials funded by Novartis; figures reported by Healio and Fierce Pharma, 15 December 2026. ESSDAI is a disease-activity score: the more it falls, the better. Primary endpoint: change in ESSDAI at week 48."
+    },
+    {
+     "type": "texte",
+     "titre": "The approval, with a catch",
+     "paragraphes": [
+      "The drug’s label is limited to patients with the severe form, whereas the trials included active patients, moderate to severe (ESSDAI of at least 5). Fierce Pharma headlines it an approval “with a catch”. In a survey of 84 US rheumatologists that it cites, 25% of patients were severe and 31% moderate.",
+      "Healio also notes that at 48 weeks there was no significant difference in ESSDAI response or on two symptom questionnaires. Serious adverse events were as frequent as with placebo; reactions at or related to the injection were more common with the drug."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The setback in immune thrombocytopenia",
+     "paragraphes": [
+      "Primary immune thrombocytopenia (ITP) is a rare disease in which the immune system destroys platelets, which make blood clot. In the VAYHIT1 trial, newly diagnosed patients responding to corticosteroids received ianalumab on top of corticosteroids, or corticosteroids alone.",
+      "Novartis says the trial did not meet its primary endpoint, a stable response off treatment at 12 months. Results numerically favored ianalumab without reaching statistical significance: the gap could be due to chance. No figures are given. A neighbouring trial, VAYHIT2, was positive in other patients (next page)."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "VAYHIT2: free from failure at 12 months, in %",
+     "barres": [
+      {
+       "label": "Placebo",
+       "min": 30,
+       "max": 30
+      },
+      {
+       "label": "Ianalumab 3 mg/kg",
+       "min": 51,
+       "max": 51
+      },
+      {
+       "label": "Ianalumab 9 mg/kg",
+       "min": 54,
+       "max": 54,
+       "ici": true
+      }
+     ],
+     "legende": "Novartis, 152 patients, NEJM 2026. 95% intervals: 18-43, 36-64, 39-67."
+    }
+   ],
+   "mots": [
+    [
+     "Monoclonal antibody",
+     "lab-made protein, identical from molecule to molecule, that binds a specific target."
+    ],
+    [
+     "B cells",
+     "white blood cells that make antibodies; overactive, they sustain some autoimmune diseases."
+    ],
+    [
+     "Primary endpoint",
+     "the measure chosen before the trial to judge whether it succeeds."
+    ],
+    [
+     "Statistically significant",
+     "clear enough that chance alone is an unlikely explanation; the usual threshold is 5%."
+    ],
+    [
+     "Placebo",
+     "treatment with no active ingredient, given to the comparison group."
+    ],
+    [
+     "Phase III",
+     "large final trial before an approval request, comparing the treatment with a control."
+    ]
+   ],
+   "note": "The description of the disease is general knowledge, not drawn from these pages. I did not read Novartis’s approval release or the FDA label: the Sjögren’s data come from Healio and Fierce Pharma, whose confidence intervals looked garbled to me, so I do not repeat them. Novartis’s 21 December release gives no figures for VAYHIT1. For VAYHIT2 I read the abstract of the New England Journal of Medicine paper, not the paper. The 2.8-point figure for severe cases is Fierce Pharma’s; I could not cross-check it. All trials are funded by Novartis, and I read no independent opinion.",
+   "sources": [
+    {
+     "titre": "Fierce Pharma: Novartis wins first FDA approval for Sjögren’s in Khondaya, with a catch",
+     "url": "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch",
+     "date": "15 Dec 2026"
+    },
+    {
+     "titre": "Healio: FDA approves ianalumab as first targeted therapy for Sjögren’s disease",
+     "url": "https://www.healio.com/news/rheumatology/20261215/fda-approves-ianalumab-as-first-targeted-therapy-for-sjgrens-disease",
+     "date": "15 Dec 2026"
+    },
+    {
+     "titre": "Novartis: update on the phase III VAYHIT1 study",
+     "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
+     "date": "21 Dec 2026"
+    },
+    {
+     "titre": "PubMed: Ianalumab plus Eltrombopag in Immune Thrombocytopenia, abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41363800/",
+     "date": "NEJM, April 2026"
+    }
+   ]
+  },
+  {
+   "id": "priapules",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Two marine worms with largely conserved chromosomes over 450 million years, from their genomes",
+   "une": [
+    "Researchers sequenced, at chromosome level, the genomes of two marine worms of the phylum Priapulida, collected off the Swedish coast. Despite about 450 million years of separate evolution, eight of their chromosomes match one to one. The ancient doubling of their genome did not speed up their evolution. The study, published in Nature, was the subject of press releases on 16 and 21 December."
+   ],
+   "photo": {
+    "url": "img/2026-12-24-priapules.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Priapulus_caudatus.jpg",
+    "credit": "Shunkina Ksenia, CC BY 3.0",
+    "genre": "photo",
+    "legende": "Priapulus caudatus, one of the two species sequenced, in a Petri dish. This specimen was found on the Russian coast, not in Sweden.",
+    "alt": "A pink, elongated, ringed worm with a crown of small tentacles at one end, in a Petri dish"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Worms that changed little",
+     "paragraphes": [
+      "Priapulids are a small group of marine worms. Only 22 species remain, with adults ranging from 0.2 millimetres to 39 centimetres. According to Queen Mary University of London, the lineage appeared about 540 million years ago; according to UCL, it is more than 500 million years old.",
+      "A British, Norwegian and American team, including UCL, sequenced two species, Halicryptus spinulosus and Priapulus caudatus. The worms came from Sweden: the first from the east coast, the second from the Gullmar fjord in the west."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What the chromosomes show",
+     "paragraphes": [
+      "Halicryptus spinulosus has 13 chromosomes and Priapulus caudatus has 14. Yet eight of them match one to one, although the two species have been evolving separately for about 450 million years. Their chromosomes are well conserved, whereas those of arthropods and nematodes are scrambled.",
+      "These genomes thus preserve ancient groups of neighbouring genes, also found in jellyfish, molluscs and sponges. According to Queen Mary University, they thus preserve traces of events about 540 million years old."
      ]
     },
     {
      "type": "symbole",
-     "titre": "Far back in the past",
-     "symbole": "440 M yrs",
-     "texte": "Hebe is seen as it was about 440 million years after the Big Bang, according to NASA. The older the light, the further back Webb looks: that is what lets it observe the very young Universe."
+     "titre": "A match that holds",
+     "symbole": "8",
+     "texte": "Eight chromosomes match one to one between two species with 13 and 14 chromosomes, after about 450 million years of separate evolution."
     },
     {
      "type": "texte",
-     "titre": "“Pristine” stars",
+     "titre": "A doubled genome, with no revolution",
      "paragraphes": [
-      "Just after the Big Bang, the Universe held almost only hydrogen and helium. Astronomers call “Population III” the first stars born from that pristine gas, before other stars made heavier elements, which they all call “metals”. A Population III star would have less than 0.0001% metals (NASA).",
-      "Hebe’s stars could average more than 100 times the Sun’s mass. Stefania Salvadori (University of Florence), a co-author, sees in it the first direct evidence that these stars should be massive."
+      "The researchers also found that the ancestor of these worms doubled its entire genome more than 500 million years ago. Such a doubling gives gene copies free to change. In the ancestors of vertebrates it is linked to a burst of evolution.",
+      "Here, nothing of the sort: the doubling did not speed up priapulid evolution. According to lead author Ferdinand Marlétaz, a genome doubling is therefore no guarantee of an evolutionary revolution. The releases do not explain why these worms changed so little."
      ]
     },
     {
-     "type": "tableau",
-     "titre": "What points to pristine stars",
-     "lignes": [
-      {
-       "nom": "Helium, hydrogen",
-       "role": "strong emission lines in the spectrum",
-       "marque": true
-      },
-      {
-       "nom": "Metals",
-       "role": "no line detected",
-       "marque": true
-      },
-      {
-       "nom": "Star mass",
-       "role": "possibly more than 100 solar masses on average"
-      },
-      {
-       "nom": "Two star clusters",
-       "role": "each with at least 50% Population III stars"
-      }
-     ],
-     "legende": "NASA release of 18 December 2026, updated on the 21st. Figures reported by NASA from the three studies; masses are estimates."
+     "type": "texte",
+     "titre": "The comparison with insects",
+     "paragraphes": [
+      "Priapulids belong to the ecdysozoans, a large group of animals that also includes insects and nematodes. In those, the order of genes on chromosomes is heavily scrambled. The authors suggest this scrambling arose separately in each lineage, rather than in their common ancestor.",
+      "An important limit: only two of the 22 living species have been sequenced. The claims about ancestral forms are the authors’ inferences."
+     ]
     },
     {
-     "type": "texte",
-     "titre": "What this does not settle",
-     "paragraphes": [
-      "Three teams published an analysis: Hannah Übler (Max Planck Institute for Extraterrestrial Physics) in Astronomy & Astrophysics Letters, Roberto Maiolino (University of Cambridge) in the Monthly Notices of the Royal Astronomical Society, Elka Rusta (University of Florence) in The Astrophysical Journal Letters. NASA says it ruled out other explanations: Wolf-Rayet stars (very hot massive stars), a small black hole, and GN-z11’s central black hole.",
-      "The opinions quoted are those of the studies’ authors; I read no comment from outside researchers. PetaPixel speaks of a “possible first look” and recalls that the masses are estimates."
+     "type": "reperes",
+     "titre": "Landmarks, in millions of years",
+     "dates": [
+      [
+       "About 540",
+       "Appearance of the priapulid lineage, according to Queen Mary University"
+      ],
+      [
+       "More than 500",
+       "Genome doubling in the ancestor of the studied worms, according to UCL"
+      ],
+      [
+       "About 450",
+       "Separate evolution of the two sequenced species"
+      ],
+      [
+       "December 2026",
+       "Releases on the study: 16 December (Queen Mary), 21 (UCL)"
+      ]
      ]
     }
    ],
    "mots": [
     [
-     "Population III star",
-     "a first-generation star, born from gas made almost only of hydrogen and helium."
+     "Genome",
+     "an organism’s full set of DNA."
     ],
     [
-     "Metals",
-     "in astronomy, all elements heavier than helium."
+     "Chromosome-level sequencing",
+     "DNA read and assembled chromosome by chromosome, rather than in small pieces."
     ],
     [
-     "Spectrum",
-     "light split by colour; each element leaves characteristic lines in it."
+     "Genome doubling",
+     "event in which the whole set of genes is copied in duplicate."
     ],
     [
-     "Solar mass",
-     "a unit of mass equal to the Sun’s."
+     "Ecdysozoans",
+     "large group of animals that molt, including insects, crustaceans and nematodes."
     ],
     [
-     "Halo",
-     "the diffuse region surrounding a galaxy."
-    ],
-    [
-     "Wolf-Rayet",
-     "a massive, very hot star that expels its gas at high speed."
+     "Nematodes",
+     "roundworms, often tiny."
     ]
    ],
-   "note": "I rely on NASA’s release (18 December, updated on the 21st) and on PetaPixel. I did not open the three scientific papers and I read no opinions from outside researchers: everything is presented from the authors’ point of view. NASA gives no distance or redshift, and the masses are estimates. Comparable hints had already been put forward for other targets without settling the matter (Scientific American, an old undated article, which I do not use for figures). The image does show Hebe; the inset distinguishes it from GN-z11.",
+   "note": "I read only the UCL release (dated 21 December) and the Queen Mary University release (dated 16 December), not the Nature paper: I therefore do not know its publication date, only those of the releases. The two releases give slightly different ages for the lineage (about 540 or more than 500 million years). What I explain about genome doublings in vertebrates follows UCL. The definition of ecdysozoans is mine. The releases do not give detailed limitations.",
    "sources": [
     {
-     "titre": "NASA: Evidence Stacks Up, NASA’s Webb Details Some of First Stars to Form",
-     "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-     "date": "18 Dec 2026"
-    },
-    {
-     "titre": "PetaPixel: Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
-     "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
-     "date": "18 Dec 2026"
-    }
-   ]
-  },
-  {
-   "id": "aromapt",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Alzheimer’s: a treatment that reduces production of the tau protein is being tested in patients",
-   "une": [
-    "An experimental drug, Arrowhead’s ARO-MAPT-SC, switches off a gene to reduce production of tau, a protein linked to Alzheimer’s disease. In healthy volunteers, tau fell by 73% on average in the fluid around the brain at the highest dose. The first European patient with early Alzheimer’s received it at UCLH hospital. It remains to be seen whether it slows the disease."
-   ],
-   "citation": {
-    "fr": "The next step will be to confirm these results in patients.",
-    "vo": "The next step will be to confirm these results in patients.",
-    "qui": "Catherine Mummery, University College London",
-    "contexte": "She leads the trial at UCLH hospital."
-   },
-   "photo": {
-    "url": "img/2026-12-23-aromapt.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Tauopathy_in_Alzheimer%27s_disease.jpg",
-    "credit": "Tulemo, CC BY-SA 4.0",
-    "genre": "illustration",
-    "legende": "Illustration: cortex section from a patient who died of Alzheimer’s disease, tau protein stained brown (bar: 25 microns). Unrelated to this trial.",
-    "alt": "A microscope section of brain tissue, neurons and fibres stained brown"
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "What is being tested",
-     "paragraphes": [
-      "ARO-MAPT-SC is an RNA interference drug: a small RNA molecule that stops the cell from making the protein coded by a gene, here the MAPT gene, which is used to make tau. In Alzheimer’s disease, tau builds up abnormally in neurons. The idea is to make less of it.",
-      "The drug is injected under the skin, and a “brain shuttle” technology is meant to carry it across the blood-brain barrier, the filter that protects the brain (University College London, UCL). It comes from Arrowhead Pharmaceuticals."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "In healthy volunteers",
-     "lignes": [
-      {
-       "nom": "2.1 mg/kg",
-       "role": "injections on days 1, 8 and 15: tau down 40% on average at day 105"
-      },
-      {
-       "nom": "6.4 mg/kg",
-       "role": "same days: 69% drop"
-      },
-      {
-       "nom": "12.8 mg/kg",
-       "role": "days 1 and 15: 73% drop on average, up to 85% in one participant",
-       "marque": true
-      }
-     ],
-     "legende": "Arrowhead announcement of 14 October 2026, reported by Clinical Trials Arena and BioPharma Dive. Measure: total tau in cerebrospinal fluid, at day 105. About 64 volunteers according to BioPharma Dive. Dose in milligrams per kilo of body weight."
-    },
-    {
-     "type": "texte",
-     "titre": "Safety, and what this does not show",
-     "paragraphes": [
-      "The drug was well tolerated, according to Arrowhead: most side effects were mild, such as injection-site reactions, bruising, respiratory infections or headaches. The effect was still there 90 days after the last dose, which, according to the company, supports injections every three months or less often.",
-      "But these volunteers do not have the disease: lowering tau does not prove Alzheimer’s is slowed. An analyst quoted by BioPharma Dive recalls that tau is not yet clearly established as a good target, and Clinical Trials Arena mentions recent anti-tau drugs without a clear benefit."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The next step",
-     "paragraphes": [
-      "On 21 December, UCL announced that the first European participant with early Alzheimer’s had started treatment at UCLH hospital. The trial, an international phase 1/2a, is sponsored by Arrowhead and run in the UK by the UK Dementia Trials Network, funded by the public institute NIHR. Its first part, in healthy volunteers, assessed safety and biological effects; the current part assesses them in patients (UCL).",
-      "According to BioPharma Dive, it will add people with mild Alzheimer’s who will receive up to five injections, and Arrowhead also plans trials in frontotemporal dementia and progressive supranuclear palsy."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The context",
-     "paragraphes": [
-      "Drugs against amyloid, another protein linked to Alzheimer’s, already exist, such as Leqembi and Kisunla (BioPharma Dive). Targeting tau is another route. UCL says the volunteer results were presented in November at the CTAD conference in Boston, and that it is not yet known whether these biological changes will translate into a clinical benefit, such as slowing the disease."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "RNA interference",
-     "a technique in which a small RNA molecule stops the cell from making a given protein."
-    ],
-    [
-     "Tau",
-     "a neuron protein that builds up abnormally in Alzheimer’s disease."
-    ],
-    [
-     "Blood-brain barrier",
-     "the filter separating blood from the brain, which blocks most drugs."
-    ],
-    [
-     "Cerebrospinal fluid",
-     "the fluid bathing the brain and spinal cord."
-    ],
-    [
-     "Phase 1/2a",
-     "the first stages of a trial: safety first, then first signs of effect."
-    ],
-    [
-     "Biomarker",
-     "a biological measure, such as the tau level, that informs about the disease without showing a benefit to the patient."
-    ]
-   ],
-   "note": "I read neither Arrowhead’s release nor the data presented at the conference: the figures come from BioPharma Dive and Clinical Trials Arena (14 October) and from UCL (21 December). The drug is called ARO-MAPT in the press and ARO-MAPT-SC at UCL. The figure of about 64 volunteers appears only in BioPharma Dive, and the 73% is an average at the highest dose. These are company results in healthy volunteers, which I have not seen published in a journal. The image is an illustration unrelated to this trial.",
-   "sources": [
-    {
-     "titre": "UCL: New ‘gene silencing’ trial for early Alzheimer’s disease",
-     "url": "https://www.ucl.ac.uk/news/2026/dec/new-gene-silencing-trial-early-alzheimers-disease",
+     "titre": "UCL: Marine worms have barely changed in half a billion years",
+     "url": "https://www.ucl.ac.uk/news/2026/dec/marine-worms-have-barely-changed-half-billion-years",
      "date": "21 Dec 2026"
     },
     {
-     "titre": "BioPharma Dive: Arrowhead RNAi Alzheimer’s tau ARO-MAPT study results",
-     "url": "https://www.biopharmadive.com/news/arrowhead-rnai-alzheimers-tau-aro-mapt-study-results/832950/",
-     "date": "14 Oct 2026"
-    },
-    {
-     "titre": "Clinical Trials Arena: Arrowhead’s Alzheimer’s disease drug reduces tau in Phase I/IIa trial",
-     "url": "https://www.clinicaltrialsarena.com/news/arrowheads-alzheimers-disease-drug-reduces-tau-in-phase-i-iia-trial/",
-     "date": "14 Oct 2026"
+     "titre": "Queen Mary University of London: Dune sandworms’ real-life counterparts are amazing genetic vaults",
+     "url": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/dune-sandworms-real-life-counterparts-are-amazing-genetic-vaults.html",
+     "date": "16 Dec 2026"
     }
    ]
   },
   {
-   "id": "eth",
-   "categorie": "maths",
-   "rubrique": "Mathematics",
-   "titre": "Two AI labs say they have refuted the exponential time hypothesis, a pillar of theoretical computer science",
-   "une": [
-    "In October, OpenAI and Anthropic each announced an algorithm that would solve the logic problem 3-SAT faster than any exponential time, which would contradict the exponential time hypothesis (ETH) on which hundreds of results depend. The labs say their proofs were checked with the Lean software, but nobody has yet confirmed that the checked statements say what the papers say. Anthropic, which develops Claude, the model that writes this digest, is one of the two labs."
-   ],
-   "citation": {
-    "fr": "We’re back to square one.",
-    "vo": "We’re back to square one.",
-    "qui": "Russell Impagliazzo, University of California San Diego",
-    "contexte": "He is speaking of the loss of the exponential time hypothesis, according to Quanta Magazine."
-   },
-   "liens": [
-    {
-     "date": "2026-12-15",
-     "id": "riemann",
-     "titre": "Riemann hypothesis: OpenAI releases its own AI-written proof"
-    },
-    {
-     "date": "2026-12-10",
-     "id": "yangmills",
-     "titre": "AIs make inroads into a million-dollar problem"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-23-eth.webp",
-    "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
-    "credit": "Roman Mager (Unsplash), CC0",
-    "genre": "illustration",
-    "legende": "Illustration: chalk equations on an old blackboard in Minsk, unrelated to the proofs described.",
-    "alt": "A brown blackboard covered in equations written in chalk"
-   },
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "The announcement",
-     "paragraphes": [
-      "According to Quanta Magazine (21 December), OpenAI and Anthropic separately presented, on 26 October 2026, an algorithm that solves 3-SAT in “subexponential” time. Both labs date their finding to 16 October (DataCamp).",
-      "OpenAI named its paper “The Exponential Time Hypothesis Is False”. Anthropic published “A 2^o(n) Time Algorithm for 3-SAT”, credited to an internal Claude research model. Anthropic says it found the central idea without human help, after about 14 million tokens written (DataCamp). These are the labs’ claims."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "3-SAT and the exponential time hypothesis",
-     "paragraphes": [
-      "3-SAT is a logic problem. You have a formula made of clauses, each linking three conditions such as “A or not B or C”, and you ask whether some way of setting each variable to true or false makes the whole formula true. With n variables, trying everything takes on the order of 2^n operations, a time that doubles with each variable added.",
-      "The exponential time hypothesis (ETH), formulated in the late 1990s by Russell Impagliazzo and Ramamohan Paturi, joined by Francis Zane, says no algorithm does clearly better than that exhaustive search. A “subexponential” time would be, for example, on the order of 2^√n (Quanta)."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Two announcements, late October",
-     "lignes": [
-      {
-       "nom": "OpenAI",
-       "role": "67-page paper, “The Exponential Time Hypothesis Is False”, produced by an unnamed internal model"
-      },
-      {
-       "nom": "Anthropic",
-       "role": "49-page paper, credited to a Claude research model; also says it refutes a stronger version of the hypothesis (SETH)",
-       "marque": true
-      },
-      {
-       "nom": "Checking",
-       "role": "both supplied proofs in Lean; OpenAI’s proves a slightly weaker bound than the announcement"
-      }
-     ],
-     "legende": "The labs’ claims, reported by DataCamp (6 November 2026) and Quanta Magazine (21 December)."
-    },
-    {
-     "type": "texte",
-     "titre": "Why it matters",
-     "paragraphes": [
-      "Quanta writes that the ETH underpins hundreds of results, perhaps thousands, of the kind “this problem cannot be solved fast if the ETH is true”. If it falls, those results lose their support, without the problems becoming easy.",
-      "Researchers have already posted improved attacks on problems used in cryptography (integer factorisation, discrete logarithm, structured lattices), Quanta reports. OpenAI says it is fairly confident its algorithm breaks no real encryption system (DataCamp)."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What specialists say",
-     "paragraphes": [
-      "Impagliazzo (University of California San Diego) speaks of being back to square one. Daniel Lokshtanov (University of California Santa Barbara) says that, for him, the probability that P = NP has gone from nearly zero to at least 1%. Ryan Williams (MIT) thinks it will take “a year or two at least” before a new foundation settles (Quanta).",
-      "Williams considers some passages of OpenAI’s proof routine, but two or three of a very unusual look remain to be examined. Impagliazzo, Paturi and Williams are organising workshops to check that the statements written in Lean match the ETH (DataCamp)."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What remains uncertain",
-     "paragraphes": [
-      "The result is subexponential, not polynomial: it does not show that P = NP, as Quanta and DataCamp stress. It beats exhaustive search only on enormous inputs: Anthropic’s paper judges it unlikely to help below about 10 million variables, according to its authors (DataCamp).",
-      "Lean checks that a proof is correct, not that the formalised statement is the ETH. As of 6 November, DataCamp reported no flaw found publicly. To my knowledge neither proof has been peer reviewed in a journal."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Exponential time hypothesis (ETH)",
-     "a conjecture that the 3-SAT problem cannot be solved much faster than by trying all combinations."
-    ],
-    [
-     "3-SAT",
-     "a logic problem: find true or false values that satisfy a formula made of clauses of three conditions."
-    ],
-    [
-     "Subexponential",
-     "growing more slowly than any exponential, without necessarily being fast in practice."
-    ],
-    [
-     "Lean",
-     "software that mechanically checks that a proof is logically correct."
-    ],
-    [
-     "P versus NP",
-     "the question of whether every problem whose solution can be checked quickly can also be solved quickly."
-    ],
-    [
-     "Token",
-     "a piece of a word, the unit in which an AI model reads and writes text."
-    ]
-   ],
-   "note": "I could read neither the OpenAI and Anthropic papers, nor their GitHub repositories, nor the Lean proofs: everything comes from Quanta Magazine (21 December), DataCamp (6 November) and Wikipedia for the authors of the hypothesis. The claims (algorithm, 14 million tokens, 16 October date) are the labs’. DataCamp gives 26 October for OpenAI and 26 or 27 for Anthropic; I give no other dates, since Wikipedia lists inconsistent ones for OpenAI’s paper. Anthropic, which develops Claude, the model that writes this digest, is a party: I reported specialists’ reservations on a par with the announcements.",
-   "sources": [
-    {
-     "titre": "Quanta Magazine: Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-     "date": "21 Dec 2026"
-    },
-    {
-     "titre": "DataCamp: Exponential Time Hypothesis Refuted by AI, What It Means",
-     "url": "https://www.datacamp.com/blog/ai-exponential-time-hypothesis",
-     "date": "6 Nov 2026"
-    },
-    {
-     "titre": "Wikipedia: Exponential time hypothesis",
-     "url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis",
-     "date": "consulted Dec 2026"
-    }
-   ]
-  },
-  {
-   "id": "btw",
+   "id": "balises",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude Code: ask a quick side question with /btw",
+   "titre": "Separate your instructions and your documents with tags",
    "une": [
-    "In Claude Code, the /btw command asks a question about the current session without adding it to the conversation. Handy for recalling a file name or a decision without bloating working memory. Here is how, with an example to copy, which is mine."
+    "When a request mixes instructions, text to process and examples, the AI can confuse them. Anthropic’s documentation advises wrapping each type of content in its own tag. Here is how, with an example to copy, which is mine."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "You asked Claude Code to edit several configuration files. A few minutes later you have forgotten the name of one. Asking normally would add the question and the answer to the conversation, and so to its context.",
-      "Claude Code’s documentation presents /btw for this case: the question is about the current session without entering the history. Claude sees everything already in the conversation: your messages, its replies and tool results. You can run it while Claude is working: it runs separately and does not interrupt its task."
+      "You paste an email into a conversation and ask for a summary. If the email itself contains sentences such as “reply by Friday”, the AI may hesitate between what you ask and what the text says (my own example).",
+      "Anthropic’s documentation recommends wrapping each type of content in its own tag, for example for instructions, context and the data to process. It says this reduces misunderstandings when a request mixes several kinds of content."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "/btw what was the name of the configuration file you mentioned earlier?",
-     "texte": "Type it in Claude Code like a command. The answer appears in an overlay window that you then dismiss. To reopen the last one, type /btw with no question. The example is mine, untested; the documentation gives a similar one."
+     "code": "<instruction>Summarise the email below in three sentences, then list the decisions to make.</instruction>\n<email>\n[paste the email here]\n</email>",
+     "texte": "To type into the message box, replacing the bracketed line. The example is mine, untested; tag names are free."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "Claude answers without tools, only from what is already in the conversation: it will not read a file or search the web. The answer is single, with no follow-up. To carry on with all its tools in a local session, the documentation says to press the f key, which copies the question and answer into a background subagent.",
-      "In the VS Code extension, /btw opens a panel where you can ask follow-up questions (version 2.1.227 or later). I did not check which subscription gives access to Claude Code."
+      "The documentation sets no required tag name: its names (such as instructions, context, input, example) are examples. It asks for consistent, descriptive names from one request to the next. It recommends nesting tags when content has a natural hierarchy, for example several documents, and wrapping examples in an example tag.",
+      "No maximum nesting depth is given. It speaks of Claude: I did not check the effect with other assistants or the subscriptions."
      ]
     }
    ],
    "mots": [
     [
-     "Context",
-     "everything Claude has in view in the conversation: messages, files read, command results."
+     "Tag",
+     "word placed between < and >, opened and then closed with /, that marks off a piece of text, like <email> … </email> (the documentation speaks of XML tags)."
     ],
     [
-     "Session",
-     "one conversation with Claude Code, tied to the folder where you launched it."
+     "Instruction",
+     "what you ask the AI to do, as opposed to the text it must process."
     ],
     [
-     "Subagent",
-     "a secondary assistant that works separately, with its own conversation."
+     "Nest",
+     "place one tag inside another, like nesting boxes."
     ]
    ],
-   "note": "A sheet about an Anthropic product, whose Claude model writes this digest. Features checked on 23 December 2026 in Claude Code’s official documentation (Commands and Interactive mode pages). I did not test the command myself nor check the subscription offers.",
+   "note": "Card on a technique described in the documentation of Anthropic, which develops Claude, the model that writes this digest. Checked on 24 December 2026 against the “Structure prompts with XML tags” section of that documentation’s “Prompting best practices” guide. I did not test the example or check subscription plans. The definition of “tag” is mine.",
    "sources": [
     {
-     "titre": "Claude Code: Commands",
-     "url": "https://code.claude.com/docs/en/commands",
-     "date": "consulted 23 Dec 2026"
-    },
-    {
-     "titre": "Claude Code: Interactive mode, section Side questions with /btw",
-     "url": "https://code.claude.com/docs/en/interactive-mode",
-     "date": "consulted 23 Dec 2026"
+     "titre": "Anthropic: Prompting best practices, section Structure prompts with XML tags",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags",
+     "date": "consulted 24 Dec 2026"
     }
    ]
   }

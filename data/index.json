@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-24",
+  "resume": {
+   "fr": "Anthropic teste un délai de 14 jours avant de laisser un nouveau modèle accélérer la recherche en IA, la NASA fait passer des photons uniques entre un avion et le sol, l’instrument qui lira le sol de Titan est monté sur l’hélicoptère Dragonfly, un premier traitement ciblé est autorisé contre le syndrome de Sjögren sévère mais échoue dans une autre maladie, et deux vers marins montrent des chromosomes largement conservés en 450 millions d’années.",
+   "en": "Anthropic tests a 14-day wait before a new model can speed up AI research, NASA sends single photons between an aircraft and the ground, the instrument that will read Titan’s ground is mounted on the Dragonfly helicopter, a first targeted treatment is approved for severe Sjögren’s disease but misses in another disease, and two marine worms show largely conserved chromosomes over 450 million years."
+  }
+ },
+ {
   "date": "2026-12-23",
   "resume": {
    "fr": "Mistral publie deux modèles d’IA à télécharger mais pas libres pour les très grandes entreprises, Starship rattrape son propulseur puis son vaisseau lors d’un même vol d’essai, Webb a peut-être vu les toutes premières étoiles dans la galaxie Hebe, un médicament qui coupe la production de protéine tau est testé chez des patients atteints d’Alzheimer, et deux laboratoires d’IA disent avoir réfuté une hypothèse centrale de l’informatique théorique.",

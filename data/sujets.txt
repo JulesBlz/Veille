@@ -119,3 +119,9 @@
 2026-12-23 | sante | aromapt | Alzheimer : un traitement qui coupe la production de protéine tau est testé chez des patients
 2026-12-23 | maths | eth | Deux laboratoires d’IA disent avoir réfuté l’hypothèse du temps exponentiel, un pilier de l’informatique théorique
 2026-12-23 | pratique | btw | Claude Code : poser une question en passant avec /btw
+2026-12-24 | ia | delai | Anthropic teste un délai de 14 jours avant de laisser un nouveau modèle accélérer la recherche en IA
+2026-12-24 | tech | quantvol | La NASA fait passer des particules de lumière uniques entre un avion et le sol, une première pour la recherche quantique américaine
+2026-12-24 | espace | dragonfly | Dragonfly : l’instrument qui lira le sol de Titan est monté sur l’hélicoptère
+2026-12-24 | sante | ianalumab | Ianalumab : un premier traitement ciblé autorisé contre le Sjögren sévère, puis un échec dans la thrombopénie immune
+2026-12-24 | biologie | priapules | Deux vers marins aux chromosomes largement conservés en 450 millions d’années, d’après leurs génomes
+2026-12-24 | pratique | balises | Séparer vos consignes et vos documents avec des balises

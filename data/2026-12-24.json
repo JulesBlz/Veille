@@ -1,0 +1,708 @@
+{
+ "date": "2026-12-24",
+ "titre": "Jeudi 24 décembre",
+ "chapo": "Anthropic teste un délai de 14 jours avant de laisser un nouveau modèle accélérer la recherche en IA, la NASA fait passer des photons uniques entre un avion et le sol, l’instrument qui lira le sol de Titan est monté sur l’hélicoptère Dragonfly, un premier traitement ciblé est autorisé contre le syndrome de Sjögren sévère mais échoue dans une autre maladie, et deux vers marins montrent des chromosomes largement conservés en 450 millions d’années.",
+ "articles": [
+  {
+   "id": "delai",
+   "categorie": "ia",
+   "rubrique": "Intelligence artificielle",
+   "titre": "Anthropic teste un délai de 14 jours avant de laisser un nouveau modèle accélérer la recherche en IA",
+   "une": [
+    "Anthropic a publié le 21 décembre le bilan d’un essai : pendant 14 jours, son nouveau modèle, nommé Model 8, a pu servir à la sécurité mais pas à améliorer les capacités de l’IA. Selon l’entreprise, la part du calcul utilisée pour ce second usage est tombée à environ 0,3 %, contre environ 12 % pour le modèle précédent. Ces mesures sont celles d’Anthropic, l’entreprise qui développe Claude, le modèle qui rédige cette veille."
+   ],
+   "liens": [
+    {
+     "date": "2026-12-14",
+     "id": "risque",
+     "titre": "Anthropic juge plus élevé le risque que ses IA échappent à leur contrôle"
+    }
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "L’idée",
+     "paragraphes": [
+      "Anthropic utilise de plus en plus ses propres IA pour programmer et faire de la recherche. Dans un texte publié en juin 2026 et mis à jour depuis, l’entreprise écrit qu’en mai 2026 plus de 80 % du code fusionné dans sa base de code avait été rédigé par Claude. Elle appelle « auto-amélioration récursive » le stade où une IA concevrait seule son successeur, et dit ne pas en être là.",
+      "Annoncé le 30 novembre, le délai d’attente est une règle simple : pendant 14 jours, un nouveau modèle de pointe peut servir au travail de sécurité, mais pas à la recherche sur les capacités. Le but est de garder des humains dans la boucle pendant que l’IA accélère son propre développement."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le test sur Model 8",
+     "paragraphes": [
+      "Model 8 a fini son entraînement le 3 décembre. Les 14 jours sont comptés à partir de cette date, et la règle interne s’appliquait dès le 4 décembre. Les premiers tests le jugeaient globalement pas plus capable que Model 7, le modèle précédent, mais un peu meilleur en recherche sur l’apprentissage automatique et nettement meilleur pour écrire des noyaux de calcul.",
+      "Face à cette incertitude, Anthropic a choisi la prudence. Des tests plus tardifs ont suggéré que Model 8 faisait malgré tout avancer l’état de l’art dans certains domaines."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Ce qui était bloqué, ce qui restait permis",
+     "lignes": [
+      {
+       "nom": "Bloqué",
+       "role": "recherche pour multiplier l’efficacité du calcul ; travaux pour accélérer l’entraînement ; création ou durcissement d’environnements d’apprentissage par renforcement et de jeux de données de capacités ; consigne à d’autres modèles de faire ce travail",
+       "marque": true
+      },
+      {
+       "nom": "Permis",
+       "role": "sécurité, produits, évaluation de Model 8, mathématiques et sciences"
+      },
+      {
+       "nom": "Zone grise",
+       "role": "correction de failles de récompense, relecture de code, interprétabilité, chacun avec des limites"
+      }
+     ],
+     "legende": "Politique interne d’Anthropic, telle que résumée dans son annonce du 21 décembre 2026."
+    },
+    {
+     "type": "barres",
+     "titre": "Part du calcul utilisée pour la recherche sur les capacités, en %",
+     "barres": [
+      {
+       "label": "Model 7, ses 14 premiers jours",
+       "min": 12,
+       "max": 12
+      },
+      {
+       "label": "Model 8, avec le délai",
+       "min": 0.3,
+       "max": 0.3,
+       "ici": true
+      }
+     ],
+     "legende": "Mesure d’Anthropic : un agent IA a classé un échantillon aléatoire de transcriptions et de tâches de recherche. Valeurs approximatives ; intervalles de confiance à 95 % : 0,1 à 1,1 % pour Model 8, 11 à 14 % pour Model 7. Soit environ 98 % de moins."
+    },
+    {
+     "type": "texte",
+     "titre": "Appliquer la règle",
+     "paragraphes": [
+      "La règle reposait d’abord sur le respect par les employés, qui devaient attester avant d’utiliser Model 8 dans les principaux outils internes. Des agents IA et une surveillance automatique servaient de second contrôle. Une petite équipe répondait aux questions, plus de 95 % en moins de 24 heures, et tranchait les cas flous.",
+      "Les infractions repérées étaient en général mineures et involontaires, par exemple des trous dans la règle initiale ou des travaux en cours déplacés. La mesure exclut les outils hors de la plateforme principale de recherche en IA, les projets à accès restreint étrangers à ce domaine et le calcul pour l’évaluation et l’entraînement, qui restait permis."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Les limites, selon Anthropic",
+     "paragraphes": [
+      "Anthropic parle d’un petit test : un modèle, 14 jours, des règles écrites et interprétées par l’entreprise elle-même. Certaines zones grises ont demandé beaucoup de délibération, et la méthode n’arrête pas quelqu’un de déterminé à la contourner. Les résultats de maths et de sciences pouvaient nourrir un entraînement ultérieur, et l’entreprise n’a pas pu les en écarter de façon fiable : elle a levé cette restriction après le délai.",
+      "Prévu ensuite : des règles selon les lieux, des essais de contournement par des chercheurs internes, et peut-être des délais plus stricts ou plus longs."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Un autre regard, de seconde main",
+     "paragraphes": [
+      "Selon le site ultrathink.ai, l’organisme indépendant METR a publié le 22 décembre une évaluation des systèmes de contrôle des agents d’Anthropic, après avoir travaillé dans l’entreprise du 8 octobre au 11 décembre. Il y décrirait de nombreuses façons simples de contourner la surveillance. Sur 861 trajectoires d’attaque réalistes injectées dans la surveillance, les filtres de blocage en auraient arrêté 15 %.",
+      "METR a évalué le contrôle (ce que des agents pourraient faire sans être arrêtés), pas leur volonté. Je n’ai pas pu ouvrir son rapport : ces éléments viennent de ce résumé."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Auto-amélioration récursive",
+     "stade où une IA concevrait seule son successeur."
+    ],
+    [
+     "Noyau de calcul",
+     "petit programme optimisé pour s’exécuter vite sur une puce d’IA."
+    ],
+    [
+     "Apprentissage par renforcement",
+     "entraînement où le modèle est récompensé quand il réussit une tâche simulée."
+    ],
+    [
+     "Intervalle de confiance à 95 %",
+     "fourchette où se trouve probablement la vraie valeur."
+    ]
+   ],
+   "note": "Chiffres du test : ceux d’Anthropic, sans mesure indépendante. Passage sur METR : résumé de seconde main, rapport non ouvert. La veille est rédigée par Claude, développé par Anthropic : biais possible.",
+   "sources": [
+    {
+     "titre": "Anthropic : Piloting a speed limit (anglais)",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "date": "21 déc. 2026"
+    },
+    {
+     "titre": "Anthropic : When AI builds itself (anglais)",
+     "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+     "date": "4 juin 2026, mis à jour"
+    },
+    {
+     "titre": "ultrathink.ai : METR et Anthropic (anglais, seconde main)",
+     "url": "https://ultrathink.ai/news/metr-anthropic-control-assessment-model-8-pilot",
+     "date": "23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "quantvol",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "La NASA fait passer des particules de lumière uniques entre un avion et le sol, une première pour la recherche quantique américaine",
+   "une": [
+    "La NASA a envoyé, en octobre 2026, des photons un par un entre un petit avion et une station au sol, à Cleveland. Elle présente l’essai comme une première pour la recherche américaine sur les communications quantiques. Distance, nombre de photons et éventuelle clé de chiffrement ne sont pas donnés. Deux autres campagnes de vol sont prévues."
+   ],
+   "photo": {
+    "url": "img/2026-12-24-quantum.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Glenn_Research_Center_at_Lewis_Field_-_GPN-2000-002008.jpg",
+    "credit": "NASA, domaine public",
+    "genre": "illustration",
+    "legende": "Illustration : vue aérienne du centre de recherche Glenn de la NASA, à Cleveland, prise en 2000. Elle ne montre ni l’avion ni la station au sol.",
+    "alt": "Vue aérienne d’un grand centre de recherche, avec ses hangars et ses pistes, près d’un aéroport"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Ce que la NASA a fait",
+     "paragraphes": [
+      "Le 18 décembre, la NASA a décrit un essai de communication quantique entre un avion et le sol. L’avion est un Pilatus PC-12, un petit avion à hélice de la NASA, équipé d’un système de communication par laser. La station au sol est un télescope installé sur le toit de l’installation de communications aérospatiales du centre Glenn, à Cleveland (Ohio), qui garde l’avion en ligne de mire.",
+      "Selon The Defense Post, les vols ont eu lieu en octobre 2026, et la première des trois campagnes prévues s’est achevée en décembre. Des particules de lumière isolées, des photons, ont circulé entre l’avion et le sol : la NASA y voit une première pour la recherche américaine sur les communications quantiques."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Pourquoi envoyer des photons un par un",
+     "paragraphes": [
+      "En communication quantique, l’information est portée par l’état d’un photon. Un tel état ne peut pas être copié, et le mesurer le perturbe. Un espion qui intercepterait la lumière laisserait donc une trace, ce qui promet des liaisons plus sûres que celles d’aujourd’hui. La page de la NASA le dit en termes généraux et ne donne aucune donnée de test.",
+      "Garder un faisceau d’une telle finesse pointé sur un avion en mouvement est une difficulté que j’explique ici de manière générale : la NASA ne la détaille pas."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Les trois campagnes de vol",
+     "etapes": [
+      {
+       "picto": "fusee",
+       "titre": "1. Un signal quantique avion-sol",
+       "texte": "Fait en 2026 : montrer qu’un signal quantique peut voyager entre l’avion et le sol."
+      },
+      {
+       "picto": "atome",
+       "titre": "2. Distribuer l’intrication",
+       "texte": "Prévu : créer un lien d’intrication entre des lieux éloignés. L’intrication relie deux particules, dont les mesures restent liées même à distance."
+      },
+      {
+       "picto": "loupe",
+       "titre": "3. Relier des réseaux",
+       "texte": "Prévu : l’échange d’intrication, qui sert à joindre des réseaux séparés."
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce qui reste inconnu",
+     "paragraphes": [
+      "Les pages que j’ai lues ne donnent ni la distance de la liaison, ni le nombre de photons, ni le débit, et ne disent pas si une clé de chiffrement a été produite. Le principal ingénieur de l’essai, John Lekki, indique que celui-ci s’est déroulé proche de ce qui était attendu.",
+      "Un commentaire publié le 12 novembre par RedState fait la même remarque sur la clé et la distance, à partir d’une annonce du centre Glenn du 4 novembre. Il situe le vol au 21 octobre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Qui travaille dessus",
+     "paragraphes": [
+      "Le centre Glenn s’occupe du matériel et de son adaptation au vol. Le centre Ames fournit le calcul quantique et l’analyse des données. Le centre Armstrong, à Edwards (Californie), assure les essais en vol du PC-12. D’autres agences publiques, des entreprises et des universités participent aussi.",
+      "Après les deux campagnes à venir, la NASA aura donc testé un signal, un lien d’intrication et la jonction de réseaux. Aucune date n’est donnée pour les prochains vols."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Photon",
+     "plus petit grain de lumière ; ici, le porteur de l’information quantique."
+    ],
+    [
+     "Communication quantique",
+     "transmission d’information codée dans l’état de particules comme les photons."
+    ],
+    [
+     "Intrication",
+     "lien entre deux particules tel que leurs mesures restent corrélées, même éloignées."
+    ],
+    [
+     "Échange d’intrication",
+     "technique qui relie deux paires de particules intriquées, pour joindre des réseaux séparés."
+    ],
+    [
+     "Clé de chiffrement",
+     "suite de nombres secrète qui sert à verrouiller et déverrouiller un message."
+    ]
+   ],
+   "note": "Je n’ai lu que la page de la NASA du 18 décembre, un compte rendu de The Defense Post du 19 et un commentaire de RedState : aucun détail technique (distance, photons, débit, clé) n’y figure, je n’en donne donc pas. Les explications sur les photons et l’intrication sont des connaissances générales, pas tirées de ces pages. Le commentaire de RedState est une source d’opinion, citée seulement pour la date du vol.",
+   "sources": [
+    {
+     "titre": "NASA : NASA Takes Quantum Communications to Skies (en anglais)",
+     "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "date": "18 déc. 2026"
+    },
+    {
+     "titre": "The Defense Post : NASA links plane and ground with single light particles (en anglais)",
+     "url": "https://thedefensepost.com/2026/12/19/nasa-links-plane-and-ground-with-single-light-particles-in-us-quantum-first/",
+     "date": "19 déc. 2026"
+    },
+    {
+     "titre": "RedState : NASA’s quantum flight was a US first, but did it produce an encryption key? (en anglais, commentaire)",
+     "url": "https://redstate.com/ben-smith/2026/11/12/nasas-quantum-flight-was-a-us-first-but-did-it-produce-an-encryption-key-n2209323",
+     "date": "12 nov. 2026"
+    }
+   ]
+  },
+  {
+   "id": "dragonfly",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Dragonfly : l’instrument qui lira le sol de Titan est monté sur l’hélicoptère",
+   "une": [
+    "Le 18 décembre, la NASA et le laboratoire APL ont annoncé que l’instrument DraGNS, un spectromètre à rayons gamma et à neutrons, est monté sur Dragonfly, l’hélicoptère qui explorera Titan, une lune de Saturne. Il lira la composition du sol à chaque atterrissage. Lancement prévu en juillet 2028, arrivée fin 2034."
+   ],
+   "photo": {
+    "url": "img/2026-12-24-dragonfly.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Dragonfly_Concept_Art_2024.webp",
+    "credit": "Steve Gribben/NASA/Johns Hopkins APL, domaine public",
+    "genre": "illustration",
+    "legende": "Illustration : vue d’artiste de Dragonfly en vol au-dessus d’un paysage de dunes de Titan, réalisée en 2024.",
+    "alt": "Un engin métallique à quatre paires de rotors en vol au-dessus de dunes orange"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un hélicoptère pour Titan",
+     "paragraphes": [
+      "Titan est la plus grande lune de Saturne. Dragonfly est un giravion, un engin à rotors qui se pose et décolle, en cours d’assemblage à l’APL, le laboratoire de physique appliquée de l’université Johns Hopkins, dans le Maryland. C’est la quatrième mission du programme New Frontiers de la NASA, et Elizabeth Turtle, de l’APL, en est la chercheuse principale (principal investigator).",
+      "Lancement prévu en juillet 2028, arrivée fin 2034. Là-bas, la température est d’environ −179 °C. Les pages de la NASA et de l’APL ne donnent ni la taille ni la masse de l’engin, je ne les indique donc pas."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que mesure DraGNS",
+     "paragraphes": [
+      "DraGNS mesure la composition chimique de la surface. Son capteur de rayons gamma est fixé sur un patin d’atterrissage, exposé à l’atmosphère, et caractérise le sol à chaque atterrissage. Son détecteur de neutrons se trouve à l’intérieur, où il fait moins froid, et mesure les neutrons renvoyés par le sol. Une unité de traitement des données complète l’ensemble.",
+      "Ces mesures aident à évaluer la surface et à choisir les meilleurs sites pour des analyses chimiques plus fines. Jack Wilson, scientifique de l’instrument à l’APL, donne un exemple : il peut mesurer l’épaisseur d’une couche de glace d’eau située juste sous la surface."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Le principe, en trois temps",
+     "etapes": [
+      {
+       "picto": "atome",
+       "titre": "Des neutrons apportés",
+       "texte": "L’atmosphère épaisse de Titan bloque les rayons cosmiques. L’instrument emporte donc sa propre source de neutrons, nommée FIRE : de l’américium-béryllium blindé, qui émet des neutrons en se désintégrant."
+      },
+      {
+       "picto": "loupe",
+       "titre": "Une réponse du sol",
+       "texte": "Les neutrons frappent le sol, ce qui produit des rayons gamma et des neutrons réfléchis."
+      },
+      {
+       "picto": "puce",
+       "titre": "Une lecture à chaque pose",
+       "texte": "Les deux capteurs mesurent ce qui revient, et l’unité de traitement prépare les données."
+      }
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les pièces de l’instrument",
+     "lignes": [
+      {
+       "nom": "Spectromètre gamma",
+       "role": "sur un patin d’atterrissage, exposé à l’atmosphère ; intégré à l’engin fin novembre 2026, à l’APL",
+       "marque": true
+      },
+      {
+       "nom": "Spectromètre à neutrons",
+       "role": "à l’intérieur de l’engin, où il fait moins froid"
+      },
+      {
+       "nom": "Unité de traitement",
+       "role": "prépare les données des deux capteurs"
+      },
+      {
+       "nom": "Source FIRE",
+       "role": "source de neutrons, installation prévue au printemps 2027"
+      }
+     ],
+     "legende": "NASA et APL, 18 décembre 2026. Une photo de la NASA date des travaux d’installation du 20 novembre."
+    },
+    {
+     "type": "texte",
+     "titre": "Un capteur refroidi par Titan",
+     "paragraphes": [
+      "Le capteur gamma est refroidi de façon passive par le froid de Titan, sans machine de refroidissement. La NASA indique que cela réduit la taille, la masse et la consommation de l’instrument. Morgan Burks, du laboratoire Lawrence Livermore, qui a dirigé la conception du capteur, explique que Titan est assez froid pour que DraGNS soit refroidi simplement par convection.",
+      "DraGNS est une collaboration entre l’APL et le laboratoire Lawrence Livermore. David Lawrence en est le responsable scientifique."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Le calendrier annoncé",
+     "dates": [
+      [
+       "Fin novembre 2026",
+       "DraGNS est intégré à l’engin, à l’APL (une photo de la NASA date l’installation du 20 novembre)"
+      ],
+      [
+       "Printemps 2027",
+       "Installation prévue de la source de neutrons FIRE"
+      ],
+      [
+       "Juillet 2028",
+       "Lancement prévu"
+      ],
+      [
+       "Fin 2034",
+       "Arrivée prévue sur Titan"
+      ]
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Giravion",
+     "engin qui vole grâce à des rotors, comme un hélicoptère."
+    ],
+    [
+     "Spectromètre",
+     "instrument qui mesure l’énergie de rayonnements ou de particules pour en déduire d’où ils viennent."
+    ],
+    [
+     "Rayons gamma",
+     "rayonnement très énergétique, émis quand des noyaux d’atomes sont excités, ici par des neutrons."
+    ],
+    [
+     "Neutron",
+     "particule sans charge électrique, présente dans les noyaux d’atomes."
+    ],
+    [
+     "New Frontiers",
+     "programme de missions scientifiques de la NASA."
+    ]
+   ],
+   "note": "Fait d’après la page de la NASA et le communiqué de l’APL, du 18 décembre, qui se recoupent. Ni l’une ni l’autre ne donne la taille, la masse ou l’alimentation de l’engin, ni la liste des éléments mesurés, ni une profondeur de mesure chiffrée : je n’en donne pas. Les définitions de « giravion », « spectromètre » et « rayons gamma » sont les miennes. L’image est une vue d’artiste.",
+   "sources": [
+    {
+     "titre": "NASA : NASA’s Dragonfly Gears Up to Probe Titan, Element by Element (en anglais)",
+     "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+     "date": "18 déc. 2026"
+    },
+    {
+     "titre": "Johns Hopkins APL : communiqué sur la livraison de DraGNS (en anglais)",
+     "url": "https://www.jhuapl.edu/news/news-releases/261218-dragonfly-dragns-delivered",
+     "date": "18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "ianalumab",
+   "categorie": "sante",
+   "rubrique": "Santé",
+   "titre": "Ianalumab : un premier traitement ciblé autorisé contre le Sjögren sévère, puis un échec dans la thrombopénie immune",
+   "une": [
+    "Annoncée le 15 décembre, l’autorisation par l’agence américaine des médicaments (FDA) de Khondaya (ianalumab, Novartis) en fait le premier traitement ciblé de la forme sévère du syndrome de Sjögren, une maladie auto-immune. Le 21 décembre, Novartis a annoncé que le même médicament n’avait pas atteint son objectif principal dans un essai de phase III contre une autre maladie auto-immune, la thrombopénie immune, chez des patients venant d’être diagnostiqués."
+   ],
+   "photo": {
+    "url": "img/2026-12-24-ianalumab.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Antibody_IgG1_surface.png",
+    "credit": "Tokenzero, CC BY-SA 4.0",
+    "genre": "illustration",
+    "legende": "Illustration : structure d’un anticorps de type IgG1, vue de la surface de la molécule. Ce n’est pas l’ianalumab.",
+    "alt": "Modèle en volume d’une molécule d’anticorps en forme de Y, en vert, rose, bleu et jaune"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Deux annonces en une semaine",
+     "paragraphes": [
+      "L’ianalumab est un anticorps monoclonal, une protéine fabriquée en laboratoire pour viser une cible précise. Il se fixe sur le récepteur d’une molécule appelée BAFF, ce qui détruit des lymphocytes B, des globules blancs qui fabriquent des anticorps, et freine leur activation et leur survie. Dans les maladies auto-immunes, où le système immunitaire s’attaque au corps, ces cellules jouent un rôle central.",
+      "Novartis l’étudie dans plusieurs maladies de ce type. Cette semaine, il a reçu une autorisation dans l’une et subi un revers dans une autre."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le syndrome de Sjögren",
+     "paragraphes": [
+      "Le syndrome de Sjögren est, selon Fierce Pharma, la deuxième maladie auto-immune rhumatismale la plus répandue, avec plus d’un demi-million de personnes diagnostiquées aux États-Unis. Dans cette maladie, le système immunitaire s’attaque notamment aux glandes qui produisent les larmes et la salive, d’où une sécheresse des yeux et de la bouche, souvent accompagnée de fatigue et de douleurs articulaires.",
+      "Le médicament avait reçu en janvier 2026 le statut de « traitement révolutionnaire » (breakthrough therapy) de la FDA, qui accélère l’examen."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les deux essais de phase III dans le Sjögren",
+     "lignes": [
+      {
+       "nom": "NEPTUNUS-1",
+       "role": "275 patients ; 300 mg sous la peau chaque mois contre placebo ; écart avec le placebo à 48 semaines : 1,3 point d’ESSDAI",
+       "marque": true
+      },
+      {
+       "nom": "NEPTUNUS-2",
+       "role": "504 patients ; chaque mois, tous les trois mois ou placebo ; écart avec le placebo : 1 point"
+      },
+      {
+       "nom": "Cas sévères, regroupés",
+       "role": "niveau de départ de l’ESSDAI supérieur à 13 ; écart avec le placebo : 2,8 points"
+      }
+     ],
+     "legende": "Essais financés par Novartis ; chiffres rapportés par Healio et Fierce Pharma, 15 décembre 2026. L’ESSDAI est un score d’activité de la maladie : plus il baisse, mieux c’est. Critère principal : variation de l’ESSDAI à la 48e semaine."
+    },
+    {
+     "type": "texte",
+     "titre": "L’autorisation, avec un bémol",
+     "paragraphes": [
+      "L’étiquette du médicament se limite aux patients atteints de la forme sévère, alors que les essais incluaient des malades actifs, de modérés à sévères (ESSDAI d’au moins 5). Fierce Pharma titre sur une autorisation « with a catch » (avec un bémol). Dans une enquête auprès de 84 rhumatologues américains qu’il cite, 25 % des patients étaient sévères et 31 % modérés.",
+      "Healio note aussi qu’à 48 semaines, il n’y avait pas de différence significative sur la réponse mesurée par l’ESSDAI, ni sur deux questionnaires de symptômes. Les effets graves étaient aussi fréquents que sous placebo ; les réactions au point d’injection ou liées à l’injection étaient plus fréquentes avec le médicament."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Le revers dans la thrombopénie immune",
+     "paragraphes": [
+      "La thrombopénie immune primaire (PTI) est une maladie rare où le système immunitaire détruit les plaquettes, qui font coaguler le sang. Dans l’essai VAYHIT1, des patients venant d’être diagnostiqués, répondant aux corticoïdes, ont reçu de l’ianalumab en plus des corticoïdes, ou des corticoïdes seuls.",
+      "Novartis annonce que l’essai n’a pas atteint son critère principal, une réponse stable sans traitement à 12 mois. Les résultats favorisaient numériquement l’ianalumab sans atteindre la signification statistique : l’écart pouvait être dû au hasard. Aucun chiffre n’est donné. Un essai voisin, VAYHIT2, a été positif chez d’autres patients (page suivante)."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "VAYHIT2 : sans échec à 12 mois, en %",
+     "barres": [
+      {
+       "label": "Placebo",
+       "min": 30,
+       "max": 30
+      },
+      {
+       "label": "Ianalumab 3 mg/kg",
+       "min": 51,
+       "max": 51
+      },
+      {
+       "label": "Ianalumab 9 mg/kg",
+       "min": 54,
+       "max": 54,
+       "ici": true
+      }
+     ],
+     "legende": "Novartis, 152 patients, NEJM 2026. Intervalles à 95 % : 18-43, 36-64, 39-67."
+    }
+   ],
+   "mots": [
+    [
+     "Anticorps monoclonal",
+     "protéine produite en laboratoire, identique d’une molécule à l’autre, qui se fixe sur une cible précise."
+    ],
+    [
+     "Lymphocytes B",
+     "globules blancs qui fabriquent les anticorps ; trop actifs, ils entretiennent certaines maladies auto-immunes."
+    ],
+    [
+     "Critère principal",
+     "la mesure choisie avant l’essai pour juger s’il réussit."
+    ],
+    [
+     "Statistiquement significatif",
+     "assez net pour qu’un simple hasard l’explique peu probablement ; le seuil usuel est 5 %."
+    ],
+    [
+     "Placebo",
+     "traitement sans principe actif, donné au groupe de comparaison."
+    ],
+    [
+     "Phase III",
+     "grand essai final avant une demande d’autorisation, qui compare le traitement à un témoin."
+    ]
+   ],
+   "note": "La description de la maladie est une connaissance générale, pas tirée de ces pages. Je n’ai pas lu le communiqué de Novartis sur l’autorisation ni l’étiquette de la FDA : les données du Sjögren viennent de Healio et de Fierce Pharma, dont les intervalles de confiance m’ont paru illisibles, que je ne reprends donc pas. Le communiqué de Novartis du 21 décembre ne chiffre pas VAYHIT1. Pour VAYHIT2, j’ai lu le résumé de l’article du New England Journal of Medicine, non l’article. Le chiffre de 2,8 points pour les cas sévères est celui de Fierce Pharma ; je n’ai pas pu le recouper. Tous les essais sont financés par Novartis, et je n’ai pas lu d’avis indépendant.",
+   "sources": [
+    {
+     "titre": "Fierce Pharma : Novartis wins first FDA approval for Sjögren’s in Khondaya, with a catch (en anglais)",
+     "url": "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch",
+     "date": "15 déc. 2026"
+    },
+    {
+     "titre": "Healio : FDA approves ianalumab as first targeted therapy for Sjögren’s disease (en anglais)",
+     "url": "https://www.healio.com/news/rheumatology/20261215/fda-approves-ianalumab-as-first-targeted-therapy-for-sjgrens-disease",
+     "date": "15 déc. 2026"
+    },
+    {
+     "titre": "Novartis : mise à jour sur l’essai de phase III VAYHIT1 (en anglais)",
+     "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
+     "date": "21 déc. 2026"
+    },
+    {
+     "titre": "PubMed : Ianalumab plus Eltrombopag in Immune Thrombocytopenia, résumé (en anglais)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41363800/",
+     "date": "NEJM, avril 2026"
+    }
+   ]
+  },
+  {
+   "id": "priapules",
+   "categorie": "biologie",
+   "rubrique": "Biologie",
+   "titre": "Deux vers marins aux chromosomes largement conservés en 450 millions d’années, d’après leurs génomes",
+   "une": [
+    "Des chercheurs ont séquencé, au niveau des chromosomes, le génome de deux vers marins de l’embranchement des priapuliens, tirés des côtes suédoises. Malgré environ 450 millions d’années d’évolution séparée, huit de leurs chromosomes se correspondent un à un. Le doublement de leur génome, ancien, n’a pas accéléré leur évolution. L’étude, publiée dans Nature, a fait l’objet de communiqués les 16 et 21 décembre."
+   ],
+   "photo": {
+    "url": "img/2026-12-24-priapules.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Priapulus_caudatus.jpg",
+    "credit": "Shunkina Ksenia, CC BY 3.0",
+    "genre": "photo",
+    "legende": "Priapulus caudatus, l’une des deux espèces séquencées, dans une boîte de Petri. Ce spécimen a été trouvé sur la côte russe, non en Suède.",
+    "alt": "Un ver rosé, allongé et strié, avec une couronne de petits tentacules à une extrémité, dans une boîte de Petri"
+   },
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Des vers qui ont peu changé",
+     "paragraphes": [
+      "Les priapuliens sont un petit groupe de vers marins. Il n’en reste que 22 espèces, dont la taille va de 0,2 millimètre à 39 centimètres pour les adultes. Selon l’Université Queen Mary de Londres, leur lignée est apparue il y a environ 540 millions d’années ; selon l’UCL, elle a plus de 500 millions d’années.",
+      "Une équipe britannique, norvégienne et américaine, dont l’UCL, a séquencé deux espèces, Halicryptus spinulosus et Priapulus caudatus. Les vers venaient de Suède : la première de la côte est, la seconde du fjord de Gullmar, à l’ouest."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que montrent les chromosomes",
+     "paragraphes": [
+      "Halicryptus spinulosus a 13 chromosomes et Priapulus caudatus en a 14. Pourtant, huit d’entre eux se correspondent un à un, alors que les deux espèces évoluent séparément depuis environ 450 millions d’années. Leurs chromosomes sont bien conservés, alors que ceux des arthropodes et des nématodes sont brouillés.",
+      "Ces génomes conservent ainsi d’anciens groupes de gènes voisins, aussi présents chez les méduses, les mollusques et les éponges. Selon l’Université Queen Mary, ils préservent ainsi des traces d’événements vieux d’environ 540 millions d’années."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "Une correspondance qui tient",
+     "symbole": "8",
+     "texte": "Huit chromosomes se correspondent un à un entre deux espèces qui ont 13 et 14 chromosomes, après environ 450 millions d’années d’évolution séparée."
+    },
+    {
+     "type": "texte",
+     "titre": "Un génome doublé, sans révolution",
+     "paragraphes": [
+      "Les chercheurs ont aussi trouvé que l’ancêtre de ces vers a doublé la totalité de son génome il y a plus de 500 millions d’années. Un tel doublement donne des copies de gènes libres de changer. Chez les ancêtres des vertébrés, on l’associe à une poussée d’évolution.",
+      "Ici, rien de tel : le doublement n’a pas accéléré l’évolution des priapuliens. Selon l’auteur principal, Ferdinand Marlétaz, un doublement de génome ne garantit donc pas une révolution évolutive. Les communiqués n’expliquent pas pourquoi ces vers ont si peu changé."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "La comparaison avec les insectes",
+     "paragraphes": [
+      "Les priapuliens appartiennent aux écdysozoaires, un grand groupe d’animaux qui comprend aussi les insectes et les nématodes. Chez ces derniers, l’ordre des gènes sur les chromosomes est très mélangé. Les auteurs suggèrent que ce brouillage est apparu séparément dans chaque lignée, et non chez leur ancêtre commun.",
+      "Limite importante : seules deux espèces ont été séquencées, parmi les 22 vivantes. Les affirmations sur les formes ancestrales sont des déductions des auteurs."
+     ]
+    },
+    {
+     "type": "reperes",
+     "titre": "Des repères en millions d’années",
+     "dates": [
+      [
+       "Environ 540",
+       "Apparition de la lignée des priapuliens, selon l’Université Queen Mary"
+      ],
+      [
+       "Plus de 500",
+       "Doublement du génome de l’ancêtre des vers étudiés, selon l’UCL"
+      ],
+      [
+       "Environ 450",
+       "Évolution séparée des deux espèces séquencées"
+      ],
+      [
+       "Décembre 2026",
+       "Communiqués sur l’étude : 16 décembre (Queen Mary), 21 (UCL)"
+      ]
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Génome",
+     "ensemble de l’ADN d’un organisme."
+    ],
+    [
+     "Séquençage au niveau des chromosomes",
+     "lecture de l’ADN assemblée chromosome par chromosome, plutôt qu’en petits morceaux."
+    ],
+    [
+     "Doublement de génome",
+     "événement où toute la collection de gènes est copiée en double."
+    ],
+    [
+     "Écdysozoaires",
+     "grand groupe d’animaux qui muent, dont insectes, crustacés et nématodes."
+    ],
+    [
+     "Nématodes",
+     "vers ronds, souvent minuscules."
+    ]
+   ],
+   "note": "Je n’ai lu que les communiqués de l’UCL (daté du 21 décembre) et de l’Université Queen Mary (daté du 16 décembre), pas l’article de Nature : je ne connais donc pas sa date de parution, seulement celles des communiqués. Les deux communiqués donnent des âges un peu différents pour la lignée (environ 540 ou plus de 500 millions d’années). Ce que j’explique sur les doublements de génome chez les vertébrés suit l’UCL. La définition des écdysozoaires est la mienne. Les communiqués ne donnent pas de limites détaillées.",
+   "sources": [
+    {
+     "titre": "UCL : Marine worms have barely changed in half a billion years (en anglais)",
+     "url": "https://www.ucl.ac.uk/news/2026/dec/marine-worms-have-barely-changed-half-billion-years",
+     "date": "21 déc. 2026"
+    },
+    {
+     "titre": "Université Queen Mary de Londres : Dune sandworms’ real-life counterparts are amazing genetic vaults (en anglais)",
+     "url": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/dune-sandworms-real-life-counterparts-are-amazing-genetic-vaults.html",
+     "date": "16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "id": "balises",
+   "categorie": "pratique",
+   "rubrique": "À essayer",
+   "titre": "Séparer vos consignes et vos documents avec des balises",
+   "une": [
+    "Quand une demande mêle consignes, texte à traiter et exemples, l’IA peut les confondre. La documentation d’Anthropic conseille d’envelopper chaque type de contenu dans sa propre balise. Voici comment faire, avec un exemple à recopier, qui est de moi."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "À quoi ça sert",
+     "paragraphes": [
+      "Vous collez un courriel dans une conversation et vous demandez un résumé. Si le courriel contient lui-même des phrases comme « répondez avant vendredi », l’IA peut hésiter entre ce que vous lui demandez et ce que dit le texte (exemple de ma part).",
+      "La documentation d’Anthropic recommande d’envelopper chaque type de contenu dans sa propre balise, par exemple pour les consignes, le contexte et les données à traiter. Elle dit que cela réduit les malentendus quand une demande mélange plusieurs sortes de contenu."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "À recopier",
+     "code": "<consigne>Résume le courriel ci-dessous en trois phrases, puis liste les décisions à prendre.</consigne>\n<courriel>\n[collez le courriel ici]\n</courriel>",
+     "texte": "À taper dans la zone de message, en remplaçant la ligne entre crochets. L’exemple est de moi, non testé ; les noms de balises sont libres."
+    },
+    {
+     "type": "texte",
+     "titre": "Limites et accès",
+     "paragraphes": [
+      "La documentation ne fixe aucun nom de balise obligatoire : ses noms (comme instructions, context, input, example) sont des exemples. Elle demande des noms cohérents et descriptifs d’une demande à l’autre. Elle recommande d’imbriquer les balises quand le contenu a une hiérarchie naturelle, par exemple plusieurs documents, et d’envelopper les exemples dans une balise d’exemple.",
+      "Pas de profondeur maximale d’imbrication indiquée. Elle parle de Claude : je n’ai pas vérifié l’effet avec d’autres assistants ni les abonnements."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Balise",
+     "mot placé entre < et >, ouvert puis refermé avec /, qui délimite un morceau de texte, comme <courriel> … </courriel> (la documentation parle de balises XML)."
+    ],
+    [
+     "Consigne",
+     "ce que vous demandez à l’IA de faire, par opposition au texte qu’elle doit traiter."
+    ],
+    [
+     "Imbriquer",
+     "placer une balise à l’intérieur d’une autre, comme des boîtes gigognes."
+    ]
+   ],
+   "note": "Fiche sur une technique que décrit la documentation d’Anthropic, qui développe Claude, le modèle qui rédige cette veille. Vérifiée le 24 décembre 2026 dans la section « Structure prompts with XML tags » du guide « Prompting best practices » de cette documentation. Je n’ai pas testé l’exemple ni vérifié les offres d’abonnement. La définition de « balise » est la mienne.",
+   "sources": [
+    {
+     "titre": "Anthropic : Prompting best practices, section Structure prompts with XML tags (en anglais)",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags",
+     "date": "consultée le 24 déc. 2026"
+    }
+   ]
+  }
+ ]
+}
