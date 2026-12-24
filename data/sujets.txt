@@ -125,3 +125,9 @@
 2026-12-24 | sante | ianalumab | Ianalumab : un premier traitement ciblé autorisé contre le Sjögren sévère, puis un échec dans la thrombopénie immune
 2026-12-24 | biologie | priapules | Deux vers marins aux chromosomes largement conservés en 450 millions d’années, d’après leurs génomes
 2026-12-24 | pratique | balises | Séparer vos consignes et vos documents avec des balises
+2026-12-25 | ia | metr | Anthropic : un audit externe juge que ses IA internes pourraient affaiblir la surveillance sans être détectées
+2026-12-25 | tech | skills | Près de 10 000 faux « skills » piégés visent les assistants de programmation
+2026-12-25 | espace | gwtc6 | Ondes gravitationnelles : le catalogue atteint 490 signaux, dont 100 nouveaux
+2026-12-25 | sante | lavender | Lupus cutané : le Saphnelo atteint son objectif dans un essai de phase III, sans chiffres publiés
+2026-12-25 | energie | pjm | Réseau électrique américain : l’enchère de PJM pour 2029-2030 laisse 16 313 mégawatts manquants
+2026-12-25 | pratique | contexte | Claude Code : voir ce qui remplit la conversation avec /context
