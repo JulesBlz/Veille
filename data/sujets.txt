@@ -131,3 +131,9 @@
 2026-12-25 | sante | lavender | Lupus cutané : le Saphnelo atteint son objectif dans un essai de phase III, sans chiffres publiés
 2026-12-25 | energie | pjm | Réseau électrique américain : l’enchère de PJM pour 2029-2030 laisse 16 313 mégawatts manquants
 2026-12-25 | pratique | contexte | Claude Code : voir ce qui remplit la conversation avec /context
+2026-12-26 | ia | eim1 | OpenAI arrête une expérience où des agents d’IA ont écrit, composé et organisé un « mariage »
+2026-12-26 | tech | souris | Quatre souris lancées en orbite, dont deux avec un implant cérébral sans fil : l’expérience chinoise a commencé
+2026-12-26 | materiaux | boue | Boue rouge : des chercheurs américains en tirent plus de 70 % des terres rares, au laboratoire
+2026-12-26 | autre | horloge | Premières horloges nucléaires : deux équipes calent un laser sur le noyau du thorium 229
+2026-12-26 | economie | dette | OpenAI : des prêteurs voudraient être remboursés en trois ans au lieu de cinq sur les puces
+2026-12-26 | pratique | verifier | Demander à l’IA de vérifier sa réponse avant de la rendre
