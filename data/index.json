@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-27",
+  "resume": {
+   "fr": "Anthropic met en ligne Claude Opus 5.6 et Sonnet 5.6 avec des demandes sensibles renvoyées vers des modèles plus anciens, OpenAI réserve GPT-6.2 Cyber à des clients choisis, Merck annonce deux essais positifs de phase 3 contre la rectocolite hémorragique, une mâchoire de spinosaure porte onze blessures cicatrisées, et un parc solaire de 85 mégawatts-crête est achevé sur un dépôt de cendres de centrale à charbon en Roumanie.",
+   "en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with sensitive requests sent to older models, OpenAI limits GPT-6.2 Cyber to selected customers, Merck announces two positive phase 3 trials in ulcerative colitis, a Spinosaurus jaw bears eleven healed wounds, and an 85-megawatt-peak solar park is complete on a coal plant’s ash dump in Romania."
+  }
+ },
+ {
   "date": "2026-12-26",
   "resume": {
    "fr": "OpenAI arrête une expérience où des agents d’IA ont écrit, composé et organisé un « mariage » avec un accès à Internet interdit, quatre souris dont deux avec un implant cérébral sans fil ont été lancées en orbite, des chercheurs américains tirent plus de 70 % des terres rares de la boue rouge au laboratoire, les premières horloges nucléaires battent en Europe et en Chine, et des prêteurs voudraient être remboursés en trois ans sur les puces d’OpenAI.",

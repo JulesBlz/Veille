@@ -1,0 +1,619 @@
+{
+ "date": "2026-12-27",
+ "titre": "Sunday 27 December",
+ "chapo": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with sensitive requests sent to older models, OpenAI limits GPT-6.2 Cyber to selected customers, Merck announces two positive phase 3 trials in ulcerative colitis, a Spinosaurus jaw bears eleven healed wounds, and an 85-megawatt-peak solar park is complete on a coal plant’s ash dump in Romania.",
+ "articles": [
+  {
+   "id": "opus56",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "Claude Opus 5.6 and Sonnet 5.6: two new models, with sensitive requests sent to older ones",
+   "une": [
+    "On December 21, Anthropic released Claude Opus 5.6 and Sonnet 5.6, two AI models that improve on the 5.5 versions in programming and professional work. According to a specialist site citing the company, an automatic filter sends some sensitive requests to older models. Anthropic develops Claude, the model that writes this digest."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What was released",
+     "paragraphes": [
+      "On December 21, 2026, Anthropic made Opus 5.6 and Sonnet 5.6 available. An AI model is the program that produces Claude’s answers. Anthropic says they improve on Opus 5.5 and Sonnet 5.5 in programming and professional work.",
+      "Opus 5.6 is described as able to work for hours with little steering on complex jobs, and better at charts, diagrams and 3D designs. Sonnet 5.6 targets high-volume tasks: bug fixes, reports, forms. Both are in the Claude apps and Claude Code on paid plans, Sonnet 5.6 also on the free plan, and on AWS, Google Cloud and Microsoft Foundry. Per-token prices stay those of the 5.5 models."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The announced measurements",
+     "lignes": [
+      {
+       "nom": "Programming (FrontierCode 2.0 Main)",
+       "role": "Opus 5.6: 57.6%, Sonnet 5.6: 52.1%, Opus 5.5: 47.3%",
+       "marque": true
+      },
+      {
+       "nom": "Computer-aided design (BenchCAD 2.1, with tools)",
+       "role": "Opus 5.6: 91.4% vs 65.3%; Sonnet 5.6: 82.0% vs 60.9%"
+      },
+      {
+       "nom": "Robotics simulation (RoboDojo Sim)",
+       "role": "Opus 5.6: 82.2% vs 39.4% for Opus 5.5"
+      },
+      {
+       "nom": "540-page audit",
+       "role": "Sonnet 5.6 catches 94% of planted errors, vs 65% for Sonnet 5.5"
+      }
+     ],
+     "legende": "Anthropic’s figures, relayed by TestingCatalog on December 21, 2026. I have not cross-checked them and do not know the detail of each test."
+    },
+    {
+     "type": "texte",
+     "titre": "The safeguards",
+     "paragraphes": [
+      "According to TestingCatalog, citing Anthropic, Opus 5.6’s public launch was delayed to tighten protections. Without safeguards, Opus 5.6 would reach a biological-risk threshold that Anthropic’s policy calls CB-2; I have not read its definition.",
+      "Classifiers, programs that sort requests, redirect requests blocked in biology, cryptography and cybersecurity to older models. It is the first time biology goes through a Sonnet model. A new Opus 5.6 classifier also sends requests about training large language models to Opus 5.5."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "A reliability measure",
+     "symbole": "3.3%",
+     "texte": "According to TestingCatalog, silent use of a leaked coding answer falls to 3.3% for both new models, from 17.3% for Opus 5.5 and 11.7% for Sonnet 5.5. I do not know exactly how Anthropic defines this measure."
+    },
+    {
+     "type": "texte",
+     "titre": "What changes for developers",
+     "paragraphes": [
+      "Anthropic’s page lists two programming-interface changes: structured outputs no longer guarantee a schema match, and thinking summaries no longer stream. Thinking is always on in Sonnet 5.6.",
+      "For enterprises, both models are off by default: an account owner can turn them on in the organization settings. On January 5, access and defaults update unless an owner opts out first. TestingCatalog adds that usage limits are doubled until January 3 on some paid plans."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is not yet known",
+     "paragraphes": [
+      "The performance figures come from Anthropic, with no independent evaluation read here. The safeguards appear only in a specialist press article: I could not open Anthropic’s full announcement. It is therefore still unknown how often legitimate requests are sent to an older model, and what that changes for researchers."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Classifier",
+     "program that automatically sorts requests by their content."
+    ],
+    [
+     "Token",
+     "small piece of text that the AI reads and writes; prices are counted in tokens."
+    ],
+    [
+     "Benchmark",
+     "standardized test that gives a score to compare models."
+    ]
+   ],
+   "note": "Anthropic develops Claude, the model that writes this digest: possible bias. I read Anthropic’s changelog (date, availability, interface changes), but it contains neither the scores nor the safeguards; these come from TestingCatalog, which cites Anthropic, and are not cross-checked. I did not open the detailed announcement page or the responsible scaling policy. The definitions are mine.",
+   "sources": [
+    {
+     "titre": "Anthropic: Claude Opus 5.6 and Sonnet 5.6, changelog",
+     "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+     "date": "Dec 21, 2026"
+    },
+    {
+     "titre": "TestingCatalog: Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+     "url": "https://www.testingcatalog.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6/",
+     "date": "Dec 21, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-27-opus.webp",
+    "page": "https://www.pexels.com/photo/abstract-digital-circuitry-with-glowing-effects-30547568/",
+    "credit": "Pachon in Motion, Pexels license",
+    "genre": "illustration",
+    "legende": "Illustration: an abstract digital circuit with glowing highlights. It does not show Anthropic’s models.",
+    "alt": "Abstract pattern of glowing digital circuits"
+   }
+  },
+  {
+   "id": "gpt62cyber",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "GPT-6.2 Cyber: OpenAI gives selected customers a model that builds cyberattacks",
+   "une": [
+    "On December 21, OpenAI introduced GPT-6.2 Cyber, a model limited to selected customers to find security flaws, build attacks that exploit them and fix them. OpenAI says it succeeds in 82.7% of a code-execution test in Chrome, against 63.5% for Gemini Titanium. These figures are OpenAI’s."
+   ],
+   "liens": [
+    {
+     "date": "2026-12-18",
+     "id": "titanium",
+     "titre": "Gemini Titanium: Google reserves a flaw-hunting model for defenders"
+    },
+    {
+     "date": "2026-12-22",
+     "id": "gptada",
+     "titre": "GPT-Ada: OpenAI reserves its new model for chosen partners"
+    }
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A model built to attack in order to defend better",
+     "paragraphes": [
+      "A flaw is a mistake in software that an attacker can use. An exploit is the program that uses it to act in place of the machine’s owner. OpenAI presents GPT-6.2 Cyber as its most capable model for finding exploits, fixing the related bugs and red-teaming its own patches.",
+      "It targets vulnerability research and binary analysis, that is, programs that are already compiled: it can examine firmware whose source code is not provided."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Who can use it",
+     "lignes": [
+      {
+       "nom": "Daybreak Red",
+       "role": "selected customers, including via Amazon Bedrock; they also get GPT-6.3 Astra with fewer refusals, which still restricts some offensive tasks",
+       "marque": true
+      },
+      {
+       "nom": "Daybreak Blue",
+       "role": "more individuals and companies invited to test GPT-6 Astra and GPT-6.1 Sol with fewer refusals"
+      }
+     ],
+     "legende": "From OpenAI’s page of December 21, 2026. Daybreak is the name OpenAI gives its cybersecurity access program."
+    },
+    {
+     "type": "tableau",
+     "titre": "The main test",
+     "lignes": [
+      {
+       "nom": "GPT-6.2 Cyber",
+       "role": "82.7% success",
+       "marque": true
+      },
+      {
+       "nom": "Gemini Titanium (Google)",
+       "role": "63.5%"
+      },
+      {
+       "nom": "Mythos 5.2 (Anthropic’s Claude Mythos 5.2, per The Hacker News)",
+       "role": "36.5%"
+      }
+     ],
+     "legende": "ExploitBench Plus: running arbitrary code in Chrome’s rendering engine. OpenAI’s figures, not cross-checked. OpenAI adds that its model produced less than a fifth of Gemini’s output to get there."
+    },
+    {
+     "type": "texte",
+     "titre": "Against protections",
+     "paragraphes": [
+      "OpenAI also tested the model against hardened systems. With two common protections turned on, ASLR and stack canaries, its success rate goes from 78.3% to 75.4%, a drop of 2.9 points. For GPT-6 Cyber, the previous model, the drop was 13.7 points.",
+      "OpenAI also says its models found, on a test called DeepBinary, Windows kernel flaws whose estimated bounty exceeds one million dollars."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The announced safeguards",
+     "paragraphes": [
+      "OpenAI names three risks: criminals gaining access through compromised accounts, attacks launched with the model, and copying of its capabilities to other models without equivalent safeguards. It announces stronger account security, better abuse monitoring and blocks on high-risk activity, even for approved users.",
+      "Extra safeguards target misuse against cryptography, and a pilot called Daybreak for Cryptography is planned for trusted partners."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "To read with caution",
+     "paragraphes": [
+      "All scores come from OpenAI, with no outside verification read here. I have not read the model’s system card, which the page mentions, nor any independent evaluation. According to The Hacker News, Mythos 5.2 is a model from Anthropic, the company that develops Claude, which writes this digest; OpenAI’s page does not say so."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Vulnerability",
+     "mistake in software or a device that an attacker can exploit."
+    ],
+    [
+     "Exploit",
+     "program that takes advantage of a flaw to act without permission."
+    ],
+    [
+     "ASLR",
+     "protection that randomly changes where programs sit in memory."
+    ],
+    [
+     "Stack canary",
+     "marker value placed in memory to detect certain corruptions."
+    ]
+   ],
+   "note": "Everything comes from OpenAI’s page of December 21, 2026: no outside view, and OpenAI is an interested party. I did not open the model’s system card or the test protocols. The definitions, including those of ASLR and the stack canary, are mine. OpenAI is a competitor of Anthropic, which develops Claude, the model that writes this digest: possible bias.",
+   "sources": [
+    {
+     "titre": "OpenAI: Introducing GPT-6.2 Cyber",
+     "url": "https://openai.com/id-ID/index/introducing-gpt-6-2-cyber/",
+     "date": "Dec 21, 2026"
+    },
+    {
+     "titre": "The Hacker News: Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+     "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+     "date": "Dec 22, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-27-cyber.webp",
+    "page": "https://unsplash.com/photos/a-padlock-on-top-of-a-circuit-board-fzPusoj22AY",
+    "credit": "Sasun Bughdaryan, Unsplash license",
+    "genre": "illustration",
+    "legende": "Illustration: a padlock resting on a circuit board. It shows neither OpenAI’s model nor an attack.",
+    "alt": "Metal padlock resting on a blue circuit board"
+   }
+  },
+  {
+   "id": "tulisokibart",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Ulcerative colitis: Merck’s antibody tulisokibart meets its goal in two phase 3 trials",
+   "une": [
+    "On December 15, Merck announced results from two phase 3 trials of the antibody tulisokibart in moderate to severe ulcerative colitis. After 12 weeks, 21.2 to 24.9% of treated patients are in clinical remission, against 8.1 to 9% on placebo. These are Merck’s figures, announced before any journal publication."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The disease and the target",
+     "paragraphes": [
+      "Ulcerative colitis is a chronic disease in which the immune system inflames the lining of the colon. It alternates flare-ups and calmer periods, and current treatments do not suit every patient.",
+      "Tulisokibart (MK-7240) is a humanized monoclonal antibody, a protein made in the lab to bind a specific target. It aims at TL1A, a cytokine, that is, a molecule that carries messages between immune cells. Merck describes ATLAS-UC as the first positive phase 3 program of an anti-TL1A in this disease."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Two trials, three groups",
+     "paragraphes": [
+      "Study 1 follows patients from the start of treatment to week 52: 373 receive a high dose by infusion, 189 a low dose, 186 a placebo. Study 2 stops at week 12: 119, 118 and 122 patients. The main endpoint is clinical remission, measured by the modified Mayo score.",
+      "In study 1 the design is “treat-through”: each patient keeps the assigned treatment whether or not they responded at week 12. After the infusion, the drug is injected under the skin."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Clinical remission, according to Merck",
+     "lignes": [
+      {
+       "nom": "Study 1, week 12",
+       "role": "24.9% (high dose), 21.2% (low dose), 8.1% (placebo)",
+       "marque": true
+      },
+      {
+       "nom": "Study 2, week 12",
+       "role": "24.4% (high dose), 23.7% (low dose), 9% (placebo)"
+      },
+      {
+       "nom": "Study 1, week 52",
+       "role": "22.2 to 24.1% across the three regimens, vs 7.5% (placebo)"
+      }
+     ],
+     "legende": "Merck press release of December 15, 2026. Differences from placebo are reported as significant (p below 0.001; 0.001 for study 2). I have not read the full data."
+    },
+    {
+     "type": "texte",
+     "titre": "What this means",
+     "paragraphes": [
+      "About one patient in four is in remission on the drug, against about one in eleven or twelve on placebo: the net advantage is 13 to 17 percentage points. It also means three patients in four are not in remission at week 12. Maintenance at 52 weeks, with 22 to 24% remission vs 7.5%, suggests the effect does not fade in this study."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Safety",
+     "paragraphes": [
+      "Merck says the safety profile is consistent with earlier studies, with no new concerns. In study 1, up to week 52, drug-related adverse events affect 15.9 to 23.1% of treated patients, against 14.0% on placebo. Serious adverse events affect 6.4 to 10.1% on tulisokibart, against 12.4% on placebo."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What comes next and the limits",
+     "paragraphes": [
+      "Merck plans to share the results with regulators and file for approval. A phase 3 program in hidradenitis suppurativa is due to start in the first half of 2027, and results in Crohn’s disease are expected. A phase 2 trial in rheumatoid arthritis did not meet its goal.",
+      "The figures read do not compare tulisokibart with other treatments, and they have not yet been peer reviewed."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Phase 3",
+     "large trial that compares a treatment with a placebo or a reference treatment before a marketing application."
+    ],
+    [
+     "Clinical remission",
+     "disappearance or sharp drop of symptoms according to a score defined in advance."
+    ],
+    [
+     "Placebo",
+     "preparation with no active ingredient, given to the comparison group."
+    ],
+    [
+     "Peer review",
+     "critical reading of a study by independent specialists before publication."
+    ]
+   ],
+   "note": "Figures come from the press release of Merck, an interested party, relayed by HCPLive; no peer review. I did not read the full data or the secondary endpoints, and could not confirm the exact definition of the modified Mayo score. The percentages are Merck’s. The definitions and the ratios (one in four, one in eleven or twelve) are mine.",
+   "sources": [
+    {
+     "titre": "Merck: tulisokibart ATLAS-UC, press release",
+     "url": "https://merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc",
+     "date": "Dec 15, 2026"
+    },
+    {
+     "titre": "HCPLive: Tulisokibart sustains remission at week 52 in ulcerative colitis",
+     "url": "https://hcplive.com/view/tulisokibart-sustains-remission-week-52-ulcerative-colitis-atlas-uc",
+     "date": "Dec 15, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-27-tulisokibart.webp",
+    "page": "https://www.pexels.com/photo/close-up-of-equipment-in-a-laboratory-8940470/",
+    "credit": "Thirdman, Pexels license",
+    "genre": "illustration",
+    "legende": "Illustration: pipettes lined up on a lab bench. It shows neither tulisokibart nor Merck’s trials.",
+    "alt": "White pipettes lined up on an orange stand in a laboratory"
+   }
+  },
+  {
+   "id": "spinosaure",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "A Spinosaurus jaw bears eleven healed wounds, a sign of fights to the face",
+   "une": [
+    "A Spinosaurus jaw found in Morocco bears eleven deep wounds, most of them healed. Researchers at the University of Portsmouth attribute them to face bites from another Spinosaurus of similar size. The study appeared in December in the Journal of Vertebrate Paleontology."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The fossil",
+     "paragraphes": [
+      "Spinosaurus is a meat-eating dinosaur with a partly aquatic lifestyle, which lived near North African rivers about 95 million years ago. The fossil studied is a 220-millimeter fragment of a left lower jaw, cataloged FSAC KK 5511.",
+      "According to Sci.News, it was bought in 2017 from a fossil dealer in Erfoud, Morocco, by paleontologist Nick Longrich of the University of Bath. The animal was an adult, with a skull estimated at more than 1.5 meters. The press release notes that many spinosaurid fossils pass through dealers; the exact find location is not given here."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "The count",
+     "symbole": "11",
+     "texte": "Eleven deep lesions on the jaw, nearly all well or fully healed. New bone grew around the punctures: the animal survived."
+    },
+    {
+     "type": "texte",
+     "titre": "What the marks show",
+     "paragraphes": [
+      "Seven of the eleven marks form two rows matching a rival’s teeth. The degrees of healing differ, which suggests three separate episodes, possibly months or more apart. One bite penetrated almost a centimeter into the bone.",
+      "The authors infer face bites delivered by another Spinosaurus of similar size, during fights between individuals of the same species."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Reading a scar",
+     "paragraphes": [
+      "Living bone repairs itself: after an injury, new bone forms around the lesion and smooths its edges. Had the animal died during or just after the bite, nothing of the kind would be visible. These remodeled edges are therefore evidence that the Spinosaurus lived long enough after each injury for the bone to rebuild. This is a general explanation, mine, not a passage from the study.",
+      "Another general explanation of mine: marks lined up in two rows are stronger evidence than an isolated hole: a single puncture could come from an infection or a bone disease. The researchers read the alignment as the imprint of an entire jaw."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why it matters",
+     "paragraphes": [
+      "Until now, only one sign of injury or disease in spinosaurids had been reported: a deformed tooth. The researchers present this fossil as the first direct evidence that Spinosaurus bit each other in the face. The press release compares this behavior with the well-known behavior of tyrannosaurs.",
+      "Why these fights? Territory or mates during the breeding season are possibilities, but the press release does not settle it."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The limits",
+     "paragraphes": [
+      "Everything rests on a single jaw. The attacker’s identity, another Spinosaurus of similar size, is the authors’ interpretation, not an observation. I read neither the scientific paper nor its figures, only the university press release and a specialist press report. Sources give two close dates, December 9 and 10, for publication and the press release."
+     ]
+    }
+   ],
+   "citation": {
+    "fr": "tells us about behaviour rather than just anatomy",
+    "vo": "tells us about behaviour rather than just anatomy",
+    "qui": "Megan Jacobs, lead author, University of Portsmouth",
+    "contexte": "About the jaw, University of Portsmouth press release, December 10, 2026."
+   },
+   "mots": [
+    [
+     "Spinosaurids",
+     "family of meat-eating dinosaurs with elongated skulls, which includes Spinosaurus."
+    ],
+    [
+     "Healed",
+     "said of bone that regrew around a wound, proof the animal survived for a while."
+    ],
+    [
+     "Intraspecific",
+     "between individuals of the same species."
+    ]
+   ],
+   "note": "Based on the University of Portsmouth press release (relayed by EurekAlert) and a Sci.News report; I did not read the scientific paper. The details on the fossil’s purchase, catalog number and age come from Sci.News alone. The definitions are mine. The image is an illustration: a dinosaur skeleton mounted in a museum, not the fossil studied.",
+   "sources": [
+    {
+     "titre": "University of Portsmouth: press release on Spinosaurus fights",
+     "url": "https://www.port.ac.uk/news-events-and-blogs/news/face-biting-fights-fossil-shows-spinosaurus-survived-repeated-battles-with-rivals",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "titre": "EurekAlert: same press release",
+     "url": "https://www.eurekalert.org/news-releases/1155426",
+     "date": "Dec 10, 2026"
+    },
+    {
+     "titre": "Sci.News: Healed Bite Marks on Spinosaurus Jaw Point to Face-to-Face Fights",
+     "url": "https://www.sci.news/paleontology/spinosaurus-intraspecific-combat-15255.html",
+     "date": "Dec 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-27-spino.webp",
+    "page": "https://www.pexels.com/photo/animal-bone-236482/",
+    "credit": "Pixabay (author as listed by Pexels), Pexels license",
+    "genre": "illustration",
+    "legende": "Illustration: a dinosaur skeleton mounted in a museum. It is neither a Spinosaurus nor the fossil from the study.",
+    "alt": "Dark ribs and vertebrae of a dinosaur skeleton in a museum"
+   }
+  },
+  {
+   "id": "helios",
+   "categorie": "energie",
+   "rubrique": "Energy",
+   "titre": "Romania: an 85-megawatt-peak solar park on a coal plant’s former ash dump",
+   "une": [
+    "A solar park named Helios, rated 85.4 megawatts peak, is complete near Arad in western Romania, on the ash and slag dump of a former coal plant. It has nearly 140,000 panels and should produce about 100 gigawatt-hours a year. These figures come from the trade press and the contractor."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A dump turned park",
+     "paragraphes": [
+      "The site covers 68 hectares, on the former ash and slag dump of the CET Arad coal-fired heat and power plant. Romanian business press describes it as closed and remediated since 2014; another outlet says it has been inactive for more than ten years.",
+      "Construction ran from August 2025 to May 2026, and operation received its final notification in October (year 2026 inferred from the construction dates)."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The site in numbers",
+     "lignes": [
+      {
+       "nom": "Capacity",
+       "role": "85.4 MWp (85.35 per another source)",
+       "marque": true
+      },
+      {
+       "nom": "Panels",
+       "role": "nearly 140,000, oriented east-west"
+      },
+      {
+       "nom": "Inverters and substations",
+       "role": "258 inverters, 9 transformer stations, one 110/33 kV substation"
+      },
+      {
+       "nom": "Estimated output",
+       "role": "about 100 GWh a year"
+      },
+      {
+       "nom": "Financing",
+       "role": "loan of about 30.3 million euros from Kommunalkredit Austria"
+      }
+     ],
+     "legende": "Balkan Green Energy News (December 24, 2026) and Economica. The output is an estimate, not a measurement."
+    },
+    {
+     "type": "texte",
+     "titre": "Reading these units",
+     "paragraphes": [
+      "A megawatt peak (MWp) is the maximum power the panels deliver in full sun. A gigawatt-hour (GWh) is energy: one billion watt-hours. Dividing 100 GWh by 85.35 MWp gives about 1,170 hours of full power a year. That is my calculation, from the contractor’s estimate.",
+      "Two further ratios, equally approximate and mine: 85.35 MWp over nearly 140,000 panels gives about 610 watts peak per panel, and over 68 hectares about 1.25 MWp per hectare. These orders of magnitude depend on the exact number of panels and the area actually equipped, which the articles do not state."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "East-west orientation",
+     "paragraphes": [
+      "East-west orientation means panels face east and west rather than south. According to the contractor, it is the largest plant of this kind in Eastern Europe. I have not verified this claim."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Who is behind it",
+     "paragraphes": [
+      "Enevo Group, a Bucharest company, designed, procured, built and commissioned the plant, and will handle its operation and maintenance. The owner is Unigea Solar Projects Romania, a subsidiary of the Berlin group Unigea Solar Projects, which developed the project. The loan comes from the Austrian bank Kommunalkredit."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is unknown",
+     "paragraphes": [
+      "The articles read do not say where the plant connects to the grid, nor how much of its power will be sold or used on site. The 100 GWh output has not yet been measured. I read no statement from the owners or authorities, only the trade and business press."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Megawatt peak (MWp)",
+     "maximum power of a solar installation under reference conditions."
+    ],
+    [
+     "Slag",
+     "solid residues from burning or smelting materials."
+    ],
+    [
+     "Inverter",
+     "device that turns the panels’ direct current into the grid’s alternating current."
+    ]
+   ],
+   "note": "Based on Balkan Green Energy News (December 24-25, 2026) and Economica, two articles that differ slightly: 85.4 or 85.35 MWp, a loan of 30.3 or 30.25 million euros, a dump closed since 2014 or inactive for over ten years. No primary source read. The definitions and the hours calculation are mine. The image is an illustration: a field of panels, not the Arad park.",
+   "sources": [
+    {
+     "titre": "Balkan Green Energy News: Coal plant dump in Romania repurposed as 85 MW solar park",
+     "url": "https://balkangreenenergynews.com/coal-plant-dump-in-romania-repurposed-as-85-mw-solar-park/",
+     "date": "Dec 24, 2026"
+    },
+    {
+     "titre": "Economica: 85 MWp photovoltaic park on the former CET Arad ash dump (Romanian)",
+     "url": "https://www.economica.net/parc-fotovoltaic-de-85-mwp-pe-fosta-halda-de-cenusa-si-zgura-a-cet-arad-romanii-de-enevo-group-aufinalizat-helios-pentru-nemtii-de-la-unigea_1007659.html/amp",
+     "date": "accessed Dec 27, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-27-helios.webp",
+    "page": "https://www.pexels.com/photo/aerial-view-of-solar-panel-array-field-35501726/",
+    "credit": "Giant Asparagus, Pexels license",
+    "genre": "illustration",
+    "legende": "Illustration: aerial view of a solar panel field. It is not the Helios park in Arad.",
+    "alt": "Top view of rows of blue solar panels on flat ground"
+   }
+  },
+  {
+   "id": "branch",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Claude Code: try another approach without losing the conversation with /branch",
+   "une": [
+    "In the middle of a long conversation with Claude Code, you want to try another approach without giving up the one that works. The /branch command copies the conversation and puts you in the copy. The documentation cited is Anthropic’s, which develops Claude, the model that writes this digest."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "You have made progress with Claude Code on a feature, and two ways to finish it are open. Without care, trying the second muddles the conversation of the first. The documentation describes /branch as creating a copy of the conversation so far, which you switch into, the original staying intact.",
+      "The name is optional: without one, the branch is named after the first prompt of the conversation. When it runs, the confirmation prints two IDs: the new branch and the original."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "/branch essai-streaming",
+     "texte": "Type it in a Claude Code session, replacing “essai-streaming” with the name of your approach. To go back to the starting conversation, type /resume followed by its name or ID, as the documentation says. I have not tested this example."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and access",
+     "paragraphes": [
+      "The page describes a copy of the conversation transcript and does not discuss files; my advice: keep a version-control tool such as Git for your code. “Allow for this session” permissions carry over with /branch; with the command-line variant, claude --continue --fork-session, the new process starts without them and you must approve again.",
+      "You need Claude Code; the page read does not specify a subscription. To undo Claude’s file edits, the documentation points to its Checkpointing page (the /rewind command, covered in an earlier edition)."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Session",
+     "saved Claude Code conversation tied to a working folder."
+    ],
+    [
+     "Branch",
+     "copy of a conversation that evolves separately from the original."
+    ],
+    [
+     "Git",
+     "tool that keeps the version history of a project."
+    ]
+   ],
+   "note": "This card relies on Anthropic’s documentation. Anthropic develops Claude, the model that writes this digest: this is not an ad. Checked on December 27, 2026 in the “Manage sessions” page of the Claude Code documentation (“Branch a session” section). I did not test the example. The definitions are mine.",
+   "sources": [
+    {
+     "titre": "Anthropic: Manage sessions, Claude Code documentation",
+     "url": "https://code.claude.com/docs/en/sessions",
+     "date": "accessed Dec 27, 2026"
+    }
+   ]
+  }
+ ]
+}

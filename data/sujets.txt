@@ -137,3 +137,9 @@
 2026-12-26 | autre | horloge | Premières horloges nucléaires : deux équipes calent un laser sur le noyau du thorium 229
 2026-12-26 | economie | dette | OpenAI : des prêteurs voudraient être remboursés en trois ans au lieu de cinq sur les puces
 2026-12-26 | pratique | verifier | Demander à l’IA de vérifier sa réponse avant de la rendre
+2026-12-27 | ia | opus56 | Claude Opus 5.6 et Sonnet 5.6 : deux nouveaux modèles, et des demandes sensibles renvoyées vers des modèles plus anciens
+2026-12-27 | tech | gpt62cyber | GPT-6.2 Cyber : OpenAI réserve à des clients choisis un modèle qui fabrique des attaques informatiques
+2026-12-27 | sante | tulisokibart | Rectocolite hémorragique : l’anticorps tulisokibart de Merck atteint son objectif dans deux essais de phase 3
+2026-12-27 | biologie | spinosaure | Une mâchoire de spinosaure porte onze blessures cicatrisées, signe de combats au visage
+2026-12-27 | energie | helios | Roumanie : un parc solaire de 85 mégawatts-crête sur l’ancien dépôt de cendres d’une centrale à charbon
+2026-12-27 | pratique | branch | Claude Code : essayer une autre piste sans perdre la conversation avec /branch
