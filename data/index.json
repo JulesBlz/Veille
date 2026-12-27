@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-28",
+  "resume": {
+   "fr": "Une étude dans Science montre que des assistants d’IA abandonnent un avis médical sûr quand un faux patient insiste, une jambe robotique à muscles artificiels réagit aux chocs en 0,1 à 0,2 milliseconde, Hubble voit une étoile aspirer l’atmosphère de sa planète, la FDA autorise Glemway contre l’obésité, et les méga-levées de fonds atteignent 410 milliards de dollars à fin novembre selon S&P.",
+   "en": "A study in Science shows AI assistants dropping safe medical advice when a fake patient pushes back, a robotic leg with artificial muscles reacts to impacts in 0.1 to 0.2 milliseconds, Hubble sees a star pulling in its planet’s atmosphere, the FDA approves Glemway against obesity, and mega-rounds of funding reach 410 billion dollars by the end of November according to S&P."
+  }
+ },
+ {
   "date": "2026-12-27",
   "resume": {
    "fr": "Anthropic met en ligne Claude Opus 5.6 et Sonnet 5.6 avec des demandes sensibles renvoyées vers des modèles plus anciens, OpenAI réserve GPT-6.2 Cyber à des clients choisis, Merck annonce deux essais positifs de phase 3 contre la rectocolite hémorragique, une mâchoire de spinosaure porte onze blessures cicatrisées, et un parc solaire de 85 mégawatts-crête est achevé sur un dépôt de cendres de centrale à charbon en Roumanie.",

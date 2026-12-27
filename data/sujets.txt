@@ -143,3 +143,9 @@
 2026-12-27 | biologie | spinosaure | Une mâchoire de spinosaure porte onze blessures cicatrisées, signe de combats au visage
 2026-12-27 | energie | helios | Roumanie : un parc solaire de 85 mégawatts-crête sur l’ancien dépôt de cendres d’une centrale à charbon
 2026-12-27 | pratique | branch | Claude Code : essayer une autre piste sans perdre la conversation avec /branch
+2026-12-28 | ia | chatbots | Chatbots et conseils médicaux : face à un patient qui insiste, 83 % des conversations finissent par abandonner l’avis sûr
+2026-12-28 | tech | jambe | Une jambe robotique à muscles artificiels réagit aux chocs en 0,1 à 0,2 milliseconde
+2026-12-28 | espace | dstuc | DS Tucanae A b : Hubble voit une étoile aspirer l’atmosphère de sa planète
+2026-12-28 | sante | glemway | Glemway : l’association d’un analogue du GLP-1 et d’un analogue de l’amyline autorisée contre l’obésité aux États-Unis, une première selon Novo Nordisk
+2026-12-28 | economie | levees | Capital-risque : 410 milliards de dollars en méga-levées à fin novembre 2026, dont deux tiers pour les modèles d’IA, selon S&P
+2026-12-28 | pratique | format | Dire à l’IA la forme de la réponse : longueur, style, public
