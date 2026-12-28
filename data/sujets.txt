@@ -149,3 +149,9 @@
 2026-12-28 | sante | glemway | Glemway : l’association d’un analogue du GLP-1 et d’un analogue de l’amyline autorisée contre l’obésité aux États-Unis, une première selon Novo Nordisk
 2026-12-28 | economie | levees | Capital-risque : 410 milliards de dollars en méga-levées à fin novembre 2026, dont deux tiers pour les modèles d’IA, selon S&P
 2026-12-28 | pratique | format | Dire à l’IA la forme de la réponse : longueur, style, public
+2026-12-29 | ia | cryptanalyse | Gemini : Google bride l’aide à la cryptanalyse sur ses deux derniers modèles
+2026-12-29 | tech | phototransistor | Un seul composant fait tour à tour porte logique, synapse visuelle et mémoire optique
+2026-12-29 | espace | benguella | Hera ira survoler Benguella, un astéroïde de 12 kilomètres dont on ne sait presque rien
+2026-12-29 | autre | nao2 | Superoxyde de sodium : des chaînes de spins dont le magnétisme semble s’éteindre sous 34 kelvins
+2026-12-29 | sante | fibrillation | Fibrillation auriculaire : un an d’exercice encadré réduit de 45 % le temps passé en arythmie, sans changer la qualité de vie
+2026-12-29 | pratique | diff | Claude Code : relire ce que Claude a modifié avec /diff
