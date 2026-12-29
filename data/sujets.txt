@@ -155,3 +155,9 @@
 2026-12-29 | autre | nao2 | Superoxyde de sodium : des chaînes de spins dont le magnétisme semble s’éteindre sous 34 kelvins
 2026-12-29 | sante | fibrillation | Fibrillation auriculaire : un an d’exercice encadré réduit de 45 % le temps passé en arythmie, sans changer la qualité de vie
 2026-12-29 | pratique | diff | Claude Code : relire ce que Claude a modifié avec /diff
+2026-12-30 | ia | bsd | Conjecture de Birch et Swinnerton-Dyer : OpenAI annonce deux preuves, contrôlées en partie seulement
+2026-12-30 | tech | lunettes | Pays-Bas : un tribunal interdit la vente des lunettes à caméra de Meta, jugeant leur voyant trop discret
+2026-12-30 | biologie | fourmis | Fourmis zombies à Bornéo : leurs cadavres restent accrochés plus longtemps que ceux des autres insectes
+2026-12-30 | sante | hht | Maladie de Rendu-Osler : le bévacizumab réduit saignements et anémie dans un essai de phase 2 sur 33 adultes
+2026-12-30 | societe | forets | Forêts sacrées : 172 études les trouvent souvent meilleures pour la biodiversité que les forêts non protégées, mais beaucoup reculent
+2026-12-30 | pratique | chaine | Découper une demande importante en trois messages : brouillon, critique, version finale

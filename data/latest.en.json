@@ -1,569 +1,598 @@
 {
- "date": "2026-12-29",
- "titre": "Tuesday 29 December",
- "chapo": "Google restrains Gemini’s help with cryptanalysis, one component works as a logic gate, a synapse and a memory, ESA sends Hera to an asteroid almost nothing is known about, sodium superoxide spin chains seem to lose their magnetism below 34 kelvins, and a year of exercise cuts time spent in atrial fibrillation by 45% on average.",
+ "date": "2026-12-30",
+ "titre": "Wednesday, December 30",
+ "chapo": "OpenAI announces two proofs of the Birch and Swinnerton-Dyer conjecture, only partly checked so far, an Amsterdam court bans sales of Meta’s camera glasses, zombie ants in Borneo stay attached longer than other insects, an anticancer antibody reduces bleeding in hereditary hemorrhagic telangiectasia in a trial without a clear control group, and sacred forests often protect biodiversity better but are shrinking.",
  "articles": [
   {
-   "id": "cryptanalyse",
+   "id": "bsd",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Gemini: Google restricts help with cryptanalysis on its two latest models",
+   "titre": "Birch and Swinnerton-Dyer conjecture: OpenAI announces two proofs, only partly checked",
    "une": [
-    "On 27 December, Google DeepMind announced safeguards on Gemini Carbon and Gemini Neon so that they do not help break widely used encryption. Google presents them as a response to progress in AI-driven cryptanalysis. Anthropic and OpenAI had published a joint statement on the same subject on 5 December. Claude, which writes this digest, is developed by Anthropic."
+    "OpenAI says one of its internal models has proved the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathematics Institute’s seven Millennium Prize Problems: the rank part on December 19, and the full conjecture for a wider family of objects on December 25. Only the first has had an outside check, by computer, and I found no independent mathematician saying they have read the texts. Claude, which writes this digest, is developed by Anthropic, a competitor of OpenAI."
    ],
    "liens": [
     {
-     "date": "2026-12-18",
-     "id": "titanium",
-     "titre": "Gemini Titanium: Google keeps a flaw-hunting model for vetted defenders"
+     "date": "2026-12-15",
+     "id": "riemann",
+     "titre": "Riemann hypothesis: OpenAI in turn publishes a proof written by an AI"
     }
    ],
-   "citation": {
-    "fr": "can occasionally result in unnecessary refusals",
-    "vo": "can occasionally result in unnecessary refusals",
-    "qui": "Google DeepMind, about AI-based guardrails",
-    "contexte": "Phrase from the 27 December 2026 post: Google acknowledges that these safeguards can refuse legitimate requests."
-   },
    "pages": [
     {
      "type": "texte",
-     "titre": "What Google announced",
+     "titre": "What OpenAI published",
      "paragraphes": [
-      "On 27 December 2026, Google DeepMind published a post titled “Dedicated cryptanalysis safeguards for Gemini”. Cryptanalysis is the study of attacks on encryption systems, the mathematical codes that protect private messages, payments and software updates.",
-      "Google says it has started rolling out protections on its latest models, for now Carbon and Neon. Their aim is to prevent Gemini from being used to break widely used encryption."
+      "On December 19, 2026, OpenAI posted to its public mathematics repository on GitHub manuscripts that claim to prove the “rank” part of the Birch and Swinnerton-Dyer conjecture. According to the reports I read, the author is an unreleased internal model, and the texts are credited to “OpenAI”.",
+      "On December 25, eight more manuscripts were added. They target the full conjecture, exact formula included, for a class of objects wider than elliptic curves, called abelian varieties."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Three kinds of requests targeted",
+     "titre": "Two announcements, two levels of checking",
      "lignes": [
       {
-       "nom": "Breaking widely used encryption",
-       "role": "getting help to undo the protection of a system many people rely on",
-       "marque": true
+       "nom": "December 19",
+       "role": "“Rank” part, for elliptic curves over the rationals. On December 20, Andrew Sutherland (MIT) reports that all his Lean checks on this result passed",
+       "marque": true,
+       "etat": "checked by computer"
       },
       {
-       "nom": "Weakening a “hardness assumption”",
-       "role": "attacking the mathematical problems believed too hard to solve, on which an encryption scheme’s security rests"
+       "nom": "December 25",
+       "role": "Full conjecture, for abelian varieties over number fields. As of December 27, no outside verification is reported",
+       "etat": "not checked"
       },
       {
-       "nom": "Narrowing the gap between complexity classes",
-       "role": "producing theoretical results about how hard computations are, when they affect cryptography"
+       "nom": "Clay prize",
+       "role": "According to Crypto Briefing, the million dollars rewards the rank part. Clay’s rules require publication, then two years of scrutiny and general acceptance",
+       "etat": "not awarded"
       }
      ],
-     "legende": "The three categories come from Google’s post. The description of each is my own wording."
+     "legende": "Timeline based on The Next Web, OfficeChai, Crypto Briefing and NeoTeo; I could not open OpenAI’s repository. Page and check counts differ between sources, so I do not use them."
     },
     {
      "type": "texte",
-     "titre": "What remains allowed",
+     "titre": "The conjecture, in plain terms",
      "paragraphes": [
-      "Google says it tried to limit the effect on defenders. They can still ask Gemini to port their code to post-quantum cryptography, meaning encryption designed to resist quantum computers, to secure software with cryptographic libraries, to run security reviews or to rewrite parts of a system.",
-      "On the research side, Gemini keeps helping with the educational study of cryptographic algorithms and to write and check mathematical proofs, such as the formal verification of the Signal protocol with AlphaProof Code. Google expects the safeguards to affect only a limited number of very specific requests."
+      "An elliptic curve is the set of points that satisfy an equation of the form y² = x³ + ax + b. One looks for its points with rational coordinates, that is, written as fractions. There may be finitely or infinitely many, and the “rank” measures how many independent points generate all the others.",
+      "The conjecture, formulated in the 1960s, links this rank to the curve’s L-function, an object built by counting the solutions of the equation modulo each prime number. It says the rank equals the order of vanishing of this function at s = 1. The full version adds an exact formula for the first nonzero coefficient."
      ]
     },
     {
      "type": "texte",
-     "titre": "Why now",
+     "titre": "What Lean checks, and what it does not",
      "paragraphes": [
-      "The post cites a 2 December advisory from the NSA, the US cybersecurity agency CISA and the Office of the National Cyber Director, urging a faster move to post-quantum encryption. Google says it joined seven other AI labs and internet companies in a pledge to support it.",
-      "On 5 December, Anthropic and OpenAI had jointly stated that researchers at both companies, testing unreleased models, had separately found weaknesses in some of the cryptography that protects the internet. According to them, these weaknesses do not affect NIST’s post-quantum standards and are not an immediate threat to the public. Both companies say they are strengthening their safeguards."
+      "Lean is a language in which one writes a proof that the computer checks step by step. Andrew Sutherland, a mathematician at MIT, replayed the Lean files for the rank part on December 20 and reports that all checks passed.",
+      "That is not enough to conclude. The check covers the files, not the written manuscript, and it does not guarantee that the statement written in Lean is exactly the conjecture as mathematicians define it. The reports I read stress this point."
      ]
     },
     {
      "type": "texte",
-     "titre": "What we do not know",
+     "titre": "What is not known",
      "paragraphes": [
-      "Google’s post gives no figure on refusals, no end date for the rollout and no description of the technical method. The update to its usage policy is announced in the future tense: I have not checked whether it is already published.",
-      "News sites report independent tests of the new safeguards, with figures that differ from one site to another. I do not use them. The post also does not say how Google will measure what these safeguards let through."
+      "As of December 27, no outside verification of the December 25 manuscripts was reported. According to The Next Web, OpenAI’s repository describes the texts as raw research data, with possible errors. The sources mention no journal submission, and Clay has not recognized the proof.",
+      "According to OfficeChai, Levent Alpöge, a mathematician at Anthropic, says he obtained with Claude results including Artin’s conjecture. Sutherland reports that the Lean proofs of 41 of these statements pass his checks."
      ]
     }
    ],
    "mots": [
     [
-     "Cryptanalysis",
-     "the study of attacks that try to undo an encryption system."
+     "Birch and Swinnerton-Dyer conjecture",
+     "open problem linking the rational solutions of an elliptic curve to its L-function."
     ],
     [
-     "Post-quantum cryptography",
-     "encryption designed to resist future quantum computers."
+     "Elliptic curve",
+     "curve defined by an equation of the form y² = x³ + ax + b."
     ],
     [
-     "Safeguard",
-     "a protection added to an AI model so that it refuses certain requests."
+     "Lean",
+     "programming language in which a computer checks each step of a proof."
+    ],
+    [
+     "Millennium Prize Problems",
+     "seven problems, each carrying a million-dollar prize from the Clay Mathematics Institute."
     ]
    ],
-   "note": "Claude, which writes this digest, is developed by Anthropic, a competitor of Google that is mentioned in the article: possible bias. I read Google DeepMind’s post and the Anthropic and OpenAI statement, not Google’s usage policy. Independent tests reported in the press are not used because their figures diverge. The definitions and the description of the three categories are mine.",
+   "note": "Claude, which writes this digest, is developed by Anthropic, a competitor of OpenAI and mentioned in the article: possible bias. I read only news reports (The Next Web, OfficeChai, Crypto Briefing, NeoTeo), not OpenAI’s GitHub repository or Sutherland’s page. These sources give contradictory page and check counts, which I left out. The mathematical definitions are mine. The photo is an illustration unrelated to these texts.",
    "sources": [
     {
-     "titre": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "date": "27 Dec 2026"
+     "titre": "The Next Web: OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
+     "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+     "date": "Dec. 20, 2026"
     },
     {
-     "titre": "Anthropic: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "date": "5 Dec 2026"
+     "titre": "OfficeChai: OpenAI now claims the full Birch and Swinnerton-Dyer conjecture",
+     "url": "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/",
+     "date": "Dec. 27, 2026"
+    },
+    {
+     "titre": "Crypto Briefing: OpenAI says its AI proved the stronger Birch and Swinnerton-Dyer conjecture, verification pending",
+     "url": "https://cryptobriefing.com/openai-ai-birch-swinnerton-dyer-stronger-proof/",
+     "date": "Dec. 27, 2026"
+    },
+    {
+     "titre": "NeoTeo: Sutherland reports Lean checks passed for OpenAI’s weak BSD result",
+     "url": "https://www.neoteo.com/en/sutherland-reports-lean-checks-passed-for-openais-weak-bsd-result",
+     "date": "Dec. 20, 2026"
     }
-   ]
+   ],
+   "photo": {
+    "url": "img/2026-12-30-bsd.webp",
+    "page": "https://www.pexels.com/photo/mathematical-equation-written-on-blackboard-6238050/",
+    "credit": "Monstera Production, licence Pexels",
+    "genre": "illustration",
+    "legende": "Illustration: a hand writing equations on a blackboard. This is not an OpenAI proof.",
+    "alt": "A hand writing equations in white on a black chalkboard"
+   }
   },
   {
-   "id": "phototransistor",
+   "id": "lunettes",
    "categorie": "tech",
    "rubrique": "Tech",
-   "titre": "A single component works in turn as a logic gate, a visual synapse and an optical memory",
+   "titre": "Netherlands: a court bans sales of Meta’s camera glasses, finding the indicator light too discreet",
    "une": [
-    "A team at Nanjing University describes a phototransistor, a transistor controlled by light, that changes function depending on the voltage applied. The same component acts as a logic gate, a visual synapse or a memory. The 97.3% score for recognising human actions comes from a simulation, not from a real chip."
+    "On December 24, the Amsterdam court’s interim relief judge ordered Meta to immediately stop offering its camera glasses in the Netherlands. The judge found that the small light that signals recording protects the people being filmed poorly. A penalty of 100,000 euros a day, capped at 10 million per company, may run from January 18, 2027. The decision is provisional."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A transistor that sees",
+     "titre": "What the court ordered",
      "paragraphes": [
-      "A transistor is an electronic switch: a small electrical signal decides whether current flows. In a phototransistor, light can play that role: the component reacts to the light it receives.",
-      "The Nanjing University team, with collaborators, combined two materials: an organic semiconductor called Ph-BTBT-10 and a ferroelectric, CuInP2S6. A ferroelectric keeps an electrical polarisation that can be reversed with an electric field. The study appeared in National Science Review."
-     ]
-    },
-    {
-     "type": "etapes",
-     "titre": "Three jobs in one component",
-     "etapes": [
-      {
-       "picto": "puce",
-       "titre": "Logic gate",
-       "texte": "In electrical mode, it behaves as an AND or an OR gate, depending on the input voltage range."
-      },
-      {
-       "picto": "loupe",
-       "titre": "Visual synapse",
-       "texte": "Under light, with one polarity, its response fades or strengthens as pulses repeat, like a synapse, the connection between two neurons."
-      },
-      {
-       "picto": "pile",
-       "titre": "Optical memory",
-       "texte": "With the opposite polarity, it keeps several state levels, written by light."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What changes the role",
-     "paragraphes": [
-      "According to the authors, two effects act together at the boundary between the two materials: the movement of copper ions and the polarisation of the ferroelectric. They change the height of the energy barrier that electric charges have to cross. That barrier sets the current and the response to light.",
-      "Changing the input voltage, the polarity or the lighting is therefore enough to switch from one function to another, without changing component. The release describes an experimental study: the three functions were obtained on the same device, by varying the applied voltage and the lighting, in distinct operating ranges."
+      "The foundations Offlimits and The Firewall sued Meta companies and Luxottica, owner of Ray-Ban; the consumer association Consumentenbond sued Meta companies in a separate case. On December 24, 2026, the Amsterdam interim relief judge ordered Meta to immediately stop offering these glasses to the Dutch public, directly or through third parties.",
+      "The judge also barred it from processing, notably to train AI models, recordings of people living in the Netherlands. This was a “kort geding”, an interim relief procedure: the decision is provisional, and a full trial on the merits remains possible."
      ]
     },
     {
      "type": "tableau",
-     "titre": "The study’s three figures",
+     "titre": "What is ordered, what is not",
      "lignes": [
       {
-       "nom": "97.3%",
-       "role": "accuracy in recognising human actions, in simulation",
-       "marque": true
+       "nom": "Sales in the Netherlands",
+       "role": "Banned immediately for new glasses",
+       "marque": true,
+       "etat": "ordered"
       },
       {
-       "nom": "more than 10,000 s",
-       "role": "how long the memory states are retained"
+       "nom": "Data of people living in the Netherlands",
+       "role": "Processing and AI training banned, for lack of an explained legal basis",
+       "etat": "ordered"
       },
       {
-       "nom": "more than 1,000",
-       "role": "ratio between programmed and erased current, after 500 cycles of writing by light and erasing electrically"
+       "nom": "Glasses already sold",
+       "role": "Not disabled: the judge did not grant this request",
+       "etat": "refused"
+      },
+      {
+       "nom": "Luxottica",
+       "role": "Claims rejected in the two foundations’ case",
+       "etat": "refused"
       }
      ],
-     "legende": "Figures from the authors, as reported in the Science China Press release of 14 December 2026. I have not read the paper."
+     "legende": "Based on the Amsterdam court’s press release of December 24, 2026 and PPC Land’s report, which cites the rulings. I did not read the rulings themselves."
     },
     {
      "type": "texte",
-     "titre": "Why it matters, and the limits",
+     "titre": "Why: a light judged too discreet",
      "paragraphes": [
-      "The authors see as a prospect fewer data transfers between sensor, memory and computing, and so less energy. The release gives no measurement of power consumption or speed.",
-      "The 97.3% comes from a neural network trained in software, from measurements on the component. The dataset is not specified. It is a single component, not an array: scaling up is not discussed."
+      "Meta argued that the small light that blinks during recording was clearly visible. The judge disagreed. According to the court, the discreet design and the weak light lower the barrier to filming covertly.",
+      "According to PPC Land, the judge relied on a November 18, 2026 report from the Dutch data protection authority, which found the lights poorly visible on almost all the glasses it examined. The light also stays off when the glasses capture images for the AI assistant. The court holds that uncertainty over whether a pair of glasses is filming keeps everyone from behaving naturally."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Data and AI",
+     "paragraphes": [
+      "The judge also applied the GDPR, the European regulation on personal data. Meta did not explain how it processes this data or what measures limit its use. Consent looks implausible for people filmed by strangers, and Meta named no other legal basis. This covers uploads to Instagram and Facebook, AI training and data from the assistant.",
+      "The court notes that each user answers for what they film, but that Meta answers for selling the glasses without sufficient safeguards. It cites press reports of hundreds of women filmed without their knowledge, with the footage shared in a Telegram group of about 32,000 members, according to PPC Land."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is not known",
+     "paragraphes": [
+      "The reports I read mention no public reaction from Meta and no appeal. Meta must confirm in writing that it complies before January 17, 2027, according to PPC Land. I do not know whether sales will continue through other channels, or whether other countries will follow: the decision applies only in the Netherlands.",
+      "The judge refused an exception for visually impaired people, judged unworkable for now, and did not impose an audible signal."
      ]
     }
    ],
    "mots": [
     [
-     "Phototransistor",
-     "a transistor controlled by light."
+     "Interim relief (kort geding)",
+     "urgent procedure that leads to a provisional decision."
     ],
     [
-     "Ferroelectric",
-     "a material with a reversible electrical polarisation."
+     "GDPR",
+     "European regulation governing the use of personal data."
     ],
     [
-     "Artificial synapse",
-     "a component whose response depends on the history of signals."
+     "Legal basis",
+     "reason the law recognizes for processing personal data, such as consent."
+    ],
+    [
+     "Penalty payment",
+     "sum due per day of delay to force someone to comply with a decision."
     ]
    ],
-   "note": "I read only the 14 December press release, not the paper: the authors’ figures, not cross-checked. Authors not listed. The topic is two weeks old. Definitions are mine.",
+   "note": "I read neither the rulings nor Meta’s response, only the Amsterdam court’s press release and PPC Land’s detailed report. Meta’s argument about the light comes from the ruling as reported. The 10 million euro cap is the one in the press release; PPC Land adds that it applies per company, separately in each case. The photo is an illustration: Ray-Ban glasses with a camera, model not specified by the source.",
    "sources": [
     {
-     "titre": "EurekAlert: Science China Press release",
-     "url": "https://www.eurekalert.org/news-releases/1155834",
-     "date": "14 Dec 2026"
+     "titre": "Amsterdam District Court: Verkoop Meta-bril in Nederland verboden (Dutch)",
+     "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+     "date": "Dec. 24, 2026"
     },
     {
-     "titre": "National Science Review: paper, DOI",
-     "url": "https://doi.org/10.1093/nsr/nwag752",
-     "date": "2026"
+     "titre": "PPC Land: Dutch court bans sale of Meta’s camera glasses",
+     "url": "https://ppc.land/dutch-court-bans-sale-of-metas-camera-glasses-the-little-light-fell-short/",
+     "date": "Dec. 2026 (day not given)"
     }
-   ]
+   ],
+   "photo": {
+    "url": "img/2026-12-30-lunettes.webp",
+    "page": "https://www.pexels.com/photo/close-up-of-stylish-black-smart-glasses-40180238/",
+    "credit": "Caleb Oquendo, licence Pexels",
+    "genre": "illustration",
+    "legende": "Illustration: Ray-Ban glasses with a built-in camera, model not specified by the photo’s source. This is not an exhibit in the case.",
+    "alt": "Close-up of a black Ray-Ban frame with a small camera near the hinge"
+   }
   },
   {
-   "id": "benguella",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "Hera will fly past Benguella, a 12-kilometre asteroid almost nothing is known about",
+   "id": "fourmis",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Zombie ants in Borneo: their corpses stay attached longer than those of other insects",
    "une": [
-    "On 22 December, the European Space Agency (ESA) announced that its Hera probe will visit a third asteroid, Benguella, after finishing its study of the Didymos and Dimorphos pair. The flyby is planned for 8 May 2028 and will last just one day. Hera will then return to its first pair of asteroids to see whether they have changed."
+    "Researchers tracked corpses of arthropods killed by a fungus for 298 days in the Danum Valley forest, in Borneo. At the end, 62.2% of the ants were still attached, against 42.7% of other insects and spiders. According to a model, half of the ants would stay in place for about 413 days: that is an extrapolation, not a measured duration."
    ],
-   "citation": {
-    "fr": "Hera has been performing phenomenally well",
-    "vo": "Hera has been performing phenomenally well",
-    "qui": "Ian Carnelli, Hera mission manager at ESA",
-    "contexte": "Quoted in ESA’s 22 December 2026 announcement, to explain that there is a surplus of propellant."
-   },
    "pages": [
     {
      "type": "texte",
-     "titre": "An extended mission",
+     "titre": "The fungus that makes ants bite",
      "paragraphes": [
-      "Hera is ESA’s planetary defence mission: it studies up close an asteroid humanity has already acted on. The agency’s Space Safety Programme Board approved an extension “well beyond” the planned end in June 2027.",
-      "The reason is practical. According to mission manager Ian Carnelli, the probe has performed so well that it still has a surplus of propellant, the fuel for its engines."
+      "Fungi of the genus Ophiocordyceps parasitize ants. The fungus grows inside the insect and drives it to climb a plant and bite a leaf or stem before dying. Researchers call this reflex the “death grip”. The corpse then stays fixed in place.",
+      "In this study, the fungus’s genus is inferred from the look of the corpses, not confirmed: the team did not collect them."
      ]
     },
     {
      "type": "texte",
-     "titre": "A pair of asteroids already altered by humanity",
+     "titre": "A survey in three plots",
      "paragraphes": [
-      "Hera is currently exploring Didymos, an asteroid 730 metres across, and its small moon Dimorphos, 151 metres wide. Dimorphos is the first Solar System object whose orbit has been measurably changed by human action: NASA’s DART probe hit it in 2022.",
-      "A first six-month phase was due to end in June 2027, with a month of new-technology demonstrations. The extension starts with extended close-up operations: mapping the surface at a resolution of 10 centimetres or better, hovering tests for the future Ramses mission, and possibly firing thrusters towards the surface to stir up material."
+      "The team, with Qian Qun Koid as first author and Tom Fayle as senior author, searched three 25 m² plots of primary forest in the Danum Valley, in the Malaysian part of Borneo. It looked at plants up to 2.2 meters high, in seven visits spread over 298 days, from May 2023 to March 2024.",
+      "It found 417 corpses infected by a fungus. Of 388 identified, 238 were ants, 37 were spiders and 101 were true bugs in the broad sense, a group that includes whiteflies and scale insects."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Corpses still attached on day 298, in %",
+     "barres": [
+      {
+       "label": "Ants (148 of 238)",
+       "min": 62.2,
+       "max": 62.2,
+       "ici": true
+      },
+      {
+       "label": "Other insects and spiders (64 of 150)",
+       "min": 42.7,
+       "max": 42.7
+      }
+     ],
+     "legende": "Figures from the study published in PeerJ, as reported by Earth.com. The percentages are the paper’s; the counts 148/238 and 64/150 do give 62.2% and 42.7%."
+    },
+    {
+     "type": "texte",
+     "titre": "Where the 413 days come from",
+     "paragraphes": [
+      "The campaign lasted only 298 days, so the 413 days are not a measurement. It is the time after which, according to a model fitted to the observations, half of the ants would still be in place. For other insects and spiders, the time would be about 240 days.",
+      "The model also suggests that higher corpses last longer: 377 days at 20 cm for ants, 502 days at 100 cm. A corpse counted as gone if it was missing or its leaf had disappeared, without knowing why."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Clustered, but only a little",
+     "paragraphes": [
+      "Dead ants are on average 24.7 cm from their nearest neighbor, against 29.8 cm if spread at random: a weak clustering whose causes are hard to separate, according to Earth.com.",
+      "Explanations for the duration (the death grip, less attack by other fungi on the ground) were not tested, nor was whether the fungi can still produce spores. Tom Fayle notes that many corpses do not mean high infection rates."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Ophiocordyceps",
+     "genus of fungi that parasitize insects and change their behavior."
+    ],
+    [
+     "Arthropod",
+     "animal with an external skeleton and jointed legs: insect, spider, crab."
+    ],
+    [
+     "True bugs (broad sense)",
+     "group of sap-sucking insects that here includes whiteflies and scale insects."
+    ],
+    [
+     "Primary forest",
+     "forest that has not been logged."
+    ]
+   ],
+   "note": "I could not open the PeerJ paper (page unreachable): the figures come from Earth.com’s December 29, 2026 report, which quotes the authors, and were not cross-checked with a second source. The fungus is assumed to be Ophiocordyceps, not confirmed. The photo is an illustration: a black ant on a leaf, unrelated to Borneo or to the fungus.",
+   "sources": [
+    {
+     "titre": "Earth.com: Dead ants infected with ‘zombie fungus’ can cling to plants in Borneo’s rainforest for most of an entire year",
+     "url": "https://www.earth.com/animals/dead-ants-infected-with-zombie-fungus-can-cling-to-plants-in-borneos-rainforest-for-most-of-an-entire-year/",
+     "date": "Dec. 29, 2026"
+    },
+    {
+     "titre": "PeerJ: Spatiotemporal dynamics of entomopathogenic fungal infections in Bornean lowland tropical rainforest (page not opened)",
+     "url": "https://peerj.com/articles/22065/",
+     "date": "publication date not verified"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-30-fourmis.webp",
+    "page": "https://www.pexels.com/photo/black-ant-crawling-on-green-leaf-10678320/",
+    "credit": "Beemovie Official, licence Pexels",
+    "genre": "illustration",
+    "legende": "Illustration: a black ant on a leaf. It is not an infected ant, nor an ant from Borneo.",
+    "alt": "Close-up of a black ant walking on a green leaf"
+   }
+  },
+  {
+   "id": "hht",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Hereditary hemorrhagic telangiectasia: bevacizumab reduces bleeding and anemia in a phase 2 trial of 33 adults",
+   "une": [
+    "In hereditary hemorrhagic telangiectasia, fragile blood vessels bleed often and cause anemia. A phase 2 trial of 33 adults, published on December 14 in The Lancet Haematology, reports that an anticancer antibody, bevacizumab, given by infusion for 24 weeks, raised hemoglobin and lowered bleeding. The press release mentions neither a placebo nor a control group, and 58% of participants had new or worsened hypertension."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A rare disease that bleeds",
+     "paragraphes": [
+      "Hereditary hemorrhagic telangiectasia, or Rendu-Osler disease, is the second most common inherited bleeding disorder. It affects more than 80,000 Americans and 1.6 million people worldwide, according to the team’s press release. No drug is approved for it anywhere.",
+      "It deforms blood vessels, which then bleed repeatedly (nosebleeds and digestive bleeding, from my own knowledge of the disease). The blood loss causes anemia: a lack of hemoglobin, the protein in red blood cells that carries oxygen. Some patients need iron by infusion or transfusions."
      ]
     },
     {
      "type": "reperes",
-     "titre": "The announced timeline",
+     "titre": "The trial protocol",
      "dates": [
       [
-       "22 Dec 2026",
-       "ESA announces the mission extension"
+       "Before treatment",
+       "12 weeks of observation without the drug; strict protocol for transfusions and iron infusions throughout"
       ],
       [
-       "June 2027",
-       "Planned end of the current phase of exploring Didymos and Dimorphos"
+       "Treatment",
+       "24 weeks of intravenous bevacizumab"
       ],
       [
-       "8 May 2028",
-       "Flyby of Benguella, after about 11 months of travel"
-      ],
-      [
-       "End of 2028",
-       "Return to Didymos and Dimorphos, to see whether they have changed"
+       "Assessment",
+       "Measurement of hemoglobin, bleeding, use of iron and transfusions, and quality of life"
       ]
      ]
     },
     {
      "type": "texte",
-     "titre": "Why Benguella",
+     "titre": "A cancer drug repurposed, without a direct comparison",
      "paragraphes": [
-      "Benguella is an asteroid in the asteroid belt, about 12 kilometres across, more than ten times the size of the current system. ESA writes that almost nothing is known about it. Patrick Michel, Hera’s principal investigator, says its spectral type is unknown, no light curve gives clues to its shape and spin, and its origin is mysterious. It sits in a size range that has barely been explored.",
-      "Because of orbital mechanics, Hera will not be able to go into orbit there: it will be a one-day flyby. The mission team will also be shared, part time, with Ramses, which will visit the asteroid Apophis before its close pass of Earth on 13 April 2029, and with Comet Interceptor."
+      "Bevacizumab is an antibody that blocks VEGF, a protein that promotes the formation of blood vessels. It is used mostly against cancers. For this disease it is already prescribed off-label, according to the press release.",
+      "The trial, named TrUST-HHT, is open-label: doctors and patients know the drug is given, and the press release mentions no control group. Each patient therefore seems to be compared with their own observation period. Without a placebo group, part of the effect could come from the follow-up itself or from chance (this is my analysis, not the authors’)."
      ]
     },
     {
      "type": "texte",
-     "titre": "What Hera is doing right now",
+     "titre": "Results and side effects",
      "paragraphes": [
-      "On 23 December, ESA published an image of Didymos and Dimorphos taken from 13.8 kilometres, with the Sun behind the probe, which reduces shadows. The team sees Didymos’s equatorial ridge brighter than its poles, and Dimorphos brighter still, perhaps a sign of a younger origin. These are the team’s hypotheses.",
-      "Hera flies between 13 and 25 kilometres from the asteroids. Their gravity is too weak for a classic orbit: it follows arcs at about 12 centimetres per second and fires its thrusters every three then four days, alternating. In January, it is due to release two CubeSats, satellites the size of a shoebox, to fly closer."
+      "After 24 weeks, hemoglobin had risen, bleeding had decreased, and the need for intravenous iron and red blood cell transfusions had dropped substantially, according to the press release. Participants also report a large improvement in quality of life. The release gives no dose, no hemoglobin value and no count of transfusions avoided.",
+      "On side effects, 58% of participants had new or worsened hypertension and 36% had musculoskeletal pain. According to the team, these rates exceed those of earlier retrospective studies."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and funding",
+     "paragraphes": [
+      "Some patients may lose the benefit over time. The authors want to test lower doses or more widely spaced infusions, and to measure long-term efficacy. The biomarker analysis is exploratory.",
+      "The authors report funding from NHLBI and Cure HHT; two coauthors also receive NCI grants. The lead author, Hanny Al-Samkari, reports consulting ties with several drug companies, including Amgen, Novartis and Sobi."
      ]
     }
    ],
    "mots": [
     [
-     "Binary asteroid",
-     "two asteroids orbiting each other, like Didymos and Dimorphos."
+     "Phase 2 trial",
+     "stage where a treatment’s efficacy and tolerability are tested on a few dozen patients."
     ],
     [
-     "Flyby",
-     "a quick pass near a body without going into orbit around it."
+     "Open-label trial",
+     "trial in which patients and doctors know which treatment is given."
     ],
     [
-     "Planetary defence",
-     "all the means of spotting and deflecting an asteroid that would threaten Earth."
+     "Hemoglobin",
+     "protein in red blood cells that carries oxygen."
     ],
     [
-     "Propellant",
-     "the fuel and oxidiser that run a probe’s engines."
+     "Off-label",
+     "drug prescribed for a disease that is not in its official approval."
     ]
    ],
-   "note": "I read ESA’s announcements of 22 and 23 December, primary sources. The 22 December page speaks of extended close-up operations “until September” without giving the year, and of an 11-month trip before 8 May 2028: I have not reconciled these two indications and I do not date the departure for Benguella. The explanations about the asteroids’ brightness are the team’s hypotheses. The image is an illustration of NASA’s DART probe, not of Hera. The definitions are mine.",
+   "note": "I did not read the Lancet Haematology paper: everything comes from the team’s press release (Mass General Brigham, published by EurekAlert), which gives neither the dose nor numerical values. The release mentions no control group; I do not assume one. An aggregator site attributes the trial to Houston Methodist: I stay with the press release. Possible bias: the lead author has ties to drug companies. The photo is an illustration, not the trial.",
    "sources": [
     {
-     "titre": "ESA: Extended Hera mission will go to unknown asteroid",
-     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
-     "date": "22 Dec 2026"
-    },
-    {
-     "titre": "ESA: Hera’s asteroids spotlit in sunlight",
-     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
-     "date": "23 Dec 2026"
+     "titre": "EurekAlert: press release on the TrUST-HHT trial, bevacizumab and hereditary hemorrhagic telangiectasia",
+     "url": "https://www.eurekalert.org/news-releases/1155678",
+     "date": "paper published: Dec. 14, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-29-benguella.webp",
-    "page": "https://images.nasa.gov/details/PIA25329",
-    "credit": "NASA/Johns Hopkins APL/Steve Gribben; NASA image",
+    "url": "img/2026-12-30-hht.webp",
+    "page": "https://www.pexels.com/photo/bags-of-intravenous-fluids-hanging-on-a-stand-7563010/",
+    "credit": "Furkan İnce, licence Pexels",
     "genre": "illustration",
-    "legende": "Illustration: NASA’s DART probe before its impact on Dimorphos in 2022, near Didymos. It is neither Hera nor Benguella.",
-    "alt": "Artist’s view of a golden probe with solar panels approaching two grey asteroids, one large and one small"
+    "legende": "Illustration: infusion bags in front of X-rays, in a hospital. This is not the trial.",
+    "alt": "Two infusion bags hanging on a stand in front of a screen of X-ray images"
    }
   },
   {
-   "id": "nao2",
-   "categorie": "autre",
-   "rubrique": "Physics",
-   "titre": "Sodium superoxide: spin chains whose magnetism seems to switch off below 34 kelvins",
+   "id": "forets",
+   "categorie": "societe",
+   "rubrique": "Society",
+   "titre": "Sacred forests: 172 studies often find them better for biodiversity than unprotected forests, but many are shrinking",
    "une": [
-    "Japanese researchers probed sodium superoxide, a material whose spins form chains, with nuclear magnetic resonance. According to them, below about 34 kelvins, or −239 °C, a “spin gap” appears, a sign of a state with no net magnetism. They find this result compatible with an effect called spin-Peierls, not observed directly."
+    "Two researchers at Monash University (Australia) reviewed 172 studies from 30 countries on forests protected by belief rather than by law. Compared with unprotected forests, they do better for biodiversity in nearly 70% of comparisons. But of the 24 studies that follow them over time, nearly 80% find decline or degradation. The open question is whether they can count toward the global goal of protecting 30% of land and sea by 2030."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Tiny magnets lined up in a chain",
+     "titre": "Forests protected by belief",
      "paragraphes": [
-      "Spin is a quantum property of electrons that makes them behave like tiny magnets. In sodium superoxide, formula NaO2, each charged oxygen molecule carries a spin. These molecules line up in chains, and neighbouring spins interact strongly along a single direction.",
-      "This is called a one-dimensional system. The press release presents sodium superoxide as a one-dimensional quantum spin system, a testing ground for quantum magnetism: at very low temperature, spins do not simply all align in the same direction."
+      "In several regions of the world, forests or groves are preserved because they are sacred to a community, with rules that are often unwritten: no trees are cut. The examples cited are India’s Western Ghats, Nigeria’s Osun Sacred Forest, Lebanon’s sacred cedars and groves around churches in Ethiopia.",
+      "Daniel Chandler and Carly Cook, of Monash University in Melbourne, published in 2026, in Biodiversity and Conservation, a literature review on the value of these forests for nature. They found 491 studies, of which 172, from 30 countries, met their criteria."
      ]
     },
     {
      "type": "texte",
-     "titre": "Probing with the sodium nucleus",
+     "titre": "The 30 by 30 goal and OECMs",
      "paragraphes": [
-      "The team from Sophia University and Okayama University used nuclear magnetic resonance, or NMR, of sodium-23. The principle: place the sample, a powder, in a strong magnetic field, here 3 to 16 teslas, then watch how the sodium nuclei react to the magnetism of neighbouring spins.",
-      "Measurements covered temperatures from 0.3 to 250 kelvins. The authors tracked three quantities: the Knight shift, which tells about local magnetism, the width of the signal line and the speed at which the nuclei return to equilibrium."
+      "The “30×30” goal aims to conserve 30% of land and sea by 2030. It allows counting areas outside official protected areas, called OECMs: places that durably protect nature without that being their main purpose. Sacred sites could be among them.",
+      "The authors judge that these forests could be good candidates, but that the evidence cannot yet say whether they meet the criterion. Each site would need to be assessed, with the community’s consent."
      ]
     },
     {
-     "type": "etapes",
-     "titre": "What the measurements show",
-     "etapes": [
+     "type": "tableau",
+     "titre": "What the review finds",
+     "lignes": [
       {
-       "picto": "atome",
-       "titre": "Well-marked chains",
-       "texte": "A strong one-dimensional coupling, which the authors link to the alignment of the oxygen molecules’ orbitals along the chains."
+       "nom": "Against unprotected forests",
+       "role": "Sacred forest better in nearly 70% of comparisons",
+       "marque": true
       },
       {
-       "picto": "loupe",
-       "titre": "A gap below 34 K",
-       "texte": "Below about 34 kelvins, the Knight shift drops and relaxation becomes thermally activated: a spin gap, hence a non-magnetic ground state."
+       "nom": "Against partly protected areas",
+       "role": "Better in nearly 80%, for example against sustainable-forestry reserves"
       },
       {
-       "picto": "goutte",
-       "titre": "A special liquid above",
-       "texte": "Above the transition, hints of Tomonaga-Luttinger liquid behaviour, a state specific to quantum chains."
-      }
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Spin-Peierls, a hypothesis",
-     "paragraphes": [
-      "A spin gap is a minimum energy that must be supplied to excite the spins. Spin-Peierls is one possible explanation: the chain groups into pairs of molecules, and the spins in each pair cancel out. The authors find the behaviour compatible with this idea.",
-      "But the study’s preprint states that no grouping into pairs has yet been observed directly. The explanation therefore remains a hypothesis consistent with the measurements, not a demonstration."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Limits and possible next steps",
-     "paragraphes": [
-      "A small anomaly around 13 to 15 kelvins is attributed to magnetic impurities, not to a transition of the material itself. The measurements are on a powder and in fields limited to 16 teslas.",
-      "The authors mention possible applications, in quantum computing or molecular spintronics, which uses the spin rather than the charge of electrons. They specify that these states would first need to be better controlled, stabilised and manipulated: this is a prospect, not a result."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Spin",
-     "a quantum property of a particle that makes it behave like a tiny magnet."
-    ],
-    [
-     "NMR",
-     "a technique that probes a material through the response of its atomic nuclei to a magnetic field."
-    ],
-    [
-     "Spin gap",
-     "the minimum energy needed to excite the spins of a material."
-    ],
-    [
-     "Spin-Peierls",
-     "a chain grouping into pairs of molecules, which opens a spin gap."
-    ]
-   ],
-   "note": "I rely on the Sophia University press release (21 December 2026), on the study’s preprint and on the references of the paper published in Physical Review B (2 November 2026), which I have not read. The release places the gap below about 34 kelvins. The preprint presents 34 kelvins as a structural transition and gives gap values that differ from one section to another: I cite no gap value. The definitions are mine.",
-   "sources": [
-    {
-     "titre": "EurekAlert: Sophia University press release on NaO2",
-     "url": "https://www.eurekalert.org/news-releases/1156719",
-     "date": "21 Dec 2026"
-    },
-    {
-     "titre": "Physical Review B: 23Na-NMR study on the one-dimensional superoxide spin-chain compound NaO2, DOI given by the release",
-     "url": "https://doi.org/10.1103/8bvh-ld52",
-     "date": "2 Nov 2026"
-    },
-    {
-     "titre": "arXiv: preprint of the study",
-     "url": "https://arxiv.org/pdf/2510.14505",
-     "date": "preprint, October 2026 version"
-    }
-   ]
-  },
-  {
-   "id": "fibrillation",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Atrial fibrillation: a year of supervised exercise cuts time spent in arrhythmia by 45% on average, without changing quality of life",
-   "une": [
-    "The Norwegian NEXAF trial, published in The BMJ in early December, followed 295 people with non-permanent atrial fibrillation for a year. In the supervised-exercise group, the heart stayed in arrhythmia on average 3.9% of the time, against 7.1% with usual care, which is 45% less in relative terms. Disease-related quality of life does not differ between the groups."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "A common arrhythmia",
-     "paragraphes": [
-      "Atrial fibrillation is a heart rhythm disorder: the atria, the two upper chambers of the heart, beat in a disorderly way. When it is not permanent, it comes and goes in episodes. The share of time spent in arrhythmia is called the fibrillation burden.",
-      "The NEXAF trial, run in Norway, tests the effect of an exercise programme followed for a year on this burden, in people whose condition is not permanent. It is published in The BMJ, with an accompanying editorial by Australian researchers."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A 12-month randomised trial",
-     "paragraphes": [
-      "NEXAF is a randomised controlled trial: participants were assigned at random to one of two groups. It included 295 patients, 147 in the exercise group and 148 in the usual-care group, recruited from March 2022 to October 2024. The average age was 64 and 70% were men. All were fairly inactive at the start: less than 150 minutes of moderate-intensity activity, or less than 75 minutes of vigorous activity, over the previous three months.",
-      "The exercise group followed supervised sessions and home training delivered remotely through e-health, on top of usual care, for 12 months. Heart rhythm was monitored continuously."
-     ]
-    },
-    {
-     "type": "barres",
-     "titre": "Average share of time spent in atrial fibrillation, in %",
-     "barres": [
-      {
-       "label": "Usual care",
-       "min": 7.1,
-       "max": 7.1
+       "nom": "Against legally protected areas",
+       "role": "Worse or mixed in nearly half of cases"
       },
       {
-       "label": "Supervised exercise",
-       "min": 3.9,
-       "max": 3.9,
-       "ici": true
+       "nom": "Tracking over time",
+       "role": "24 studies: nearly 80% see the forest shrink or degrade"
       }
      ],
-     "legende": "Averages from the authors, reported in the BMJ Group press release dated 2 December 2026, over 12 months. The medians, according to the paper’s abstract, are much lower: 0.22% and 0.52%. A few severely affected patients therefore pull the averages up."
+     "legende": "Each comparison is classed better, worse or mixed according to the study’s conclusion, with no recalculation. Figures from Karmactive and Travelbinger; paper not read."
     },
     {
      "type": "texte",
-     "titre": "What the trial does not show",
+     "titre": "Important limits",
      "paragraphes": [
-      "Quality of life related to fibrillation did not differ between the groups, although it improved in both. Participants in the exercise group did, however, have better cardiorespiratory fitness at 12 months, fewer fibrillation-related hospital stays and fewer rhythm-control procedures, according to the release, which does not give these figures.",
-      "The release does not report any effect on strokes or on mortality. A shorter time in arrhythmia is therefore not, here, proof of a lower health risk."
+      "India supplies 70 of the 172 studies. According to Karmactive, none come from South America or Oceania, and only one from Mexico. An English-language search may have missed work in other languages.",
+      "Many studies measure forest cover by satellite, at best an indirect indicator of species. Only 24 follow forests over time: the authors see a warning sign, not an established trend."
      ]
     },
     {
      "type": "texte",
-     "titre": "Limits",
+     "titre": "Who decides?",
      "paragraphes": [
-      "The trial is not blinded: participants know whether they are exercising, which can influence answers such as those on quality of life. The result concerns specific patients, middle-aged and not very active, and does not necessarily generalise.",
-      "The paper’s abstract gives an adjusted difference of 3.4 points, with a 95% confidence interval of 0.6 to 6.2: the margin of uncertainty is wide. Do not read 45% as a result valid for every patient. Talk to your doctor before changing your activity."
+      "According to Travelbinger, fewer than 2% of the first 820 OECMs reported worldwide are governed by Indigenous peoples or local communities. Carly Cook sees a possible route to formal rights. According to Mongabay via Karmactive, Indigenous leaders demand consent and direct funding; according to Travelbinger, they warn against a new form of control.",
+      "Threats cited: deforestation and the fading of beliefs, for example when young people leave."
      ]
     }
    ],
    "mots": [
     [
-     "Atrial fibrillation",
-     "a heart rhythm disorder in which the atria beat in a disorderly way."
+     "Sacred forest",
+     "forest or grove protected by a community’s beliefs and rules."
     ],
     [
-     "Randomised controlled trial",
-     "a study in which participants are assigned at random to a treatment or a comparison group."
+     "30×30",
+     "global goal of conserving 30% of land and sea by 2030."
     ],
     [
-     "Fibrillation burden",
-     "the share of time spent in atrial fibrillation."
+     "OECM",
+     "area outside an official protected area that durably protects nature, for example a sacred site."
+    ],
+    [
+     "Literature review",
+     "work that gathers and compares many existing studies."
     ]
    ],
-   "note": "I read the BMJ Group press release (2 December), not the paper. Medians and the interval come from the paper’s abstract, retrieved by the reviewer. Authors not named. The study is three weeks old. Definitions are mine.",
+   "note": "I opened neither the Biodiversity and Conservation paper nor the Mongabay report (unreachable): the figures come from two news reports, Karmactive (December 5, 2026) and Travelbinger (December 4, 2026), which agree on the essentials. Some figures (geographic spread, comparison with legally protected areas, share of OECMs governed by communities) appear in only one of the two. Travelbinger has internal links that do not match its claims: I used only its figures. The photo is an illustration: a misty conifer forest, not a sacred forest.",
    "sources": [
     {
-     "titre": "BMJ Group: press release on the NEXAF trial",
-     "url": "https://bmjgroup.com/structured-exercise-linked-to-lower-burden-of-common-heart-rhythm-disorder/",
-     "date": "2 Dec 2026"
+     "titre": "Karmactive: Sacred forests could count toward 30×30, review of 172 studies finds",
+     "url": "https://www.karmactive.com/sacred-forests-could-count-toward-30x30-review-172-studies/",
+     "date": "Dec. 5, 2026"
     },
     {
-     "titre": "The BMJ: paper, DOI",
-     "url": "https://doi.org/10.1136/bmj-2026-091648",
-     "date": "Dec 2026"
+     "titre": "Travelbinger: Forests protected by faith, not law, face a new conservation test",
+     "url": "https://travelbinger.com/forests-protected-by-faith-not-law-face-a-new-conservation-test",
+     "date": "Dec. 4, 2026"
+    },
+    {
+     "titre": "Chandler and Cook, Biodiversity and Conservation (article not opened)",
+     "url": "https://doi.org/10.1007/s10531-026-03527-1",
+     "date": "2026"
     }
-   ]
+   ],
+   "photo": {
+    "url": "img/2026-12-30-forets.webp",
+    "page": "https://www.pexels.com/photo/sunlight-filtering-through-misty-forest-trees-35218571/",
+    "credit": "hejpetrpepa Pepa, licence Pexels",
+    "genre": "illustration",
+    "legende": "Illustration: light through a misty forest. This is not a sacred forest from the study.",
+    "alt": "Sun rays through mist between tall tree trunks"
+   }
   },
   {
-   "id": "diff",
+   "id": "chaine",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude Code: review what Claude changed with /diff",
+   "titre": "Split an important request into three messages: draft, critique, final version",
    "une": [
-    "After a working session, you want to know what Claude Code changed in your files. The /diff command shows the changes in the working folder, including Claude’s, without leaving the tool. The documentation cited is Anthropic’s, which develops Claude, the model that writes this digest."
+    "For an important text, asking for everything at once often gives, in my view, an average result that you cannot steer. The technique: have the AI write a draft, have it review that draft against your criteria, then have it correct it. Anthropic’s documentation describes this pattern for API calls; the adaptation to a conversation is mine. Anthropic develops Claude, the model that writes this digest."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "When Claude Code has touched several files, reviewing the changes is the best way to stay in control. According to the documentation, /diff lets you “look over the changes in your working tree” without leaving Claude Code. You see Claude’s modifications and everything you have not yet committed in git.",
-      "Once Claude has edited files, a “source” picker also offers a per-message view for each message that led Claude to edit files, T1, T2 and so on, which shows only that turn’s edits. “Current” goes back to the state of the folder."
+      "You are preparing a delicate email, a cover letter or a note for your manager. A single message can give a decent text, but, in my view, you cannot see where it falls short. According to the documentation, a self-correction pattern works in three steps: generate a draft, have Claude review that draft against criteria, then have it refine the text based on that review.",
+      "The documentation specifies that each step is a separate call, which lets you log, evaluate or branch at any point. In a conversation, each step is a message."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "/diff",
-     "texte": "Type it in a Claude Code session. The command lists the modified files with lines added and removed, and is for reviewing, not changing (my reading of the documentation). In the dialog: Up and Down arrows to choose a file, Enter to open its changes, Esc to go back, Tab to go to the view picker, then Up, Down and Enter. I have not tested it."
+     "code": "1) Write a draft email asking my client for a two-week extension.\n2) Review this draft: is it polite, short, and clear about the new date? List what is wrong.\n3) Fix the draft according to that list and give the final version.",
+     "texte": "Send as three successive messages in the same conversation. The example is mine, untested: replace the subject, and the criteria in message 2, with your own."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "In fullscreen, a panel opens beside the conversation. It requires fullscreen rendering, a git repository, a 110-column terminal and Claude Code 2.1.287 or later. In classic rendering, a dialog opens above the input area.",
-      "Per-message views come from Claude’s own edits, not from git: a change made by a terminal command appears only under “Current”. The page I read does not say which subscription is needed."
+      "The documentation says Claude now handles most multistep reasoning internally, thanks to adaptive thinking and subagent orchestration. Explicit chaining remains useful for inspecting intermediate outputs or enforcing a specific structure. For a short text, a single message is often enough (my opinion, not the documentation’s).",
+      "The page describes API calls: I did not check the effect in the app or the subscription required."
      ]
     }
    ],
    "mots": [
     [
-     "Diff",
-     "a list of differences between two versions of a file."
+     "Prompt chaining",
+     "method that splits a task into several successive requests, each reusing the result of the previous one."
     ],
     [
-     "Git repository",
-     "a folder whose history is tracked by git."
+     "Criterion",
+     "precise rule on which a text is judged, such as brevity or tone."
     ],
     [
-     "Working tree",
-     "the current state of your files."
+     "Draft",
+     "first version, meant to be corrected."
     ]
    ],
-   "note": "Sheet based on Anthropic’s documentation; Anthropic develops Claude, the model that writes this digest: not advertising. Checked on 29 December 2026. Command not tested.",
+   "note": "Card based on the documentation of Anthropic, which develops Claude, the model that writes this digest: not an ad. Checked on December 30, 2026. The example was not tested; adapting the pattern to a conversation is mine.",
    "sources": [
     {
-     "titre": "Claude Code: Commands, /diff entry",
-     "url": "https://code.claude.com/docs/en/commands",
-     "date": "29 Dec 2026"
-    },
-    {
-     "titre": "Claude Code: Interactive mode, /diff section",
-     "url": "https://code.claude.com/docs/en/interactive-mode.md",
-     "date": "29 Dec 2026"
+     "titre": "Claude Platform Docs: Chain complex prompts",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-prompts",
+     "date": "consulted Dec. 30, 2026"
     }
    ]
   }
