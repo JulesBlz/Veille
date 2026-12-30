@@ -1,598 +1,615 @@
 {
- "date": "2026-12-30",
- "titre": "Wednesday, December 30",
- "chapo": "OpenAI announces two proofs of the Birch and Swinnerton-Dyer conjecture, only partly checked so far, an Amsterdam court bans sales of Meta’s camera glasses, zombie ants in Borneo stay attached longer than other insects, an anticancer antibody reduces bleeding in hereditary hemorrhagic telangiectasia in a trial without a clear control group, and sacred forests often protect biodiversity better but are shrinking.",
+ "date": "2026-12-31",
+ "titre": "Thursday, December 31",
+ "chapo": "Google says a hacker copied the code of two Gemini 4 models, Tesla announces a first Cybercab delivered to a private buyer, big tropical clouds shift toward the night and would warm the surface more, Regeneron reports a successful trial against eculizumab in a rare blood disease, and China’s Shuangjiangkou plant reaches full capacity under a dam still being built.",
  "articles": [
   {
-   "id": "bsd",
+   "id": "gemini4",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Birch and Swinnerton-Dyer conjecture: OpenAI announces two proofs, only partly checked",
+   "titre": "Google: a hacker copied the code of two Gemini 4 models from a test environment",
    "une": [
-    "OpenAI says one of its internal models has proved the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathematics Institute’s seven Millennium Prize Problems: the rank part on December 19, and the full conjecture for a wider family of objects on December 25. Only the first has had an outside check, by computer, and I found no independent mathematician saying they have read the texts. Claude, which writes this digest, is developed by Anthropic, a competitor of OpenAI."
-   ],
-   "liens": [
-    {
-     "date": "2026-12-15",
-     "id": "riemann",
-     "titre": "Riemann hypothesis: OpenAI in turn publishes a proof written by an AI"
-    }
+    "Google says an attacker copied code from two of its models, Gemini 4 Hydrogen and Gemini 4 Carbon, in a cloud-hosted test environment on December 24 and 25, 2026. The intrusion went through a flaw tied to an employee’s credential. Google says it saw no tampering with the models, no insider involvement and no access to customer, user or training data. It does not say who is behind the attack or exactly what was copied."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "What OpenAI published",
+     "titre": "What Google announced",
      "paragraphes": [
-      "On December 19, 2026, OpenAI posted to its public mathematics repository on GitHub manuscripts that claim to prove the “rank” part of the Birch and Swinnerton-Dyer conjecture. According to the reports I read, the author is an unreleased internal model, and the texts are credited to “OpenAI”.",
-      "On December 25, eight more manuscripts were added. They target the full conjecture, exact formula included, for a class of objects wider than elliptic curves, called abelian varieties."
+      "On Tuesday, December 29, 2026, two of Google’s security leaders, Heather Adkins and Chris Betz, published a blog post. According to the reports I read, it says an unknown attacker got into a standalone, cloud-hosted test environment that held Gemini models on December 24 and 25. The attacker exploited a flaw tied to an employee’s credential, meaning the login information that lets a staff member sign in.",
+      "The attacker left with copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. How-To Geek notes that those models had been launched less than two months earlier."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Two announcements, two levels of checking",
+     "titre": "What Google says, and what it does not say",
      "lignes": [
       {
-       "nom": "December 19",
-       "role": "“Rank” part, for elliptic curves over the rationals. On December 20, Andrew Sutherland (MIT) reports that all his Lean checks on this result passed",
-       "marque": true,
-       "etat": "checked by computer"
+       "nom": "Taken",
+       "role": "Copies of code from two model versions, Gemini 4 Hydrogen and Gemini 4 Carbon",
+       "etat": "stated by Google"
       },
       {
-       "nom": "December 25",
-       "role": "Full conjecture, for abelian varieties over number fields. As of December 27, no outside verification is reported",
-       "etat": "not checked"
+       "nom": "Not found",
+       "role": "Tampering with the models, insider involvement, access to customer, user or training data, access to other models, including unreleased ones",
+       "etat": "according to Google"
       },
       {
-       "nom": "Clay prize",
-       "role": "According to Crypto Briefing, the million dollars rewards the rank part. Clay’s rules require publication, then two years of scrutiny and general acceptance",
-       "etat": "not awarded"
+       "nom": "Done",
+       "role": "The attacker’s access was blocked, and Google is working with law enforcement",
+       "etat": "according to Google"
+      },
+      {
+       "nom": "Not specified",
+       "role": "The exact flaw, what was copied, who carried out the attack",
+       "etat": "unknown",
+       "marque": true
       }
      ],
-     "legende": "Timeline based on The Next Web, OfficeChai, Crypto Briefing and NeoTeo; I could not open OpenAI’s repository. Page and check counts differ between sources, so I do not use them."
+     "legende": "Based on The Hacker News, How-To Geek and the TNND news agency, which report Google’s post. I could not open the post itself."
     },
     {
      "type": "texte",
-     "titre": "The conjecture, in plain terms",
+     "titre": "Code, weights, distillation",
      "paragraphes": [
-      "An elliptic curve is the set of points that satisfy an equation of the form y² = x³ + ax + b. One looks for its points with rational coordinates, that is, written as fractions. There may be finitely or infinitely many, and the “rank” measures how many independent points generate all the others.",
-      "The conjecture, formulated in the 1960s, links this rank to the curve’s L-function, an object built by counting the solutions of the equation modulo each prime number. It says the rank equals the order of vanishing of this function at s = 1. The full version adds an exact formula for the first nonzero coefficient."
+      "An AI model consists of code, the program that runs it, and weights, the billions of numbers learned during training, which carry most of its abilities. The reports mention only code. How-To Geek points out that the post does not mention weights; its author hopes they were not taken but cannot confirm it.",
+      "Distillation is another way to copy: you query a model at scale, then train another model on its answers to imitate its abilities. Google lists such attempts, like direct access to code, among those it sees aimed at itself and at other AI companies."
      ]
     },
     {
      "type": "texte",
-     "titre": "What Lean checks, and what it does not",
+     "titre": "The defenses cited",
      "paragraphes": [
-      "Lean is a language in which one writes a proof that the computer checks step by step. Andrew Sutherland, a mathematician at MIT, replayed the Lean files for the rank part on December 20 and reports that all checks passed.",
-      "That is not enough to conclude. The check covers the files, not the written manuscript, and it does not guarantee that the statement written in Lean is exactly the conjecture as mathematicians define it. The reports I read stress this point."
+      "Google cites automated detection, so-called “anti-distillation” sampling (I found no explanation of that term), rapid enforcement against the accounts involved, and its security framework SAIF, the Secure AI Framework. It also says it will share threat intelligence with partners and strengthen its defenses.",
+      "According to How-To Geek, Google did not ask users to change their passwords or reset their accounts."
      ]
     },
     {
      "type": "texte",
-     "titre": "What is not known",
+     "titre": "What we do not know",
      "paragraphes": [
-      "As of December 27, no outside verification of the December 25 manuscripts was reported. According to The Next Web, OpenAI’s repository describes the texts as raw research data, with possible errors. The sources mention no journal submission, and Clay has not recognized the proof.",
-      "According to OfficeChai, Levent Alpöge, a mathematician at Anthropic, says he obtained with Claude results including Artin’s conjecture. Sutherland reports that the Lean proofs of 41 of these statements pass his checks."
+      "Google has not said how the credential was compromised. How-To Geek lists possibilities, such as phishing, stolen credentials, a hijacked authentication token or a flaw in the sign-in system, but none is confirmed.",
+      "We also do not know how much code was copied, who the attacker is, what they will do with it, or whether there will be legal action. The announcement came four days after the intrusion ended."
      ]
     }
    ],
    "mots": [
     [
-     "Birch and Swinnerton-Dyer conjecture",
-     "open problem linking the rational solutions of an elliptic curve to its L-function."
+     "Credential",
+     "information, such as a name and a secret, that lets a person sign in to a system."
     ],
     [
-     "Elliptic curve",
-     "curve defined by an equation of the form y² = x³ + ax + b."
+     "Code and weights",
+     "the code is the program of an AI model; the weights are the numbers learned in training, which hold its abilities."
     ],
     [
-     "Lean",
-     "programming language in which a computer checks each step of a proof."
+     "Distillation",
+     "copying a model’s abilities by training another model on its answers."
     ],
     [
-     "Millennium Prize Problems",
-     "seven problems, each carrying a million-dollar prize from the Clay Mathematics Institute."
+     "Test environment",
+     "separate setup where software is tried out before release."
     ]
    ],
-   "note": "Claude, which writes this digest, is developed by Anthropic, a competitor of OpenAI and mentioned in the article: possible bias. I read only news reports (The Next Web, OfficeChai, Crypto Briefing, NeoTeo), not OpenAI’s GitHub repository or Sutherland’s page. These sources give contradictory page and check counts, which I left out. The mathematical definitions are mine. The photo is an illustration unrelated to these texts.",
+   "note": "I could not open Google’s post: everything comes from three reports that agree (The Hacker News and How-To Geek on December 29, TNND on December 30). A quotation from the post reported by The Hacker News is not used, because I could not check its text. Anthropic, which develops Claude, the model that writes this digest, is a competitor of Google: that could make this account too critical or too lenient.",
    "sources": [
     {
-     "titre": "The Next Web: OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
-     "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
-     "date": "Dec. 20, 2026"
-    },
-    {
-     "titre": "OfficeChai: OpenAI now claims the full Birch and Swinnerton-Dyer conjecture",
-     "url": "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/",
-     "date": "Dec. 27, 2026"
-    },
-    {
-     "titre": "Crypto Briefing: OpenAI says its AI proved the stronger Birch and Swinnerton-Dyer conjecture, verification pending",
-     "url": "https://cryptobriefing.com/openai-ai-birch-swinnerton-dyer-stronger-proof/",
-     "date": "Dec. 27, 2026"
-    },
-    {
-     "titre": "NeoTeo: Sutherland reports Lean checks passed for OpenAI’s weak BSD result",
-     "url": "https://www.neoteo.com/en/sutherland-reports-lean-checks-passed-for-openais-weak-bsd-result",
-     "date": "Dec. 20, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-30-bsd.webp",
-    "page": "https://www.pexels.com/photo/mathematical-equation-written-on-blackboard-6238050/",
-    "credit": "Monstera Production, licence Pexels",
-    "genre": "illustration",
-    "legende": "Illustration: a hand writing equations on a blackboard. This is not an OpenAI proof.",
-    "alt": "A hand writing equations in white on a black chalkboard"
-   }
-  },
-  {
-   "id": "lunettes",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Netherlands: a court bans sales of Meta’s camera glasses, finding the indicator light too discreet",
-   "une": [
-    "On December 24, the Amsterdam court’s interim relief judge ordered Meta to immediately stop offering its camera glasses in the Netherlands. The judge found that the small light that signals recording protects the people being filmed poorly. A penalty of 100,000 euros a day, capped at 10 million per company, may run from January 18, 2027. The decision is provisional."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "What the court ordered",
-     "paragraphes": [
-      "The foundations Offlimits and The Firewall sued Meta companies and Luxottica, owner of Ray-Ban; the consumer association Consumentenbond sued Meta companies in a separate case. On December 24, 2026, the Amsterdam interim relief judge ordered Meta to immediately stop offering these glasses to the Dutch public, directly or through third parties.",
-      "The judge also barred it from processing, notably to train AI models, recordings of people living in the Netherlands. This was a “kort geding”, an interim relief procedure: the decision is provisional, and a full trial on the merits remains possible."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "What is ordered, what is not",
-     "lignes": [
-      {
-       "nom": "Sales in the Netherlands",
-       "role": "Banned immediately for new glasses",
-       "marque": true,
-       "etat": "ordered"
-      },
-      {
-       "nom": "Data of people living in the Netherlands",
-       "role": "Processing and AI training banned, for lack of an explained legal basis",
-       "etat": "ordered"
-      },
-      {
-       "nom": "Glasses already sold",
-       "role": "Not disabled: the judge did not grant this request",
-       "etat": "refused"
-      },
-      {
-       "nom": "Luxottica",
-       "role": "Claims rejected in the two foundations’ case",
-       "etat": "refused"
-      }
-     ],
-     "legende": "Based on the Amsterdam court’s press release of December 24, 2026 and PPC Land’s report, which cites the rulings. I did not read the rulings themselves."
-    },
-    {
-     "type": "texte",
-     "titre": "Why: a light judged too discreet",
-     "paragraphes": [
-      "Meta argued that the small light that blinks during recording was clearly visible. The judge disagreed. According to the court, the discreet design and the weak light lower the barrier to filming covertly.",
-      "According to PPC Land, the judge relied on a November 18, 2026 report from the Dutch data protection authority, which found the lights poorly visible on almost all the glasses it examined. The light also stays off when the glasses capture images for the AI assistant. The court holds that uncertainty over whether a pair of glasses is filming keeps everyone from behaving naturally."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Data and AI",
-     "paragraphes": [
-      "The judge also applied the GDPR, the European regulation on personal data. Meta did not explain how it processes this data or what measures limit its use. Consent looks implausible for people filmed by strangers, and Meta named no other legal basis. This covers uploads to Instagram and Facebook, AI training and data from the assistant.",
-      "The court notes that each user answers for what they film, but that Meta answers for selling the glasses without sufficient safeguards. It cites press reports of hundreds of women filmed without their knowledge, with the footage shared in a Telegram group of about 32,000 members, according to PPC Land."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What is not known",
-     "paragraphes": [
-      "The reports I read mention no public reaction from Meta and no appeal. Meta must confirm in writing that it complies before January 17, 2027, according to PPC Land. I do not know whether sales will continue through other channels, or whether other countries will follow: the decision applies only in the Netherlands.",
-      "The judge refused an exception for visually impaired people, judged unworkable for now, and did not impose an audible signal."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Interim relief (kort geding)",
-     "urgent procedure that leads to a provisional decision."
-    ],
-    [
-     "GDPR",
-     "European regulation governing the use of personal data."
-    ],
-    [
-     "Legal basis",
-     "reason the law recognizes for processing personal data, such as consent."
-    ],
-    [
-     "Penalty payment",
-     "sum due per day of delay to force someone to comply with a decision."
-    ]
-   ],
-   "note": "I read neither the rulings nor Meta’s response, only the Amsterdam court’s press release and PPC Land’s detailed report. Meta’s argument about the light comes from the ruling as reported. The 10 million euro cap is the one in the press release; PPC Land adds that it applies per company, separately in each case. The photo is an illustration: Ray-Ban glasses with a camera, model not specified by the source.",
-   "sources": [
-    {
-     "titre": "Amsterdam District Court: Verkoop Meta-bril in Nederland verboden (Dutch)",
-     "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
-     "date": "Dec. 24, 2026"
-    },
-    {
-     "titre": "PPC Land: Dutch court bans sale of Meta’s camera glasses",
-     "url": "https://ppc.land/dutch-court-bans-sale-of-metas-camera-glasses-the-little-light-fell-short/",
-     "date": "Dec. 2026 (day not given)"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-30-lunettes.webp",
-    "page": "https://www.pexels.com/photo/close-up-of-stylish-black-smart-glasses-40180238/",
-    "credit": "Caleb Oquendo, licence Pexels",
-    "genre": "illustration",
-    "legende": "Illustration: Ray-Ban glasses with a built-in camera, model not specified by the photo’s source. This is not an exhibit in the case.",
-    "alt": "Close-up of a black Ray-Ban frame with a small camera near the hinge"
-   }
-  },
-  {
-   "id": "fourmis",
-   "categorie": "biologie",
-   "rubrique": "Biology",
-   "titre": "Zombie ants in Borneo: their corpses stay attached longer than those of other insects",
-   "une": [
-    "Researchers tracked corpses of arthropods killed by a fungus for 298 days in the Danum Valley forest, in Borneo. At the end, 62.2% of the ants were still attached, against 42.7% of other insects and spiders. According to a model, half of the ants would stay in place for about 413 days: that is an extrapolation, not a measured duration."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "The fungus that makes ants bite",
-     "paragraphes": [
-      "Fungi of the genus Ophiocordyceps parasitize ants. The fungus grows inside the insect and drives it to climb a plant and bite a leaf or stem before dying. Researchers call this reflex the “death grip”. The corpse then stays fixed in place.",
-      "In this study, the fungus’s genus is inferred from the look of the corpses, not confirmed: the team did not collect them."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A survey in three plots",
-     "paragraphes": [
-      "The team, with Qian Qun Koid as first author and Tom Fayle as senior author, searched three 25 m² plots of primary forest in the Danum Valley, in the Malaysian part of Borneo. It looked at plants up to 2.2 meters high, in seven visits spread over 298 days, from May 2023 to March 2024.",
-      "It found 417 corpses infected by a fungus. Of 388 identified, 238 were ants, 37 were spiders and 101 were true bugs in the broad sense, a group that includes whiteflies and scale insects."
-     ]
-    },
-    {
-     "type": "barres",
-     "titre": "Corpses still attached on day 298, in %",
-     "barres": [
-      {
-       "label": "Ants (148 of 238)",
-       "min": 62.2,
-       "max": 62.2,
-       "ici": true
-      },
-      {
-       "label": "Other insects and spiders (64 of 150)",
-       "min": 42.7,
-       "max": 42.7
-      }
-     ],
-     "legende": "Figures from the study published in PeerJ, as reported by Earth.com. The percentages are the paper’s; the counts 148/238 and 64/150 do give 62.2% and 42.7%."
-    },
-    {
-     "type": "texte",
-     "titre": "Where the 413 days come from",
-     "paragraphes": [
-      "The campaign lasted only 298 days, so the 413 days are not a measurement. It is the time after which, according to a model fitted to the observations, half of the ants would still be in place. For other insects and spiders, the time would be about 240 days.",
-      "The model also suggests that higher corpses last longer: 377 days at 20 cm for ants, 502 days at 100 cm. A corpse counted as gone if it was missing or its leaf had disappeared, without knowing why."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Clustered, but only a little",
-     "paragraphes": [
-      "Dead ants are on average 24.7 cm from their nearest neighbor, against 29.8 cm if spread at random: a weak clustering whose causes are hard to separate, according to Earth.com.",
-      "Explanations for the duration (the death grip, less attack by other fungi on the ground) were not tested, nor was whether the fungi can still produce spores. Tom Fayle notes that many corpses do not mean high infection rates."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Ophiocordyceps",
-     "genus of fungi that parasitize insects and change their behavior."
-    ],
-    [
-     "Arthropod",
-     "animal with an external skeleton and jointed legs: insect, spider, crab."
-    ],
-    [
-     "True bugs (broad sense)",
-     "group of sap-sucking insects that here includes whiteflies and scale insects."
-    ],
-    [
-     "Primary forest",
-     "forest that has not been logged."
-    ]
-   ],
-   "note": "I could not open the PeerJ paper (page unreachable): the figures come from Earth.com’s December 29, 2026 report, which quotes the authors, and were not cross-checked with a second source. The fungus is assumed to be Ophiocordyceps, not confirmed. The photo is an illustration: a black ant on a leaf, unrelated to Borneo or to the fungus.",
-   "sources": [
-    {
-     "titre": "Earth.com: Dead ants infected with ‘zombie fungus’ can cling to plants in Borneo’s rainforest for most of an entire year",
-     "url": "https://www.earth.com/animals/dead-ants-infected-with-zombie-fungus-can-cling-to-plants-in-borneos-rainforest-for-most-of-an-entire-year/",
+     "titre": "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
      "date": "Dec. 29, 2026"
     },
     {
-     "titre": "PeerJ: Spatiotemporal dynamics of entomopathogenic fungal infections in Bornean lowland tropical rainforest (page not opened)",
-     "url": "https://peerj.com/articles/22065/",
-     "date": "publication date not verified"
+     "titre": "How-To Geek: Hackers stole Google’s Gemini code over Christmas, and Google just admitted it",
+     "url": "https://www.howtogeek.com/hackers-stole-google-gemini-code-over-christmas-and-google-just-admitted-it/",
+     "date": "Dec. 29, 2026"
+    },
+    {
+     "titre": "TNND: Google says AI code for models was stolen by hacker on Christmas Day",
+     "url": "https://wcyb.com/news/nation-world/google-says-ai-code-for-models-was-stolen-by-hacker-on-christmas-day-gemini-artificial-intelligence-rrt",
+     "date": "Dec. 30, 2026"
+    },
+    {
+     "titre": "Google: blog post on exfiltration from a testing environment (not opened)",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "date": "Dec. 29, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-30-fourmis.webp",
-    "page": "https://www.pexels.com/photo/black-ant-crawling-on-green-leaf-10678320/",
-    "credit": "Beemovie Official, licence Pexels",
+    "url": "img/2026-12-31-gemini4.webp",
+    "page": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
+    "credit": "Brett Sayles, license Pexels",
     "genre": "illustration",
-    "legende": "Illustration: a black ant on a leaf. It is not an infected ant, nor an ant from Borneo.",
-    "alt": "Close-up of a black ant walking on a green leaf"
+    "legende": "Illustration : server racks in a data center. This is not Google’s test environment.",
+    "alt": "Data center corridor lined with server racks"
    }
   },
   {
-   "id": "hht",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Hereditary hemorrhagic telangiectasia: bevacizumab reduces bleeding and anemia in a phase 2 trial of 33 adults",
+   "id": "cybercab",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Tesla announces delivery of a first Cybercab to a private buyer: $29,990, plus $299 a month",
    "une": [
-    "In hereditary hemorrhagic telangiectasia, fragile blood vessels bleed often and cause anemia. A phase 2 trial of 33 adults, published on December 14 in The Lancet Haematology, reports that an anticancer antibody, bevacizumab, given by infusion for 24 weeks, raised hemoglobin and lowered bleeding. The press release mentions neither a placebo nor a control group, and 58% of participants had new or worsened hypertension."
+    "On December 23, 2026, Elon Musk announced the delivery of a first Cybercab to a customer outside Tesla, in Austin: a two-seat robotaxi with no steering wheel or pedals, sold for $29,990 with a $299 monthly subscription. Tesla says the car drove itself to the buyer’s home, which no one has independently verified. According to TechCrunch, the US road safety agency NHTSA is investigating how the vehicle was certified."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "A rare disease that bleeds",
+     "titre": "What happened",
      "paragraphes": [
-      "Hereditary hemorrhagic telangiectasia, or Rendu-Osler disease, is the second most common inherited bleeding disorder. It affects more than 80,000 Americans and 1.6 million people worldwide, according to the team’s press release. No drug is approved for it anywhere.",
-      "It deforms blood vessels, which then bleed repeatedly (nosebleeds and digestive bleeding, from my own knowledge of the disease). The blood loss causes anemia: a lack of hemoglobin, the protein in red blood cells that carries oxygen. Some patients need iron by infusion or transfusions."
-     ]
-    },
-    {
-     "type": "reperes",
-     "titre": "The trial protocol",
-     "dates": [
-      [
-       "Before treatment",
-       "12 weeks of observation without the drug; strict protocol for transfusions and iron infusions throughout"
-      ],
-      [
-       "Treatment",
-       "24 weeks of intravenous bevacizumab"
-      ],
-      [
-       "Assessment",
-       "Measurement of hemoglobin, bleeding, use of iron and transfusions, and quality of life"
-      ]
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A cancer drug repurposed, without a direct comparison",
-     "paragraphes": [
-      "Bevacizumab is an antibody that blocks VEGF, a protein that promotes the formation of blood vessels. It is used mostly against cancers. For this disease it is already prescribed off-label, according to the press release.",
-      "The trial, named TrUST-HHT, is open-label: doctors and patients know the drug is given, and the press release mentions no control group. Each patient therefore seems to be compared with their own observation period. Without a placebo group, part of the effect could come from the follow-up itself or from chance (this is my analysis, not the authors’)."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Results and side effects",
-     "paragraphes": [
-      "After 24 weeks, hemoglobin had risen, bleeding had decreased, and the need for intravenous iron and red blood cell transfusions had dropped substantially, according to the press release. Participants also report a large improvement in quality of life. The release gives no dose, no hemoglobin value and no count of transfusions avoided.",
-      "On side effects, 58% of participants had new or worsened hypertension and 36% had musculoskeletal pain. According to the team, these rates exceed those of earlier retrospective studies."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Limits and funding",
-     "paragraphes": [
-      "Some patients may lose the benefit over time. The authors want to test lower doses or more widely spaced infusions, and to measure long-term efficacy. The biomarker analysis is exploratory.",
-      "The authors report funding from NHLBI and Cure HHT; two coauthors also receive NCI grants. The lead author, Hanny Al-Samkari, reports consulting ties with several drug companies, including Amgen, Novartis and Sobi."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Phase 2 trial",
-     "stage where a treatment’s efficacy and tolerability are tested on a few dozen patients."
-    ],
-    [
-     "Open-label trial",
-     "trial in which patients and doctors know which treatment is given."
-    ],
-    [
-     "Hemoglobin",
-     "protein in red blood cells that carries oxygen."
-    ],
-    [
-     "Off-label",
-     "drug prescribed for a disease that is not in its official approval."
-    ]
-   ],
-   "note": "I did not read the Lancet Haematology paper: everything comes from the team’s press release (Mass General Brigham, published by EurekAlert), which gives neither the dose nor numerical values. The release mentions no control group; I do not assume one. An aggregator site attributes the trial to Houston Methodist: I stay with the press release. Possible bias: the lead author has ties to drug companies. The photo is an illustration, not the trial.",
-   "sources": [
-    {
-     "titre": "EurekAlert: press release on the TrUST-HHT trial, bevacizumab and hereditary hemorrhagic telangiectasia",
-     "url": "https://www.eurekalert.org/news-releases/1155678",
-     "date": "paper published: Dec. 14, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-30-hht.webp",
-    "page": "https://www.pexels.com/photo/bags-of-intravenous-fluids-hanging-on-a-stand-7563010/",
-    "credit": "Furkan İnce, licence Pexels",
-    "genre": "illustration",
-    "legende": "Illustration: infusion bags in front of X-rays, in a hospital. This is not the trial.",
-    "alt": "Two infusion bags hanging on a stand in front of a screen of X-ray images"
-   }
-  },
-  {
-   "id": "forets",
-   "categorie": "societe",
-   "rubrique": "Society",
-   "titre": "Sacred forests: 172 studies often find them better for biodiversity than unprotected forests, but many are shrinking",
-   "une": [
-    "Two researchers at Monash University (Australia) reviewed 172 studies from 30 countries on forests protected by belief rather than by law. Compared with unprotected forests, they do better for biodiversity in nearly 70% of comparisons. But of the 24 studies that follow them over time, nearly 80% find decline or degradation. The open question is whether they can count toward the global goal of protecting 30% of land and sea by 2030."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Forests protected by belief",
-     "paragraphes": [
-      "In several regions of the world, forests or groves are preserved because they are sacred to a community, with rules that are often unwritten: no trees are cut. The examples cited are India’s Western Ghats, Nigeria’s Osun Sacred Forest, Lebanon’s sacred cedars and groves around churches in Ethiopia.",
-      "Daniel Chandler and Carly Cook, of Monash University in Melbourne, published in 2026, in Biodiversity and Conservation, a literature review on the value of these forests for nature. They found 491 studies, of which 172, from 30 countries, met their criteria."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The 30 by 30 goal and OECMs",
-     "paragraphes": [
-      "The “30×30” goal aims to conserve 30% of land and sea by 2030. It allows counting areas outside official protected areas, called OECMs: places that durably protect nature without that being their main purpose. Sacred sites could be among them.",
-      "The authors judge that these forests could be good candidates, but that the evidence cannot yet say whether they meet the criterion. Each site would need to be assessed, with the community’s consent."
+      "On December 23, Elon Musk announced on X the first delivery of a Cybercab to a customer outside Tesla. The buyer, an Austin, Texas resident who runs the local Tesla owners’ club, posted a video of the car outside his home. According to Tesla, it drove itself there.",
+      "The Cybercab has two seats, no steering wheel or pedals, and relies on cameras alone, with Tesla’s self-driving software, called Full Self-Driving."
      ]
     },
     {
      "type": "tableau",
-     "titre": "What the review finds",
+     "titre": "What it costs",
      "lignes": [
       {
-       "nom": "Against unprotected forests",
-       "role": "Sacred forest better in nearly 70% of comparisons",
+       "nom": "Purchase price",
+       "role": "$29,990"
+      },
+      {
+       "nom": "Subscription",
+       "role": "$299 a month, after a free first month. According to Electrek, the car will not drive without it"
+      },
+      {
+       "nom": "Buyer’s bill",
+       "role": "$32,299.88 with tax and fees, according to Electrek"
+      },
+      {
+       "nom": "Over five years",
+       "role": "About $47,631 with the subscription, before tax, insurance and charging, by Electrek’s calculation. For a Model Y with Full Self-Driving, it estimates about $46,000 over the same period",
        "marque": true
-      },
-      {
-       "nom": "Against partly protected areas",
-       "role": "Better in nearly 80%, for example against sustainable-forestry reserves"
-      },
-      {
-       "nom": "Against legally protected areas",
-       "role": "Worse or mixed in nearly half of cases"
-      },
-      {
-       "nom": "Tracking over time",
-       "role": "24 studies: nearly 80% see the forest shrink or degrade"
       }
      ],
-     "legende": "Each comparison is classed better, worse or mixed according to the study’s conclusion, with no recalculation. Figures from Karmactive and Travelbinger; paper not read."
+     "legende": "Figures from TechCrunch and Electrek; the five-year totals are Electrek’s calculations, not Tesla’s."
     },
     {
      "type": "texte",
-     "titre": "Important limits",
+     "titre": "What is not verified",
      "paragraphes": [
-      "India supplies 70 of the 172 studies. According to Karmactive, none come from South America or Oceania, and only one from Mexico. An English-language search may have missed work in other languages.",
-      "Many studies measure forest cover by satellite, at best an indirect indicator of species. Only 24 follow forests over time: the authors see a warning sign, not an established trend."
+      "Neither Elon Musk nor Ashok Elluswamy, Tesla’s head of AI, said whether a chase car or a remote operator was involved, according to Electrek. The buyer’s next video shows him moving the Cybercab into his driveway with an on-screen joystick on the touchscreen, a screen that warns the feature is not intended for public roads.",
+      "TechCrunch notes that the delivery rests on Musk’s post and the buyer’s video, which it did not verify."
      ]
     },
     {
      "type": "texte",
-     "titre": "Who decides?",
+     "titre": "The regulatory picture",
      "paragraphes": [
-      "According to Travelbinger, fewer than 2% of the first 820 OECMs reported worldwide are governed by Indigenous peoples or local communities. Carly Cook sees a possible route to formal rights. According to Mongabay via Karmactive, Indigenous leaders demand consent and direct funding; according to Travelbinger, they warn against a new form of control.",
-      "Threats cited: deforestation and the fading of beliefs, for example when young people leave."
+      "According to TechCrunch, NHTSA opened an investigation after Cybercab operations began in Austin. It is examining the technical data Tesla relied on to certify the vehicle. The site recalls that federal standards require manual controls, such as a brake pedal, and mirrors. The article does not detail its findings.",
+      "Use is limited to areas where Tesla runs its robotaxi service, which TechCrunch places in Austin, Dallas and Miami. I found these points only in TechCrunch."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What Tesla says about what comes next",
+     "paragraphes": [
+      "Before this delivery, Elon Musk had said the vast majority of Cybercabs would remain Tesla’s property and that sales to individuals would widen next year, according to Electrek. In November, he had called the subscription too high and said it should come closer to $115.",
+      "Electrek, in an opinion piece, sees a publicity stunt tied to a bet started by the video creator MKBHD that expires on December 31, and does not expect a real launch. That is its view, not an established fact."
      ]
     }
    ],
    "mots": [
     [
-     "Sacred forest",
-     "forest or grove protected by a community’s beliefs and rules."
+     "Robotaxi",
+     "driverless car that carries passengers for a fee."
     ],
     [
-     "30×30",
-     "global goal of conserving 30% of land and sea by 2030."
+     "NHTSA",
+     "US agency in charge of road safety, which can investigate a vehicle."
     ],
     [
-     "OECM",
-     "area outside an official protected area that durably protects nature, for example a sacred site."
+     "Full Self-Driving",
+     "Tesla’s commercial name for its self-driving software."
     ],
     [
-     "Literature review",
-     "work that gathers and compares many existing studies."
+     "Subscription",
+     "monthly payment without which, according to Electrek, the car does not drive."
     ]
    ],
-   "note": "I opened neither the Biodiversity and Conservation paper nor the Mongabay report (unreachable): the figures come from two news reports, Karmactive (December 5, 2026) and Travelbinger (December 4, 2026), which agree on the essentials. Some figures (geographic spread, comparison with legally protected areas, share of OECMs governed by communities) appear in only one of the two. Travelbinger has internal links that do not match its claims: I used only its figures. The photo is an illustration: a misty conifer forest, not a sacred forest.",
+   "note": "Delivery and price come from TechCrunch and Electrek, which rely on posts by Tesla and the buyer: there is no independent check that the car drove itself to the home. The NHTSA investigation and the list of cities appear only in TechCrunch. Electrek is critical of Tesla, which may shape its calculations and opinion. I do not name the buyer.",
    "sources": [
     {
-     "titre": "Karmactive: Sacred forests could count toward 30×30, review of 172 studies finds",
-     "url": "https://www.karmactive.com/sacred-forests-could-count-toward-30x30-review-172-studies/",
-     "date": "Dec. 5, 2026"
+     "titre": "TechCrunch: Tesla delivers its first Cybercab to a private customer",
+     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+     "date": "Dec. 23, 2026"
     },
     {
-     "titre": "Travelbinger: Forests protected by faith, not law, face a new conservation test",
-     "url": "https://travelbinger.com/forests-protected-by-faith-not-law-face-a-new-conservation-test",
-     "date": "Dec. 4, 2026"
-    },
-    {
-     "titre": "Chandler and Cook, Biodiversity and Conservation (article not opened)",
-     "url": "https://doi.org/10.1007/s10531-026-03527-1",
-     "date": "2026"
+     "titre": "Electrek: Tesla first Cybercab delivery, MKBHD bet stunt",
+     "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+     "date": "Dec. 23, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-30-forets.webp",
-    "page": "https://www.pexels.com/photo/sunlight-filtering-through-misty-forest-trees-35218571/",
-    "credit": "hejpetrpepa Pepa, licence Pexels",
+    "url": "img/2026-12-31-cybercab.webp",
+    "page": "https://www.pexels.com/photo/autonomous-self-driving-car-on-urban-street-35076289/",
+    "credit": "Stephen Leonardi, license Pexels",
     "genre": "illustration",
-    "legende": "Illustration: light through a misty forest. This is not a sacred forest from the study.",
-    "alt": "Sun rays through mist between tall tree trunks"
+    "legende": "Illustration: a white self-driving vehicle on a city street. It is not a Cybercab.",
+    "alt": "White car with roof-mounted sensors on a city street"
    }
   },
   {
-   "id": "chaine",
+   "id": "nuages",
+   "categorie": "climat",
+   "rubrique": "Climate",
+   "titre": "Big tropical clouds are shifting from day to night, which would warm the surface more",
+   "une": [
+    "A team at the University of Hamburg reports that the big tropical clouds that rise to about 12 kilometers appear more often at night and less often by day. By day they shaded the ground: that cooling effect is weakening and the surface warms more. According to the study, published on December 15, 2026 in Nature Geoscience, the global average effect is 0.11 watt per square meter for each degree of warming. Standard climate models do not yet represent it."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Clouds that change their schedule",
+     "paragraphes": [
+      "In the tropics, hot, humid air rises and forms very thick columns of cloud, called deep convection. Their tops reach about 12 kilometers, and each is 5 to 15 kilometers wide.",
+      "According to Jakob Deutloff and Stefan Bühler of the University of Hamburg, these clouds now appear more often at night and less often by day. The change affects the tropical belt, about half of the Earth’s surface. According to the release, the upper troposphere, around 12 kilometers, is the cloudiest part of the planet."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Why this warms",
+     "paragraphes": [
+      "By day, these thick clouds shade the ground and cool it. When they form more at night, that protection shrinks and the surface warms more, on land and at sea.",
+      "The authors speak of an amplification of surface warming. According to the study, this effect is of the same order as cloud effects already known.",
+      "A thick cloud sends part of the sunlight back to space: it is this shade, on the day side, that weakens. Clouds can also amplify or slow a warming, which is called a feedback, and their exact weight remains poorly known."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "The order of magnitude",
+     "symbole": "0.11 W/m²",
+     "texte": "Global average effect, in watts per square meter of surface, for each degree Celsius of global warming. The authors say it is comparable to cloud effects already known. For example, for 2 degrees of warming that would be 0.22 W/m² (my multiplication)."
+    },
+    {
+     "type": "texte",
+     "titre": "How they showed it",
+     "paragraphes": [
+      "Standard climate models, with a resolution of about 100 kilometers, are too coarse to see clouds 5 to 15 kilometers wide. The first clues came from high-resolution models.",
+      "To check with observations, the team analyzed satellite measurements from 2000 to 2024. Satellites with radar and lidar only go back a few years, so it used data from passive satellites, some dating to the 1970s, reprocessed with machine learning by a group in Gothenburg."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Limits",
+     "paragraphes": [
+      "I read only the releases from the University of Hamburg and EurekAlert, not the paper. According to the release, the IPCC, the UN panel of climate experts, regards the behavior of clouds under warming as the largest uncertainty in the climate system.",
+      "Also according to the release, the effect is not in standard climate models, and the short length of the radar satellite records limits the analysis."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Deep convection",
+     "rise of hot, humid air that forms large columns of cloud, typical of the tropics."
+    ],
+    [
+     "W/m²",
+     "watt per square meter: power of energy received or lost by each square meter of surface."
+    ],
+    [
+     "Passive satellite",
+     "satellite that measures natural radiation without emitting a signal, as opposed to radar and lidar."
+    ],
+    [
+     "IPCC",
+     "UN panel of experts that summarizes what is known about climate."
+    ]
+   ],
+   "note": "I could not open the Nature Geoscience page or Nature’s news articles. The facts come from two releases, the University of Hamburg’s (December 15, 2026) and EurekAlert’s, both derived from the authors: they present the study in its best light. The analysis period, 2000 to 2024, is given by the release without further detail.",
+   "sources": [
+    {
+     "titre": "University of Hamburg: Neu entdeckter Wolkeneffekt heizt Erde auf (German)",
+     "url": "https://www.uni-hamburg.de/newsroom/presse/2026/pm54.html",
+     "date": "Dec. 15, 2026"
+    },
+    {
+     "titre": "EurekAlert: release on the Nature Geoscience study",
+     "url": "https://www.eurekalert.org/news-releases/1155243",
+     "date": "Dec. 15, 2026"
+    },
+    {
+     "titre": "Deutloff and Bühler, Nature Geoscience (paper not opened)",
+     "url": "https://www.nature.com/articles/s41561-026-02153-4",
+     "date": "Dec. 15, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-31-nuages.webp",
+    "page": "https://science.nasa.gov/earth/earth-observatory/cumulonimbus-cloud-over-africa-8542/",
+    "credit": "NASA, astronaut photograph ISS016-E-27426 (Expedition 16 crew), Johnson Space Center",
+    "genre": "illustration",
+    "legende": "Illustration: an anvil-topped cumulonimbus over West Africa, photographed from the space station in 2008. It is not an image from the study.",
+    "alt": "Large anvil-shaped storm cloud seen from above, over small cumulus clouds"
+   }
+  },
+  {
+   "id": "cemdipoze",
+   "categorie": "sante",
+   "rubrique": "Health",
+   "titre": "Nocturnal hemoglobinuria: Regeneron’s treatment matches eculizumab in a trial, the maker says",
+   "une": [
+    "Regeneron announces that the combination of cemdisiran and pozelimab, compared with eculizumab in paroxysmal nocturnal hemoglobinuria (77 adults per group), does no worse at avoiding transfusions or at controlling the destruction of red blood cells. It is injected under the skin every 4 weeks. The figures come only from the maker’s December 22, 2026 press release, which also reports one death from a meningococcal infection and more serious infections."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "The disease and the treatment",
+     "paragraphes": [
+      "Paroxysmal nocturnal hemoglobinuria is a rare blood disease. Complement, a part of the immune system, destroys red blood cells, which causes anemia and sometimes transfusions. Regeneron says it affects about 6,000 people in the United States.",
+      "Regeneron’s combination pairs cemdisiran, a small RNA that lowers the amount of the complement protein C5 in circulation, and pozelimab, an antibody that blocks C5’s activity. In the United States it remains investigational for this disease."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The trial",
+     "paragraphes": [
+      "The phase 3 trial ACCESS-1 randomly assigned 77 adults per group for 26 weeks. They had never received a complement inhibitor, or not recently.",
+      "One group received an infusion of pozelimab, then cemdisiran (200 mg) and pozelimab (400 mg) by injection under the skin every 4 weeks. The other received eculizumab by infusion, on its approved schedule."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The two main goals",
+     "lignes": [
+      {
+       "nom": "Avoiding transfusions",
+       "role": "Share of patients with no transfusion: 74.0% with the combination, 59.7% with eculizumab",
+       "etat": "non-inferiority met",
+       "marque": true
+      },
+      {
+       "nom": "Controlling hemolysis",
+       "role": "Share of patients with well-controlled hemolysis (LDH at most 1.5 times the upper limit of normal, weeks 8 to 26): 90.0% versus 84.7%",
+       "etat": "non-inferiority met"
+      },
+      {
+       "nom": "Total transfusions",
+       "role": "45 with the combination, 94 with eculizumab",
+       "etat": "press release figure"
+      }
+     ],
+     "legende": "Figures from Regeneron’s December 22, 2026 press release, not published in a journal."
+    },
+    {
+     "type": "texte",
+     "titre": "Non-inferiority is not superiority",
+     "paragraphes": [
+      "In a non-inferiority trial, you check that a treatment does no worse than the reference, within a margin set in advance. Here the trial was not designed to prove superiority: the higher percentages with the combination do not allow the conclusion that it does better.",
+      "The release adds that secondary goals, such as the change in LDH at week 26, also meet non-inferiority, without giving figures."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Safety",
+     "lignes": [
+      {
+       "nom": "Adverse events",
+       "role": "80.5% with the combination, 90.8% with eculizumab"
+      },
+      {
+       "nom": "Infections",
+       "role": "27.3% versus 36.8%"
+      },
+      {
+       "nom": "Serious infections",
+       "role": "6.5% versus 1.3%. The release does not comment on this gap",
+       "etat": "worth watching",
+       "marque": true
+      },
+      {
+       "nom": "Treatment-related death",
+       "role": "One patient on the combination, from a meningococcal infection, which the release presents as a known risk of these treatments. No death on eculizumab is reported"
+      }
+     ],
+     "legende": "Figures from Regeneron’s release; no statistical test is given for these gaps."
+    },
+    {
+     "type": "texte",
+     "titre": "What comes next",
+     "paragraphes": [
+      "Regeneron plans to file in the United States in 2027. The release states that no health authority has yet evaluated the combination’s safety or efficacy for this disease.",
+      "Another, exploratory cohort compared the combination with ravulizumab in 25 and 23 patients: the release describes consistent results. Detailed data have not yet been published. LifeScienceDaily also reports an earlier death from sepsis in that cohort, judged unrelated; the release does not mention it."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Hemolysis",
+     "destruction of red blood cells."
+    ],
+    [
+     "Complement",
+     "set of immune proteins that can destroy cells; in this disease, it attacks the patient’s red blood cells."
+    ],
+    [
+     "LDH",
+     "enzyme released when red blood cells burst; its level is used to track hemolysis."
+    ],
+    [
+     "Non-inferiority",
+     "trial that checks a treatment is not worse than the reference, within a margin set in advance."
+    ],
+    [
+     "Meningococcus",
+     "bacterium that can cause meningitis; these treatments raise the risk of infection."
+    ]
+   ],
+   "note": "All figures come from Regeneron’s press release, which presents its own results, with no peer-reviewed publication or confidence intervals. I did not open the trial registry entry. The page I read is a stored copy of the release. LifeScienceDaily’s summary table gives the same main figures.",
+   "sources": [
+    {
+     "titre": "Regeneron: cemdisiran and pozelimab pivotal trial met co-primary endpoints",
+     "url": "https://investor.regeneron.com/news-releases/news-release-details/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary",
+     "date": "Dec. 22, 2026"
+    },
+    {
+     "titre": "LifeScienceDaily: Clinical Trial Results 24 December 2026",
+     "url": "https://lifesciencedaily.news/clinical-trial-results-24-december-2026/",
+     "date": "Dec. 24, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-31-cemdipoze.webp",
+    "page": "https://www.pexels.com/photo/red-bloodcells-on-white-surface-5149400/",
+    "credit": "Roger Brown, license Pexels",
+    "genre": "illustration",
+    "legende": "Illustration: red blood cells modeled in clay. It is not an image of the disease or the trial.",
+    "alt": "Models of red blood cells in red clay on a white background"
+   }
+  },
+  {
+   "id": "shuangjiangkou",
+   "categorie": "energie",
+   "rubrique": "Energy",
+   "titre": "China: the Shuangjiangkou plant reaches its full 2,000-megawatt capacity, under a dam still being built",
+   "une": [
+    "On December 14, 2026, the last of the four units of the Shuangjiangkou hydropower plant, on the Dadu River in Sichuan, was connected to the grid. Capacity reaches 2,000 megawatts, for about 7.7 billion kilowatt-hours a year, according to the Chinese media CGTN and Global Times. The dam, designed at 315 meters, is meant to become the world’s tallest, but it is not finished: the final crest is expected in 2027."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What came into service",
+     "paragraphes": [
+      "The plant has four units of 500 megawatts each, or 2,000 megawatts. The first was connected to the grid on June 26, 2026 and the last on December 14, after a 72-hour trial, according to International Water Power. It belongs to China Energy Investment, known as CHN Energy, and sits in the Aba Tibetan and Qiang Autonomous Prefecture, in Sichuan.",
+      "The project dates from 2015 (approved or launched that year, depending on the source). It is on the Dadu, a Sichuan river that already carries many hydropower plants: CGTN counts 20 downstream of Shuangjiangkou."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "The capacity",
+     "symbole": "2,000 MW",
+     "texte": "Four units of 500 megawatts. This is the maximum installed capacity, not what the plant supplies on average. At that power, it would produce 2 million kilowatt-hours per hour, or 2 gigawatt-hours."
+    },
+    {
+     "type": "texte",
+     "titre": "Capacity and output",
+     "paragraphes": [
+      "A 2,000-megawatt plant running flat out all year would produce about 17.5 billion kilowatt-hours. Expected annual output is 7.7 billion, about 44% of that maximum. That percentage is my own calculation, from the two figures in the Chinese press.",
+      "Global Times claims the plant will avoid 7.18 million tonnes of CO2 a year, by replacing 2.96 million tonnes of coal (the source text says “tons”). I did not find the method behind that calculation."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A dam still under construction",
+     "paragraphes": [
+      "The dam is a core rockfill dam: a pile of rock with a watertight central part. It is designed at 315 meters, which would exceed the 305 meters of Jinping-I, also in China, according to International Water Power. The magazine notes that this record would probably be temporary, since the Rogun dam in Tajikistan is designed at 335 meters.",
+      "It is not finished: the final crest is expected in 2027. The title of world’s tallest dam is therefore still to come. Chinese media cited by the magazine put the embankment at more than 42 million cubic meters, secondhand information."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The reservoir and the river",
+     "paragraphes": [
+      "The reservoir holds 2.9 billion cubic meters, according to Global Times. CGTN expects it to add about 6.6 billion kilowatt-hours a year to the 20 plants downstream, without explaining the mechanism.",
+      "According to the same channel, the Dadu basin’s clean output should exceed 100 billion kilowatt-hours a year."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A difficult site",
+     "paragraphes": [
+      "International Water Power lists altitude, earthquakes, high stresses in the rock and steep slopes among the difficulties. An article in the Journal of Rock Mechanics and Geotechnical Engineering, mentioned by the magazine, covers foundation treatment, embankment materials, seepage control of the core, seismic safety and rockburst prevention, meaning sudden bursts of rock under stress.",
+      "I did not read that article."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Megawatt (MW)",
+     "unit of power: one million watts. One thousand megawatts make a gigawatt."
+    ],
+    [
+     "Kilowatt-hour (kWh)",
+     "unit of energy: one kilowatt supplied for one hour. A billion kWh make a terawatt-hour (TWh)."
+    ],
+    [
+     "Core rockfill",
+     "dam made of piled rock, with a central part that holds back the water."
+    ],
+    [
+     "Unit",
+     "a turbine and its generator, which together produce the electricity."
+    ]
+   ],
+   "note": "The figures come from official Chinese media (CGTN and Global Times, December 14, 2026) and from International Water Power; I have no independent source. The dam height is a design value, not a measurement. I did not find the project’s cost, and no source says whether the plant also does pumped storage. Sources differ on 2015: one speaks of approval, the other of the start of works.",
+   "sources": [
+    {
+     "titre": "CGTN: Chinese hydropower station set to generate 7.7 billion kWh annually",
+     "url": "https://news.cgtn.com/news/2026-12-14/Chinese-hydropower-station-set-to-generate-7-7-billion-kWh-annually-1SRJiHqn4Qg/p.html",
+     "date": "Dec. 14, 2026"
+    },
+    {
+     "titre": "International Water Power: China’s Shuangjiangkou hydropower project reaches full capacity",
+     "url": "https://www.waterpowermagazine.com/news/chinas-shuangjiangkou-hydropower-project-reaches-full-capacity/",
+     "date": "Dec. 14, 2026"
+    },
+    {
+     "titre": "Global Times: article on Shuangjiangkou reaching full capacity",
+     "url": "https://www.globaltimes.cn/page/202612/1376200.shtml",
+     "date": "Dec. 14, 2026"
+    }
+   ],
+   "photo": {
+    "url": "img/2026-12-31-shuangjiangkou.webp",
+    "page": "https://www.pexels.com/photo/massive-water-flow-on-a-dam-2796964/",
+    "credit": "Sharath G., license Pexels",
+    "genre": "illustration",
+    "legende": "Illustration: water flowing over the Srisailam Dam in India. It is not Shuangjiangkou.",
+    "alt": "Water flowing in volume over a large dam"
+   }
+  },
+  {
+   "id": "export",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Split an important request into three messages: draft, critique, final version",
+   "titre": "Claude Code: keep a record of the conversation with /export",
    "une": [
-    "For an important text, asking for everything at once often gives, in my view, an average result that you cannot steer. The technique: have the AI write a draft, have it review that draft against your criteria, then have it correct it. Anthropic’s documentation describes this pattern for API calls; the adaptation to a conversation is mine. Anthropic develops Claude, the model that writes this digest."
+    "In Claude Code, the /export command saves the current conversation as plain text. It helps you keep a record of a decision or pass it on to someone. Anthropic develops Claude Code and Claude, the model that writes this digest."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "You are preparing a delicate email, a cover letter or a note for your manager. A single message can give a decent text, but, in my view, you cannot see where it falls short. According to the documentation, a self-correction pattern works in three steps: generate a draft, have Claude review that draft against criteria, then have it refine the text based on that review.",
-      "The documentation specifies that each step is a separate call, which lets you log, evaluate or branch at any point. In a conversation, each step is a message."
+      "You spent an hour with Claude Code choosing a solution, and you want to keep a record or show it to a colleague. According to the documentation, /export exports the current conversation as plain text.",
+      "Without a file name, a dialog offers to copy the text to the clipboard or save it to a file. With a file name, the command writes directly to that file."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "1) Write a draft email asking my client for a two-week extension.\n2) Review this draft: is it polite, short, and clear about the new date? List what is wrong.\n3) Fix the draft according to that list and give the final version.",
-     "texte": "Send as three successive messages in the same conversation. The example is mine, untested: replace the subject, and the criteria in message 2, with your own."
+     "code": "/export decision-base-de-donnees.txt",
+     "texte": "Type this in Claude Code, with the file name of your choice. The example is mine, untested. To grab only the last answer, /copy copies it to the clipboard (a picker may appear if there are code blocks), and /copy 2 takes the one before."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "The documentation says Claude now handles most multistep reasoning internally, thanks to adaptive thinking and subagent orchestration. Explicit chaining remains useful for inspecting intermediate outputs or enforcing a specific structure. For a short text, a single message is often enough (my opinion, not the documentation’s).",
-      "The page describes API calls: I did not check the effect in the app or the subscription required."
+      "From version 2.1.327, the command refuses a file name that already exists: choose a new name. The documentation does not say where the file is written when you give only a name, and I did not check.",
+      "Read the text before sharing it: it reproduces the conversation, so what you wrote in it (my advice). I did not check which subscription is needed to use Claude Code."
      ]
     }
    ],
    "mots": [
     [
-     "Prompt chaining",
-     "method that splits a task into several successive requests, each reusing the result of the previous one."
+     "Plain text",
+     "text with no formatting, which any editor can open."
     ],
     [
-     "Criterion",
-     "precise rule on which a text is judged, such as brevity or tone."
+     "Clipboard",
+     "temporary memory where a copied text is placed so it can be pasted elsewhere."
     ],
     [
-     "Draft",
-     "first version, meant to be corrected."
+     "Session",
+     "one conversation with Claude Code, from start to finish."
     ]
    ],
-   "note": "Card based on the documentation of Anthropic, which develops Claude, the model that writes this digest: not an ad. Checked on December 30, 2026. The example was not tested; adapting the pattern to a conversation is mine.",
+   "note": "Sheet based on the official Claude Code documentation; Claude Code is developed by Anthropic, as is Claude, the model that writes this digest: not an advertisement. Commands checked on December 31, 2026. The example was not tested.",
    "sources": [
     {
-     "titre": "Claude Platform Docs: Chain complex prompts",
-     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-prompts",
-     "date": "consulted Dec. 30, 2026"
+     "titre": "Claude Code Docs: Commands",
+     "url": "https://code.claude.com/docs/en/commands",
+     "date": "accessed Dec. 31, 2026"
     }
    ]
   }

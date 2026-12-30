@@ -161,3 +161,9 @@
 2026-12-30 | sante | hht | Maladie de Rendu-Osler : le bévacizumab réduit saignements et anémie dans un essai de phase 2 sur 33 adultes
 2026-12-30 | societe | forets | Forêts sacrées : 172 études les trouvent souvent meilleures pour la biodiversité que les forêts non protégées, mais beaucoup reculent
 2026-12-30 | pratique | chaine | Découper une demande importante en trois messages : brouillon, critique, version finale
+2026-12-31 | ia | gemini4 | Google : un pirate a copié le code de deux modèles Gemini 4 dans un environnement de test
+2026-12-31 | tech | cybercab | Tesla annonce la livraison d’un premier Cybercab à un particulier : 29 990 dollars, plus 299 dollars par mois
+2026-12-31 | climat | nuages | Les gros nuages tropicaux se déplacent du jour vers la nuit, ce qui réchaufferait davantage la surface
+2026-12-31 | sante | cemdipoze | Hémoglobinurie nocturne : le traitement de Regeneron égale l’éculizumab dans un essai, selon le fabricant
+2026-12-31 | energie | shuangjiangkou | Chine : la centrale de Shuangjiangkou atteint sa pleine capacité de 2 000 mégawatts, sous un barrage encore en construction
+2026-12-31 | pratique | export | Claude Code : garder une trace de la conversation avec /export
