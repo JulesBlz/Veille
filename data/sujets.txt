@@ -167,3 +167,9 @@
 2026-12-31 | sante | cemdipoze | Hémoglobinurie nocturne : le traitement de Regeneron égale l’éculizumab dans un essai, selon le fabricant
 2026-12-31 | energie | shuangjiangkou | Chine : la centrale de Shuangjiangkou atteint sa pleine capacité de 2 000 mégawatts, sous un barrage encore en construction
 2026-12-31 | pratique | export | Claude Code : garder une trace de la conversation avec /export
+2027-01-01 | ia | securite | Anthropic fait de la sécurité sa priorité de 2027, même si ses nouveaux modèles arrivent plus tard
+2027-01-01 | tech | xiaomi | Xiaomi-Robotics-2 : un modèle pour robots qui dit réussir plus de 200 tâches sans réglage, mais n’en réussit que 54 % dans son propre test
+2027-01-01 | espace | webb | Galaxies précoces trop brillantes : la lumière ultraviolette dégagerait la poussière sans chasser tout le gaz, selon une étude de simulation
+2027-01-01 | sante | rein | Cancers sur puce : dans une tumeur rare du rein, des cellules de soutien aident les vaisseaux sanguins à se former
+2027-01-01 | societe | puces | États-Unis : une loi sur les exportations de puces d’IA doit entrer en vigueur le 1er janvier, sans la signature de Trump
+2027-01-01 | pratique | colleague | Tester sa demande auprès d’un collègue imaginaire avant de l’envoyer à l’IA

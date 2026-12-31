@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-01",
+  "resume": {
+   "fr": "Anthropic dit faire de la sécurité sa priorité de 2027, quitte à retarder ses modèles, Xiaomi présente un modèle pour robots qui dit réussir plus de 200 tâches sans réglage, une étude propose que la lumière ultraviolette dégage les premières galaxies sans les vider de leur gaz, un modèle de tumeur sur puce montre le rôle de cellules de soutien dans la formation des vaisseaux, et une loi américaine sur les puces d’IA doit entrer en vigueur aujourd’hui sans la signature du président.",
+   "en": "Anthropic says security will be its priority in 2027, even if models are delayed, Xiaomi presents a robot model that it says succeeds at more than 200 tasks without tuning, a study proposes that ultraviolet light clears the first galaxies without emptying them of gas, a tumor-on-a-chip model shows the role of support cells in blood vessel formation, and a US law on AI chips is due to take effect today without the president’s signature."
+  }
+ },
+ {
   "date": "2026-12-31",
   "resume": {
    "fr": "Google dit qu’un pirate a copié le code de deux modèles Gemini 4, Tesla annonce un premier Cybercab livré à un particulier, des gros nuages tropicaux migrent vers la nuit et réchaufferaient davantage la surface, Regeneron annonce un essai réussi face à l’éculizumab dans une maladie rare du sang, et la centrale chinoise de Shuangjiangkou atteint sa pleine capacité sous un barrage encore en construction.",

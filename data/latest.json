@@ -1,615 +1,664 @@
 {
- "date": "2026-12-31",
- "titre": "Jeudi 31 décembre",
- "chapo": "Google dit qu’un pirate a copié le code de deux modèles Gemini 4, Tesla annonce un premier Cybercab livré à un particulier, des gros nuages tropicaux migrent vers la nuit et réchaufferaient davantage la surface, Regeneron annonce un essai réussi face à l’éculizumab dans une maladie rare du sang, et la centrale chinoise de Shuangjiangkou atteint sa pleine capacité sous un barrage encore en construction.",
+ "date": "2027-01-01",
+ "titre": "Vendredi 1er janvier",
+ "chapo": "Anthropic dit faire de la sécurité sa priorité de 2027, quitte à retarder ses modèles, Xiaomi présente un modèle pour robots qui dit réussir plus de 200 tâches sans réglage, une étude propose que la lumière ultraviolette dégage les premières galaxies sans les vider de leur gaz, un modèle de tumeur sur puce montre le rôle de cellules de soutien dans la formation des vaisseaux, et une loi américaine sur les puces d’IA doit entrer en vigueur aujourd’hui sans la signature du président.",
  "articles": [
   {
-   "id": "gemini4",
+   "id": "securite",
    "categorie": "ia",
    "rubrique": "Intelligence artificielle",
-   "titre": "Google : un pirate a copié le code de deux modèles Gemini 4 dans un environnement de test",
+   "titre": "Anthropic fait de la sécurité sa priorité de 2027, même si ses nouveaux modèles arrivent plus tard",
    "une": [
-    "Google dit qu’un attaquant a copié du code de deux de ses modèles, Gemini 4 Hydrogen et Gemini 4 Carbon, dans un environnement de test hébergé dans le cloud, les 24 et 25 décembre 2026. L’intrusion est passée par une faille liée à l’identifiant d’un employé. Google affirme n’avoir vu ni altération des modèles, ni complicité interne, ni accès aux données des clients, des utilisateurs ou de l’entraînement. Il ne dit ni qui est derrière l’attaque, ni ce qui a été copié exactement."
+    "Dario Amodei, directeur d’Anthropic, a écrit sur X que la sécurité sera la première priorité de l’entreprise en 2027, même si cela retarde de nouveaux modèles, d’après The Next Web. Il soutient des lois qui relieraient la puissance de calcul des laboratoires à leur niveau de protection. Le message suit le vol de code de modèles Gemini chez Google, et une tentative d’intrusion chez Anthropic, qui aurait échoué selon Reuters. Anthropic développe Claude, le modèle qui rédige cette veille."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Ce que Google a annoncé",
+     "titre": "Ce qu’Amodei a annoncé",
      "paragraphes": [
-      "Mardi 29 décembre 2026, deux responsables de la sécurité de Google, Heather Adkins et Chris Betz, ont publié un billet de blog. D’après les comptes rendus que j’ai lus, il dit qu’un attaquant inconnu est entré, les 24 et 25 décembre, dans un environnement de test autonome, hébergé dans le cloud, où étaient installés des modèles Gemini. Il a exploité une faille liée à l’identifiant d’un employé, c’est-à-dire les informations qui permettent à un salarié de se connecter.",
-      "Il est reparti avec des copies de code de versions de deux modèles largement disponibles, Gemini 4 Hydrogen et Gemini 4 Carbon. How-To Geek note que ces modèles avaient été lancés moins de deux mois plus tôt."
+      "Le 31 décembre 2026, le site The Next Web rapporte un message de Dario Amodei, directeur d’Anthropic, publié sur X. L’entreprise y fait de la sécurité sa première priorité pour 2027, même si de nouveaux modèles doivent sortir plus tard.",
+      "Amodei se dit aussi favorable à des lois qui relieraient la puissance de calcul utilisée par les laboratoires pour leur recherche à des normes de sécurité claires. Il ne dit pas quelles normes. Je n’ai pas pu ouvrir le message : tout ce qui lui est attribué ici vient du compte rendu de The Next Web."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Ce que Google dit, et ce qu’il ne dit pas",
+     "titre": "Ce qui est dit, et par qui",
      "lignes": [
       {
-       "nom": "Pris",
-       "role": "Des copies de code de deux versions de modèles, Gemini 4 Hydrogen et Gemini 4 Carbon",
-       "etat": "dit par Google"
+       "nom": "Priorité 2027",
+       "role": "La sécurité passe avant la vitesse de développement",
+       "etat": "dit par Amodei"
       },
       {
-       "nom": "Pas constaté",
-       "role": "Altération des modèles, complicité interne, accès aux données de clients, d’utilisateurs ou d’entraînement, accès à d’autres modèles, y compris non publiés",
-       "etat": "selon Google"
+       "nom": "Lois",
+       "role": "Soutien à des lois liant calcul de recherche et sécurité, sans détail",
+       "etat": "dit par Amodei"
       },
       {
-       "nom": "Fait",
-       "role": "L’accès de l’attaquant a été bloqué, et Google travaille avec les forces de l’ordre",
-       "etat": "selon Google"
+       "nom": "Équipes",
+       "role": "Des constructeurs de modèles passent à la sécurité ; ni budget ni effectifs",
+       "etat": "selon The Next Web"
       },
       {
-       "nom": "Non précisé",
-       "role": "La faille exacte, ce qui a été copié, l’auteur de l’attaque",
-       "etat": "inconnu",
+       "nom": "Retard",
+       "role": "Pré-entraînement du prochain modèle repoussé à janvier, annoncé en novembre",
+       "etat": "selon The Next Web"
+      },
+      {
+       "nom": "Intrusion",
+       "role": "Des pirates auraient tenté d’entrer chez Anthropic, sans y parvenir",
+       "etat": "source anonyme de Reuters",
        "marque": true
       }
      ],
-     "legende": "D’après The Hacker News, How-To Geek et l’agence TNND, qui rapportent le billet de Google. Je n’ai pas pu ouvrir le billet lui-même."
+     "legende": "D’après The Next Web du 31 décembre 2026. Je n’ai lu ni le message sur X ni l’article de Reuters."
     },
     {
      "type": "texte",
-     "titre": "Code, poids, distillation",
+     "titre": "Le contexte : Google, puis Anthropic",
      "paragraphes": [
-      "Un modèle d’IA se compose de code, le programme qui le fait tourner, et de poids, les milliards de nombres appris pendant l’entraînement, qui portent l’essentiel de ses capacités. Les comptes rendus ne parlent que de code. How-To Geek relève que le billet ne mentionne pas les poids ; son auteur espère qu’ils n’ont pas été pris, sans pouvoir le confirmer.",
-      "La distillation est une autre voie de copie : on interroge un modèle en masse, puis on entraîne un autre modèle sur ses réponses pour imiter ses capacités. Google range ces tentatives, comme l’accès direct au code, parmi celles qu’il observe contre lui-même et contre d’autres entreprises d’IA."
+      "Le 29 décembre, Google a annoncé qu’un attaquant avait copié du code de deux de ses modèles, Gemini 4 Hydrogen et Gemini 4 Carbon.",
+      "Reuters, citant une source anonyme, dit que des pirates ont aussi essayé d’entrer chez Anthropic à peu près au même moment, sans réussir, et ne sait pas s’il s’agit du même auteur. Amodei écrit qu’Anthropic a évité d’être compromise cette semaine, sans dire qui, combien d’attaques ni comment elles ont été arrêtées."
      ]
     },
     {
-     "type": "texte",
-     "titre": "Les défenses citées",
-     "paragraphes": [
-      "Google cite la détection automatique, un échantillonnage dit « anti-distillation » (je n’ai trouvé aucune explication de ce terme), des mesures rapides contre les comptes en cause et son cadre de sécurité SAIF, le Secure AI Framework. Il annonce aussi qu’il partagera des renseignements sur les menaces avec ses partenaires et renforcera ses défenses.",
-      "D’après How-To Geek, Google n’a pas demandé aux utilisateurs de changer de mot de passe ni de réinitialiser leur compte."
-     ]
+     "type": "symbole",
+     "titre": "Les seuils de la feuille de route",
+     "symbole": "60 % · 80 %",
+     "texte": "Feuille de route de sécurité d’Anthropic, mise à jour le 18 décembre 2026, but au 1er juillet 2027 : au moins 60 % des mesures (les « invariants ») en place ou presque, et 80 % en grande partie. Confiance « modérée » de l’entreprise."
     },
     {
      "type": "texte",
-     "titre": "Ce que l’on ne sait pas",
+     "titre": "Ce qu’on ne sait pas",
      "paragraphes": [
-      "Google n’a pas dit comment l’identifiant a été compromis. How-To Geek énumère des hypothèses, comme l’hameçonnage, le vol d’identifiants, un jeton d’authentification détourné ou une faille du système de connexion, mais aucune n’est confirmée.",
-      "On ignore aussi la quantité de code copiée, l’identité de l’attaquant, l’usage qu’il en fera et d’éventuelles poursuites. L’annonce est venue quatre jours après la fin de l’intrusion."
+      "Anthropic n’a donné ni budget ni nombre de personnes pour la sécurité. Les normes que les lois soutenues devraient imposer ne sont pas décrites.",
+      "La tentative d’intrusion repose sur une seule source anonyme, et ni Anthropic ni Reuters ne relient les deux affaires. Quant au retard du prochain modèle, le message n’annonce pas de nouveau délai : le report à janvier date de novembre. Dire que la sécurité passe avant la vitesse reste une intention, que rien ne permet de mesurer pour l’instant."
      ]
     }
    ],
    "mots": [
     [
-     "Identifiant",
-     "ensemble d’informations, comme un nom et un secret, qui permet à une personne de se connecter à un système."
+     "Invariant",
+     "dans la feuille de route d’Anthropic, une mesure de protection de la liste, notée selon son degré de mise en place."
     ],
     [
-     "Code et poids",
-     "le code est le programme d’un modèle d’IA ; les poids sont les nombres appris à l’entraînement, qui contiennent ses capacités."
+     "Pré-entraînement",
+     "première phase de fabrication d’un modèle d’IA, où il apprend sur d’énormes quantités de texte."
     ],
     [
-     "Distillation",
-     "copie des capacités d’un modèle en entraînant un autre modèle sur ses réponses."
+     "Puissance de calcul",
+     "capacité des ordinateurs spécialisés, nécessaire pour entraîner un modèle ; les lois évoquées voudraient la lier à la sécurité."
     ],
     [
-     "Environnement de test",
-     "installation séparée où l’on essaie des logiciels avant de les publier."
+     "Compromis",
+     "se dit d’un système dont un attaquant a pris le contrôle ou copié les données."
     ]
    ],
-   "note": "Je n’ai pas pu ouvrir le billet de Google : tout vient de trois comptes rendus qui concordent (The Hacker News et How-To Geek le 29 décembre, TNND le 30 décembre). La citation du billet que rapporte The Hacker News n’est pas reprise, faute d’avoir vérifié son texte. Anthropic, qui développe Claude, le modèle qui rédige cette veille, est un concurrent de Google : d’où une possible distance trop critique ou trop indulgente.",
+   "citation": {
+    "fr": "Il nous faudra nettement plus de capacité de sécurité en personnel qu’aujourd’hui.",
+    "vo": "We will need substantially more security capacity staffing than we currently have.",
+    "qui": "Feuille de route de sécurité d’Anthropic, mise à jour le 18 décembre 2026",
+    "contexte": "L’entreprise explique ainsi pourquoi son objectif de juillet 2027 reste incertain."
+   },
+   "note": "Je n’ai lu ni le message d’Amodei sur X ni l’article de Reuters : tout vient de The Next Web, sauf la feuille de route, lue sur le site d’Anthropic. Le report du pré-entraînement n’est confirmé que par The Next Web. Anthropic développe Claude, le modèle qui rédige cette veille : mon récit peut être trop indulgent, ou trop sévère par réaction.",
    "sources": [
     {
-     "titre": "The Hacker News : Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack (anglais)",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-     "date": "29 déc. 2026"
+     "titre": "The Next Web : Anthropic security comes first in 2027, even if new models take longer (anglais)",
+     "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+     "date": "31 déc. 2026"
     },
     {
-     "titre": "How-To Geek : Hackers stole Google’s Gemini code over Christmas, and Google just admitted it (anglais)",
-     "url": "https://www.howtogeek.com/hackers-stole-google-gemini-code-over-christmas-and-google-just-admitted-it/",
-     "date": "29 déc. 2026"
+     "titre": "Anthropic : Frontier Safety Roadmap (anglais)",
+     "url": "https://anthropic.com/responsible-scaling-policy/roadmap",
+     "date": "mise à jour le 18 déc. 2026, consultée le 1er janv. 2027"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-31",
+     "id": "gemini4",
+     "titre": "Google : un pirate a copié le code de deux modèles Gemini 4 dans un environnement de test"
     },
     {
-     "titre": "TNND : Google says AI code for models was stolen by hacker on Christmas Day (anglais)",
-     "url": "https://wcyb.com/news/nation-world/google-says-ai-code-for-models-was-stolen-by-hacker-on-christmas-day-gemini-artificial-intelligence-rrt",
+     "date": "2026-12-24",
+     "id": "delai",
+     "titre": "Anthropic teste un délai de 14 jours avant de laisser un nouveau modèle accélérer la recherche en IA"
+    }
+   ],
+   "photo": {
+    "url": "img/2027-01-01-securite.webp",
+    "page": "https://www.pexels.com/photo/black-combination-alarm-system-1990764/",
+    "credit": "Brett Sayles, licence Pexels",
+    "genre": "illustration",
+    "legende": "Illustration : un clavier de sécurité lumineux fixé à un mur. Ce n’est pas un équipement d’Anthropic.",
+    "alt": "Clavier de code lumineux d’un système d’alarme, fixé à un mur"
+   }
+  },
+  {
+   "id": "xiaomi",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Xiaomi-Robotics-2 : un modèle pour robots qui dit réussir plus de 200 tâches sans réglage, mais n’en réussit que 54 % dans son propre test",
+   "une": [
+    "Xiaomi a présenté le 30 décembre 2026 Xiaomi-Robotics-2, un modèle d’IA censé piloter différents robots. L’entreprise affirme qu’il réalise plus de 200 tâches inédites sans réglage supplémentaire, et que deux robots ont plié 3 294 boîtes en 20 heures dans une usine. Dans son évaluation systématique, il réussit 52 essais sur 96. Le modèle n’est pas publié : Xiaomi dit prévoir de l’ouvrir bientôt."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Un modèle pour tous les robots",
+     "paragraphes": [
+      "Un modèle de fondation pour robots est un grand modèle d’IA entraîné à l’avance, que l’on adapte ensuite à des machines et à des tâches variées. Xiaomi Robotics a daté du 30 décembre 2026 la page de présentation de Xiaomi-Robotics-2, qui parle d’un seul jeu de poids, c’est-à-dire d’un seul modèle, pour de nombreux robots.",
+      "Il reçoit une consigne en langage courant et des images prises sous plusieurs angles, puis produit des séquences de mouvements. Il s’appuie sur plus de 20 configurations de robots, ainsi que sur des données de personnes qui manipulent des objets."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Les essais présentés par Xiaomi",
+     "lignes": [
+      {
+       "nom": "Sans réglage",
+       "role": "Plus de 200 tâches ouvertes, dans des scènes inédites",
+       "etat": "annoncé"
+      },
+      {
+       "nom": "Test chiffré",
+       "role": "48 tâches, 2 essais chacune : réussite de 54,2 % (52 sur 96), progression moyenne de 78,1 %",
+       "etat": "mesuré par Xiaomi"
+      },
+      {
+       "nom": "Usine",
+       "role": "Deux robots ont plié 3 294 boîtes en 20 heures de marche continue",
+       "etat": "démonstration"
+      },
+      {
+       "nom": "Maison",
+       "role": "Chargement et rangement du linge pendant plus de 25 minutes, avec un autre modèle d’IA pour planifier",
+       "etat": "démonstration"
+      }
+     ],
+     "legende": "Chiffres de la page de présentation de Xiaomi Robotics, datée du 30 décembre 2026. Aucune vérification indépendante."
+    },
+    {
+     "type": "barres",
+     "titre": "Réussite avec 20 % des données, en %",
+     "barres": [
+      {
+       "label": "Xiaomi-Robotics-2",
+       "min": 48.92,
+       "max": 48.92,
+       "ici": true
+      },
+      {
+       "label": "Xiaomi-Robotics-1",
+       "min": 17.28,
+       "max": 17.28
+      },
+      {
+       "label": "π0.5",
+       "min": 13.89,
+       "max": 13.89
+      }
+     ],
+     "legende": "Réussite moyenne sur six tâches complexes, avec moins de 2 h de données par tâche. Chiffres de Xiaomi."
+    },
+    {
+     "type": "texte",
+     "titre": "Comment lire ces résultats",
+     "paragraphes": [
+      "La réussite de 54,2 % porte sur 96 essais seulement : l’écart possible est grand. Selon la page, la tâche d’usage d’outils est la plus faible, avec 27,8 % de réussite. Les démonstrations d’usine et de maison sont des cas uniques, et celle de la maison dépend d’un autre modèle d’IA pour planifier.",
+      "Avec peu de données, le modèle fait mieux que ses deux rivaux : 48,92 % contre 17,28 % et 13,89 %. Avec toutes les données (moins de 10 h par tâche), l’écart se réduit : 70,71 % contre 43,06 % et 45,06 %. Mais c’est Xiaomi qui a choisi et rapporte ces tests."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Où en est la publication",
+     "paragraphes": [
+      "La page dit que l’équipe prévoit de publier le modèle en accès libre et de proposer une interface de programmation (API) prochainement, sans date. Le lien vers la plateforme de partage de modèles Hugging Face n’était qu’un espace réservé, et seul un dépôt de code était lié.",
+      "Tant que le modèle et ses données d’essai ne sont pas disponibles, d’autres équipes ne peuvent pas refaire ces mesures."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Modèle de fondation",
+     "grand modèle d’IA entraîné à l’avance sur beaucoup de données, que l’on adapte ensuite à des tâches précises."
+    ],
+    [
+     "Poids",
+     "les nombres appris pendant l’entraînement, qui contiennent les capacités d’un modèle."
+    ],
+    [
+     "Réglage",
+     "entraînement supplémentaire sur quelques exemples d’une tâche, pour adapter un modèle."
+    ],
+    [
+     "API",
+     "interface qui permet à un autre logiciel d’utiliser un modèle par internet."
+    ]
+   ],
+   "note": "Tous les chiffres viennent de la page de présentation de Xiaomi Robotics, sans article scientifique ni test indépendant à ma connaissance. Je n’ai pas ouvert le dépôt de code.",
+   "sources": [
+    {
+     "titre": "Xiaomi Robotics : Xiaomi-Robotics-2 (anglais)",
+     "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
      "date": "30 déc. 2026"
     },
     {
-     "titre": "Google : billet de blog sur l’exfiltration depuis un environnement de test (anglais, non ouvert)",
-     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-     "date": "29 déc. 2026"
+     "titre": "Xiaomi Robotics : page des travaux (anglais)",
+     "url": "https://robotics.xiaomi.com/",
+     "date": "consultée le 1er janv. 2027"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-gemini4.webp",
-    "page": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
-    "credit": "Brett Sayles, licence Pexels",
+    "url": "img/2027-01-01-xiaomi.webp",
+    "page": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
+    "credit": "Freek Wolsink, licence Pexels",
     "genre": "illustration",
-    "legende": "Illustration : des baies de serveurs dans un centre de données. Ce n’est pas l’environnement de test de Google.",
-    "alt": "Couloir de centre de données bordé de baies de serveurs"
+    "legende": "Illustration : un bras robotisé jaune dans une usine. Ce n’est pas un robot de Xiaomi.",
+    "alt": "Bras robotisé industriel jaune en train de travailler dans une usine"
    }
   },
   {
-   "id": "cybercab",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Tesla annonce la livraison d’un premier Cybercab à un particulier : 29 990 dollars, plus 299 dollars par mois",
+   "id": "webb",
+   "categorie": "espace",
+   "rubrique": "Espace",
+   "titre": "Galaxies précoces trop brillantes : la lumière ultraviolette dégagerait la poussière sans chasser tout le gaz, selon une étude de simulation",
    "une": [
-    "Le 23 décembre 2026, Elon Musk a annoncé la livraison d’un premier Cybercab à un client extérieur à Tesla, à Austin : un robotaxi à deux places, sans volant ni pédales, vendu 29 990 dollars avec un abonnement de 299 dollars par mois. Tesla dit que la voiture est arrivée seule chez l’acheteur, ce que personne n’a vérifié de façon indépendante. Selon TechCrunch, l’autorité américaine de sécurité routière, la NHTSA, enquête sur la certification du véhicule."
+    "Le télescope spatial James Webb voit plus de galaxies très lointaines et brillantes que les modèles ne le prévoyaient. Une équipe propose que des photons ultraviolets, la lumière dite Lyman-alpha, repoussent la poussière et le gaz dans les régions peu denses, tout en laissant assez de matière, dans les zones denses, pour fabriquer beaucoup d’étoiles. L’étude, parue dans The Astrophysical Journal, repose sur une simulation existante, pas sur des observations nouvelles."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Ce qui s’est passé",
+     "titre": "L’énigme des galaxies trop brillantes",
      "paragraphes": [
-      "Le 23 décembre, Elon Musk a annoncé sur X la première livraison d’un Cybercab à un client extérieur à Tesla. L’acheteur, un habitant d’Austin (Texas) qui dirige le club local des propriétaires de Tesla, a publié une vidéo de la voiture devant chez lui. D’après Tesla, elle a roulé seule jusqu’à son domicile.",
-      "Le Cybercab a deux places, n’a ni volant ni pédales et ne s’appuie que sur des caméras, avec le logiciel de conduite autonome de Tesla, appelé Full Self-Driving."
+      "Le télescope spatial James Webb voit des galaxies telles qu’elles étaient très tôt dans l’histoire de l’univers. Il en trouve davantage de brillantes que les astronomes ne l’attendaient, d’après le communiqué de l’université du Texas à Dallas.",
+      "Une galaxie est brillante surtout quand elle fabrique beaucoup d’étoiles. Or la poussière et le gaz ont tendance à cacher la lumière des jeunes étoiles. Comment ces galaxies ont-elles pu former autant d’étoiles tout en restant visibles ?"
      ]
     },
     {
-     "type": "tableau",
-     "titre": "Ce que ça coûte",
-     "lignes": [
+     "type": "texte",
+     "titre": "La piste d’une « soufflerie » de lumière",
+     "paragraphes": [
+      "L’étude est dirigée par Shyam Menon, chercheur à l’institut Flatiron, avec Aaron Smith, de l’université du Texas à Dallas. Elle est parue en ligne le 4 novembre 2026. Les auteurs parlent de la lumière ultraviolette Lyman-alpha : elle interagit fortement avec l’hydrogène, gaz qui entoure les jeunes étoiles.",
+      "Ces photons rebondissent de très nombreuses fois sur les atomes d’hydrogène, et chaque choc leur transmet un peu d’élan. Au total, cela crée une poussée, la pression de radiation, qui peut pousser le gaz."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Deux effets selon la densité",
+     "etapes": [
       {
-       "nom": "Prix d’achat",
-       "role": "29 990 dollars"
+       "picto": "soleil",
+       "titre": "Zones peu denses",
+       "texte": "La poussée de la lumière l’emporte : le gaz et la poussière sont repoussés, la galaxie devient plus visible."
       },
       {
-       "nom": "Abonnement",
-       "role": "299 dollars par mois, après un premier mois gratuit. Selon Electrek, la voiture ne roule pas sans lui"
-      },
-      {
-       "nom": "Facture de l’acheteur",
-       "role": "32 299,88 dollars avec taxes et frais, selon Electrek"
-      },
-      {
-       "nom": "Sur cinq ans",
-       "role": "Environ 47 631 dollars avec l’abonnement, hors taxes, assurance et recharge, selon le calcul d’Electrek. Pour un Model Y avec Full Self-Driving, il estime environ 46 000 dollars sur la même durée",
-       "marque": true
+       "picto": "atome",
+       "titre": "Zones très denses",
+       "texte": "La gravité l’emporte sur la lumière : assez de gaz reste pour former des étoiles à un rythme élevé."
       }
-     ],
-     "legende": "Chiffres de TechCrunch et d’Electrek ; les totaux sur cinq ans sont des calculs d’Electrek, pas de Tesla."
-    },
-    {
-     "type": "texte",
-     "titre": "Ce qui n’est pas vérifié",
-     "paragraphes": [
-      "Ni Elon Musk ni Ashok Elluswamy, responsable de l’IA chez Tesla, n’ont dit si une voiture suiveuse ou un opérateur à distance était impliqué, d’après Electrek. La vidéo suivante de l’acheteur le montre rangeant le Cybercab dans son allée avec un joystick affiché sur l’écran tactile, un écran qui prévient que la fonction n’est pas prévue pour les routes publiques.",
-      "TechCrunch précise que la livraison repose sur le message de Musk et sur la vidéo de l’acheteur, qu’il n’a pas vérifiés."
      ]
     },
     {
      "type": "texte",
-     "titre": "Le cadre réglementaire",
+     "titre": "Ce que l’étude a fait, et pas fait",
      "paragraphes": [
-      "D’après TechCrunch, la NHTSA a ouvert une enquête après le début des opérations du Cybercab à Austin. Elle examine les données techniques sur lesquelles Tesla s’est appuyée pour certifier le véhicule. Le site rappelle que les normes fédérales exigent des commandes manuelles, comme une pédale de frein, et des rétroviseurs. L’article ne détaille pas ses conclusions.",
-      "L’usage est limité aux zones où Tesla exploite son service de robotaxi, que TechCrunch situe à Austin, Dallas et Miami. Je n’ai trouvé ces points que dans TechCrunch."
+      "L’équipe a analysé des images successives d’une simulation du début de l’univers déjà existante, dont une visualisation couvre 2,5 millions d’années. Elle n’a pas simulé ensemble l’évolution de la lumière et du gaz, ce que les auteurs présentent comme la prochaine étape.",
+      "L’effet dépend aussi de la quantité de poussière : celle-ci peut absorber les photons Lyman-alpha avant qu’ils ne rebondissent de nouveau. Sur Webb, la comparaison avec les observations reste à faire. L’étude n’apporte donc pas de mesure nouvelle du ciel : elle propose un mécanisme à tester."
      ]
     },
     {
      "type": "texte",
-     "titre": "Ce que dit Tesla de la suite",
+     "titre": "Une hypothèse, pas un verdict",
      "paragraphes": [
-      "Avant cette livraison, Elon Musk avait dit que la grande majorité des Cybercabs resteraient la propriété de Tesla et que les ventes à des particuliers s’étendraient l’an prochain, d’après Electrek. En novembre, il avait jugé l’abonnement trop élevé et dit qu’il devrait se rapprocher de 115 dollars.",
-      "Electrek, dans un texte d’opinion, y voit une opération de communication liée à un pari lancé par le vidéaste MKBHD, qui expire le 31 décembre, et n’attend pas un vrai lancement. C’est son avis, pas un fait établi."
+      "Le communiqué présente l’effet comme une explication possible, pas comme prouvée. Les auteurs signalent eux-mêmes les points faibles : dépendance à la poussière et calcul sans évolution couplée de la lumière et du gaz.",
+      "À retenir : une idée plausible, testée sur une simulation, à confronter maintenant aux observations de Webb. L’article du 23 décembre sur Hebe traite d’une autre question sur les premières étoiles."
      ]
     }
    ],
    "mots": [
     [
-     "Robotaxi",
-     "voiture sans conducteur humain qui transporte des passagers contre paiement."
+     "Lyman-alpha",
+     "lumière ultraviolette qui interagit fortement avec l’hydrogène et rebondit de très nombreuses fois sur ses atomes."
     ],
     [
-     "NHTSA",
-     "agence américaine chargée de la sécurité routière, qui peut enquêter sur un véhicule."
+     "Pression de radiation",
+     "poussée que la lumière exerce sur la matière qu’elle rencontre."
     ],
     [
-     "Full Self-Driving",
-     "nom commercial du logiciel de conduite autonome de Tesla."
+     "Simulation",
+     "calcul sur ordinateur qui reproduit l’évolution d’un système, ici une région de l’univers jeune."
     ],
     [
-     "Abonnement",
-     "paiement mensuel sans lequel, selon Electrek, la voiture ne roule pas."
+     "Photon",
+     "grain de lumière."
     ]
    ],
-   "note": "Livraison et prix viennent de TechCrunch et d’Electrek, qui se fondent sur les messages de Tesla et de l’acheteur : aucune vérification indépendante de la conduite autonome jusqu’au domicile. L’enquête de la NHTSA et la liste des villes ne figurent que dans TechCrunch. Electrek est critique envers Tesla, ce qui peut orienter ses calculs et son avis. Je ne nomme pas l’acheteur.",
+   "citation": {
+    "fr": "Chaque photon rebondit d’un côté à l’autre comme une balle de ping-pong.",
+    "vo": "Each photon bounces back and forth like a ping-pong ball",
+    "qui": "Aaron Smith, université du Texas à Dallas, coauteur de l’étude",
+    "contexte": "Il décrit ce qui se passe quand la lumière Lyman-alpha traverse l’hydrogène."
+   },
+   "note": "Je m’appuie sur le communiqué de l’université du Texas à Dallas (4 novembre 2026), pas sur l’article de la revue, que je n’ai pas lu. Un titre de ScienceDaily daté du 31 décembre semble porter sur la même étude, mais je n’ai pas ouvert l’article : le sujet n’est donc pas nouveau cette semaine. Les chiffres se limitent à ceux du communiqué.",
    "sources": [
     {
-     "titre": "TechCrunch : Tesla delivers its first Cybercab to a private customer (anglais)",
-     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-     "date": "23 déc. 2026"
+     "titre": "Université du Texas à Dallas : Study: Cosmic « Leaf Blower » May Explain Bright Galaxies (anglais)",
+     "url": "https://news.utdallas.edu/science-technology/cosmic-leaf-blower-2026/",
+     "date": "4 nov. 2026"
     },
     {
-     "titre": "Electrek : Tesla first Cybercab delivery, MKBHD bet stunt (anglais)",
-     "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-     "date": "23 déc. 2026"
+     "titre": "NASA : image JADES de Webb, utilisée pour l’illustration (anglais)",
+     "url": "https://science.nasa.gov/asset/webb/jwst-advanced-deep-extragalactic-survey-nircam-image/",
+     "date": "5 juin 2023"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-23",
+     "id": "hebe",
+     "titre": "Webb a peut-être repéré les toutes premières étoiles, dans une petite galaxie nommée Hebe"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-cybercab.webp",
-    "page": "https://www.pexels.com/photo/autonomous-self-driving-car-on-urban-street-35076289/",
-    "credit": "Stephen Leonardi, licence Pexels",
+    "url": "img/2027-01-01-webb.webp",
+    "page": "https://science.nasa.gov/asset/webb/jwst-advanced-deep-extragalactic-survey-nircam-image/",
+    "credit": "NASA, ESA, CSA, STScI ; science : B. Robertson, B. Johnson, S. Tacchella, M. Rieke, D. Eisenstein ; traitement : A. Pagan (STScI)",
     "genre": "illustration",
-    "legende": "Illustration : un véhicule autonome blanc dans une rue de ville. Ce n’est pas un Cybercab.",
-    "alt": "Voiture blanche équipée de capteurs sur le toit, dans une rue de ville"
+    "legende": "Illustration : une partie du champ profond JADES vu par Webb, avec plus de 45 000 galaxies. Ce n’est pas une image de l’étude.",
+    "alt": "Des milliers de petites galaxies sur fond noir, avec quelques étoiles à pointes de diffraction"
    }
   },
   {
-   "id": "nuages",
-   "categorie": "climat",
-   "rubrique": "Climat",
-   "titre": "Les gros nuages tropicaux se déplacent du jour vers la nuit, ce qui réchaufferait davantage la surface",
-   "une": [
-    "Une équipe de l’université de Hambourg rapporte que les gros nuages tropicaux qui montent à environ 12 kilomètres apparaissent plus souvent la nuit et moins souvent le jour. Ils faisaient de l’ombre au sol pendant la journée : cet effet refroidissant faiblit et la surface se réchauffe davantage. D’après l’étude, publiée le 15 décembre 2026 dans Nature Geoscience, l’effet moyen mondial est de 0,11 watt par mètre carré pour chaque degré de réchauffement. Les modèles climatiques courants ne le représentent pas encore."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Des nuages qui changent d’horaire",
-     "paragraphes": [
-      "Dans les tropiques, l’air chaud et humide monte et forme des colonnes de nuages très épaisses, dites de convection profonde. Leur sommet atteint environ 12 kilomètres, et chacune mesure 5 à 15 kilomètres de large.",
-      "Selon Jakob Deutloff et Stefan Bühler, de l’université de Hambourg, ces nuages apparaissent désormais plus souvent la nuit et moins souvent le jour. Le changement touche la ceinture tropicale, soit environ la moitié de la surface de la Terre. Selon le communiqué, la haute troposphère, vers 12 kilomètres, est la partie la plus nuageuse de la planète."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Pourquoi cela réchauffe",
-     "paragraphes": [
-      "Le jour, ces nuages épais font de l’ombre au sol et le refroidissent. Quand ils se forment davantage la nuit, cette protection diminue et la surface se réchauffe davantage, sur terre comme sur mer.",
-      "Les auteurs parlent d’une amplification du réchauffement de la surface. Selon l’étude, cet effet est du même ordre que des effets de nuages déjà connus.",
-      "Un nuage épais renvoie vers l’espace une partie de la lumière solaire : c’est cette ombre, côté jour, qui s’affaiblit. Les nuages sont aussi un facteur qui peut amplifier ou freiner un réchauffement, ce que l’on appelle une rétroaction, et leur poids exact reste mal connu."
-     ]
-    },
-    {
-     "type": "symbole",
-     "titre": "L’ordre de grandeur",
-     "symbole": "0,11 W/m²",
-     "texte": "Effet moyen mondial, en watts par mètre carré de surface, pour chaque degré Celsius de réchauffement de la planète. Les auteurs le disent comparable à des effets de nuages déjà connus. Par exemple, pour 2 degrés de réchauffement, cela ferait 0,22 W/m² (multiplication de ma part)."
-    },
-    {
-     "type": "texte",
-     "titre": "Comment ils l’ont montré",
-     "paragraphes": [
-      "Les modèles climatiques courants, d’une résolution d’environ 100 kilomètres, sont trop grossiers pour voir des nuages larges de 5 à 15 kilomètres. Les premiers indices viennent de modèles à haute résolution.",
-      "Pour vérifier avec des observations, l’équipe a analysé des mesures de satellites de 2000 à 2024. Les satellites à radar et lidar n’ont que quelques années de recul : elle a donc utilisé des données de satellites passifs, dont certaines remontent aux années 1970, retraitées par apprentissage automatique par un groupe de Göteborg."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Limites",
-     "paragraphes": [
-      "Je n’ai lu que les communiqués de l’université de Hambourg et d’EurekAlert, pas l’article. Selon le communiqué, le GIEC, le groupe d’experts de l’ONU sur le climat, juge le comportement des nuages face au réchauffement comme la plus grande incertitude du système climatique.",
-      "Toujours d’après le communiqué, l’effet n’est pas dans les modèles climatiques standards et la courte durée des enregistrements des satellites à radar limite l’analyse."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Convection profonde",
-     "montée d’air chaud et humide qui forme de grands nuages en colonnes, typiques des tropiques."
-    ],
-    [
-     "W/m²",
-     "watt par mètre carré : puissance d’énergie reçue ou perdue par chaque mètre carré de surface."
-    ],
-    [
-     "Satellite passif",
-     "satellite qui mesure le rayonnement naturel, sans émettre de signal, par opposition au radar et au lidar."
-    ],
-    [
-     "GIEC",
-     "groupe d’experts de l’ONU qui résume l’état des connaissances sur le climat."
-    ]
-   ],
-   "note": "Je n’ai pas pu ouvrir la page de Nature Geoscience ni les articles de presse de Nature. Les faits viennent de deux communiqués, celui de l’université de Hambourg (15 décembre 2026) et celui d’EurekAlert, tous deux issus des auteurs : ils présentent l’étude sous son meilleur jour. La période d’analyse, 2000 à 2024, est donnée par le communiqué sans autre précision.",
-   "sources": [
-    {
-     "titre": "Université de Hambourg : Neu entdeckter Wolkeneffekt heizt Erde auf (allemand)",
-     "url": "https://www.uni-hamburg.de/newsroom/presse/2026/pm54.html",
-     "date": "15 déc. 2026"
-    },
-    {
-     "titre": "EurekAlert : communiqué sur l’étude de Nature Geoscience (anglais)",
-     "url": "https://www.eurekalert.org/news-releases/1155243",
-     "date": "15 déc. 2026"
-    },
-    {
-     "titre": "Deutloff et Bühler, Nature Geoscience (article non ouvert)",
-     "url": "https://www.nature.com/articles/s41561-026-02153-4",
-     "date": "15 déc. 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-31-nuages.webp",
-    "page": "https://science.nasa.gov/earth/earth-observatory/cumulonimbus-cloud-over-africa-8542/",
-    "credit": "NASA, photographie d’astronaute ISS016-E-27426 (équipage de l’expédition 16), Johnson Space Center",
-    "genre": "illustration",
-    "legende": "Illustration : un cumulonimbus à enclume au-dessus de l’Afrique de l’Ouest, photographié depuis la Station spatiale en 2008. Ce n’est pas une image de l’étude.",
-    "alt": "Grand nuage d’orage en enclume vu d’en haut, au-dessus de petits cumulus"
-   }
-  },
-  {
-   "id": "cemdipoze",
+   "id": "rein",
    "categorie": "sante",
    "rubrique": "Santé",
-   "titre": "Hémoglobinurie nocturne : le traitement de Regeneron égale l’éculizumab dans un essai, selon le fabricant",
+   "titre": "Cancers sur puce : dans une tumeur rare du rein, des cellules de soutien aident les vaisseaux sanguins à se former",
    "une": [
-    "Regeneron annonce que l’association cemdisiran et pozelimab, comparée à l’éculizumab dans l’hémoglobinurie paroxystique nocturne (77 adultes par groupe), ne fait pas moins bien pour éviter les transfusions ni pour contrôler la destruction des globules rouges. Elle s’injecte sous la peau toutes les 4 semaines. Les chiffres viennent du seul communiqué du fabricant, du 22 décembre 2026, qui signale aussi un décès par infection à méningocoque et plus d’infections graves."
+    "Une équipe de l’université de Kyoto a reconstitué sur une puce un cancer rare du rein, le carcinome à translocation TFE3. Elle le compare à un sarcome très rare des tissus mous, déjà reproduit sur puce. Dans le premier, les vaisseaux sanguins se forment mieux avec des cellules de soutien appelées péricytes ; dans le second, ils se forment sans elles. L’étude, publiée le 23 décembre 2026, ne concerne qu’un modèle de laboratoire."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "La maladie et le traitement",
+     "titre": "Pourquoi un cancer sur puce",
      "paragraphes": [
-      "L’hémoglobinurie paroxystique nocturne est une maladie rare du sang. Le complément, un système de l’immunité, détruit des globules rouges, ce qui provoque une anémie et parfois des transfusions. Regeneron indique qu’elle touche environ 6 000 personnes aux États-Unis.",
-      "L’association de Regeneron combine le cemdisiran, un petit ARN qui fait baisser la quantité de la protéine C5 du complément en circulation, et le pozelimab, un anticorps qui bloque l’activité de C5. Aux États-Unis, elle reste expérimentale pour cette maladie."
+      "Une tumeur a besoin de vaisseaux sanguins pour grossir : la formation de ces vaisseaux s’appelle l’angiogenèse. Certains traitements visent donc à la freiner.",
+      "Le carcinome rénal à translocation TFE3 et le sarcome alvéolaire des parties molles sont deux cancers rares. Les échantillons de patients sont difficiles à obtenir, d’où l’intérêt de modèles reconstitués en laboratoire. Attention, un résumé de ScienceDaily parle de deux cancers du rein : le second, d’après le communiqué, touche les tissus mous."
      ]
     },
     {
      "type": "texte",
-     "titre": "L’essai",
+     "titre": "Le modèle de l’équipe de Kyoto",
      "paragraphes": [
-      "L’essai ACCESS-1, de phase 3, a tiré au sort 77 adultes par groupe pendant 26 semaines. Ils n’avaient jamais reçu d’inhibiteur du complément, ou pas récemment.",
-      "Un groupe a reçu une perfusion de pozelimab, puis le cemdisiran (200 mg) et le pozelimab (400 mg) par injection sous la peau toutes les 4 semaines. L’autre a reçu l’éculizumab en perfusion, selon son schéma autorisé."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "Les deux objectifs principaux",
-     "lignes": [
-      {
-       "nom": "Éviter les transfusions",
-       "role": "Part des patients sans transfusion : 74,0 % avec l’association, 59,7 % avec l’éculizumab",
-       "etat": "non-infériorité atteinte",
-       "marque": true
-      },
-      {
-       "nom": "Contrôler l’hémolyse",
-       "role": "Part des patients dont l’hémolyse est bien contrôlée (LDH au plus 1,5 fois la limite haute de la normale, des semaines 8 à 26) : 90,0 % contre 84,7 %",
-       "etat": "non-infériorité atteinte"
-      },
-      {
-       "nom": "Transfusions au total",
-       "role": "45 avec l’association, 94 avec l’éculizumab",
-       "etat": "chiffre du communiqué"
-      }
-     ],
-     "legende": "Chiffres du communiqué de Regeneron du 22 décembre 2026, non publiés dans une revue."
-    },
-    {
-     "type": "texte",
-     "titre": "Non-infériorité n’est pas supériorité",
-     "paragraphes": [
-      "Dans un essai de non-infériorité, on vérifie qu’un traitement ne fait pas moins bien que la référence, avec une marge fixée à l’avance. Ici, l’essai n’était pas prévu pour prouver la supériorité : les pourcentages plus élevés sous l’association ne permettent pas de conclure qu’elle fait mieux.",
-      "Le communiqué ajoute que des critères secondaires, comme la variation de la LDH à la semaine 26, respectent aussi la non-infériorité, sans donner de chiffres."
+      "Les chercheurs ont placé dans un dispositif microfluidique, c’est-à-dire une puce traversée de canaux minuscules, des cellules tumorales de souris, des cellules humaines qui tapissent les vaisseaux (les cellules endothéliales) et des péricytes. Ils les ont cultivées ensemble pendant neuf jours.",
+      "Ils ont comparé ce modèle à un modèle de l’autre cancer mis au point plus tôt, puis ils ont analysé des bases de données publiques d’expression de gènes et mesuré des protéines."
      ]
     },
     {
      "type": "tableau",
-     "titre": "La sécurité",
+     "titre": "Ce qu’ils ont observé",
      "lignes": [
       {
-       "nom": "Événements indésirables",
-       "role": "80,5 % avec l’association, 90,8 % avec l’éculizumab"
+       "nom": "Carcinome TFE3",
+       "role": "Les vaisseaux se forment bien avec des péricytes, moins bien sans",
+       "etat": "observé sur puce"
       },
       {
-       "nom": "Infections",
-       "role": "27,3 % contre 36,8 %"
+       "nom": "Sarcome alvéolaire",
+       "role": "Les vaisseaux se forment même sans péricytes",
+       "etat": "observé sur puce"
       },
       {
-       "nom": "Infections graves",
-       "role": "6,5 % contre 1,3 %. Le communiqué ne commente pas cet écart",
-       "etat": "à surveiller",
-       "marque": true
+       "nom": "TGFB2",
+       "role": "Gène plus actif dans le carcinome TFE3 que dans le rein normal",
+       "etat": "bases publiques"
       },
       {
-       "nom": "Décès lié au traitement",
-       "role": "Un patient sous association, d’une infection à méningocoque, que le communiqué présente comme un risque connu de ces traitements. Aucun décès sous éculizumab n’est rapporté"
+       "nom": "Protéine TGFβ2",
+       "role": "Les péricytes en réduisent la quantité dans le milieu de culture",
+       "etat": "mesuré"
       }
      ],
-     "legende": "Chiffres du communiqué de Regeneron ; aucun test statistique n’est donné pour ces écarts."
+     "legende": "D’après le communiqué de l’université de Kyoto relayé par EurekAlert, 23 décembre 2026. Aucun chiffre d’effet n’y figure."
     },
     {
      "type": "texte",
-     "titre": "Et ensuite",
+     "titre": "Le rôle de la molécule TGFβ",
      "paragraphes": [
-      "Regeneron prévoit de déposer un dossier aux États-Unis en 2027. Le communiqué précise qu’aucune autorité de santé n’a encore évalué la sécurité ni l’efficacité de l’association pour cette maladie.",
-      "Une autre cohorte, exploratoire, comparait l’association au ravulizumab chez 25 et 23 patients : le communiqué décrit des résultats cohérents. Les données détaillées n’ont pas encore été publiées. LifeScienceDaily signale aussi un décès antérieur par sepsis dans cette cohorte, jugé non lié ; le communiqué ne le mentionne pas."
+      "Quand les chercheurs ont bloqué l’activité de TGFβ avec des anticorps neutralisants, les vaisseaux se sont mieux formés. Ils en concluent que TGFβ freine la formation des vaisseaux dans ce cancer, et que les péricytes la favorisent en réduisant ces facteurs freinateurs.",
+      "Dit autrement, une molécule de la famille TGFβ joue le rôle de frein, et les cellules de soutien desserrent ce frein."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Ce que cela ne montre pas",
+     "paragraphes": [
+      "Le communiqué décrit un modèle de laboratoire, avec des cellules de souris : aucun test sur des patients, et aucun traitement dont l’efficacité serait démontrée. Un modèle simplifié ne reproduit pas toute la biologie d’une tumeur. Rien ne dit encore que ce mécanisme existe chez des patients.",
+      "Les auteurs disent que ce type de puce pourrait servir à évaluer des thérapies, y compris pour d’autres cancers. C’est une perspective, pas un résultat."
      ]
     }
    ],
    "mots": [
     [
-     "Hémolyse",
-     "destruction des globules rouges."
+     "Angiogenèse",
+     "formation de nouveaux vaisseaux sanguins, dont les tumeurs ont besoin pour grossir."
     ],
     [
-     "Complément",
-     "ensemble de protéines de l’immunité qui peut détruire des cellules ; dans cette maladie, il s’attaque aux globules rouges du patient."
+     "Péricyte",
+     "cellule de soutien qui entoure les petits vaisseaux sanguins."
     ],
     [
-     "LDH",
-     "enzyme libérée quand des globules rouges éclatent ; son taux sert à suivre l’hémolyse."
+     "Puce microfluidique",
+     "petit dispositif traversé de canaux minuscules, où l’on cultive des cellules dans un liquide."
     ],
     [
-     "Non-infériorité",
-     "essai qui vérifie qu’un traitement n’est pas moins bon que la référence, selon une marge fixée à l’avance."
-    ],
-    [
-     "Méningocoque",
-     "bactérie qui peut causer une méningite ; ces traitements augmentent le risque d’infection."
+     "TGFβ",
+     "famille de molécules qui envoient des signaux aux cellules ; ici, elle freine la formation de vaisseaux."
     ]
    ],
-   "note": "Tous les chiffres viennent du communiqué de Regeneron, qui présente ses propres résultats, sans publication relue par des pairs ni intervalles de confiance. Je n’ai pas ouvert la fiche de l’essai. La page lue est une copie conservée du communiqué. Le tableau récapitulatif de LifeScienceDaily donne les mêmes chiffres principaux.",
+   "note": "Je n’ai lu ni l’article de la revue (Advanced Science) ni le communiqué de l’université de Kyoto : tout vient de la copie du communiqué sur EurekAlert, sans nombres de cas ni effets chiffrés. Je n’ai pas pu vérifier la référence de l’étude (DOI) auprès de la revue.",
    "sources": [
     {
-     "titre": "Regeneron : cemdisiran and pozelimab pivotal trial met co-primary endpoints (anglais)",
-     "url": "https://investor.regeneron.com/news-releases/news-release-details/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary",
-     "date": "22 déc. 2026"
-    },
-    {
-     "titre": "LifeScienceDaily : Clinical Trial Results 24 December 2026 (anglais)",
-     "url": "https://lifesciencedaily.news/clinical-trial-results-24-december-2026/",
-     "date": "24 déc. 2026"
+     "titre": "EurekAlert : communiqué de l’université de Kyoto sur les cancers sur puce (anglais)",
+     "url": "https://eurekalert.org/news-releases/1157118",
+     "date": "23 déc. 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-cemdipoze.webp",
-    "page": "https://www.pexels.com/photo/red-bloodcells-on-white-surface-5149400/",
-    "credit": "Roger Brown, licence Pexels",
+    "url": "img/2027-01-01-rein.webp",
+    "page": "https://www.pexels.com/photo/live-specimen-in-petri-dish-4031435/",
+    "credit": "Edward Jenner, licence Pexels",
     "genre": "illustration",
-    "legende": "Illustration : des globules rouges modelés en pâte. Ce n’est pas une image de la maladie ni de l’essai.",
-    "alt": "Modèles de globules rouges en pâte rouge, posés sur un fond blanc"
+    "legende": "Illustration : une main gantée tient une boîte de Petri contenant une culture de bactéries. Ce n’est pas une puce tumorale.",
+    "alt": "Main gantée de bleu tenant une boîte de Petri aux colonies rouges sur fond gris"
    }
   },
   {
-   "id": "shuangjiangkou",
-   "categorie": "energie",
-   "rubrique": "Énergie",
-   "titre": "Chine : la centrale de Shuangjiangkou atteint sa pleine capacité de 2 000 mégawatts, sous un barrage encore en construction",
+   "id": "puces",
+   "categorie": "societe",
+   "rubrique": "Société",
+   "titre": "États-Unis : une loi sur les exportations de puces d’IA doit entrer en vigueur le 1er janvier, sans la signature de Trump",
    "une": [
-    "Le 14 décembre 2026, le dernier des quatre groupes de la centrale hydroélectrique de Shuangjiangkou, sur la rivière Dadu, dans le Sichuan, a été relié au réseau. La puissance atteint 2 000 mégawatts, pour environ 7,7 milliards de kilowattheures par an, selon les médias chinois CGTN et Global Times. Le barrage, prévu à 315 mètres, doit devenir le plus haut du monde, mais il n’est pas fini : la crête finale est attendue en 2027."
+    "Le Congrès américain a adopté à l’unanimité, le 21 décembre 2026, l’Export Controls Modernization Act. Le texte durcit la vente de puces avancées d’IA à la Chine et à d’autres pays, et alourdit les amendes. Donald Trump a refusé de le signer, le jugeant « pas nécessaire », mais l’a laissé passer : il doit devenir loi le 1er janvier 2027, d’après Global News. Je n’ai pas lu le texte officiel."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "Ce qui est entré en service",
+     "titre": "Ce que dit la loi",
      "paragraphes": [
-      "La centrale compte quatre groupes de 500 mégawatts chacun, soit 2 000 mégawatts. Le premier a été relié au réseau le 26 juin 2026 et le dernier le 14 décembre, après un essai de 72 heures, d’après International Water Power. Elle appartient à China Energy Investment, dite CHN Energy, et se trouve dans la préfecture autonome tibétaine et qiang d’Aba, au Sichuan.",
-      "Le projet date de 2015 (approuvé ou lancé cette année-là, selon les sources). Il se trouve sur la Dadu, une rivière du Sichuan qui porte déjà de nombreuses centrales hydrauliques : CGTN en compte 20 en aval de Shuangjiangkou."
+      "Les puces visées sont des processeurs graphiques, ou GPU : les circuits qui servent à entraîner et à faire tourner les modèles d’IA. Selon le cabinet d’avocats Sidley, le texte exige une licence pour en exporter vers des entités de la Chine (Hong Kong compris), de Macao et des autres pays de la liste D:5 (21 pays dans la note de Sidley).",
+      "Il crée un niveau « restreint » : pour ces puces, le refus est obligatoire vers ces pays et vers les entreprises de la liste dite 1260H des sociétés militaires chinoises. Pour les autres puces avancées destinées à des entreprises dont le siège est dans ces pays, un refus est présumé."
      ]
     },
     {
-     "type": "symbole",
-     "titre": "La puissance",
-     "symbole": "2 000 MW",
-     "texte": "Quatre groupes de 500 mégawatts. C’est la puissance maximale installée, pas ce que la centrale fournit en moyenne. À cette puissance, elle produirait 2 millions de kilowattheures par heure, soit 2 gigawattheures."
+     "type": "tableau",
+     "titre": "Les chiffres du texte",
+     "lignes": [
+      {
+       "nom": "Niveau restreint",
+       "role": "Puces dont la performance de traitement atteint 21 000 ou la bande passante mémoire 6 500 Go/s",
+       "etat": "selon Sidley"
+      },
+      {
+       "nom": "Amende maximale",
+       "role": "1,2 million de dollars par infraction, ou quatre fois la valeur de l’opération",
+       "etat": "selon Sidley"
+      },
+      {
+       "nom": "Amende maximale actuelle",
+       "role": "Montant en vigueur : 300 000 dollars par infraction (374 474 actuellement) ou le double de la valeur",
+       "etat": "selon Sidley"
+      },
+      {
+       "nom": "Prescription",
+       "role": "Passe de 5 à 10 ans pour les infractions aux exportations",
+       "etat": "selon Sidley"
+      }
+     ],
+     "legende": "Chiffres du résumé de Sidley Austin du 23 décembre 2026. Dans chaque cas, c’est le plus élevé des deux termes qui s’applique."
     },
     {
-     "type": "texte",
-     "titre": "Puissance et production",
-     "paragraphes": [
-      "Une centrale à 2 000 mégawatts qui tournerait à plein toute l’année produirait environ 17,5 milliards de kilowattheures. La production annuelle attendue est de 7,7 milliards, soit environ 44 % de ce maximum. Ce pourcentage est un calcul de ma part, à partir des deux chiffres de la presse chinoise.",
-      "Global Times avance que la centrale évitera 7,18 millions de tonnes de CO2 par an, en remplaçant 2,96 millions de tonnes de charbon (le texte source écrit « tons »). Je n’ai pas trouvé la méthode de ce calcul."
+     "type": "reperes",
+     "titre": "Les délais après la promulgation",
+     "dates": [
+      [
+       "15 jours",
+       "Préavis au Congrès avant d’approuver certaines licences vers ces pays"
+      ],
+      [
+       "60 jours",
+       "Règles sur l’accès à distance à des puces soumises à la juridiction américaine"
+      ],
+      [
+       "90 jours",
+       "Repérage des machines de fabrication de puces jugées essentielles"
+      ],
+      [
+       "270 jours",
+       "Projet de règles sur les mécanismes de sécurité des puces"
+      ],
+      [
+       "1 an",
+       "Obligation de ces mécanismes, qui servent à vérifier que les puces ne sont pas détournées"
+      ]
      ]
     },
     {
      "type": "texte",
-     "titre": "Un barrage encore en chantier",
+     "titre": "Pourquoi Trump n’a pas signé",
      "paragraphes": [
-      "Le barrage est en enrochement à noyau : un empilement de roches avec une partie centrale étanche. Il est prévu à 315 mètres, ce qui dépasserait les 305 mètres de Jinping-I, aussi en Chine, d’après International Water Power. Le magazine note que ce record serait sans doute provisoire, car le barrage de Rogun, au Tadjikistan, est prévu à 335 mètres.",
-      "Il n’est pas terminé : la crête finale est attendue en 2027. Le titre de plus haut barrage du monde reste donc à venir. Les médias chinois cités par le magazine chiffrent le remblai à plus de 42 millions de mètres cubes, une information de seconde main."
+      "Selon Global News, Trump a dit qu’il ne signerait pas la loi parce qu’elle n’est « pas nécessaire », et qu’elle porte « gravement atteinte » aux relations avec la Chine. Global News donne le 1er janvier comme date d’entrée en vigueur.",
+      "Le texte demande aussi d’identifier les attaques d’« extraction de modèle » contre des modèles d’IA fermés américains, c’est-à-dire la copie de leurs capacités par des requêtes en masse."
      ]
     },
     {
      "type": "texte",
-     "titre": "Le réservoir et la rivière",
+     "titre": "Ce qu’on ne sait pas encore",
      "paragraphes": [
-      "Le réservoir contient 2,9 milliards de mètres cubes, selon Global Times. CGTN attend de lui un apport d’environ 6,6 milliards de kilowattheures par an aux 20 centrales situées en aval, sans expliquer le mécanisme.",
-      "Selon la même chaîne, la production propre du bassin de la Dadu devrait dépasser 100 milliards de kilowattheures par an."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Un chantier difficile",
-     "paragraphes": [
-      "International Water Power cite parmi les difficultés l’altitude, les séismes, les fortes contraintes dans la roche et les pentes raides. Un article du Journal of Rock Mechanics and Geotechnical Engineering, mentionné par le magazine, traite du traitement des fondations, des matériaux du remblai, de l’étanchéité du noyau, de la sécurité sismique et de la prévention des coups de toit, c’est-à-dire des éclatements brutaux de roche sous contrainte.",
-      "Je n’ai pas lu cet article."
+      "Les règles d’application dépendent d’un service du ministère du Commerce, le BIS, qui doit les écrire dans les mois qui viennent. Le texte n’impose pas de coupure à distance des puces ni de blocage géographique.",
+      "Les comptes rendus diffèrent sur certains points : Global News écrit que la loi interdit la vente à la Chine des puces Blackwell de Nvidia, ce que le résumé de Sidley ne dit pas. Je n’ai pas tranché."
      ]
     }
    ],
    "mots": [
     [
-     "Mégawatt (MW)",
-     "unité de puissance : un million de watts. Mille mégawatts font un gigawatt."
+     "GPU",
+     "processeur graphique, circuit très utilisé pour entraîner et faire tourner les modèles d’IA."
     ],
     [
-     "Kilowattheure (kWh)",
-     "unité d’énergie : un kilowatt fourni pendant une heure. Un milliard de kWh font un térawattheure (TWh)."
+     "Licence d’exportation",
+     "autorisation que l’État exige avant de vendre certains produits à l’étranger."
     ],
     [
-     "Enrochement à noyau",
-     "barrage fait de roches entassées, avec une partie centrale qui retient l’eau."
+     "BIS",
+     "service du ministère américain du Commerce qui délivre ces licences."
     ],
     [
-     "Groupe",
-     "ensemble d’une turbine et de son alternateur qui produit l’électricité."
+     "Extraction de modèle",
+     "copie des capacités d’un modèle d’IA en l’interrogeant massivement."
     ]
    ],
-   "note": "Les chiffres viennent de médias officiels chinois (CGTN et Global Times, le 14 décembre 2026) et d’International Water Power ; je n’ai pas de source indépendante. La hauteur du barrage est une valeur prévue, pas mesurée. Je n’ai pas trouvé le coût du projet, et aucune source ne dit si la centrale fait aussi du stockage par pompage. Les sources divergent sur 2015 : l’une parle d’approbation, l’autre de début des travaux.",
+   "note": "Le contenu du texte vient du résumé d’un cabinet d’avocats (Sidley), pas du texte de loi, que je n’ai pas lu. La date du 1er janvier et les propos de Trump viennent de Global News ; je n’ai pas vérifié la promulgation. Les deux sources ne couvrent pas les mêmes points, d’où des ambiguïtés signalées dans l’article.",
    "sources": [
     {
-     "titre": "CGTN : Chinese hydropower station set to generate 7.7 billion kWh annually (anglais)",
-     "url": "https://news.cgtn.com/news/2026-12-14/Chinese-hydropower-station-set-to-generate-7-7-billion-kWh-annually-1SRJiHqn4Qg/p.html",
-     "date": "14 déc. 2026"
+     "titre": "Sidley Austin : Congress passes new AI chip export controls, five key takeaways (anglais)",
+     "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways",
+     "date": "23 déc. 2026"
     },
     {
-     "titre": "International Water Power : China’s Shuangjiangkou hydropower project reaches full capacity (anglais)",
-     "url": "https://www.waterpowermagazine.com/news/chinas-shuangjiangkou-hydropower-project-reaches-full-capacity/",
-     "date": "14 déc. 2026"
-    },
+     "titre": "Global News : US chips export control law, Trump (anglais)",
+     "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+     "date": "27 déc. 2026, mis à jour le 29 déc. 2026"
+    }
+   ],
+   "liens": [
     {
-     "titre": "Global Times : article sur la pleine capacité de Shuangjiangkou (anglais)",
-     "url": "https://www.globaltimes.cn/page/202612/1376200.shtml",
-     "date": "14 déc. 2026"
+     "date": "2026-12-31",
+     "id": "gemini4",
+     "titre": "Google : un pirate a copié le code de deux modèles Gemini 4 dans un environnement de test"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-shuangjiangkou.webp",
-    "page": "https://www.pexels.com/photo/massive-water-flow-on-a-dam-2796964/",
-    "credit": "Sharath G., licence Pexels",
+    "url": "img/2027-01-01-puces.webp",
+    "page": "https://www.pexels.com/photo/close-up-of-electronic-microchips-on-circuit-board-36169774/",
+    "credit": "Jakub Pabis, licence Pexels",
     "genre": "illustration",
-    "legende": "Illustration : de l’eau qui déborde du barrage de Srisailam, en Inde. Ce n’est pas Shuangjiangkou.",
-    "alt": "Eau qui s’écoule en masse sur un grand barrage"
+    "legende": "Illustration : des puces électroniques sur une carte. Ce ne sont pas des puces d’IA visées par la loi.",
+    "alt": "Gros plan de puces électroniques sur une carte de circuit imprimé"
    }
   },
   {
-   "id": "export",
+   "id": "colleague",
    "categorie": "pratique",
    "rubrique": "À essayer",
-   "titre": "Claude Code : garder une trace de la conversation avec /export",
+   "titre": "Tester sa demande auprès d’un collègue imaginaire avant de l’envoyer à l’IA",
    "une": [
-    "Dans Claude Code, la commande /export enregistre la conversation en cours en texte brut. Elle sert à garder la trace d’un choix ou à le transmettre à quelqu’un. Anthropic développe Claude Code et Claude, le modèle qui rédige cette veille."
+    "Avant d’envoyer une demande à une IA, relisez-la comme si vous la donniez à un collègue qui arrive et connaît peu votre contexte. S’il serait perdu, l’IA le sera aussi, selon la documentation d’Anthropic. Ce test ne coûte rien et fonctionne avec n’importe quel assistant. Anthropic développe Claude, le modèle qui rédige cette veille."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "À quoi ça sert",
      "paragraphes": [
-      "Vous avez passé une heure avec Claude Code à choisir une solution, et vous voulez en garder la trace ou la montrer à un collègue. Selon la documentation, /export exporte la conversation en cours en texte brut.",
-      "Sans nom de fichier, une fenêtre propose de copier le texte dans le presse-papiers ou de l’enregistrer dans un fichier. Avec un nom de fichier, la commande écrit directement dans ce fichier."
+      "Vous écrivez vite : « Écris un message pour les voisins. » Vous savez de quoi il s’agit, l’IA non. Elle devinera le sujet, le ton et la longueur, et la réponse sera à reprendre.",
+      "La documentation d’Anthropic compare l’IA à un employé brillant mais nouveau, qui ne connaît ni vos habitudes ni votre manière de travailler. Elle propose un test : montrer la demande à un collègue qui connaît peu la tâche et lui demander de l’exécuter."
      ]
     },
     {
      "type": "exemple",
      "titre": "À recopier",
-     "code": "/export decision-base-de-donnees.txt",
-     "texte": "À taper dans Claude Code, avec le nom de fichier de votre choix. L’exemple est de moi, non testé. Pour récupérer seulement la dernière réponse, /copy la copie dans le presse-papiers (un sélecteur peut s’afficher s’il y a des blocs de code), et /copy 2 prend l’avant-dernière."
+     "code": "Rédige un message de 5 lignes pour les voisins de mon immeuble : l’eau sera coupée mardi de 9 h à 12 h pour des travaux. Ton poli et simple. Ils ne connaissent pas l’entreprise de travaux. Termine par une phrase qui invite à me contacter en cas de besoin.",
+     "texte": "À envoyer à l’assistant de votre choix, en changeant les détails. Elle dit l’objectif, la longueur, le ton, ce que les lecteurs savent et la dernière phrase attendue. L’exemple est de moi, non testé."
     },
     {
      "type": "texte",
      "titre": "Limites et accès",
      "paragraphes": [
-      "À partir de la version 2.1.327, la commande refuse un nom de fichier qui existe déjà : choisissez un nom neuf. La documentation ne dit pas où le fichier est écrit quand on ne donne qu’un nom, et je ne l’ai pas vérifié.",
-      "Relisez le texte avant de le partager : il reprend la conversation, donc ce que vous y avez écrit (conseil de ma part). Je n’ai pas vérifié l’abonnement nécessaire pour utiliser Claude Code."
+      "Ce test n’assure pas une bonne réponse : il évite surtout les malentendus. Si le résultat est faux, regardez d’abord ce qui manquait à votre demande (conseil de ma part). La documentation recommande aussi d’être précis sur la forme de la réponse et sur les contraintes.",
+      "La méthode ne dépend d’aucun produit. Je n’ai pas vérifié quel compte ou abonnement chaque assistant exige."
      ]
     }
    ],
    "mots": [
     [
-     "Texte brut",
-     "texte sans mise en forme, que n’importe quel éditeur peut ouvrir."
+     "Contexte",
+     "ce que l’IA doit savoir pour bien faire la tâche : objectif, public, contraintes."
     ],
     [
-     "Presse-papiers",
-     "mémoire temporaire où l’on place un texte copié pour le coller ailleurs."
+     "Consigne",
+     "la demande écrite que l’on envoie à l’IA."
     ],
     [
-     "Session",
-     "une conversation avec Claude Code, du début à la fin."
+     "Assistant",
+     "outil d’IA avec lequel on discute, comme Claude, ChatGPT ou Gemini."
     ]
    ],
-   "note": "Fiche fondée sur la documentation officielle de Claude Code, développé par Anthropic comme Claude, le modèle qui rédige cette veille : pas une publicité. Commandes vérifiées le 31 décembre 2026. L’exemple n’a pas été testé.",
+   "note": "Fiche fondée sur la page « Prompting best practices » de la documentation officielle d’Anthropic, consultée le 1er janvier 2027 : Anthropic développe Claude, le modèle qui rédige cette veille, ce n’est pas une publicité, et le conseil vaut pour tout assistant. L’exemple n’a pas été testé. Je n’ai pas trouvé dans cette page de conseil sur l’adaptation au niveau d’expertise de l’utilisateur.",
    "sources": [
     {
-     "titre": "Claude Code Docs : Commands (anglais)",
-     "url": "https://code.claude.com/docs/en/commands",
-     "date": "consultée le 31 déc. 2026"
+     "titre": "Claude Platform Docs : Prompting best practices (anglais)",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+     "date": "consultée le 1er janv. 2027"
     }
    ]
   }

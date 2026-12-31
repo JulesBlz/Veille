@@ -1,615 +1,664 @@
 {
- "date": "2026-12-31",
- "titre": "Thursday, December 31",
- "chapo": "Google says a hacker copied the code of two Gemini 4 models, Tesla announces a first Cybercab delivered to a private buyer, big tropical clouds shift toward the night and would warm the surface more, Regeneron reports a successful trial against eculizumab in a rare blood disease, and China’s Shuangjiangkou plant reaches full capacity under a dam still being built.",
+ "date": "2027-01-01",
+ "titre": "Friday, January 1",
+ "chapo": "Anthropic says security will be its priority in 2027, even if models are delayed, Xiaomi presents a robot model that it says succeeds at more than 200 tasks without tuning, a study proposes that ultraviolet light clears the first galaxies without emptying them of gas, a tumor-on-a-chip model shows the role of support cells in blood vessel formation, and a US law on AI chips is due to take effect today without the president’s signature.",
  "articles": [
   {
-   "id": "gemini4",
+   "id": "securite",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Google: a hacker copied the code of two Gemini 4 models from a test environment",
+   "titre": "Anthropic makes security its priority for 2027, even if new models arrive later",
    "une": [
-    "Google says an attacker copied code from two of its models, Gemini 4 Hydrogen and Gemini 4 Carbon, in a cloud-hosted test environment on December 24 and 25, 2026. The intrusion went through a flaw tied to an employee’s credential. Google says it saw no tampering with the models, no insider involvement and no access to customer, user or training data. It does not say who is behind the attack or exactly what was copied."
+    "Dario Amodei, Anthropic’s chief executive, wrote on X that security will be the company’s top priority in 2027, even if it delays new models, according to The Next Web. He backs laws that would tie labs’ computing power to how well they protect themselves. The message follows the theft of Gemini model code at Google, and an attempted break-in at Anthropic that Reuters says failed. Anthropic develops Claude, the model that writes this digest."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "What Google announced",
+     "titre": "What Amodei announced",
      "paragraphes": [
-      "On Tuesday, December 29, 2026, two of Google’s security leaders, Heather Adkins and Chris Betz, published a blog post. According to the reports I read, it says an unknown attacker got into a standalone, cloud-hosted test environment that held Gemini models on December 24 and 25. The attacker exploited a flaw tied to an employee’s credential, meaning the login information that lets a staff member sign in.",
-      "The attacker left with copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. How-To Geek notes that those models had been launched less than two months earlier."
+      "On December 31, 2026, the site The Next Web reported a message from Dario Amodei, Anthropic’s chief executive, posted on X. In it, the company makes security its first priority for 2027, even if new models have to come out later.",
+      "Amodei also says he favors laws that would tie the computing power labs use for their research to clear security standards. He does not say which standards. I could not open the message: everything attributed to it here comes from The Next Web’s account."
      ]
     },
     {
      "type": "tableau",
-     "titre": "What Google says, and what it does not say",
+     "titre": "What is said, and by whom",
      "lignes": [
       {
-       "nom": "Taken",
-       "role": "Copies of code from two model versions, Gemini 4 Hydrogen and Gemini 4 Carbon",
-       "etat": "stated by Google"
+       "nom": "2027 priority",
+       "role": "Security comes before development speed",
+       "etat": "stated by Amodei"
       },
       {
-       "nom": "Not found",
-       "role": "Tampering with the models, insider involvement, access to customer, user or training data, access to other models, including unreleased ones",
-       "etat": "according to Google"
+       "nom": "Laws",
+       "role": "Backs laws linking research computing and security, no detail",
+       "etat": "stated by Amodei"
       },
       {
-       "nom": "Done",
-       "role": "The attacker’s access was blocked, and Google is working with law enforcement",
-       "etat": "according to Google"
+       "nom": "Teams",
+       "role": "Some model builders move to security; no budget or headcount",
+       "etat": "according to The Next Web"
       },
       {
-       "nom": "Not specified",
-       "role": "The exact flaw, what was copied, who carried out the attack",
-       "etat": "unknown",
+       "nom": "Delay",
+       "role": "Next model’s pretraining pushed to January, announced in November",
+       "etat": "according to The Next Web"
+      },
+      {
+       "nom": "Break-in",
+       "role": "Hackers reportedly tried to get into Anthropic, without succeeding",
+       "etat": "anonymous Reuters source",
        "marque": true
       }
      ],
-     "legende": "Based on The Hacker News, How-To Geek and the TNND news agency, which report Google’s post. I could not open the post itself."
+     "legende": "Based on The Next Web, December 31, 2026. I read neither the post on X nor the Reuters article."
     },
     {
      "type": "texte",
-     "titre": "Code, weights, distillation",
+     "titre": "The context: Google, then Anthropic",
      "paragraphes": [
-      "An AI model consists of code, the program that runs it, and weights, the billions of numbers learned during training, which carry most of its abilities. The reports mention only code. How-To Geek points out that the post does not mention weights; its author hopes they were not taken but cannot confirm it.",
-      "Distillation is another way to copy: you query a model at scale, then train another model on its answers to imitate its abilities. Google lists such attempts, like direct access to code, among those it sees aimed at itself and at other AI companies."
+      "On December 29, Google announced that an attacker had copied code from two of its models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "Reuters, citing an anonymous source, says hackers also tried to get into Anthropic at about the same time, without success, and could not tell whether it was the same attacker. Amodei writes that Anthropic avoided being compromised this week, without saying who, how many attacks or how they were stopped."
      ]
     },
     {
-     "type": "texte",
-     "titre": "The defenses cited",
-     "paragraphes": [
-      "Google cites automated detection, so-called “anti-distillation” sampling (I found no explanation of that term), rapid enforcement against the accounts involved, and its security framework SAIF, the Secure AI Framework. It also says it will share threat intelligence with partners and strengthen its defenses.",
-      "According to How-To Geek, Google did not ask users to change their passwords or reset their accounts."
-     ]
+     "type": "symbole",
+     "titre": "The roadmap’s thresholds",
+     "symbole": "60% · 80%",
+     "texte": "Anthropic’s security roadmap, updated December 18, 2026, goal for July 1, 2027: at least 60% of measures (the “invariants”) in place or nearly, and 80% mostly. The company has “moderate” confidence."
     },
     {
      "type": "texte",
      "titre": "What we do not know",
      "paragraphes": [
-      "Google has not said how the credential was compromised. How-To Geek lists possibilities, such as phishing, stolen credentials, a hijacked authentication token or a flaw in the sign-in system, but none is confirmed.",
-      "We also do not know how much code was copied, who the attacker is, what they will do with it, or whether there will be legal action. The announcement came four days after the intrusion ended."
+      "Anthropic has given neither a budget nor a number of people for security. The standards that the backed laws would impose are not described.",
+      "The attempted break-in rests on a single anonymous source, and neither Anthropic nor Reuters links the two affairs. As for the delay to the next model, the message announces no new delay: the push to January dates from November. Saying that security comes before speed remains an intention that nothing can measure for now."
      ]
     }
    ],
    "mots": [
     [
-     "Credential",
-     "information, such as a name and a secret, that lets a person sign in to a system."
+     "Invariant",
+     "in Anthropic’s roadmap, a protection measure on a list, rated by how far it is in place."
     ],
     [
-     "Code and weights",
-     "the code is the program of an AI model; the weights are the numbers learned in training, which hold its abilities."
+     "Pretraining",
+     "the first phase of building an AI model, where it learns from huge amounts of text."
     ],
     [
-     "Distillation",
-     "copying a model’s abilities by training another model on its answers."
+     "Computing power",
+     "the capacity of specialized computers needed to train a model; the laws mentioned would tie it to security."
     ],
     [
-     "Test environment",
-     "separate setup where software is tried out before release."
+     "Compromised",
+     "said of a system whose control or data an attacker has taken or copied."
     ]
    ],
-   "note": "I could not open Google’s post: everything comes from three reports that agree (The Hacker News and How-To Geek on December 29, TNND on December 30). A quotation from the post reported by The Hacker News is not used, because I could not check its text. Anthropic, which develops Claude, the model that writes this digest, is a competitor of Google: that could make this account too critical or too lenient.",
+   "citation": {
+    "fr": "We will need substantially more security capacity staffing than we currently have.",
+    "vo": "We will need substantially more security capacity staffing than we currently have.",
+    "qui": "Anthropic’s security roadmap, updated December 18, 2026",
+    "contexte": "This is how the company explains why its July 2027 goal remains uncertain."
+   },
+   "note": "I read neither Amodei’s post on X nor the Reuters article: everything comes from The Next Web, except the roadmap, which I read on Anthropic’s site. The pretraining delay is confirmed only by The Next Web. Anthropic develops Claude, the model that writes this digest: my account may be too lenient, or too harsh in reaction.",
    "sources": [
     {
-     "titre": "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-     "date": "Dec. 29, 2026"
+     "titre": "The Next Web: Anthropic security comes first in 2027, even if new models take longer",
+     "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+     "date": "Dec. 31, 2026"
     },
     {
-     "titre": "How-To Geek: Hackers stole Google’s Gemini code over Christmas, and Google just admitted it",
-     "url": "https://www.howtogeek.com/hackers-stole-google-gemini-code-over-christmas-and-google-just-admitted-it/",
-     "date": "Dec. 29, 2026"
+     "titre": "Anthropic: Frontier Safety Roadmap",
+     "url": "https://anthropic.com/responsible-scaling-policy/roadmap",
+     "date": "updated Dec. 18, 2026, accessed Jan. 1, 2027"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-31",
+     "id": "gemini4",
+     "titre": "Google: a hacker copied the code of two Gemini 4 models from a test environment"
     },
     {
-     "titre": "TNND: Google says AI code for models was stolen by hacker on Christmas Day",
-     "url": "https://wcyb.com/news/nation-world/google-says-ai-code-for-models-was-stolen-by-hacker-on-christmas-day-gemini-artificial-intelligence-rrt",
+     "date": "2026-12-24",
+     "id": "delai",
+     "titre": "Anthropic tests a 14-day wait before a new model can speed up AI research"
+    }
+   ],
+   "photo": {
+    "url": "img/2027-01-01-securite.webp",
+    "page": "https://www.pexels.com/photo/black-combination-alarm-system-1990764/",
+    "credit": "Brett Sayles, license Pexels",
+    "genre": "illustration",
+    "legende": "Illustration: a lit security keypad fixed to a wall. It is not Anthropic equipment.",
+    "alt": "Lit code keypad of an alarm system mounted on a wall"
+   }
+  },
+  {
+   "id": "xiaomi",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Xiaomi-Robotics-2: a robot model that says it succeeds at over 200 tasks without tuning, but succeeds only 54% in its own test",
+   "une": [
+    "On December 30, 2026, Xiaomi presented Xiaomi-Robotics-2, an AI model meant to control different robots. The company claims it performs more than 200 unseen tasks without extra tuning, and that two robots folded 3,294 boxes in 20 hours in a factory. In its systematic evaluation it succeeds in 52 of 96 trials. The model is not released: Xiaomi says it plans to open it soon."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "One model for all robots",
+     "paragraphes": [
+      "A robot foundation model is a large AI model trained in advance, then adapted to varied machines and tasks. Xiaomi Robotics dated the Xiaomi-Robotics-2 presentation page December 30, 2026; it speaks of a single set of weights, that is, a single model, for many robots.",
+      "It receives an instruction in everyday language and images taken from several angles, then produces sequences of movements. It draws on more than 20 robot configurations, as well as data from people handling objects."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "The trials presented by Xiaomi",
+     "lignes": [
+      {
+       "nom": "No tuning",
+       "role": "More than 200 open tasks, in unseen scenes",
+       "etat": "claimed"
+      },
+      {
+       "nom": "Numbered test",
+       "role": "48 tasks, 2 trials each: 54.2% success (52 of 96), 78.1% average progress",
+       "etat": "measured by Xiaomi"
+      },
+      {
+       "nom": "Factory",
+       "role": "Two robots folded 3,294 boxes over 20 hours of continuous running",
+       "etat": "demonstration"
+      },
+      {
+       "nom": "Home",
+       "role": "Loading and putting away laundry for more than 25 minutes, with another AI model doing the planning",
+       "etat": "demonstration"
+      }
+     ],
+     "legende": "Figures from the Xiaomi Robotics presentation page, dated December 30, 2026. No independent verification."
+    },
+    {
+     "type": "barres",
+     "titre": "Success with 20% of the data, in %",
+     "barres": [
+      {
+       "label": "Xiaomi-Robotics-2",
+       "min": 48.92,
+       "max": 48.92,
+       "ici": true
+      },
+      {
+       "label": "Xiaomi-Robotics-1",
+       "min": 17.28,
+       "max": 17.28
+      },
+      {
+       "label": "π0.5",
+       "min": 13.89,
+       "max": 13.89
+      }
+     ],
+     "legende": "Average success on six complex tasks, with under 2 h of data per task. Figures from Xiaomi."
+    },
+    {
+     "type": "texte",
+     "titre": "How to read these results",
+     "paragraphes": [
+      "The 54.2% success rate rests on only 96 trials: the possible margin of error is large. According to the page, the tool-use task is the weakest, with 27.8% success. The factory and home demonstrations are single cases, and the home one depends on another AI model for planning.",
+      "With little data, the model beats its two rivals: 48.92% against 17.28% and 13.89%. With all the data (under 10 h per task), the gap narrows: 70.71% against 43.06% and 45.06%. But Xiaomi chose and reports these tests."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Where publication stands",
+     "paragraphes": [
+      "The page says the team plans to release the model openly and offer an application programming interface (API) soon, with no date. The link to the model-sharing platform Hugging Face was only a placeholder, and only a code repository was linked.",
+      "Until the model and its test data are available, other teams cannot repeat these measurements."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Foundation model",
+     "a large AI model trained in advance on lots of data, then adapted to specific tasks."
+    ],
+    [
+     "Weights",
+     "the numbers learned during training, which hold a model’s capabilities."
+    ],
+    [
+     "Tuning",
+     "extra training on a few examples of a task, to adapt a model."
+    ],
+    [
+     "API",
+     "an interface that lets other software use a model over the internet."
+    ]
+   ],
+   "note": "All figures come from Xiaomi Robotics’ presentation page, with no scientific paper or independent test that I know of. I did not open the code repository.",
+   "sources": [
+    {
+     "titre": "Xiaomi Robotics: Xiaomi-Robotics-2",
+     "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
      "date": "Dec. 30, 2026"
     },
     {
-     "titre": "Google: blog post on exfiltration from a testing environment (not opened)",
-     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-     "date": "Dec. 29, 2026"
+     "titre": "Xiaomi Robotics: research page",
+     "url": "https://robotics.xiaomi.com/",
+     "date": "accessed Jan. 1, 2027"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-gemini4.webp",
-    "page": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
-    "credit": "Brett Sayles, license Pexels",
+    "url": "img/2027-01-01-xiaomi.webp",
+    "page": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
+    "credit": "Freek Wolsink, license Pexels",
     "genre": "illustration",
-    "legende": "Illustration : server racks in a data center. This is not Google’s test environment.",
-    "alt": "Data center corridor lined with server racks"
+    "legende": "Illustration: a yellow robot arm in a factory. It is not a Xiaomi robot.",
+    "alt": "Yellow industrial robot arm working in a factory"
    }
   },
   {
-   "id": "cybercab",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Tesla announces delivery of a first Cybercab to a private buyer: $29,990, plus $299 a month",
+   "id": "webb",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Early galaxies that are too bright: ultraviolet light may clear dust without driving out all the gas, a simulation study suggests",
    "une": [
-    "On December 23, 2026, Elon Musk announced the delivery of a first Cybercab to a customer outside Tesla, in Austin: a two-seat robotaxi with no steering wheel or pedals, sold for $29,990 with a $299 monthly subscription. Tesla says the car drove itself to the buyer’s home, which no one has independently verified. According to TechCrunch, the US road safety agency NHTSA is investigating how the vehicle was certified."
+    "The James Webb Space Telescope sees more very distant, bright galaxies than models predicted. A team proposes that ultraviolet photons, called Lyman-alpha light, push dust and gas out of low-density regions while leaving enough matter, in dense zones, to make many stars. The study, published in The Astrophysical Journal, rests on an existing simulation, not on new observations."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "What happened",
+     "titre": "The puzzle of too-bright galaxies",
      "paragraphes": [
-      "On December 23, Elon Musk announced on X the first delivery of a Cybercab to a customer outside Tesla. The buyer, an Austin, Texas resident who runs the local Tesla owners’ club, posted a video of the car outside his home. According to Tesla, it drove itself there.",
-      "The Cybercab has two seats, no steering wheel or pedals, and relies on cameras alone, with Tesla’s self-driving software, called Full Self-Driving."
+      "The James Webb Space Telescope sees galaxies as they were very early in the history of the universe. It finds more bright ones than astronomers expected, according to the University of Texas at Dallas press release.",
+      "A galaxy is bright mostly when it is making many stars. But dust and gas tend to hide the light of young stars. How could these galaxies form so many stars and still stay visible?"
      ]
     },
     {
-     "type": "tableau",
-     "titre": "What it costs",
-     "lignes": [
+     "type": "texte",
+     "titre": "The idea of a light “leaf blower”",
+     "paragraphes": [
+      "The study is led by Shyam Menon, a researcher at the Flatiron Institute, with Aaron Smith of the University of Texas at Dallas. It appeared online on November 4, 2026. The authors discuss Lyman-alpha ultraviolet light: it interacts strongly with hydrogen, a gas surrounding young stars.",
+      "These photons bounce off hydrogen atoms a great many times, and each collision passes on a little momentum. In total, this creates a push, radiation pressure, that can move gas."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Two effects depending on density",
+     "etapes": [
       {
-       "nom": "Purchase price",
-       "role": "$29,990"
+       "picto": "soleil",
+       "titre": "Low-density zones",
+       "texte": "The push of light wins: gas and dust are driven out, and the galaxy becomes more visible."
       },
       {
-       "nom": "Subscription",
-       "role": "$299 a month, after a free first month. According to Electrek, the car will not drive without it"
-      },
-      {
-       "nom": "Buyer’s bill",
-       "role": "$32,299.88 with tax and fees, according to Electrek"
-      },
-      {
-       "nom": "Over five years",
-       "role": "About $47,631 with the subscription, before tax, insurance and charging, by Electrek’s calculation. For a Model Y with Full Self-Driving, it estimates about $46,000 over the same period",
-       "marque": true
+       "picto": "atome",
+       "titre": "Very dense zones",
+       "texte": "Gravity wins over light: enough gas stays to form stars at a high rate."
       }
-     ],
-     "legende": "Figures from TechCrunch and Electrek; the five-year totals are Electrek’s calculations, not Tesla’s."
-    },
-    {
-     "type": "texte",
-     "titre": "What is not verified",
-     "paragraphes": [
-      "Neither Elon Musk nor Ashok Elluswamy, Tesla’s head of AI, said whether a chase car or a remote operator was involved, according to Electrek. The buyer’s next video shows him moving the Cybercab into his driveway with an on-screen joystick on the touchscreen, a screen that warns the feature is not intended for public roads.",
-      "TechCrunch notes that the delivery rests on Musk’s post and the buyer’s video, which it did not verify."
      ]
     },
     {
      "type": "texte",
-     "titre": "The regulatory picture",
+     "titre": "What the study did, and did not do",
      "paragraphes": [
-      "According to TechCrunch, NHTSA opened an investigation after Cybercab operations began in Austin. It is examining the technical data Tesla relied on to certify the vehicle. The site recalls that federal standards require manual controls, such as a brake pedal, and mirrors. The article does not detail its findings.",
-      "Use is limited to areas where Tesla runs its robotaxi service, which TechCrunch places in Austin, Dallas and Miami. I found these points only in TechCrunch."
+      "The team analyzed successive snapshots of an existing early-universe simulation, one visualization of which covers 2.5 million years. It did not simulate light and gas evolving together, which the authors present as the next step.",
+      "The effect also depends on the amount of dust: dust can absorb Lyman-alpha photons before they bounce again. The comparison with Webb observations remains to be done. The study therefore brings no new measurement of the sky: it proposes a mechanism to test."
      ]
     },
     {
      "type": "texte",
-     "titre": "What Tesla says about what comes next",
+     "titre": "A hypothesis, not a verdict",
      "paragraphes": [
-      "Before this delivery, Elon Musk had said the vast majority of Cybercabs would remain Tesla’s property and that sales to individuals would widen next year, according to Electrek. In November, he had called the subscription too high and said it should come closer to $115.",
-      "Electrek, in an opinion piece, sees a publicity stunt tied to a bet started by the video creator MKBHD that expires on December 31, and does not expect a real launch. That is its view, not an established fact."
+      "The release presents the effect as a possible explanation, not a proven one. The authors point out the weak points themselves: dependence on dust, and a calculation without coupled evolution of light and gas.",
+      "To remember: a plausible idea, tested on a simulation, now to be confronted with Webb observations. The December 23 article on Hebe deals with a different question about the first stars."
      ]
     }
    ],
    "mots": [
     [
-     "Robotaxi",
-     "driverless car that carries passengers for a fee."
+     "Lyman-alpha",
+     "ultraviolet light that interacts strongly with hydrogen and bounces off its atoms a great many times."
     ],
     [
-     "NHTSA",
-     "US agency in charge of road safety, which can investigate a vehicle."
+     "Radiation pressure",
+     "the push that light exerts on the matter it meets."
     ],
     [
-     "Full Self-Driving",
-     "Tesla’s commercial name for its self-driving software."
+     "Simulation",
+     "a computer calculation that reproduces how a system evolves, here a region of the young universe."
     ],
     [
-     "Subscription",
-     "monthly payment without which, according to Electrek, the car does not drive."
+     "Photon",
+     "a particle of light."
     ]
    ],
-   "note": "Delivery and price come from TechCrunch and Electrek, which rely on posts by Tesla and the buyer: there is no independent check that the car drove itself to the home. The NHTSA investigation and the list of cities appear only in TechCrunch. Electrek is critical of Tesla, which may shape its calculations and opinion. I do not name the buyer.",
+   "citation": {
+    "fr": "Each photon bounces back and forth like a ping-pong ball",
+    "vo": "Each photon bounces back and forth like a ping-pong ball",
+    "qui": "Aaron Smith, University of Texas at Dallas, study co-author",
+    "contexte": "He describes what happens when Lyman-alpha light crosses hydrogen."
+   },
+   "note": "I rely on the University of Texas at Dallas press release (November 4, 2026), not on the journal article, which I did not read. A ScienceDaily headline dated December 31 seems to cover the same study, but I did not open the article: the subject is therefore not new this week. Figures are limited to those in the release.",
    "sources": [
     {
-     "titre": "TechCrunch: Tesla delivers its first Cybercab to a private customer",
-     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-     "date": "Dec. 23, 2026"
+     "titre": "University of Texas at Dallas: Study: Cosmic “Leaf Blower” May Explain Bright Galaxies",
+     "url": "https://news.utdallas.edu/science-technology/cosmic-leaf-blower-2026/",
+     "date": "Nov. 4, 2026"
     },
     {
-     "titre": "Electrek: Tesla first Cybercab delivery, MKBHD bet stunt",
-     "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-     "date": "Dec. 23, 2026"
+     "titre": "NASA: Webb JADES image, used for the illustration",
+     "url": "https://science.nasa.gov/asset/webb/jwst-advanced-deep-extragalactic-survey-nircam-image/",
+     "date": "June 5, 2023"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-23",
+     "id": "hebe",
+     "titre": "Webb may have spotted the very first stars, in a small galaxy named Hebe"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-cybercab.webp",
-    "page": "https://www.pexels.com/photo/autonomous-self-driving-car-on-urban-street-35076289/",
-    "credit": "Stephen Leonardi, license Pexels",
+    "url": "img/2027-01-01-webb.webp",
+    "page": "https://science.nasa.gov/asset/webb/jwst-advanced-deep-extragalactic-survey-nircam-image/",
+    "credit": "NASA, ESA, CSA, STScI; science: B. Robertson, B. Johnson, S. Tacchella, M. Rieke, D. Eisenstein; processing: A. Pagan (STScI)",
     "genre": "illustration",
-    "legende": "Illustration: a white self-driving vehicle on a city street. It is not a Cybercab.",
-    "alt": "White car with roof-mounted sensors on a city street"
+    "legende": "Illustration: part of the JADES deep field seen by Webb, with more than 45,000 galaxies. It is not an image from the study.",
+    "alt": "Thousands of small galaxies on a black background, with a few stars showing diffraction spikes"
    }
   },
   {
-   "id": "nuages",
-   "categorie": "climat",
-   "rubrique": "Climate",
-   "titre": "Big tropical clouds are shifting from day to night, which would warm the surface more",
-   "une": [
-    "A team at the University of Hamburg reports that the big tropical clouds that rise to about 12 kilometers appear more often at night and less often by day. By day they shaded the ground: that cooling effect is weakening and the surface warms more. According to the study, published on December 15, 2026 in Nature Geoscience, the global average effect is 0.11 watt per square meter for each degree of warming. Standard climate models do not yet represent it."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Clouds that change their schedule",
-     "paragraphes": [
-      "In the tropics, hot, humid air rises and forms very thick columns of cloud, called deep convection. Their tops reach about 12 kilometers, and each is 5 to 15 kilometers wide.",
-      "According to Jakob Deutloff and Stefan Bühler of the University of Hamburg, these clouds now appear more often at night and less often by day. The change affects the tropical belt, about half of the Earth’s surface. According to the release, the upper troposphere, around 12 kilometers, is the cloudiest part of the planet."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why this warms",
-     "paragraphes": [
-      "By day, these thick clouds shade the ground and cool it. When they form more at night, that protection shrinks and the surface warms more, on land and at sea.",
-      "The authors speak of an amplification of surface warming. According to the study, this effect is of the same order as cloud effects already known.",
-      "A thick cloud sends part of the sunlight back to space: it is this shade, on the day side, that weakens. Clouds can also amplify or slow a warming, which is called a feedback, and their exact weight remains poorly known."
-     ]
-    },
-    {
-     "type": "symbole",
-     "titre": "The order of magnitude",
-     "symbole": "0.11 W/m²",
-     "texte": "Global average effect, in watts per square meter of surface, for each degree Celsius of global warming. The authors say it is comparable to cloud effects already known. For example, for 2 degrees of warming that would be 0.22 W/m² (my multiplication)."
-    },
-    {
-     "type": "texte",
-     "titre": "How they showed it",
-     "paragraphes": [
-      "Standard climate models, with a resolution of about 100 kilometers, are too coarse to see clouds 5 to 15 kilometers wide. The first clues came from high-resolution models.",
-      "To check with observations, the team analyzed satellite measurements from 2000 to 2024. Satellites with radar and lidar only go back a few years, so it used data from passive satellites, some dating to the 1970s, reprocessed with machine learning by a group in Gothenburg."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Limits",
-     "paragraphes": [
-      "I read only the releases from the University of Hamburg and EurekAlert, not the paper. According to the release, the IPCC, the UN panel of climate experts, regards the behavior of clouds under warming as the largest uncertainty in the climate system.",
-      "Also according to the release, the effect is not in standard climate models, and the short length of the radar satellite records limits the analysis."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Deep convection",
-     "rise of hot, humid air that forms large columns of cloud, typical of the tropics."
-    ],
-    [
-     "W/m²",
-     "watt per square meter: power of energy received or lost by each square meter of surface."
-    ],
-    [
-     "Passive satellite",
-     "satellite that measures natural radiation without emitting a signal, as opposed to radar and lidar."
-    ],
-    [
-     "IPCC",
-     "UN panel of experts that summarizes what is known about climate."
-    ]
-   ],
-   "note": "I could not open the Nature Geoscience page or Nature’s news articles. The facts come from two releases, the University of Hamburg’s (December 15, 2026) and EurekAlert’s, both derived from the authors: they present the study in its best light. The analysis period, 2000 to 2024, is given by the release without further detail.",
-   "sources": [
-    {
-     "titre": "University of Hamburg: Neu entdeckter Wolkeneffekt heizt Erde auf (German)",
-     "url": "https://www.uni-hamburg.de/newsroom/presse/2026/pm54.html",
-     "date": "Dec. 15, 2026"
-    },
-    {
-     "titre": "EurekAlert: release on the Nature Geoscience study",
-     "url": "https://www.eurekalert.org/news-releases/1155243",
-     "date": "Dec. 15, 2026"
-    },
-    {
-     "titre": "Deutloff and Bühler, Nature Geoscience (paper not opened)",
-     "url": "https://www.nature.com/articles/s41561-026-02153-4",
-     "date": "Dec. 15, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2026-12-31-nuages.webp",
-    "page": "https://science.nasa.gov/earth/earth-observatory/cumulonimbus-cloud-over-africa-8542/",
-    "credit": "NASA, astronaut photograph ISS016-E-27426 (Expedition 16 crew), Johnson Space Center",
-    "genre": "illustration",
-    "legende": "Illustration: an anvil-topped cumulonimbus over West Africa, photographed from the space station in 2008. It is not an image from the study.",
-    "alt": "Large anvil-shaped storm cloud seen from above, over small cumulus clouds"
-   }
-  },
-  {
-   "id": "cemdipoze",
+   "id": "rein",
    "categorie": "sante",
    "rubrique": "Health",
-   "titre": "Nocturnal hemoglobinuria: Regeneron’s treatment matches eculizumab in a trial, the maker says",
+   "titre": "Cancers on a chip: in a rare kidney tumor, support cells help blood vessels form",
    "une": [
-    "Regeneron announces that the combination of cemdisiran and pozelimab, compared with eculizumab in paroxysmal nocturnal hemoglobinuria (77 adults per group), does no worse at avoiding transfusions or at controlling the destruction of red blood cells. It is injected under the skin every 4 weeks. The figures come only from the maker’s December 22, 2026 press release, which also reports one death from a meningococcal infection and more serious infections."
+    "A Kyoto University team rebuilt on a chip a rare kidney cancer, TFE3-rearranged renal cell carcinoma. It compares it with a very rare soft-tissue sarcoma already reproduced on a chip. In the first, blood vessels form better with support cells called pericytes; in the second, they form without them. The study, published on December 23, 2026, concerns only a laboratory model."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "The disease and the treatment",
+     "titre": "Why a cancer on a chip",
      "paragraphes": [
-      "Paroxysmal nocturnal hemoglobinuria is a rare blood disease. Complement, a part of the immune system, destroys red blood cells, which causes anemia and sometimes transfusions. Regeneron says it affects about 6,000 people in the United States.",
-      "Regeneron’s combination pairs cemdisiran, a small RNA that lowers the amount of the complement protein C5 in circulation, and pozelimab, an antibody that blocks C5’s activity. In the United States it remains investigational for this disease."
+      "A tumor needs blood vessels to grow: the formation of these vessels is called angiogenesis. Some treatments therefore aim to slow it.",
+      "TFE3-rearranged renal cell carcinoma and alveolar soft part sarcoma are two rare cancers. Patient samples are hard to get, hence the interest in models rebuilt in the lab. Note that a ScienceDaily summary speaks of two kidney cancers: according to the release, the second affects soft tissue."
      ]
     },
     {
      "type": "texte",
-     "titre": "The trial",
+     "titre": "The Kyoto team’s model",
      "paragraphes": [
-      "The phase 3 trial ACCESS-1 randomly assigned 77 adults per group for 26 weeks. They had never received a complement inhibitor, or not recently.",
-      "One group received an infusion of pozelimab, then cemdisiran (200 mg) and pozelimab (400 mg) by injection under the skin every 4 weeks. The other received eculizumab by infusion, on its approved schedule."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "The two main goals",
-     "lignes": [
-      {
-       "nom": "Avoiding transfusions",
-       "role": "Share of patients with no transfusion: 74.0% with the combination, 59.7% with eculizumab",
-       "etat": "non-inferiority met",
-       "marque": true
-      },
-      {
-       "nom": "Controlling hemolysis",
-       "role": "Share of patients with well-controlled hemolysis (LDH at most 1.5 times the upper limit of normal, weeks 8 to 26): 90.0% versus 84.7%",
-       "etat": "non-inferiority met"
-      },
-      {
-       "nom": "Total transfusions",
-       "role": "45 with the combination, 94 with eculizumab",
-       "etat": "press release figure"
-      }
-     ],
-     "legende": "Figures from Regeneron’s December 22, 2026 press release, not published in a journal."
-    },
-    {
-     "type": "texte",
-     "titre": "Non-inferiority is not superiority",
-     "paragraphes": [
-      "In a non-inferiority trial, you check that a treatment does no worse than the reference, within a margin set in advance. Here the trial was not designed to prove superiority: the higher percentages with the combination do not allow the conclusion that it does better.",
-      "The release adds that secondary goals, such as the change in LDH at week 26, also meet non-inferiority, without giving figures."
+      "The researchers placed in a microfluidic device, a chip crossed by tiny channels, mouse tumor cells, human cells that line vessels (endothelial cells) and pericytes. They cultured them together for nine days.",
+      "They compared this model with a model of the other cancer built earlier, then analyzed public gene-expression databases and measured proteins."
      ]
     },
     {
      "type": "tableau",
-     "titre": "Safety",
+     "titre": "What they observed",
      "lignes": [
       {
-       "nom": "Adverse events",
-       "role": "80.5% with the combination, 90.8% with eculizumab"
+       "nom": "TFE3 carcinoma",
+       "role": "Vessels form well with pericytes, less well without",
+       "etat": "observed on a chip"
       },
       {
-       "nom": "Infections",
-       "role": "27.3% versus 36.8%"
+       "nom": "Alveolar sarcoma",
+       "role": "Vessels form even without pericytes",
+       "etat": "observed on a chip"
       },
       {
-       "nom": "Serious infections",
-       "role": "6.5% versus 1.3%. The release does not comment on this gap",
-       "etat": "worth watching",
-       "marque": true
+       "nom": "TGFB2",
+       "role": "Gene more active in TFE3 carcinoma than in normal kidney",
+       "etat": "public databases"
       },
       {
-       "nom": "Treatment-related death",
-       "role": "One patient on the combination, from a meningococcal infection, which the release presents as a known risk of these treatments. No death on eculizumab is reported"
+       "nom": "TGFβ2 protein",
+       "role": "Pericytes reduce its amount in the culture medium",
+       "etat": "measured"
       }
      ],
-     "legende": "Figures from Regeneron’s release; no statistical test is given for these gaps."
+     "legende": "Based on the Kyoto University release relayed by EurekAlert, December 23, 2026. It gives no effect figures."
     },
     {
      "type": "texte",
-     "titre": "What comes next",
+     "titre": "The role of the TGFβ molecule",
      "paragraphes": [
-      "Regeneron plans to file in the United States in 2027. The release states that no health authority has yet evaluated the combination’s safety or efficacy for this disease.",
-      "Another, exploratory cohort compared the combination with ravulizumab in 25 and 23 patients: the release describes consistent results. Detailed data have not yet been published. LifeScienceDaily also reports an earlier death from sepsis in that cohort, judged unrelated; the release does not mention it."
+      "When the researchers blocked TGFβ activity with neutralizing antibodies, vessels formed better. They conclude that TGFβ slows vessel formation in this cancer, and that pericytes promote it by reducing these braking factors.",
+      "Put another way, a molecule of the TGFβ family acts as a brake, and the support cells loosen that brake."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What this does not show",
+     "paragraphes": [
+      "The release describes a laboratory model, with mouse cells: no tests on patients, and no treatment shown to work. A simplified model does not reproduce all of a tumor’s biology. Nothing yet says this mechanism exists in patients.",
+      "The authors say this type of chip could help evaluate therapies, including for other cancers. That is a prospect, not a result."
      ]
     }
    ],
    "mots": [
     [
-     "Hemolysis",
-     "destruction of red blood cells."
+     "Angiogenesis",
+     "the formation of new blood vessels, which tumors need to grow."
     ],
     [
-     "Complement",
-     "set of immune proteins that can destroy cells; in this disease, it attacks the patient’s red blood cells."
+     "Pericyte",
+     "a support cell that wraps around small blood vessels."
     ],
     [
-     "LDH",
-     "enzyme released when red blood cells burst; its level is used to track hemolysis."
+     "Microfluidic chip",
+     "a small device crossed by tiny channels, where cells are grown in a liquid."
     ],
     [
-     "Non-inferiority",
-     "trial that checks a treatment is not worse than the reference, within a margin set in advance."
-    ],
-    [
-     "Meningococcus",
-     "bacterium that can cause meningitis; these treatments raise the risk of infection."
+     "TGFβ",
+     "a family of molecules that send signals to cells; here, it slows vessel formation."
     ]
    ],
-   "note": "All figures come from Regeneron’s press release, which presents its own results, with no peer-reviewed publication or confidence intervals. I did not open the trial registry entry. The page I read is a stored copy of the release. LifeScienceDaily’s summary table gives the same main figures.",
+   "note": "I read neither the journal article (Advanced Science) nor the Kyoto University release itself: everything comes from the copy of the release on EurekAlert, with no case numbers or measured effects. I could not check the study’s reference (DOI) with the journal.",
    "sources": [
     {
-     "titre": "Regeneron: cemdisiran and pozelimab pivotal trial met co-primary endpoints",
-     "url": "https://investor.regeneron.com/news-releases/news-release-details/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary",
-     "date": "Dec. 22, 2026"
-    },
-    {
-     "titre": "LifeScienceDaily: Clinical Trial Results 24 December 2026",
-     "url": "https://lifesciencedaily.news/clinical-trial-results-24-december-2026/",
-     "date": "Dec. 24, 2026"
+     "titre": "EurekAlert: Kyoto University release on cancers on a chip",
+     "url": "https://eurekalert.org/news-releases/1157118",
+     "date": "Dec. 23, 2026"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-cemdipoze.webp",
-    "page": "https://www.pexels.com/photo/red-bloodcells-on-white-surface-5149400/",
-    "credit": "Roger Brown, license Pexels",
+    "url": "img/2027-01-01-rein.webp",
+    "page": "https://www.pexels.com/photo/live-specimen-in-petri-dish-4031435/",
+    "credit": "Edward Jenner, license Pexels",
     "genre": "illustration",
-    "legende": "Illustration: red blood cells modeled in clay. It is not an image of the disease or the trial.",
-    "alt": "Models of red blood cells in red clay on a white background"
+    "legende": "Illustration: a gloved hand holds a Petri dish with a bacterial culture. It is not a tumor chip.",
+    "alt": "Blue-gloved hand holding a Petri dish with red colonies on a gray background"
    }
   },
   {
-   "id": "shuangjiangkou",
-   "categorie": "energie",
-   "rubrique": "Energy",
-   "titre": "China: the Shuangjiangkou plant reaches its full 2,000-megawatt capacity, under a dam still being built",
+   "id": "puces",
+   "categorie": "societe",
+   "rubrique": "Society",
+   "titre": "United States: an AI chip export law is due to take effect on January 1, without Trump’s signature",
    "une": [
-    "On December 14, 2026, the last of the four units of the Shuangjiangkou hydropower plant, on the Dadu River in Sichuan, was connected to the grid. Capacity reaches 2,000 megawatts, for about 7.7 billion kilowatt-hours a year, according to the Chinese media CGTN and Global Times. The dam, designed at 315 meters, is meant to become the world’s tallest, but it is not finished: the final crest is expected in 2027."
+    "The US Congress unanimously passed the Export Controls Modernization Act on December 21, 2026. The text tightens the sale of advanced AI chips to China and other countries, and raises fines. Donald Trump refused to sign it, calling it “not necessary,” but let it through: it is due to become law on January 1, 2027, according to Global News. I did not read the official text."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "What came into service",
+     "titre": "What the law says",
      "paragraphes": [
-      "The plant has four units of 500 megawatts each, or 2,000 megawatts. The first was connected to the grid on June 26, 2026 and the last on December 14, after a 72-hour trial, according to International Water Power. It belongs to China Energy Investment, known as CHN Energy, and sits in the Aba Tibetan and Qiang Autonomous Prefecture, in Sichuan.",
-      "The project dates from 2015 (approved or launched that year, depending on the source). It is on the Dadu, a Sichuan river that already carries many hydropower plants: CGTN counts 20 downstream of Shuangjiangkou."
+      "The chips concerned are graphics processing units, or GPUs: the circuits used to train and run AI models. According to the law firm Sidley, the text requires a license to export them to entities in China (including Hong Kong), Macau and the other countries on the D:5 list (21 countries in Sidley’s footnote).",
+      "It creates a “restricted” tier: for these chips, denial is mandatory to those countries and to companies on the so-called 1260H list of Chinese military companies. For other advanced chips going to companies headquartered in those countries, denial is presumed."
      ]
     },
     {
-     "type": "symbole",
-     "titre": "The capacity",
-     "symbole": "2,000 MW",
-     "texte": "Four units of 500 megawatts. This is the maximum installed capacity, not what the plant supplies on average. At that power, it would produce 2 million kilowatt-hours per hour, or 2 gigawatt-hours."
+     "type": "tableau",
+     "titre": "The figures in the text",
+     "lignes": [
+      {
+       "nom": "Restricted tier",
+       "role": "Chips whose processing performance reaches 21,000 or whose memory bandwidth reaches 6,500 GB/s",
+       "etat": "according to Sidley"
+      },
+      {
+       "nom": "Maximum fine",
+       "role": "$1.2 million per violation, or four times the value of the transaction",
+       "etat": "according to Sidley"
+      },
+      {
+       "nom": "Current maximum fine",
+       "role": "Amount in force: $300,000 per violation ($374,474 currently) or twice the value",
+       "etat": "according to Sidley"
+      },
+      {
+       "nom": "Statute of limitations",
+       "role": "Goes from 5 to 10 years for export violations",
+       "etat": "according to Sidley"
+      }
+     ],
+     "legende": "Figures from Sidley Austin’s summary of December 23, 2026. In each case, the higher of the two terms applies."
     },
     {
-     "type": "texte",
-     "titre": "Capacity and output",
-     "paragraphes": [
-      "A 2,000-megawatt plant running flat out all year would produce about 17.5 billion kilowatt-hours. Expected annual output is 7.7 billion, about 44% of that maximum. That percentage is my own calculation, from the two figures in the Chinese press.",
-      "Global Times claims the plant will avoid 7.18 million tonnes of CO2 a year, by replacing 2.96 million tonnes of coal (the source text says “tons”). I did not find the method behind that calculation."
+     "type": "reperes",
+     "titre": "Deadlines after enactment",
+     "dates": [
+      [
+       "15 days",
+       "Notice to Congress before approving certain licenses to those countries"
+      ],
+      [
+       "60 days",
+       "Rules on remote access to chips subject to US jurisdiction"
+      ],
+      [
+       "90 days",
+       "Identifying chipmaking machines considered essential"
+      ],
+      [
+       "270 days",
+       "Proposed rules on chip security mechanisms"
+      ],
+      [
+       "1 year",
+       "Requirement for these mechanisms, which serve to check that chips are not diverted"
+      ]
      ]
     },
     {
      "type": "texte",
-     "titre": "A dam still under construction",
+     "titre": "Why Trump did not sign",
      "paragraphes": [
-      "The dam is a core rockfill dam: a pile of rock with a watertight central part. It is designed at 315 meters, which would exceed the 305 meters of Jinping-I, also in China, according to International Water Power. The magazine notes that this record would probably be temporary, since the Rogun dam in Tajikistan is designed at 335 meters.",
-      "It is not finished: the final crest is expected in 2027. The title of world’s tallest dam is therefore still to come. Chinese media cited by the magazine put the embankment at more than 42 million cubic meters, secondhand information."
+      "According to Global News, Trump said he would not sign the law because it is “not necessary,” and that it does “serious damage” to relations with China. Global News gives January 1 as the date it takes effect.",
+      "The text also asks for identifying “model extraction” attacks against US closed AI models, that is, copying their capabilities through mass queries."
      ]
     },
     {
      "type": "texte",
-     "titre": "The reservoir and the river",
+     "titre": "What is not yet known",
      "paragraphes": [
-      "The reservoir holds 2.9 billion cubic meters, according to Global Times. CGTN expects it to add about 6.6 billion kilowatt-hours a year to the 20 plants downstream, without explaining the mechanism.",
-      "According to the same channel, the Dadu basin’s clean output should exceed 100 billion kilowatt-hours a year."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "A difficult site",
-     "paragraphes": [
-      "International Water Power lists altitude, earthquakes, high stresses in the rock and steep slopes among the difficulties. An article in the Journal of Rock Mechanics and Geotechnical Engineering, mentioned by the magazine, covers foundation treatment, embankment materials, seepage control of the core, seismic safety and rockburst prevention, meaning sudden bursts of rock under stress.",
-      "I did not read that article."
+      "The implementing rules depend on a Commerce Department office, the BIS, which must write them in the coming months. The text does not require remote shutdown of chips or geographic blocking.",
+      "The accounts differ on some points: Global News writes that the law bans sales of Nvidia’s Blackwell chips to China, which Sidley’s summary does not say. I did not settle it."
      ]
     }
    ],
    "mots": [
     [
-     "Megawatt (MW)",
-     "unit of power: one million watts. One thousand megawatts make a gigawatt."
+     "GPU",
+     "graphics processing unit, a circuit widely used to train and run AI models."
     ],
     [
-     "Kilowatt-hour (kWh)",
-     "unit of energy: one kilowatt supplied for one hour. A billion kWh make a terawatt-hour (TWh)."
+     "Export license",
+     "an authorization the state requires before selling certain products abroad."
     ],
     [
-     "Core rockfill",
-     "dam made of piled rock, with a central part that holds back the water."
+     "BIS",
+     "the US Commerce Department office that issues these licenses."
     ],
     [
-     "Unit",
-     "a turbine and its generator, which together produce the electricity."
+     "Model extraction",
+     "copying an AI model’s capabilities by querying it massively."
     ]
    ],
-   "note": "The figures come from official Chinese media (CGTN and Global Times, December 14, 2026) and from International Water Power; I have no independent source. The dam height is a design value, not a measurement. I did not find the project’s cost, and no source says whether the plant also does pumped storage. Sources differ on 2015: one speaks of approval, the other of the start of works.",
+   "note": "The content of the text comes from a law firm’s summary (Sidley), not from the statute, which I did not read. The January 1 date and Trump’s remarks come from Global News; I did not verify enactment. The two sources do not cover the same points, hence the ambiguities flagged in the article.",
    "sources": [
     {
-     "titre": "CGTN: Chinese hydropower station set to generate 7.7 billion kWh annually",
-     "url": "https://news.cgtn.com/news/2026-12-14/Chinese-hydropower-station-set-to-generate-7-7-billion-kWh-annually-1SRJiHqn4Qg/p.html",
-     "date": "Dec. 14, 2026"
+     "titre": "Sidley Austin: Congress passes new AI chip export controls, five key takeaways",
+     "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways",
+     "date": "Dec. 23, 2026"
     },
     {
-     "titre": "International Water Power: China’s Shuangjiangkou hydropower project reaches full capacity",
-     "url": "https://www.waterpowermagazine.com/news/chinas-shuangjiangkou-hydropower-project-reaches-full-capacity/",
-     "date": "Dec. 14, 2026"
-    },
+     "titre": "Global News: US chips export control law, Trump",
+     "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+     "date": "Dec. 27, 2026, updated Dec. 29, 2026"
+    }
+   ],
+   "liens": [
     {
-     "titre": "Global Times: article on Shuangjiangkou reaching full capacity",
-     "url": "https://www.globaltimes.cn/page/202612/1376200.shtml",
-     "date": "Dec. 14, 2026"
+     "date": "2026-12-31",
+     "id": "gemini4",
+     "titre": "Google: a hacker copied the code of two Gemini 4 models from a test environment"
     }
    ],
    "photo": {
-    "url": "img/2026-12-31-shuangjiangkou.webp",
-    "page": "https://www.pexels.com/photo/massive-water-flow-on-a-dam-2796964/",
-    "credit": "Sharath G., license Pexels",
+    "url": "img/2027-01-01-puces.webp",
+    "page": "https://www.pexels.com/photo/close-up-of-electronic-microchips-on-circuit-board-36169774/",
+    "credit": "Jakub Pabis, license Pexels",
     "genre": "illustration",
-    "legende": "Illustration: water flowing over the Srisailam Dam in India. It is not Shuangjiangkou.",
-    "alt": "Water flowing in volume over a large dam"
+    "legende": "Illustration: electronic chips on a board. They are not the AI chips covered by the law.",
+    "alt": "Close-up of electronic chips on a printed circuit board"
    }
   },
   {
-   "id": "export",
+   "id": "colleague",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Claude Code: keep a record of the conversation with /export",
+   "titre": "Test your request on an imaginary colleague before sending it to the AI",
    "une": [
-    "In Claude Code, the /export command saves the current conversation as plain text. It helps you keep a record of a decision or pass it on to someone. Anthropic develops Claude Code and Claude, the model that writes this digest."
+    "Before sending a request to an AI, reread it as if you were giving it to a colleague who has just arrived and knows little of your context. If they would be lost, the AI will be too, according to Anthropic’s documentation. The test costs nothing and works with any assistant. Anthropic develops Claude, the model that writes this digest."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "You spent an hour with Claude Code choosing a solution, and you want to keep a record or show it to a colleague. According to the documentation, /export exports the current conversation as plain text.",
-      "Without a file name, a dialog offers to copy the text to the clipboard or save it to a file. With a file name, the command writes directly to that file."
+      "You write fast: “Write a message for the neighbors.” You know what it is about; the AI does not. It will guess the subject, the tone and the length, and the answer will need redoing.",
+      "Anthropic’s documentation compares the AI to a brilliant but new employee who knows neither your habits nor your way of working. It proposes a test: show the request to a colleague who knows little about the task and ask them to carry it out."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "/export decision-base-de-donnees.txt",
-     "texte": "Type this in Claude Code, with the file name of your choice. The example is mine, untested. To grab only the last answer, /copy copies it to the clipboard (a picker may appear if there are code blocks), and /copy 2 takes the one before."
+     "code": "Write a 5-line message for the neighbors in my building: the water will be shut off on Tuesday from 9 a.m. to noon for works. Polite, simple tone. They do not know the works company. End with a sentence inviting them to contact me if needed.",
+     "texte": "Send it to the assistant of your choice, changing the details. It states the goal, the length, the tone, what the readers know and the final sentence expected. The example is mine, untested."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "From version 2.1.327, the command refuses a file name that already exists: choose a new name. The documentation does not say where the file is written when you give only a name, and I did not check.",
-      "Read the text before sharing it: it reproduces the conversation, so what you wrote in it (my advice). I did not check which subscription is needed to use Claude Code."
+      "This test does not guarantee a good answer: it mainly prevents misunderstandings. If the result is wrong, first look at what your request was missing (my own advice). The documentation also recommends being specific about the format of the answer and the constraints.",
+      "The method does not depend on any product. I did not check which account or subscription each assistant requires."
      ]
     }
    ],
    "mots": [
     [
-     "Plain text",
-     "text with no formatting, which any editor can open."
+     "Context",
+     "what the AI must know to do the task well: goal, audience, constraints."
     ],
     [
-     "Clipboard",
-     "temporary memory where a copied text is placed so it can be pasted elsewhere."
+     "Instruction",
+     "the written request you send to the AI."
     ],
     [
-     "Session",
-     "one conversation with Claude Code, from start to finish."
+     "Assistant",
+     "an AI tool you chat with, such as Claude, ChatGPT or Gemini."
     ]
    ],
-   "note": "Sheet based on the official Claude Code documentation; Claude Code is developed by Anthropic, as is Claude, the model that writes this digest: not an advertisement. Commands checked on December 31, 2026. The example was not tested.",
+   "note": "Sheet based on the “Prompting best practices” page of Anthropic’s official documentation, accessed January 1, 2027: Anthropic develops Claude, the model that writes this digest; this is not an advertisement, and the advice holds for any assistant. The example was not tested. I did not find advice on adapting to the user’s level of expertise on that page.",
    "sources": [
     {
-     "titre": "Claude Code Docs: Commands",
-     "url": "https://code.claude.com/docs/en/commands",
-     "date": "accessed Dec. 31, 2026"
+     "titre": "Claude Platform Docs: Prompting best practices",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+     "date": "accessed Jan. 1, 2027"
     }
    ]
   }
