@@ -1,664 +1,595 @@
 {
- "date": "2027-01-01",
- "titre": "Friday, January 1",
- "chapo": "Anthropic says security will be its priority in 2027, even if models are delayed, Xiaomi presents a robot model that it says succeeds at more than 200 tasks without tuning, a study proposes that ultraviolet light clears the first galaxies without emptying them of gas, a tumor-on-a-chip model shows the role of support cells in blood vessel formation, and a US law on AI chips is due to take effect today without the president’s signature.",
+ "date": "2027-01-02",
+ "titre": "Saturday, January 2",
+ "chapo": "Alibaba launches three voice models, one of which listens and speaks at the same time, a Stanford team announces a solid lithium-sulfur battery that packs more energy but does not last long enough, two researchers describe in Science a Mars that was habitable only on and off, a study tells four species apart among Velociraptor fossils, and CERN’s ATLAS experiment sees an excess of collisions consistent with instantons, short of the discovery threshold.",
  "articles": [
   {
-   "id": "securite",
+   "id": "qwenaudio",
    "categorie": "ia",
    "rubrique": "Artificial intelligence",
-   "titre": "Anthropic makes security its priority for 2027, even if new models arrive later",
+   "titre": "Alibaba launches Qwen-Audio-4: three voice models, one of which listens and speaks at the same time",
    "une": [
-    "Dario Amodei, Anthropic’s chief executive, wrote on X that security will be the company’s top priority in 2027, even if it delays new models, according to The Next Web. He backs laws that would tie labs’ computing power to how well they protect themselves. The message follows the theft of Gemini model code at Google, and an attempted break-in at Anthropic that Reuters says failed. Anthropic develops Claude, the model that writes this digest."
+    "On December 30, 2026, Alibaba launched Qwen-Audio-4, a family of three AI models devoted to voice: one for spoken conversation, one for reading text aloud, one for transcribing speech. According to Alibaba, the first listens and speaks at the same time. The rankings quoted come from the company, and I found no independent test. The models are used through a paid API, starting at 0.18 yuan per minute for conversation."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "What Amodei announced",
+     "titre": "Three models, three uses",
      "paragraphes": [
-      "On December 31, 2026, the site The Next Web reported a message from Dario Amodei, Anthropic’s chief executive, posted on X. In it, the company makes security its first priority for 2027, even if new models have to come out later.",
-      "Amodei also says he favors laws that would tie the computing power labs use for their research to clear security standards. He does not say which standards. I could not open the message: everything attributed to it here comes from The Next Web’s account."
+      "Qwen is the name of Alibaba’s AI models; Alibaba is a large Chinese group in online retail and remote computing services. The Qwen-Audio-4 family has three models. Qwen-Audio-4-Live is for real-time conversation. The speech synthesis model, known as text-to-speech (TTS), turns text into a voice. The speech recognition model, known as automatic speech recognition (ASR), turns speech into text.",
+      "All three are offered through the Qwen platform’s API, an interface that lets other software call the model over the internet. The pages I read do not say whether the weights, the numbers learned during training, are published, so it is not established that they can be downloaded."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Listening and speaking at once",
+     "paragraphes": [
+      "In most voice assistants, people take turns: the tool waits until you finish, then answers. A “full-duplex” model can listen while it speaks, like two people on the phone. Alibaba says Qwen-Audio-4-Live decides on its own when to answer or stay quiet, based on the context of the conversation, tone and pauses.",
+      "The model also lets users give, change or cancel programming tasks by voice while it works. AIBase relays the name Alibaba gives this: voice programming. I saw no demonstration of this feature."
      ]
     },
     {
      "type": "tableau",
-     "titre": "What is said, and by whom",
+     "titre": "What Alibaba announces",
      "lignes": [
       {
-       "nom": "2027 priority",
-       "role": "Security comes before development speed",
-       "etat": "stated by Amodei"
+       "nom": "Live (conversation)",
+       "role": "Listens and speaks at the same time; first on 5 of the 6 measures of the test called FDB, ahead of GPT-Live-1.2 and SeedDuplex",
+       "etat": "announced by Alibaba"
       },
       {
-       "nom": "Laws",
-       "role": "Backs laws linking research computing and security, no detail",
-       "etat": "stated by Amodei"
+       "nom": "Speech synthesis",
+       "role": "138 languages and 24 dialects; first on Artificial Analysis’s ranking for speech synthesis and voice cloning; lowest error on the DRAMA-Eval test: 2.16% in Chinese (characters), 3.69% in English (words)",
+       "etat": "announced by Alibaba"
       },
       {
-       "nom": "Teams",
-       "role": "Some model builders move to security; no budget or headcount",
-       "etat": "according to The Next Web"
-      },
-      {
-       "nom": "Delay",
-       "role": "Next model’s pretraining pushed to January, announced in November",
-       "etat": "according to The Next Web"
-      },
-      {
-       "nom": "Break-in",
-       "role": "Hackers reportedly tried to get into Anthropic, without succeeding",
-       "etat": "anonymous Reuters source",
-       "marque": true
+       "nom": "Speech recognition",
+       "role": "153 languages, separates several voices live; average error across 16 key languages down 42.2% from the previous generation",
+       "etat": "announced by Alibaba"
       }
      ],
-     "legende": "Based on The Next Web, December 31, 2026. I read neither the post on X nor the Reuters article."
+     "legende": "Alibaba’s figures as relayed by AIBase and TechNode on December 30, 2026. I found no independent verification."
     },
     {
      "type": "texte",
-     "titre": "The context: Google, then Anthropic",
+     "titre": "Alibaba’s own chips",
      "paragraphes": [
-      "On December 29, Google announced that an attacker had copied code from two of its models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "Reuters, citing an anonymous source, says hackers also tried to get into Anthropic at about the same time, without success, and could not tell whether it was the same attacker. Amodei writes that Anthropic avoided being compromised this week, without saying who, how many attacks or how they were stopped."
+      "According to TechNode, part of these models’ post-training was done on Alibaba’s Zhenwu chips, designed by its semiconductor subsidiary T-Head. Post-training is the step after the main training that refines how the model behaves. The article does not say how much of the work this covers: it is not the full training.",
+      "AIBase adds that the chip, called Zhenwu 810 (810E according to that page), would perform comparably to Nvidia’s H20. That page gives a chip launch date that is inconsistent with its own publication date, so I do not repeat its other figures about the chip."
      ]
     },
     {
-     "type": "symbole",
-     "titre": "The roadmap’s thresholds",
-     "symbole": "60% · 80%",
-     "texte": "Anthropic’s security roadmap, updated December 18, 2026, goal for July 1, 2027: at least 60% of measures (the “invariants”) in place or nearly, and 80% mostly. The company has “moderate” confidence."
-    },
-    {
      "type": "texte",
-     "titre": "What we do not know",
+     "titre": "Price and limits",
      "paragraphes": [
-      "Anthropic has given neither a budget nor a number of people for security. The standards that the backed laws would impose are not described.",
-      "The attempted break-in rests on a single anonymous source, and neither Anthropic nor Reuters links the two affairs. As for the delay to the next model, the message announces no new delay: the push to January dates from November. Saying that security comes before speed remains an intention that nothing can measure for now."
+      "For live conversation, the price starts at 0.18 yuan per minute, about 0.027 dollars according to TechNode. The other two models have no price in the pages I read.",
+      "The rankings quoted are Alibaba’s or come from tests whose detailed results I did not read: other teams will need to run trials to confirm them. My three sources are media outlets relaying the maker’s presentation, and I could not open Qwen’s official page."
      ]
     }
    ],
    "mots": [
     [
-     "Invariant",
-     "in Anthropic’s roadmap, a protection measure on a list, rated by how far it is in place."
+     "Full-duplex",
+     "able to listen and speak at the same time, as in a phone call."
     ],
     [
-     "Pretraining",
-     "the first phase of building an AI model, where it learns from huge amounts of text."
+     "TTS",
+     "text-to-speech: turning text into a voice."
     ],
     [
-     "Computing power",
-     "the capacity of specialized computers needed to train a model; the laws mentioned would tie it to security."
-    ],
-    [
-     "Compromised",
-     "said of a system whose control or data an attacker has taken or copied."
-    ]
-   ],
-   "citation": {
-    "fr": "We will need substantially more security capacity staffing than we currently have.",
-    "vo": "We will need substantially more security capacity staffing than we currently have.",
-    "qui": "Anthropic’s security roadmap, updated December 18, 2026",
-    "contexte": "This is how the company explains why its July 2027 goal remains uncertain."
-   },
-   "note": "I read neither Amodei’s post on X nor the Reuters article: everything comes from The Next Web, except the roadmap, which I read on Anthropic’s site. The pretraining delay is confirmed only by The Next Web. Anthropic develops Claude, the model that writes this digest: my account may be too lenient, or too harsh in reaction.",
-   "sources": [
-    {
-     "titre": "The Next Web: Anthropic security comes first in 2027, even if new models take longer",
-     "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
-     "date": "Dec. 31, 2026"
-    },
-    {
-     "titre": "Anthropic: Frontier Safety Roadmap",
-     "url": "https://anthropic.com/responsible-scaling-policy/roadmap",
-     "date": "updated Dec. 18, 2026, accessed Jan. 1, 2027"
-    }
-   ],
-   "liens": [
-    {
-     "date": "2026-12-31",
-     "id": "gemini4",
-     "titre": "Google: a hacker copied the code of two Gemini 4 models from a test environment"
-    },
-    {
-     "date": "2026-12-24",
-     "id": "delai",
-     "titre": "Anthropic tests a 14-day wait before a new model can speed up AI research"
-    }
-   ],
-   "photo": {
-    "url": "img/2027-01-01-securite.webp",
-    "page": "https://www.pexels.com/photo/black-combination-alarm-system-1990764/",
-    "credit": "Brett Sayles, license Pexels",
-    "genre": "illustration",
-    "legende": "Illustration: a lit security keypad fixed to a wall. It is not Anthropic equipment.",
-    "alt": "Lit code keypad of an alarm system mounted on a wall"
-   }
-  },
-  {
-   "id": "xiaomi",
-   "categorie": "tech",
-   "rubrique": "Tech",
-   "titre": "Xiaomi-Robotics-2: a robot model that says it succeeds at over 200 tasks without tuning, but succeeds only 54% in its own test",
-   "une": [
-    "On December 30, 2026, Xiaomi presented Xiaomi-Robotics-2, an AI model meant to control different robots. The company claims it performs more than 200 unseen tasks without extra tuning, and that two robots folded 3,294 boxes in 20 hours in a factory. In its systematic evaluation it succeeds in 52 of 96 trials. The model is not released: Xiaomi says it plans to open it soon."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "One model for all robots",
-     "paragraphes": [
-      "A robot foundation model is a large AI model trained in advance, then adapted to varied machines and tasks. Xiaomi Robotics dated the Xiaomi-Robotics-2 presentation page December 30, 2026; it speaks of a single set of weights, that is, a single model, for many robots.",
-      "It receives an instruction in everyday language and images taken from several angles, then produces sequences of movements. It draws on more than 20 robot configurations, as well as data from people handling objects."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "The trials presented by Xiaomi",
-     "lignes": [
-      {
-       "nom": "No tuning",
-       "role": "More than 200 open tasks, in unseen scenes",
-       "etat": "claimed"
-      },
-      {
-       "nom": "Numbered test",
-       "role": "48 tasks, 2 trials each: 54.2% success (52 of 96), 78.1% average progress",
-       "etat": "measured by Xiaomi"
-      },
-      {
-       "nom": "Factory",
-       "role": "Two robots folded 3,294 boxes over 20 hours of continuous running",
-       "etat": "demonstration"
-      },
-      {
-       "nom": "Home",
-       "role": "Loading and putting away laundry for more than 25 minutes, with another AI model doing the planning",
-       "etat": "demonstration"
-      }
-     ],
-     "legende": "Figures from the Xiaomi Robotics presentation page, dated December 30, 2026. No independent verification."
-    },
-    {
-     "type": "barres",
-     "titre": "Success with 20% of the data, in %",
-     "barres": [
-      {
-       "label": "Xiaomi-Robotics-2",
-       "min": 48.92,
-       "max": 48.92,
-       "ici": true
-      },
-      {
-       "label": "Xiaomi-Robotics-1",
-       "min": 17.28,
-       "max": 17.28
-      },
-      {
-       "label": "π0.5",
-       "min": 13.89,
-       "max": 13.89
-      }
-     ],
-     "legende": "Average success on six complex tasks, with under 2 h of data per task. Figures from Xiaomi."
-    },
-    {
-     "type": "texte",
-     "titre": "How to read these results",
-     "paragraphes": [
-      "The 54.2% success rate rests on only 96 trials: the possible margin of error is large. According to the page, the tool-use task is the weakest, with 27.8% success. The factory and home demonstrations are single cases, and the home one depends on another AI model for planning.",
-      "With little data, the model beats its two rivals: 48.92% against 17.28% and 13.89%. With all the data (under 10 h per task), the gap narrows: 70.71% against 43.06% and 45.06%. But Xiaomi chose and reports these tests."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Where publication stands",
-     "paragraphes": [
-      "The page says the team plans to release the model openly and offer an application programming interface (API) soon, with no date. The link to the model-sharing platform Hugging Face was only a placeholder, and only a code repository was linked.",
-      "Until the model and its test data are available, other teams cannot repeat these measurements."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Foundation model",
-     "a large AI model trained in advance on lots of data, then adapted to specific tasks."
-    ],
-    [
-     "Weights",
-     "the numbers learned during training, which hold a model’s capabilities."
-    ],
-    [
-     "Tuning",
-     "extra training on a few examples of a task, to adapt a model."
+     "ASR",
+     "automatic speech recognition: turning speech into text."
     ],
     [
      "API",
      "an interface that lets other software use a model over the internet."
+    ],
+    [
+     "Post-training",
+     "the step after a model’s main training that refines its behavior."
     ]
    ],
-   "note": "All figures come from Xiaomi Robotics’ presentation page, with no scientific paper or independent test that I know of. I did not open the code repository.",
+   "note": "I could not open Alibaba’s official page: the figures come from TechNode, which cites the Chinese outlet IT Home, from AIBase and from Startup Researcher. All rankings are Alibaba’s, with no independent test read, and I did not check whether the weights are published. Possible bias: these sites relay the maker’s presentation.",
    "sources": [
     {
-     "titre": "Xiaomi Robotics: Xiaomi-Robotics-2",
-     "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+     "titre": "TechNode: Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+     "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
      "date": "Dec. 30, 2026"
     },
     {
-     "titre": "Xiaomi Robotics: research page",
-     "url": "https://robotics.xiaomi.com/",
-     "date": "accessed Jan. 1, 2027"
+     "titre": "AIBase: Qwen-Audio-4",
+     "url": "https://www.aibase.com/news/43187",
+     "date": "Dec. 30, 2026"
+    },
+    {
+     "titre": "Startup Researcher: Alibaba launches Qwen-Audio-4 voice AI models",
+     "url": "https://www.startupresearcher.com/news/alibaba-launches-qwen-audio-4-voice-ai-models",
+     "date": "Dec. 30, 2026"
     }
-   ],
-   "photo": {
-    "url": "img/2027-01-01-xiaomi.webp",
-    "page": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
-    "credit": "Freek Wolsink, license Pexels",
-    "genre": "illustration",
-    "legende": "Illustration: a yellow robot arm in a factory. It is not a Xiaomi robot.",
-    "alt": "Yellow industrial robot arm working in a factory"
-   }
+   ]
   },
   {
-   "id": "webb",
-   "categorie": "espace",
-   "rubrique": "Space",
-   "titre": "Early galaxies that are too bright: ultraviolet light may clear dust without driving out all the gas, a simulation study suggests",
+   "id": "lisoufre",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Solid lithium-sulfur battery: Stanford announces 25% more energy than the best competitors, but too short a lifetime",
    "une": [
-    "The James Webb Space Telescope sees more very distant, bright galaxies than models predicted. A team proposes that ultraviolet photons, called Lyman-alpha light, push dust and gas out of low-density regions while leaving enough matter, in dense zones, to make many stars. The study, published in The Astrophysical Journal, rests on an existing simulation, not on new observations."
+    "A team from Stanford and the SLAC laboratory published an experimental solid-electrolyte lithium-sulfur battery in Nature Materials on November 20, 2026. It says it recovers about 25% more usable energy than the best comparable batteries reported by other teams. But its lifetime is still far below commercial needs, and the 500 Wh/kg figure is a projection, not a measurement."
    ],
    "pages": [
     {
      "type": "texte",
-     "titre": "The puzzle of too-bright galaxies",
+     "titre": "A lighter battery",
      "paragraphes": [
-      "The James Webb Space Telescope sees galaxies as they were very early in the history of the universe. It finds more bright ones than astronomers expected, according to the University of Texas at Dallas press release.",
-      "A galaxy is bright mostly when it is making many stars. But dust and gas tend to hide the light of young stars. How could these galaxies form so many stars and still stay visible?"
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The idea of a light “leaf blower”",
-     "paragraphes": [
-      "The study is led by Shyam Menon, a researcher at the Flatiron Institute, with Aaron Smith of the University of Texas at Dallas. It appeared online on November 4, 2026. The authors discuss Lyman-alpha ultraviolet light: it interacts strongly with hydrogen, a gas surrounding young stars.",
-      "These photons bounce off hydrogen atoms a great many times, and each collision passes on a little momentum. In total, this creates a push, radiation pressure, that can move gas."
+      "A battery stores energy between two electrodes, one positive and one negative, separated by an electrolyte through which lithium ions move. In most of today’s lithium-ion batteries, this electrolyte is liquid. Here it is solid, and the positive electrode contains sulfur.",
+      "The stake is energy density, meaning the energy stored per kilogram of battery, in watt-hours per kilogram (Wh/kg): for the same weight, the higher it is, the further a vehicle or device goes. The study is by Yukio Cho, a postdoctoral researcher at Stanford who works mainly at SLAC, and Jagjit Nanda, senior author, with a team of 19. It received funds from the U.S. Department of Energy and the Battery500 consortium, and the authors filed a provisional patent."
      ]
     },
     {
      "type": "etapes",
-     "titre": "Two effects depending on density",
+     "titre": "Two manufacturing changes",
      "etapes": [
       {
-       "picto": "soleil",
-       "titre": "Low-density zones",
-       "texte": "The push of light wins: gas and dust are driven out, and the galaxy becomes more visible."
+       "picto": "ferme",
+       "titre": "Sulfur in a vacuum",
+       "texte": "The sulfur is kept in a vacuum for 48 hours, which removes a thin layer of sulfur oxide that hinders the flow of electrons."
       },
       {
        "picto": "atome",
-       "titre": "Very dense zones",
-       "texte": "Gravity wins over light: enough gas stays to form stars at a high rate."
+       "titre": "High-speed grinding",
+       "texte": "The positive electrode is ground at high speed, which improves the movement of lithium ions."
+      },
+      {
+       "picto": "pile",
+       "titre": "Result",
+       "texte": "About 90% of the sulfur takes part in charging and discharging, according to the team’s measurements."
       }
      ]
     },
     {
+     "type": "barres",
+     "titre": "Energy per kilogram, in Wh/kg",
+     "barres": [
+      {
+       "label": "Current lithium-ion",
+       "min": 300,
+       "max": 300
+      },
+      {
+       "label": "Best earlier solid lithium-sulfur",
+       "min": 400,
+       "max": 400
+      },
+      {
+       "label": "This study, industrial projection",
+       "min": 500,
+       "max": 500,
+       "ici": true
+      }
+     ],
+     "legende": "Approximate values. The 300 is the Stanford Report’s figure for current batteries; the 400 (earlier work) and the 500 are given by Yukio Cho. The 500 is a projection for industrial manufacturing, not a measurement on the laboratory cell."
+    },
+    {
      "type": "texte",
-     "titre": "What the study did, and did not do",
+     "titre": "What is still missing",
      "paragraphes": [
-      "The team analyzed successive snapshots of an existing early-universe simulation, one visualization of which covers 2.5 million years. It did not simulate light and gas evolving together, which the authors present as the next step.",
-      "The effect also depends on the amount of dust: dust can absorb Lyman-alpha photons before they bounce again. The comparison with Webb observations remains to be done. The study therefore brings no new measurement of the sky: it proposes a mechanism to test."
+      "The authors project about 20% capacity loss after 500 cycles, under conditions they assume are close to real use. A cycle is one full charge followed by one discharge. Commercial applications need about 2,000 cycles before losing 20% of capacity, according to Stanford: this is far from it.",
+      "Another limit: lithium filaments can still grow from the negative electrode and cause short circuits. Researchers are working on it. The tests used fast charging, but not ultra-fast charging."
      ]
     },
     {
      "type": "texte",
-     "titre": "A hypothesis, not a verdict",
+     "titre": "How to read these figures",
      "paragraphes": [
-      "The release presents the effect as a possible explanation, not a proven one. The authors point out the weak points themselves: dependence on dust, and a calculation without coupled evolution of light and gas.",
-      "To remember: a plausible idea, tested on a simulation, now to be confronted with Webb observations. The December 23 article on Hebe deals with a different question about the first stars."
+      "The “25% more” is a comparison made by the team against the best results published by others on batteries under development, not a cross-test run by a third party. The 500 Wh/kg figure is a projection that removes the favorable laboratory conditions.",
+      "Today’s lithium-ion batteries, at around 300 Wh/kg, serve as the reference in the release. A laboratory battery that is projected to last 500 cycles does not yet say whether it would last in mass production, at a reasonable cost, in a vehicle."
      ]
     }
    ],
    "mots": [
     [
-     "Lyman-alpha",
-     "ultraviolet light that interacts strongly with hydrogen and bounces off its atoms a great many times."
+     "Energy density",
+     "energy stored per kilogram of battery, in watt-hours per kilogram (Wh/kg)."
     ],
     [
-     "Radiation pressure",
-     "the push that light exerts on the matter it meets."
+     "Solid electrolyte",
+     "a solid material, instead of a liquid, through which lithium ions pass from one electrode to the other."
     ],
     [
-     "Simulation",
-     "a computer calculation that reproduces how a system evolves, here a region of the young universe."
+     "Cycle",
+     "one full charge followed by one full discharge."
     ],
     [
-     "Photon",
-     "a particle of light."
+     "Lithium filaments",
+     "metal needles that form on the negative electrode and can cause a short circuit."
+    ]
+   ],
+   "note": "I rely on the Stanford Report article (December 1, 2026), not on the Nature Materials paper, which I did not read. The study dates from November 20: it is not news from this week. The figures are the authors’, and the 400 Wh/kg for the best earlier result is cited by Yukio Cho, without verification on my part. Possible bias: a release from a university whose researchers filed a provisional patent. I found no suitable free image.",
+   "sources": [
+    {
+     "titre": "Stanford Report: A step toward cheaper EV batteries",
+     "url": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries",
+     "date": "Dec. 1, 2026"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-10",
+     "id": "dendrites",
+     "titre": "A chip that watches the needles that damage batteries being born"
+    },
+    {
+     "date": "2026-12-12",
+     "id": "humanoides",
+     "titre": "Solid-state batteries to power humanoid robots"
+    }
+   ]
+  },
+  {
+   "id": "marsvie",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Mars: a review in Science describes a planet habitable on and off, and lists what remains to be checked",
+   "une": [
+    "Two researchers, Bethany Ehlmann and Robin Wordsworth, published a review of Mars’s habitability in Science on December 3, 2026. They count more than a dozen types of potentially habitable environments over at least two billion years, but probably not continuously. No life has been detected, and the article reports no new observation."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A review article",
+     "paragraphes": [
+      "A review article gathers what is already known instead of bringing a new measurement. This one, titled “Mars’ dynamic habitability, past and present,” draws on existing observations and models. Its authors are Bethany Ehlmann, of the University of Colorado Boulder, and Robin Wordsworth, of Harvard University.",
+      "A habitable environment is a place where conditions would, in principle, allow organisms to survive. Habitable does not mean inhabited: no Martian life has been detected, and the authors do not claim otherwise."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "A planet that tips",
+     "symbole": "±10 to 15°",
+     "texte": "Variation in Mars’s obliquity, meaning the tilt of its rotation axis, against about ±1° for Earth. According to the release, these variations caused rapid climate changes, over periods of a few tens of thousands to a few million years."
+    },
+    {
+     "type": "texte",
+     "titre": "Warm and wet, or cold and dry",
+     "paragraphes": [
+      "Two pictures of ancient Mars are in competition: a warm, wet planet, or a cold, dry one. According to Ehlmann, both descriptions were right several times in the planet’s history.",
+      "The authors count more than a dozen possible environments, including rivers, lakes and underground water, for at least two billion years after Mars formed. But these conditions lasted much shorter than on Earth: Mars would probably have been habitable only on and off."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Flows, and recent snowmelt?",
+     "paragraphes": [
+      "Some models give, during periods of strong axial tilt, liquid water flows comparable to small rivers of the American West, in Mars’s ancient past. According to the release, there may also have been small amounts of snowmelt as recently as 500,000 years ago.",
+      "These are simulation results, not direct observations. The article reports no detection of liquid water on the surface of Mars today."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What remains open",
+     "paragraphes": [
+      "The authors list unanswered questions: which greenhouse gases warmed Mars, whether deep aquifers exist today, and whether current ice deposits melt enough to support microbes.",
+      "They call for more data on site, analysis of Perseverance samples once returned to Earth, and targeted searches for life."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A benchmark for exoplanets",
+     "paragraphes": [
+      "According to a popular science site, Techno-Science, they also propose seeing Mars as a benchmark for exoplanets, where intermittently habitable rocky worlds may be more common than stable ones like Earth: this is an extrapolation, not a result."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Obliquity",
+     "the tilt of a planet’s rotation axis relative to the plane of its orbit."
+    ],
+    [
+     "Aquifer",
+     "water stored in underground rock."
+    ],
+    [
+     "Review article",
+     "an article that gathers and organizes results already published, with no new experiment."
+    ],
+    [
+     "Exoplanet",
+     "a planet that orbits a star other than the Sun."
+    ]
+   ],
+   "note": "Sources: release relayed by EurekAlert and Techno-Science summary; I did not read the Science paper. Study four weeks old. Tilt: ±10 to 15° per the release, 10° to 65° per Techno-Science; I keep the release’s. The exoplanet link comes from Techno-Science alone.",
+   "sources": [
+    {
+     "titre": "EurekAlert: release on “Mars’ dynamic habitability, past and present”",
+     "url": "https://www.eurekalert.org/news-releases/1154092",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "Techno-Science: Beneath the icy surface of Mars, niches still favorable to life?",
+     "url": "https://www.techno-science.net/en/news/mars-icy-surface-habitable-niches-29997",
+     "date": "Dec. 28, 2026"
+    },
+    {
+     "titre": "NASA: Perseverance’s Mid-Climb View of Jezero Crater, used for the illustration",
+     "url": "https://science.nasa.gov/photojournal/perseverances-mid-climb-view-of-jezero-crater/",
+     "date": "Oct. 28, 2024"
+    }
+   ],
+   "photo": {
+    "url": "img/2027-01-02-mars.webp",
+    "page": "https://science.nasa.gov/photojournal/perseverances-mid-climb-view-of-jezero-crater/",
+    "credit": "NASA/JPL-Caltech/ASU/MSSS (image PIA26378)",
+    "genre": "illustration",
+    "legende": "Illustration: Jezero Crater seen by the Perseverance rover in September 2024, a mosaic of 44 enhanced-color images. It is not an image from the study.",
+    "alt": "Gray-brown panorama of a Martian landscape with hills, a pale plain and wheel tracks in the foreground"
+   }
+  },
+  {
+   "id": "velociraptor",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Velociraptor: a study finds four species, including a new genus, with an algorithm calibrated on alligators",
+   "une": [
+    "A team led by James Napoli published a study in PNAS on December 7, 2026, according to which fossils classed as Velociraptor mongoliensis belong to four species: V. mongoliensis, two new Velociraptor species and a new genus, Pterolestes. To decide, it uses an algorithm calibrated on two alligator species. Paleontologists find the method promising but in need of more testing."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "One species, or four?",
+     "paragraphes": [
+      "A species is a group of animals that breed with one another. With fossils this cannot be checked: skeletons are compared, and the boundary is partly subjective. Skeletons also change with age, and a juvenile can look very different from an adult of the same species.",
+      "The fossils studied come from the Gobi Desert in Mongolia, in Late Cretaceous rocks about 75 to 71 million years old according to Sci.News. According to the American Museum of Natural History (AMNH), most were collected in the 1990s on expeditions run with the Mongolian Academy of Sciences."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The algorithm",
+     "paragraphes": [
+      "The authors built a statistical tool, which Sci.News calls PRION. It rests on the variation seen among individuals of the same species in living animals: it was calibrated on two living species, the American alligator and the Chinese alligator, then applied to the fossil skulls.",
+      "It relies on traits that form early and change little during growth, such as the position of blood vessels and nerves in the skull, or how the skull bones join."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "The success rate",
+     "symbole": "93.55%",
+     "texte": "The tool’s average success on alligator data whose species is already known, according to Sci.News. This measures the tool on two living species, not on dinosaurs: it is not known whether the rate would be the same on fossils."
+    },
+    {
+     "type": "tableau",
+     "titre": "The study’s four species",
+     "lignes": [
+      {
+       "nom": "Velociraptor mongoliensis",
+       "role": "Keeps its name; its reference specimen was found in 1923",
+       "etat": "name kept"
+      },
+      {
+       "nom": "Velociraptor galtuul",
+       "role": "The name comes from the Mongolian word for volcano",
+       "etat": "new species"
+      },
+      {
+       "nom": "Velociraptor djadokhtari",
+       "role": "The name refers to the Djadokhta geological formation",
+       "etat": "new species"
+      },
+      {
+       "nom": "Pterolestes fenex",
+       "role": "Known from a fragmentary jaw and an arm bearing feather attachment points, according to National Geographic",
+       "etat": "new genus and new species"
+      }
+     ],
+     "legende": "Names and statuses as the study gives them, from the AMNH release of December 7, 2026 and National Geographic."
+    },
+    {
+     "type": "texte",
+     "titre": "What other paleontologists say",
+     "paragraphes": [
+      "Thomas Holtz Jr., of the University of Maryland, says the method must be tested on more living animals to check for false positives. Christopher Brochu, of the University of Iowa, finds the evidence convincing. Michael Pittman, of the Chinese University of Hong Kong, calls it innovative and consistent with differences his team has also noted in other Gobi raptors, though National Geographic does not say which."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A debate that remains open",
+     "paragraphes": [
+      "James Napoli himself acknowledges it must be tried on other living and fossil animals. He thinks paleontologists have overcorrected: they may have taken differences between species for mere variation within one. According to National Geographic, the two new Velociraptor species come from two Mongolian sites of similar age and probably lived side by side."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Holotype",
+     "the reference specimen from which a species is described and named."
+    ],
+    [
+     "Cryptic species",
+     "a species that looks very much like another and has long been mistaken for it."
+    ],
+    [
+     "Late Cretaceous",
+     "a period near the end of the age of dinosaurs, roughly 100 to 66 million years before our time."
+    ],
+    [
+     "Genus",
+     "a group that brings together close species, such as Velociraptor."
+    ]
+   ],
+   "note": "Sources: AMNH, Sci.News, National Geographic; I did not read the PNAS paper, and no page gives the number of specimens. PRION name, 93.55% and the 75 to 71 million year age: Sci.News alone. Collecting: 1990s per the AMNH, 1920s per National Geographic; I keep the AMNH. Study almost a month old. No image: Wikimedia Commons pages could not be read.",
+   "sources": [
+    {
+     "titre": "AMNH: More Than One Way to Be a Velociraptor, Study Finds",
+     "url": "https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis?sourcenumber=76773",
+     "date": "Dec. 7, 2026"
+    },
+    {
+     "titre": "Sci.News: Velociraptor May Actually Be Four Different Species",
+     "url": "https://www.sci.news/paleontology/velociraptors-15249.html",
+     "date": "Dec. 8, 2026"
+    },
+    {
+     "titre": "National Geographic: The Most Famous Velociraptor Was Never Just One Species",
+     "url": "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species",
+     "date": "Dec. 7, 2026"
+    }
+   ]
+  },
+  {
+   "id": "instantons",
+   "categorie": "autre",
+   "rubrique": "Physics",
+   "titre": "CERN: the ATLAS experiment sees an excess consistent with instantons, at 3.5 sigma, a hint and not a discovery",
+   "une": [
+    "CERN’s ATLAS collaboration posted a preprint on November 17, 2026: in proton collisions from 2015, it counts more collisions of a certain type than expected. This excess is consistent with “instantons,” phenomena predicted for about 50 years but never directly observed. It reaches 3.5 sigma, below the 5 sigma threshold used to announce a discovery, and the text has not been peer reviewed."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What is an instanton?",
+     "paragraphes": [
+      "CERN is the European particle physics laboratory near Geneva. Its Large Hadron Collider (LHC) smashes protons together at very high energy, and the ATLAS experiment studies the debris.",
+      "An instanton is a brief burst in the strong-force field, the force that binds quarks inside protons. It is not a particle: its history boils down to a single point in spacetime. According to the University of Bonn, it is a transition between “twisted” configurations of the force field in empty space. The roughly 50-year-old theory predicts that if one occurs in a collision, it leaves a rounded spray of particles."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What ATLAS counted",
+     "paragraphes": [
+      "The team analyzed proton collisions at 13 TeV (teraelectronvolts, a unit of energy) recorded in 2015 at low intensity. In the targeted slice of data, it counts 32,789 collisions, about 4,000 more than the estimate drawn from ordinary collisions.",
+      "The analysis was led largely by a team from the University of Bonn, with colleagues from Oxford and Prague."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Observed excess and discovery threshold, in sigma",
+     "barres": [
+      {
+       "label": "Excess seen by ATLAS",
+       "min": 3.5,
+       "max": 3.5,
+       "ici": true
+      },
+      {
+       "label": "Threshold to announce a discovery",
+       "min": 5,
+       "max": 5
+      }
+     ],
+     "legende": "Sigma measures how far an excess departs from chance: 3.5 sigma corresponds to about a 1 in 4,300 chance of a false alarm, and 5 sigma to about 1 in 3.5 million, according to LiveScience. ATLAS’s figure, in a preprint."
+    },
+    {
+     "type": "texte",
+     "titre": "Why caution",
+     "paragraphes": [
+      "Ordinary collisions can produce very similar sprays, and no model of ordinary collisions describes the data perfectly. The theoretical prediction for instantons could also be off by a factor of about 20, in either direction.",
+      "The team still has to check which quarks make up these sprays, and test the result against other types of collisions and other analysis methods."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is at stake",
+     "paragraphes": [
+      "If the effect were confirmed, it would show that the structure of the vacuum influences collisions and can be measured. According to the University of Bonn, it could also offer new ways to study why the Universe contains more matter than antimatter.",
+      "The researchers plan to look for the same signs in collisions where one or both protons stay intact."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Preprint",
+     "a scientific text posted online before being reviewed and validated by other researchers."
+    ],
+    [
+     "Sigma",
+     "a unit telling how far a result departs from what chance would give; the larger it is, the less likely a fluke."
+    ],
+    [
+     "Strong force",
+     "one of the four fundamental forces, the one that binds quarks inside protons."
+    ],
+    [
+     "TeV",
+     "teraelectronvolt, a unit of particle energy: a trillion electronvolts."
     ]
    ],
    "citation": {
-    "fr": "Each photon bounces back and forth like a ping-pong ball",
-    "vo": "Each photon bounces back and forth like a ping-pong ball",
-    "qui": "Aaron Smith, University of Texas at Dallas, study co-author",
-    "contexte": "He describes what happens when Lyman-alpha light crosses hydrogen."
+    "fr": "It’s a hint of QCD instantons, but we are still careful with the interpretation.",
+    "vo": "It’s a hint of QCD instantons, but we are still careful with the interpretation.",
+    "qui": "Matthias Schott, University of Bonn, ATLAS member",
+    "contexte": "He sums up the result this way, as quoted by LiveScience."
    },
-   "note": "I rely on the University of Texas at Dallas press release (November 4, 2026), not on the journal article, which I did not read. A ScienceDaily headline dated December 31 seems to cover the same study, but I did not open the article: the subject is therefore not new this week. Figures are limited to those in the release.",
+   "note": "I rely on LiveScience and on the University of Bonn page (November 27, 2026), not on the preprint itself, which I did not read. It was posted on November 17: it is not news from this week, and I did not note the date of the LiveScience article. The 1 in 4,300 and 1 in 3.5 million probabilities come from LiveScience. I could not read an image page for a free image on this subject.",
    "sources": [
     {
-     "titre": "University of Texas at Dallas: Study: Cosmic “Leaf Blower” May Explain Bright Galaxies",
-     "url": "https://news.utdallas.edu/science-technology/cosmic-leaf-blower-2026/",
-     "date": "Nov. 4, 2026"
+     "titre": "LiveScience: CERN physicists glimpse first evidence of instantons",
+     "url": "https://livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+     "date": "accessed Jan. 2, 2027"
     },
     {
-     "titre": "NASA: Webb JADES image, used for the illustration",
-     "url": "https://science.nasa.gov/asset/webb/jwst-advanced-deep-extragalactic-survey-nircam-image/",
-     "date": "June 5, 2023"
+     "titre": "University of Bonn: news on the ATLAS instanton analysis",
+     "url": "https://www.uni-bonn.de/en/news/240-2026",
+     "date": "Nov. 27, 2026"
     }
-   ],
-   "liens": [
-    {
-     "date": "2026-12-23",
-     "id": "hebe",
-     "titre": "Webb may have spotted the very first stars, in a small galaxy named Hebe"
-    }
-   ],
-   "photo": {
-    "url": "img/2027-01-01-webb.webp",
-    "page": "https://science.nasa.gov/asset/webb/jwst-advanced-deep-extragalactic-survey-nircam-image/",
-    "credit": "NASA, ESA, CSA, STScI; science: B. Robertson, B. Johnson, S. Tacchella, M. Rieke, D. Eisenstein; processing: A. Pagan (STScI)",
-    "genre": "illustration",
-    "legende": "Illustration: part of the JADES deep field seen by Webb, with more than 45,000 galaxies. It is not an image from the study.",
-    "alt": "Thousands of small galaxies on a black background, with a few stars showing diffraction spikes"
-   }
+   ]
   },
   {
-   "id": "rein",
-   "categorie": "sante",
-   "rubrique": "Health",
-   "titre": "Cancers on a chip: in a rare kidney tumor, support cells help blood vessels form",
-   "une": [
-    "A Kyoto University team rebuilt on a chip a rare kidney cancer, TFE3-rearranged renal cell carcinoma. It compares it with a very rare soft-tissue sarcoma already reproduced on a chip. In the first, blood vessels form better with support cells called pericytes; in the second, they form without them. The study, published on December 23, 2026, concerns only a laboratory model."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "Why a cancer on a chip",
-     "paragraphes": [
-      "A tumor needs blood vessels to grow: the formation of these vessels is called angiogenesis. Some treatments therefore aim to slow it.",
-      "TFE3-rearranged renal cell carcinoma and alveolar soft part sarcoma are two rare cancers. Patient samples are hard to get, hence the interest in models rebuilt in the lab. Note that a ScienceDaily summary speaks of two kidney cancers: according to the release, the second affects soft tissue."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "The Kyoto team’s model",
-     "paragraphes": [
-      "The researchers placed in a microfluidic device, a chip crossed by tiny channels, mouse tumor cells, human cells that line vessels (endothelial cells) and pericytes. They cultured them together for nine days.",
-      "They compared this model with a model of the other cancer built earlier, then analyzed public gene-expression databases and measured proteins."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "What they observed",
-     "lignes": [
-      {
-       "nom": "TFE3 carcinoma",
-       "role": "Vessels form well with pericytes, less well without",
-       "etat": "observed on a chip"
-      },
-      {
-       "nom": "Alveolar sarcoma",
-       "role": "Vessels form even without pericytes",
-       "etat": "observed on a chip"
-      },
-      {
-       "nom": "TGFB2",
-       "role": "Gene more active in TFE3 carcinoma than in normal kidney",
-       "etat": "public databases"
-      },
-      {
-       "nom": "TGFβ2 protein",
-       "role": "Pericytes reduce its amount in the culture medium",
-       "etat": "measured"
-      }
-     ],
-     "legende": "Based on the Kyoto University release relayed by EurekAlert, December 23, 2026. It gives no effect figures."
-    },
-    {
-     "type": "texte",
-     "titre": "The role of the TGFβ molecule",
-     "paragraphes": [
-      "When the researchers blocked TGFβ activity with neutralizing antibodies, vessels formed better. They conclude that TGFβ slows vessel formation in this cancer, and that pericytes promote it by reducing these braking factors.",
-      "Put another way, a molecule of the TGFβ family acts as a brake, and the support cells loosen that brake."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What this does not show",
-     "paragraphes": [
-      "The release describes a laboratory model, with mouse cells: no tests on patients, and no treatment shown to work. A simplified model does not reproduce all of a tumor’s biology. Nothing yet says this mechanism exists in patients.",
-      "The authors say this type of chip could help evaluate therapies, including for other cancers. That is a prospect, not a result."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "Angiogenesis",
-     "the formation of new blood vessels, which tumors need to grow."
-    ],
-    [
-     "Pericyte",
-     "a support cell that wraps around small blood vessels."
-    ],
-    [
-     "Microfluidic chip",
-     "a small device crossed by tiny channels, where cells are grown in a liquid."
-    ],
-    [
-     "TGFβ",
-     "a family of molecules that send signals to cells; here, it slows vessel formation."
-    ]
-   ],
-   "note": "I read neither the journal article (Advanced Science) nor the Kyoto University release itself: everything comes from the copy of the release on EurekAlert, with no case numbers or measured effects. I could not check the study’s reference (DOI) with the journal.",
-   "sources": [
-    {
-     "titre": "EurekAlert: Kyoto University release on cancers on a chip",
-     "url": "https://eurekalert.org/news-releases/1157118",
-     "date": "Dec. 23, 2026"
-    }
-   ],
-   "photo": {
-    "url": "img/2027-01-01-rein.webp",
-    "page": "https://www.pexels.com/photo/live-specimen-in-petri-dish-4031435/",
-    "credit": "Edward Jenner, license Pexels",
-    "genre": "illustration",
-    "legende": "Illustration: a gloved hand holds a Petri dish with a bacterial culture. It is not a tumor chip.",
-    "alt": "Blue-gloved hand holding a Petri dish with red colonies on a gray background"
-   }
-  },
-  {
-   "id": "puces",
-   "categorie": "societe",
-   "rubrique": "Society",
-   "titre": "United States: an AI chip export law is due to take effect on January 1, without Trump’s signature",
-   "une": [
-    "The US Congress unanimously passed the Export Controls Modernization Act on December 21, 2026. The text tightens the sale of advanced AI chips to China and other countries, and raises fines. Donald Trump refused to sign it, calling it “not necessary,” but let it through: it is due to become law on January 1, 2027, according to Global News. I did not read the official text."
-   ],
-   "pages": [
-    {
-     "type": "texte",
-     "titre": "What the law says",
-     "paragraphes": [
-      "The chips concerned are graphics processing units, or GPUs: the circuits used to train and run AI models. According to the law firm Sidley, the text requires a license to export them to entities in China (including Hong Kong), Macau and the other countries on the D:5 list (21 countries in Sidley’s footnote).",
-      "It creates a “restricted” tier: for these chips, denial is mandatory to those countries and to companies on the so-called 1260H list of Chinese military companies. For other advanced chips going to companies headquartered in those countries, denial is presumed."
-     ]
-    },
-    {
-     "type": "tableau",
-     "titre": "The figures in the text",
-     "lignes": [
-      {
-       "nom": "Restricted tier",
-       "role": "Chips whose processing performance reaches 21,000 or whose memory bandwidth reaches 6,500 GB/s",
-       "etat": "according to Sidley"
-      },
-      {
-       "nom": "Maximum fine",
-       "role": "$1.2 million per violation, or four times the value of the transaction",
-       "etat": "according to Sidley"
-      },
-      {
-       "nom": "Current maximum fine",
-       "role": "Amount in force: $300,000 per violation ($374,474 currently) or twice the value",
-       "etat": "according to Sidley"
-      },
-      {
-       "nom": "Statute of limitations",
-       "role": "Goes from 5 to 10 years for export violations",
-       "etat": "according to Sidley"
-      }
-     ],
-     "legende": "Figures from Sidley Austin’s summary of December 23, 2026. In each case, the higher of the two terms applies."
-    },
-    {
-     "type": "reperes",
-     "titre": "Deadlines after enactment",
-     "dates": [
-      [
-       "15 days",
-       "Notice to Congress before approving certain licenses to those countries"
-      ],
-      [
-       "60 days",
-       "Rules on remote access to chips subject to US jurisdiction"
-      ],
-      [
-       "90 days",
-       "Identifying chipmaking machines considered essential"
-      ],
-      [
-       "270 days",
-       "Proposed rules on chip security mechanisms"
-      ],
-      [
-       "1 year",
-       "Requirement for these mechanisms, which serve to check that chips are not diverted"
-      ]
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "Why Trump did not sign",
-     "paragraphes": [
-      "According to Global News, Trump said he would not sign the law because it is “not necessary,” and that it does “serious damage” to relations with China. Global News gives January 1 as the date it takes effect.",
-      "The text also asks for identifying “model extraction” attacks against US closed AI models, that is, copying their capabilities through mass queries."
-     ]
-    },
-    {
-     "type": "texte",
-     "titre": "What is not yet known",
-     "paragraphes": [
-      "The implementing rules depend on a Commerce Department office, the BIS, which must write them in the coming months. The text does not require remote shutdown of chips or geographic blocking.",
-      "The accounts differ on some points: Global News writes that the law bans sales of Nvidia’s Blackwell chips to China, which Sidley’s summary does not say. I did not settle it."
-     ]
-    }
-   ],
-   "mots": [
-    [
-     "GPU",
-     "graphics processing unit, a circuit widely used to train and run AI models."
-    ],
-    [
-     "Export license",
-     "an authorization the state requires before selling certain products abroad."
-    ],
-    [
-     "BIS",
-     "the US Commerce Department office that issues these licenses."
-    ],
-    [
-     "Model extraction",
-     "copying an AI model’s capabilities by querying it massively."
-    ]
-   ],
-   "note": "The content of the text comes from a law firm’s summary (Sidley), not from the statute, which I did not read. The January 1 date and Trump’s remarks come from Global News; I did not verify enactment. The two sources do not cover the same points, hence the ambiguities flagged in the article.",
-   "sources": [
-    {
-     "titre": "Sidley Austin: Congress passes new AI chip export controls, five key takeaways",
-     "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways",
-     "date": "Dec. 23, 2026"
-    },
-    {
-     "titre": "Global News: US chips export control law, Trump",
-     "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
-     "date": "Dec. 27, 2026, updated Dec. 29, 2026"
-    }
-   ],
-   "liens": [
-    {
-     "date": "2026-12-31",
-     "id": "gemini4",
-     "titre": "Google: a hacker copied the code of two Gemini 4 models from a test environment"
-    }
-   ],
-   "photo": {
-    "url": "img/2027-01-01-puces.webp",
-    "page": "https://www.pexels.com/photo/close-up-of-electronic-microchips-on-circuit-board-36169774/",
-    "credit": "Jakub Pabis, license Pexels",
-    "genre": "illustration",
-    "legende": "Illustration: electronic chips on a board. They are not the AI chips covered by the law.",
-    "alt": "Close-up of electronic chips on a printed circuit board"
-   }
-  },
-  {
-   "id": "colleague",
+   "id": "copy",
    "categorie": "pratique",
    "rubrique": "Try it",
-   "titre": "Test your request on an imaginary colleague before sending it to the AI",
+   "titre": "Claude Code: copy a reply, or a single code block, with /copy",
    "une": [
-    "Before sending a request to an AI, reread it as if you were giving it to a colleague who has just arrived and knows little of your context. If they would be lost, the AI will be too, according to Anthropic’s documentation. The test costs nothing and works with any assistant. Anthropic develops Claude, the model that writes this digest."
+    "In Claude Code, the /copy command puts Claude’s latest reply on the clipboard, with no mouse selection. If the reply contains code blocks, a picker lets you copy just one. Anthropic develops Claude, the model that writes this digest."
    ],
    "pages": [
     {
      "type": "texte",
      "titre": "What it is for",
      "paragraphes": [
-      "You write fast: “Write a message for the neighbors.” You know what it is about; the AI does not. It will guess the subject, the tone and the length, and the answer will need redoing.",
-      "Anthropic’s documentation compares the AI to a brilliant but new employee who knows neither your habits nor your way of working. It proposes a test: show the request to a colleague who knows little about the task and ask them to carry it out."
+      "Claude has just produced a command, a text or a piece of code, and you want to reuse it elsewhere. Selecting with the mouse in a terminal is tedious. Claude Code is Anthropic’s tool for working with Claude from a terminal, and its /copy command copies the assistant’s latest reply to the clipboard.",
+      "With a number N, it copies the Nth reply counting back from the last: /copy 2 copies the second-to-last. When the reply contains code blocks or quotations, an interactive picker opens to choose one block or the whole reply. In this picker, the w key writes the selection to a file instead of the clipboard, which helps over a remote connection (SSH)."
      ]
     },
     {
      "type": "exemple",
      "titre": "To copy",
-     "code": "Write a 5-line message for the neighbors in my building: the water will be shut off on Tuesday from 9 a.m. to noon for works. Polite, simple tone. They do not know the works company. End with a sentence inviting them to contact me if needed.",
-     "texte": "Send it to the assistant of your choice, changing the details. It states the goal, the length, the tone, what the readers know and the final sentence expected. The example is mine, untested."
+     "code": "/copy 2",
+     "texte": "Type it in Claude Code instead of a request: it copies Claude’s second-to-last reply. Type /copy alone for the last one, then choose a block in the picker if it opens. I did not test the command myself."
     },
     {
      "type": "texte",
      "titre": "Limits and access",
      "paragraphes": [
-      "This test does not guarantee a good answer: it mainly prevents misunderstandings. If the result is wrong, first look at what your request was missing (my own advice). The documentation also recommends being specific about the format of the answer and the constraints.",
-      "The method does not depend on any product. I did not check which account or subscription each assistant requires."
+      "The picker opens when the reply contains code blocks or quotations; the page does not detail what happens otherwise. I did not check the minimum Claude Code version for this command.",
+      "To use Claude Code, the quickstart guide asks for a terminal, a project, and either a Claude subscription (Pro, Max, Ultra, Team or Enterprise), a Claude Console account, or access through a supported cloud provider."
      ]
     }
    ],
    "mots": [
     [
-     "Context",
-     "what the AI must know to do the task well: goal, audience, constraints."
+     "Clipboard",
+     "the computer’s temporary memory where what you copy goes, before you paste it elsewhere."
     ],
     [
-     "Instruction",
-     "the written request you send to the AI."
+     "Code block",
+     "a piece of code shown separately in a reply, ready to be copied."
     ],
     [
-     "Assistant",
-     "an AI tool you chat with, such as Claude, ChatGPT or Gemini."
+     "SSH",
+     "a secure text-mode connection to a remote computer."
     ]
    ],
-   "note": "Sheet based on the “Prompting best practices” page of Anthropic’s official documentation, accessed January 1, 2027: Anthropic develops Claude, the model that writes this digest; this is not an advertisement, and the advice holds for any assistant. The example was not tested. I did not find advice on adapting to the user’s level of expertise on that page.",
+   "note": "Sheet based on the “Commands” page of Claude Code’s official documentation and on its quickstart guide, both accessed on January 2, 2027. Claude Code is an Anthropic product, and Anthropic develops Claude, the model that writes this digest: this is not an advertisement. I did not test the command.",
    "sources": [
     {
-     "titre": "Claude Platform Docs: Prompting best practices",
-     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-     "date": "accessed Jan. 1, 2027"
+     "titre": "Claude Code Docs: Commands",
+     "url": "https://code.claude.com/docs/en/commands.md",
+     "date": "accessed Jan. 2, 2027"
+    },
+    {
+     "titre": "Claude Code Docs: Quickstart",
+     "url": "https://code.claude.com/docs/en/quickstart",
+     "date": "accessed Jan. 2, 2027"
     }
    ]
   }

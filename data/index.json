@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-02",
+  "resume": {
+   "fr": "Alibaba lance trois modèles de voix dont un qui écoute et parle en même temps, une équipe de Stanford annonce une batterie lithium-soufre solide plus dense en énergie mais trop peu durable, deux chercheurs décrivent dans Science une planète Mars habitable par intermittence, une étude distingue quatre espèces parmi les fossiles de Velociraptor, et l’expérience ATLAS du CERN voit un excès de collisions compatible avec des instantons, sans atteindre le seuil de la découverte.",
+   "en": "Alibaba launches three voice models, one of which listens and speaks at the same time, a Stanford team announces a solid lithium-sulfur battery that packs more energy but does not last long enough, two researchers describe in Science a Mars that was habitable only on and off, a study tells four species apart among Velociraptor fossils, and CERN’s ATLAS experiment sees an excess of collisions consistent with instantons, short of the discovery threshold."
+  }
+ },
+ {
   "date": "2027-01-01",
   "resume": {
    "fr": "Anthropic dit faire de la sécurité sa priorité de 2027, quitte à retarder ses modèles, Xiaomi présente un modèle pour robots qui dit réussir plus de 200 tâches sans réglage, une étude propose que la lumière ultraviolette dégage les premières galaxies sans les vider de leur gaz, un modèle de tumeur sur puce montre le rôle de cellules de soutien dans la formation des vaisseaux, et une loi américaine sur les puces d’IA doit entrer en vigueur aujourd’hui sans la signature du président.",

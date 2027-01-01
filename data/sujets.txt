@@ -173,3 +173,9 @@
 2027-01-01 | sante | rein | Cancers sur puce : dans une tumeur rare du rein, des cellules de soutien aident les vaisseaux sanguins à se former
 2027-01-01 | societe | puces | États-Unis : une loi sur les exportations de puces d’IA doit entrer en vigueur le 1er janvier, sans la signature de Trump
 2027-01-01 | pratique | colleague | Tester sa demande auprès d’un collègue imaginaire avant de l’envoyer à l’IA
+2027-01-02 | ia | qwenaudio | Alibaba lance Qwen-Audio-4 : trois modèles de voix, dont un qui écoute et parle en même temps
+2027-01-02 | tech | lisoufre | Batterie lithium-soufre solide : Stanford annonce 25 % d’énergie de plus que les meilleures concurrentes, mais une durée de vie trop courte
+2027-01-02 | espace | marsvie | Mars : un article de synthèse dans Science décrit une planète habitable par intermittence et liste ce qui reste à vérifier
+2027-01-02 | biologie | velociraptor | Velociraptor : une étude y reconnaît quatre espèces, dont un nouveau genre, avec un algorithme calibré sur des alligators
+2027-01-02 | autre | instantons | CERN : l’expérience ATLAS voit un excès compatible avec des instantons, à 3,5 sigma, un indice et non une découverte
+2027-01-02 | pratique | copy | Claude Code : copier une réponse, ou un seul bloc de code, avec /copy

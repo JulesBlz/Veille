@@ -1,0 +1,597 @@
+{
+ "date": "2027-01-02",
+ "titre": "Saturday, January 2",
+ "chapo": "Alibaba launches three voice models, one of which listens and speaks at the same time, a Stanford team announces a solid lithium-sulfur battery that packs more energy but does not last long enough, two researchers describe in Science a Mars that was habitable only on and off, a study tells four species apart among Velociraptor fossils, and CERN’s ATLAS experiment sees an excess of collisions consistent with instantons, short of the discovery threshold.",
+ "articles": [
+  {
+   "id": "qwenaudio",
+   "categorie": "ia",
+   "rubrique": "Artificial intelligence",
+   "titre": "Alibaba launches Qwen-Audio-4: three voice models, one of which listens and speaks at the same time",
+   "une": [
+    "On December 30, 2026, Alibaba launched Qwen-Audio-4, a family of three AI models devoted to voice: one for spoken conversation, one for reading text aloud, one for transcribing speech. According to Alibaba, the first listens and speaks at the same time. The rankings quoted come from the company, and I found no independent test. The models are used through a paid API, starting at 0.18 yuan per minute for conversation."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "Three models, three uses",
+     "paragraphes": [
+      "Qwen is the name of Alibaba’s AI models; Alibaba is a large Chinese group in online retail and remote computing services. The Qwen-Audio-4 family has three models. Qwen-Audio-4-Live is for real-time conversation. The speech synthesis model, known as text-to-speech (TTS), turns text into a voice. The speech recognition model, known as automatic speech recognition (ASR), turns speech into text.",
+      "All three are offered through the Qwen platform’s API, an interface that lets other software call the model over the internet. The pages I read do not say whether the weights, the numbers learned during training, are published, so it is not established that they can be downloaded."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Listening and speaking at once",
+     "paragraphes": [
+      "In most voice assistants, people take turns: the tool waits until you finish, then answers. A “full-duplex” model can listen while it speaks, like two people on the phone. Alibaba says Qwen-Audio-4-Live decides on its own when to answer or stay quiet, based on the context of the conversation, tone and pauses.",
+      "The model also lets users give, change or cancel programming tasks by voice while it works. AIBase relays the name Alibaba gives this: voice programming. I saw no demonstration of this feature."
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "What Alibaba announces",
+     "lignes": [
+      {
+       "nom": "Live (conversation)",
+       "role": "Listens and speaks at the same time; first on 5 of the 6 measures of the test called FDB, ahead of GPT-Live-1.2 and SeedDuplex",
+       "etat": "announced by Alibaba"
+      },
+      {
+       "nom": "Speech synthesis",
+       "role": "138 languages and 24 dialects; first on Artificial Analysis’s ranking for speech synthesis and voice cloning; lowest error on the DRAMA-Eval test: 2.16% in Chinese (characters), 3.69% in English (words)",
+       "etat": "announced by Alibaba"
+      },
+      {
+       "nom": "Speech recognition",
+       "role": "153 languages, separates several voices live; average error across 16 key languages down 42.2% from the previous generation",
+       "etat": "announced by Alibaba"
+      }
+     ],
+     "legende": "Alibaba’s figures as relayed by AIBase and TechNode on December 30, 2026. I found no independent verification."
+    },
+    {
+     "type": "texte",
+     "titre": "Alibaba’s own chips",
+     "paragraphes": [
+      "According to TechNode, part of these models’ post-training was done on Alibaba’s Zhenwu chips, designed by its semiconductor subsidiary T-Head. Post-training is the step after the main training that refines how the model behaves. The article does not say how much of the work this covers: it is not the full training.",
+      "AIBase adds that the chip, called Zhenwu 810 (810E according to that page), would perform comparably to Nvidia’s H20. That page gives a chip launch date that is inconsistent with its own publication date, so I do not repeat its other figures about the chip."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Price and limits",
+     "paragraphes": [
+      "For live conversation, the price starts at 0.18 yuan per minute, about 0.027 dollars according to TechNode. The other two models have no price in the pages I read.",
+      "The rankings quoted are Alibaba’s or come from tests whose detailed results I did not read: other teams will need to run trials to confirm them. My three sources are media outlets relaying the maker’s presentation, and I could not open Qwen’s official page."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Full-duplex",
+     "able to listen and speak at the same time, as in a phone call."
+    ],
+    [
+     "TTS",
+     "text-to-speech: turning text into a voice."
+    ],
+    [
+     "ASR",
+     "automatic speech recognition: turning speech into text."
+    ],
+    [
+     "API",
+     "an interface that lets other software use a model over the internet."
+    ],
+    [
+     "Post-training",
+     "the step after a model’s main training that refines its behavior."
+    ]
+   ],
+   "note": "I could not open Alibaba’s official page: the figures come from TechNode, which cites the Chinese outlet IT Home, from AIBase and from Startup Researcher. All rankings are Alibaba’s, with no independent test read, and I did not check whether the weights are published. Possible bias: these sites relay the maker’s presentation.",
+   "sources": [
+    {
+     "titre": "TechNode: Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+     "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+     "date": "Dec. 30, 2026"
+    },
+    {
+     "titre": "AIBase: Qwen-Audio-4",
+     "url": "https://www.aibase.com/news/43187",
+     "date": "Dec. 30, 2026"
+    },
+    {
+     "titre": "Startup Researcher: Alibaba launches Qwen-Audio-4 voice AI models",
+     "url": "https://www.startupresearcher.com/news/alibaba-launches-qwen-audio-4-voice-ai-models",
+     "date": "Dec. 30, 2026"
+    }
+   ]
+  },
+  {
+   "id": "lisoufre",
+   "categorie": "tech",
+   "rubrique": "Tech",
+   "titre": "Solid lithium-sulfur battery: Stanford announces 25% more energy than the best competitors, but too short a lifetime",
+   "une": [
+    "A team from Stanford and the SLAC laboratory published an experimental solid-electrolyte lithium-sulfur battery in Nature Materials on November 20, 2026. It says it recovers about 25% more usable energy than the best comparable batteries reported by other teams. But its lifetime is still far below commercial needs, and the 500 Wh/kg figure is a projection, not a measurement."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A lighter battery",
+     "paragraphes": [
+      "A battery stores energy between two electrodes, one positive and one negative, separated by an electrolyte through which lithium ions move. In most of today’s lithium-ion batteries, this electrolyte is liquid. Here it is solid, and the positive electrode contains sulfur.",
+      "The stake is energy density, meaning the energy stored per kilogram of battery, in watt-hours per kilogram (Wh/kg): for the same weight, the higher it is, the further a vehicle or device goes. The study is by Yukio Cho, a postdoctoral researcher at Stanford who works mainly at SLAC, and Jagjit Nanda, senior author, with a team of 19. It received funds from the U.S. Department of Energy and the Battery500 consortium, and the authors filed a provisional patent."
+     ]
+    },
+    {
+     "type": "etapes",
+     "titre": "Two manufacturing changes",
+     "etapes": [
+      {
+       "picto": "ferme",
+       "titre": "Sulfur in a vacuum",
+       "texte": "The sulfur is kept in a vacuum for 48 hours, which removes a thin layer of sulfur oxide that hinders the flow of electrons."
+      },
+      {
+       "picto": "atome",
+       "titre": "High-speed grinding",
+       "texte": "The positive electrode is ground at high speed, which improves the movement of lithium ions."
+      },
+      {
+       "picto": "pile",
+       "titre": "Result",
+       "texte": "About 90% of the sulfur takes part in charging and discharging, according to the team’s measurements."
+      }
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Energy per kilogram, in Wh/kg",
+     "barres": [
+      {
+       "label": "Current lithium-ion",
+       "min": 300,
+       "max": 300
+      },
+      {
+       "label": "Best earlier solid lithium-sulfur",
+       "min": 400,
+       "max": 400
+      },
+      {
+       "label": "This study, industrial projection",
+       "min": 500,
+       "max": 500,
+       "ici": true
+      }
+     ],
+     "legende": "Approximate values. The 300 is the Stanford Report’s figure for current batteries; the 400 (earlier work) and the 500 are given by Yukio Cho. The 500 is a projection for industrial manufacturing, not a measurement on the laboratory cell."
+    },
+    {
+     "type": "texte",
+     "titre": "What is still missing",
+     "paragraphes": [
+      "The authors project about 20% capacity loss after 500 cycles, under conditions they assume are close to real use. A cycle is one full charge followed by one discharge. Commercial applications need about 2,000 cycles before losing 20% of capacity, according to Stanford: this is far from it.",
+      "Another limit: lithium filaments can still grow from the negative electrode and cause short circuits. Researchers are working on it. The tests used fast charging, but not ultra-fast charging."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "How to read these figures",
+     "paragraphes": [
+      "The “25% more” is a comparison made by the team against the best results published by others on batteries under development, not a cross-test run by a third party. The 500 Wh/kg figure is a projection that removes the favorable laboratory conditions.",
+      "Today’s lithium-ion batteries, at around 300 Wh/kg, serve as the reference in the release. A laboratory battery that is projected to last 500 cycles does not yet say whether it would last in mass production, at a reasonable cost, in a vehicle."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Energy density",
+     "energy stored per kilogram of battery, in watt-hours per kilogram (Wh/kg)."
+    ],
+    [
+     "Solid electrolyte",
+     "a solid material, instead of a liquid, through which lithium ions pass from one electrode to the other."
+    ],
+    [
+     "Cycle",
+     "one full charge followed by one full discharge."
+    ],
+    [
+     "Lithium filaments",
+     "metal needles that form on the negative electrode and can cause a short circuit."
+    ]
+   ],
+   "note": "I rely on the Stanford Report article (December 1, 2026), not on the Nature Materials paper, which I did not read. The study dates from November 20: it is not news from this week. The figures are the authors’, and the 400 Wh/kg for the best earlier result is cited by Yukio Cho, without verification on my part. Possible bias: a release from a university whose researchers filed a provisional patent. I found no suitable free image.",
+   "sources": [
+    {
+     "titre": "Stanford Report: A step toward cheaper EV batteries",
+     "url": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries",
+     "date": "Dec. 1, 2026"
+    }
+   ],
+   "liens": [
+    {
+     "date": "2026-12-10",
+     "id": "dendrites",
+     "titre": "A chip that watches the needles that damage batteries being born"
+    },
+    {
+     "date": "2026-12-12",
+     "id": "humanoides",
+     "titre": "Solid-state batteries to power humanoid robots"
+    }
+   ]
+  },
+  {
+   "id": "marsvie",
+   "categorie": "espace",
+   "rubrique": "Space",
+   "titre": "Mars: a review in Science describes a planet habitable on and off, and lists what remains to be checked",
+   "une": [
+    "Two researchers, Bethany Ehlmann and Robin Wordsworth, published a review of Mars’s habitability in Science on December 3, 2026. They count more than a dozen types of potentially habitable environments over at least two billion years, but probably not continuously. No life has been detected, and the article reports no new observation."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "A review article",
+     "paragraphes": [
+      "A review article gathers what is already known instead of bringing a new measurement. This one, titled “Mars’ dynamic habitability, past and present,” draws on existing observations and models. Its authors are Bethany Ehlmann, of the University of Colorado Boulder, and Robin Wordsworth, of Harvard University.",
+      "A habitable environment is a place where conditions would, in principle, allow organisms to survive. Habitable does not mean inhabited: no Martian life has been detected, and the authors do not claim otherwise."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "A planet that tips",
+     "symbole": "±10 to 15°",
+     "texte": "Variation in Mars’s obliquity, meaning the tilt of its rotation axis, against about ±1° for Earth. According to the release, these variations caused rapid climate changes, over periods of a few tens of thousands to a few million years."
+    },
+    {
+     "type": "texte",
+     "titre": "Warm and wet, or cold and dry",
+     "paragraphes": [
+      "Two pictures of ancient Mars are in competition: a warm, wet planet, or a cold, dry one. According to Ehlmann, both descriptions were right several times in the planet’s history.",
+      "The authors count more than a dozen possible environments, including rivers, lakes and underground water, for at least two billion years after Mars formed. But these conditions lasted much shorter than on Earth: Mars would probably have been habitable only on and off."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Flows, and recent snowmelt?",
+     "paragraphes": [
+      "Some models give, during periods of strong axial tilt, liquid water flows comparable to small rivers of the American West, in Mars’s ancient past. According to the release, there may also have been small amounts of snowmelt as recently as 500,000 years ago.",
+      "These are simulation results, not direct observations. The article reports no detection of liquid water on the surface of Mars today."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What remains open",
+     "paragraphes": [
+      "The authors list unanswered questions: which greenhouse gases warmed Mars, whether deep aquifers exist today, and whether current ice deposits melt enough to support microbes.",
+      "They call for more data on site, analysis of Perseverance samples once returned to Earth, and targeted searches for life."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A benchmark for exoplanets",
+     "paragraphes": [
+      "According to a popular science site, Techno-Science, they also propose seeing Mars as a benchmark for exoplanets, where intermittently habitable rocky worlds may be more common than stable ones like Earth: this is an extrapolation, not a result."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Obliquity",
+     "the tilt of a planet’s rotation axis relative to the plane of its orbit."
+    ],
+    [
+     "Aquifer",
+     "water stored in underground rock."
+    ],
+    [
+     "Review article",
+     "an article that gathers and organizes results already published, with no new experiment."
+    ],
+    [
+     "Exoplanet",
+     "a planet that orbits a star other than the Sun."
+    ]
+   ],
+   "note": "Sources: release relayed by EurekAlert and Techno-Science summary; I did not read the Science paper. Study four weeks old. Tilt: ±10 to 15° per the release, 10° to 65° per Techno-Science; I keep the release’s. The exoplanet link comes from Techno-Science alone.",
+   "sources": [
+    {
+     "titre": "EurekAlert: release on “Mars’ dynamic habitability, past and present”",
+     "url": "https://www.eurekalert.org/news-releases/1154092",
+     "date": "Dec. 3, 2026"
+    },
+    {
+     "titre": "Techno-Science: Beneath the icy surface of Mars, niches still favorable to life?",
+     "url": "https://www.techno-science.net/en/news/mars-icy-surface-habitable-niches-29997",
+     "date": "Dec. 28, 2026"
+    },
+    {
+     "titre": "NASA: Perseverance’s Mid-Climb View of Jezero Crater, used for the illustration",
+     "url": "https://science.nasa.gov/photojournal/perseverances-mid-climb-view-of-jezero-crater/",
+     "date": "Oct. 28, 2024"
+    }
+   ],
+   "photo": {
+    "url": "img/2027-01-02-mars.webp",
+    "page": "https://science.nasa.gov/photojournal/perseverances-mid-climb-view-of-jezero-crater/",
+    "credit": "NASA/JPL-Caltech/ASU/MSSS (image PIA26378)",
+    "genre": "illustration",
+    "legende": "Illustration: Jezero Crater seen by the Perseverance rover in September 2024, a mosaic of 44 enhanced-color images. It is not an image from the study.",
+    "alt": "Gray-brown panorama of a Martian landscape with hills, a pale plain and wheel tracks in the foreground"
+   }
+  },
+  {
+   "id": "velociraptor",
+   "categorie": "biologie",
+   "rubrique": "Biology",
+   "titre": "Velociraptor: a study finds four species, including a new genus, with an algorithm calibrated on alligators",
+   "une": [
+    "A team led by James Napoli published a study in PNAS on December 7, 2026, according to which fossils classed as Velociraptor mongoliensis belong to four species: V. mongoliensis, two new Velociraptor species and a new genus, Pterolestes. To decide, it uses an algorithm calibrated on two alligator species. Paleontologists find the method promising but in need of more testing."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "One species, or four?",
+     "paragraphes": [
+      "A species is a group of animals that breed with one another. With fossils this cannot be checked: skeletons are compared, and the boundary is partly subjective. Skeletons also change with age, and a juvenile can look very different from an adult of the same species.",
+      "The fossils studied come from the Gobi Desert in Mongolia, in Late Cretaceous rocks about 75 to 71 million years old according to Sci.News. According to the American Museum of Natural History (AMNH), most were collected in the 1990s on expeditions run with the Mongolian Academy of Sciences."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "The algorithm",
+     "paragraphes": [
+      "The authors built a statistical tool, which Sci.News calls PRION. It rests on the variation seen among individuals of the same species in living animals: it was calibrated on two living species, the American alligator and the Chinese alligator, then applied to the fossil skulls.",
+      "It relies on traits that form early and change little during growth, such as the position of blood vessels and nerves in the skull, or how the skull bones join."
+     ]
+    },
+    {
+     "type": "symbole",
+     "titre": "The success rate",
+     "symbole": "93.55%",
+     "texte": "The tool’s average success on alligator data whose species is already known, according to Sci.News. This measures the tool on two living species, not on dinosaurs: it is not known whether the rate would be the same on fossils."
+    },
+    {
+     "type": "tableau",
+     "titre": "The study’s four species",
+     "lignes": [
+      {
+       "nom": "Velociraptor mongoliensis",
+       "role": "Keeps its name; its reference specimen was found in 1923",
+       "etat": "name kept"
+      },
+      {
+       "nom": "Velociraptor galtuul",
+       "role": "The name comes from the Mongolian word for volcano",
+       "etat": "new species"
+      },
+      {
+       "nom": "Velociraptor djadokhtari",
+       "role": "The name refers to the Djadokhta geological formation",
+       "etat": "new species"
+      },
+      {
+       "nom": "Pterolestes fenex",
+       "role": "Known from a fragmentary jaw and an arm bearing feather attachment points, according to National Geographic",
+       "etat": "new genus and new species"
+      }
+     ],
+     "legende": "Names and statuses as the study gives them, from the AMNH release of December 7, 2026 and National Geographic."
+    },
+    {
+     "type": "texte",
+     "titre": "What other paleontologists say",
+     "paragraphes": [
+      "Thomas Holtz Jr., of the University of Maryland, says the method must be tested on more living animals to check for false positives. Christopher Brochu, of the University of Iowa, finds the evidence convincing. Michael Pittman, of the Chinese University of Hong Kong, calls it innovative and consistent with differences his team has also noted in other Gobi raptors, though National Geographic does not say which."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "A debate that remains open",
+     "paragraphes": [
+      "James Napoli himself acknowledges it must be tried on other living and fossil animals. He thinks paleontologists have overcorrected: they may have taken differences between species for mere variation within one. According to National Geographic, the two new Velociraptor species come from two Mongolian sites of similar age and probably lived side by side."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Holotype",
+     "the reference specimen from which a species is described and named."
+    ],
+    [
+     "Cryptic species",
+     "a species that looks very much like another and has long been mistaken for it."
+    ],
+    [
+     "Late Cretaceous",
+     "a period near the end of the age of dinosaurs, roughly 100 to 66 million years before our time."
+    ],
+    [
+     "Genus",
+     "a group that brings together close species, such as Velociraptor."
+    ]
+   ],
+   "note": "Sources: AMNH, Sci.News, National Geographic; I did not read the PNAS paper, and no page gives the number of specimens. PRION name, 93.55% and the 75 to 71 million year age: Sci.News alone. Collecting: 1990s per the AMNH, 1920s per National Geographic; I keep the AMNH. Study almost a month old. No image: Wikimedia Commons pages could not be read.",
+   "sources": [
+    {
+     "titre": "AMNH: More Than One Way to Be a Velociraptor, Study Finds",
+     "url": "https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis?sourcenumber=76773",
+     "date": "Dec. 7, 2026"
+    },
+    {
+     "titre": "Sci.News: Velociraptor May Actually Be Four Different Species",
+     "url": "https://www.sci.news/paleontology/velociraptors-15249.html",
+     "date": "Dec. 8, 2026"
+    },
+    {
+     "titre": "National Geographic: The Most Famous Velociraptor Was Never Just One Species",
+     "url": "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species",
+     "date": "Dec. 7, 2026"
+    }
+   ]
+  },
+  {
+   "id": "instantons",
+   "categorie": "autre",
+   "rubrique": "Physics",
+   "titre": "CERN: the ATLAS experiment sees an excess consistent with instantons, at 3.5 sigma, a hint and not a discovery",
+   "une": [
+    "CERN’s ATLAS collaboration posted a preprint on November 17, 2026: in proton collisions from 2015, it counts more collisions of a certain type than expected. This excess is consistent with “instantons,” phenomena predicted for about 50 years but never directly observed. It reaches 3.5 sigma, below the 5 sigma threshold used to announce a discovery, and the text has not been peer reviewed."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What is an instanton?",
+     "paragraphes": [
+      "CERN is the European particle physics laboratory near Geneva. Its Large Hadron Collider (LHC) smashes protons together at very high energy, and the ATLAS experiment studies the debris.",
+      "An instanton is a brief burst in the strong-force field, the force that binds quarks inside protons. It is not a particle: its history boils down to a single point in spacetime. According to the University of Bonn, it is a transition between “twisted” configurations of the force field in empty space. The roughly 50-year-old theory predicts that if one occurs in a collision, it leaves a rounded spray of particles."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What ATLAS counted",
+     "paragraphes": [
+      "The team analyzed proton collisions at 13 TeV (teraelectronvolts, a unit of energy) recorded in 2015 at low intensity. In the targeted slice of data, it counts 32,789 collisions, about 4,000 more than the estimate drawn from ordinary collisions.",
+      "The analysis was led largely by a team from the University of Bonn, with colleagues from Oxford and Prague."
+     ]
+    },
+    {
+     "type": "barres",
+     "titre": "Observed excess and discovery threshold, in sigma",
+     "barres": [
+      {
+       "label": "Excess seen by ATLAS",
+       "min": 3.5,
+       "max": 3.5,
+       "ici": true
+      },
+      {
+       "label": "Threshold to announce a discovery",
+       "min": 5,
+       "max": 5
+      }
+     ],
+     "legende": "Sigma measures how far an excess departs from chance: 3.5 sigma corresponds to about a 1 in 4,300 chance of a false alarm, and 5 sigma to about 1 in 3.5 million, according to LiveScience. ATLAS’s figure, in a preprint."
+    },
+    {
+     "type": "texte",
+     "titre": "Why caution",
+     "paragraphes": [
+      "Ordinary collisions can produce very similar sprays, and no model of ordinary collisions describes the data perfectly. The theoretical prediction for instantons could also be off by a factor of about 20, in either direction.",
+      "The team still has to check which quarks make up these sprays, and test the result against other types of collisions and other analysis methods."
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "What is at stake",
+     "paragraphes": [
+      "If the effect were confirmed, it would show that the structure of the vacuum influences collisions and can be measured. According to the University of Bonn, it could also offer new ways to study why the Universe contains more matter than antimatter.",
+      "The researchers plan to look for the same signs in collisions where one or both protons stay intact."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Preprint",
+     "a scientific text posted online before being reviewed and validated by other researchers."
+    ],
+    [
+     "Sigma",
+     "a unit telling how far a result departs from what chance would give; the larger it is, the less likely a fluke."
+    ],
+    [
+     "Strong force",
+     "one of the four fundamental forces, the one that binds quarks inside protons."
+    ],
+    [
+     "TeV",
+     "teraelectronvolt, a unit of particle energy: a trillion electronvolts."
+    ]
+   ],
+   "citation": {
+    "fr": "It’s a hint of QCD instantons, but we are still careful with the interpretation.",
+    "vo": "It’s a hint of QCD instantons, but we are still careful with the interpretation.",
+    "qui": "Matthias Schott, University of Bonn, ATLAS member",
+    "contexte": "He sums up the result this way, as quoted by LiveScience."
+   },
+   "note": "I rely on LiveScience and on the University of Bonn page (November 27, 2026), not on the preprint itself, which I did not read. It was posted on November 17: it is not news from this week, and I did not note the date of the LiveScience article. The 1 in 4,300 and 1 in 3.5 million probabilities come from LiveScience. I could not read an image page for a free image on this subject.",
+   "sources": [
+    {
+     "titre": "LiveScience: CERN physicists glimpse first evidence of instantons",
+     "url": "https://livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+     "date": "accessed Jan. 2, 2027"
+    },
+    {
+     "titre": "University of Bonn: news on the ATLAS instanton analysis",
+     "url": "https://www.uni-bonn.de/en/news/240-2026",
+     "date": "Nov. 27, 2026"
+    }
+   ]
+  },
+  {
+   "id": "copy",
+   "categorie": "pratique",
+   "rubrique": "Try it",
+   "titre": "Claude Code: copy a reply, or a single code block, with /copy",
+   "une": [
+    "In Claude Code, the /copy command puts Claude’s latest reply on the clipboard, with no mouse selection. If the reply contains code blocks, a picker lets you copy just one. Anthropic develops Claude, the model that writes this digest."
+   ],
+   "pages": [
+    {
+     "type": "texte",
+     "titre": "What it is for",
+     "paragraphes": [
+      "Claude has just produced a command, a text or a piece of code, and you want to reuse it elsewhere. Selecting with the mouse in a terminal is tedious. Claude Code is Anthropic’s tool for working with Claude from a terminal, and its /copy command copies the assistant’s latest reply to the clipboard.",
+      "With a number N, it copies the Nth reply counting back from the last: /copy 2 copies the second-to-last. When the reply contains code blocks or quotations, an interactive picker opens to choose one block or the whole reply. In this picker, the w key writes the selection to a file instead of the clipboard, which helps over a remote connection (SSH)."
+     ]
+    },
+    {
+     "type": "exemple",
+     "titre": "To copy",
+     "code": "/copy 2",
+     "texte": "Type it in Claude Code instead of a request: it copies Claude’s second-to-last reply. Type /copy alone for the last one, then choose a block in the picker if it opens. I did not test the command myself."
+    },
+    {
+     "type": "texte",
+     "titre": "Limits and access",
+     "paragraphes": [
+      "The picker opens when the reply contains code blocks or quotations; the page does not detail what happens otherwise. I did not check the minimum Claude Code version for this command.",
+      "To use Claude Code, the quickstart guide asks for a terminal, a project, and either a Claude subscription (Pro, Max, Ultra, Team or Enterprise), a Claude Console account, or access through a supported cloud provider."
+     ]
+    }
+   ],
+   "mots": [
+    [
+     "Clipboard",
+     "the computer’s temporary memory where what you copy goes, before you paste it elsewhere."
+    ],
+    [
+     "Code block",
+     "a piece of code shown separately in a reply, ready to be copied."
+    ],
+    [
+     "SSH",
+     "a secure text-mode connection to a remote computer."
+    ]
+   ],
+   "note": "Sheet based on the “Commands” page of Claude Code’s official documentation and on its quickstart guide, both accessed on January 2, 2027. Claude Code is an Anthropic product, and Anthropic develops Claude, the model that writes this digest: this is not an advertisement. I did not test the command.",
+   "sources": [
+    {
+     "titre": "Claude Code Docs: Commands",
+     "url": "https://code.claude.com/docs/en/commands.md",
+     "date": "accessed Jan. 2, 2027"
+    },
+    {
+     "titre": "Claude Code Docs: Quickstart",
+     "url": "https://code.claude.com/docs/en/quickstart",
+     "date": "accessed Jan. 2, 2027"
+    }
+   ]
+  }
+ ]
+}
